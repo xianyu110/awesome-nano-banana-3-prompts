@@ -6,6 +6,8 @@
 
 ### Check hands holding two cups while pouring a third
 
+<img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="Check hands holding two cups while pouring a third" width="420">
+
 `multi-ref`
 
 <details>
@@ -19,20 +21,9 @@ Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın
 
 By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/check-hands-holding-two-cups-while-pouring-a-third-c102.md) (CC-BY-4.0) · [Original post](https://x.com/ozansihay/status/2130335900798222386) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Futuristic city inside a glass bottle (thinking levels)
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A futuristic city built inside a giant glass bottle floating in space
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-68) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Batch-generate varied images with one instruction
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130829856426561640/image-1.jpg" alt="Batch-generate varied images with one instruction" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -47,6 +38,8 @@ By [@Suzukiphill](https://x.com/Suzukiphill) · Source [EvoLinkAI/Awesome-Nano-B
 
 ### Count seven Turkish coffee cups and check their positions
 
+<img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -59,6 +52,8 @@ By [@Suzukiphill](https://x.com/Suzukiphill) · Source [EvoLinkAI/Awesome-Nano-B
 By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/count-seven-turkish-coffee-cups-and-check-their-positions-c100.md) (CC-BY-4.0) · [Original post](https://x.com/ozansihay/status/2130340076517261519) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Use an open prompt to generate a parfait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130832369225806081/image-1.jpg" alt="Use an open prompt to generate a parfait" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -73,6 +68,8 @@ By [@Yusuke_Nakan0](https://x.com/Yusuke_Nakan0) · Source [EvoLinkAI/Awesome-Na
 
 ### Botanical pattern desktop wallpaper
 
+<img src="https://banana3.pro/prompts/botanical-pattern-desktop-wallpaper.webp" alt="Botanical pattern desktop wallpaper" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -85,6 +82,8 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#botanical-pattern-desktop-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Follow five prompts in a Picsart forge demo
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u070.gif" alt="Follow five prompts in a Picsart forge demo" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -99,6 +98,8 @@ By [@Picsart](https://x.com/Picsart) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 ### Minimal desert dune phone wallpaper
 
+<img src="https://banana3.pro/prompts/minimal-dune-phone-wallpaper.webp" alt="Minimal desert dune phone wallpaper" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -111,6 +112,8 @@ Minimal phone wallpaper of a single sweeping sand dune ridge at dawn, its sharp 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#minimal-dune-phone-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Generate a mock financial analyst screen
+
+<img src="https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg" alt="Generate a mock financial analyst screen" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -125,6 +128,8 @@ By [@venturetwins](https://x.com/venturetwins) · Source [EvoLinkAI/Awesome-Nano
 
 ### Nebula desktop wallpaper
 
+<img src="https://banana3.pro/prompts/nebula-desktop-wallpaper.webp" alt="Nebula desktop wallpaper" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -136,7 +141,24 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#nebula-desktop-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Compare two models on a potato still life
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg" alt="Compare two models on a potato still life" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom
+```
+
+</details>
+
+By [@argofowl](https://x.com/argofowl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [Original post](https://x.com/argofowl/status/2130490543255998889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Minimalist red maple leaf with negative space
+
+<img src="../images/9c425a57ba.webp" alt="Minimalist red maple leaf with negative space" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -151,6 +173,8 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 ### Visualize an abstract English sentence
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg" alt="Visualize an abstract English sentence" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -162,20 +186,9 @@ We need more time to deliberate on this issue.
 
 By [@educate_ko](https://x.com/educate_ko) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-411-visualize-an-abstract-english-sentence.md) (CC-BY-4.0) · [Original post](https://x.com/educate_ko/status/2130812312722534403) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Toy candy car blending two images
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a cute toy candy car combining the style and elements of these two images
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-74) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Turquoise glass frog on white
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130764726502400253/image-1.jpg" alt="Turquoise glass frog on white" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -190,6 +203,8 @@ By [@DylanBishopX](https://x.com/DylanBishopX) · Source [EvoLinkAI/Awesome-Nano
 
 ### Professional studio headshot
 
+<img src="https://banana3.pro/prompts/studio-headshot-rust-blazer.webp" alt="Professional studio headshot" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -203,6 +218,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Test hand poses and mirrors across two models
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707394565116224/image-1.jpg" alt="Test hand poses and mirrors across two models" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -213,6 +230,47 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 </details>
 
 By [@Solivagant7777](https://x.com/Solivagant7777) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-249-test-hand-poses-and-mirrors-across-two-models.md) (CC-BY-4.0) · [Original post](https://x.com/Solivagant7777/status/2130707394565116224) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Aurora gradient phone wallpaper
+
+<img src="https://banana3.pro/prompts/aurora-gradient-phone-wallpaper.webp" alt="Aurora gradient phone wallpaper" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like color ribbons in violet, deep blue and mint, blending smoothly into near-black at the top so the clock stays readable. Subtle film grain and gentle glow, no hard edges, calm and premium. Keep the center slightly darker and uncluttered. No text, no objects, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#aurora-gradient-phone-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Futuristic city inside a glass bottle (thinking levels)
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A futuristic city built inside a giant glass bottle floating in space
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-68) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Toy candy car blending two images
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a cute toy candy car combining the style and elements of these two images
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-74) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### How to bake macarons (interleaved text and images)
 
@@ -240,19 +298,6 @@ Can you create a detailed handcrafted papier-mâché version of this scene?
 </details>
 
 By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-94) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Aurora gradient phone wallpaper
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like color ribbons in violet, deep blue and mint, blending smoothly into near-black at the top so the clock stays readable. Subtle film grain and gentle glow, no hard edges, calm and premium. Keep the center slightly darker and uncluttered. No text, no objects, no logos.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#aurora-gradient-phone-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## More cases (link to original)
 

@@ -4,6 +4,70 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
+### Glossy 3D app icon set
+
+<img src="https://banana3.pro/prompts/glossy-3d-icon-set.webp" alt="Glossy 3D app icon set" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey background: a cloud, a chat bubble, a camera, a music note, a calendar and a padlock. Each icon is rounded and chunky, made of smooth candy-like plastic in a vibrant gradient of blue, purple and pink, with soft reflections and subtle shadows. Consistent lighting and angle across all icons, no text or letters.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#glossy-3d-icon-set) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Flat vector co-working hero
+
+<img src="https://banana3.pro/prompts/flat-vector-coworking-hero.webp" alt="Flat vector co-working hero" width="420">
+
+`svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Flat vector illustration for a website hero section: a bright co-working space where four diverse people work together, one at a standing desk, one on a beanbag with a laptop, two chatting at a table with coffee cups. Plants, shelves and a large window with a city view. Simple geometric shapes, no outlines, limited palette of indigo, coral, soft yellow and off-white, subtle grain texture. No text or logos on screens.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Storybook hedgehog picnic
+
+<img src="https://banana3.pro/prompts/storybook-hedgehog-picnic.webp" alt="Storybook hedgehog picnic" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Children's picture book illustration of a small hedgehog and a rabbit sharing a picnic under a big oak tree at dusk, a lantern glowing between them, berries and tiny sandwiches on a checkered cloth, fireflies drifting in the grass. Gentle gouache and colored pencil textures, soft rounded shapes, warm and cozy palette, plenty of quiet space at the top for a line of text later. No text in the image.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#storybook-hedgehog-picnic) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Anime rooftop greenhouse in the rain
+
+<img src="https://banana3.pro/prompts/anime-rooftop-greenhouse-rain.webp" alt="Anime rooftop greenhouse in the rain" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Anime-style scene of a young man reading a book inside a small glass greenhouse on a city rooftop at night while rain falls. Warm lamplight glows among potted plants and hanging vines, raindrops streak down the glass, and beyond it the city skyline glimmers in blues and purples. Detailed painted background, clean line art and cel shading, cozy and quiet atmosphere, wide composition.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-rooftop-greenhouse-rain) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 45° Isometric Cutaway Miniature Tokyo Ramen Shop Diorama
 
 <img src="../images/4d53d60d7d.webp" alt="45° Isometric Cutaway Miniature Tokyo Ramen Shop Diorama" width="420">
@@ -23,78 +87,9 @@ A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/005-isometric-cyber-ramen-diorama.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Scientific illustration of a polychaete worm on coral
-
-`search-grounding`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A detailed scientific illustration of a Timarete thelxione polychaete worm resting on coral
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-70) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Glossy 3D app icon set
-
-`multi-ref`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey background: a cloud, a chat bubble, a camera, a music note, a calendar and a padlock. Each icon is rounded and chunky, made of smooth candy-like plastic in a vibrant gradient of blue, purple and pink, with soft reflections and subtle shadows. Consistent lighting and angle across all icons, no text or letters.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#glossy-3d-icon-set) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Flat vector co-working hero
-
-`svg`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Flat vector illustration for a website hero section: a bright co-working space where four diverse people work together, one at a standing desk, one on a beanbag with a laptop, two chatting at a table with coffee cups. Plants, shelves and a large window with a city view. Simple geometric shapes, no outlines, limited palette of indigo, coral, soft yellow and off-white, subtle grain texture. No text or logos on screens.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Storybook hedgehog picnic
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Children's picture book illustration of a small hedgehog and a rabbit sharing a picnic under a big oak tree at dusk, a lantern glowing between them, berries and tiny sandwiches on a checkered cloth, fireflies drifting in the grass. Gentle gouache and colored pencil textures, soft rounded shapes, warm and cozy palette, plenty of quiet space at the top for a line of text later. No text in the image.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#storybook-hedgehog-picnic) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Anime rooftop greenhouse in the rain
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Anime-style scene of a young man reading a book inside a small glass greenhouse on a city rooftop at night while rain falls. Warm lamplight glows among potted plants and hanging vines, raindrops streak down the glass, and beyond it the city skyline glimmers in blues and purples. Detailed painted background, clean line art and cel shading, cozy and quiet atmosphere, wide composition.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-rooftop-greenhouse-rain) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Colored-Pencil Butterfly Illustration
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="Colored-Pencil Butterfly Illustration" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -109,6 +104,8 @@ By [@boss_leo_liu](https://x.com/boss_leo_liu) · Source [EvoLinkAI/Awesome-Nano
 
 ### Retro 80s synthwave drive
 
+<img src="https://banana3.pro/prompts/synthwave-sunset-drive.webp" alt="Retro 80s synthwave drive" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -121,6 +118,8 @@ Retro 1980s synthwave illustration: a sleek wedge-shaped sports car with no badg
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#synthwave-sunset-drive) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Anime seaside bike ride
+
+<img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -135,6 +134,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Toy-like 3D camper van
 
+<img src="https://banana3.pro/prompts/toy-camper-van-3d.webp" alt="Toy-like 3D camper van" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -147,6 +148,8 @@ Cute toy-like 3D render of a chubby little camper van with exaggerated rounded p
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#toy-camper-van-3d) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Miniature winter train station diorama
+
+<img src="https://banana3.pro/prompts/winter-train-station-diorama.webp" alt="Miniature winter train station diorama" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -161,6 +164,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Isometric cozy reading room
 
+<img src="https://banana3.pro/prompts/isometric-reading-nook.webp" alt="Isometric cozy reading room" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -174,6 +179,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Miniature tram stop diorama
 
+<img src="https://banana3.pro/showcase/diorama.webp" alt="Miniature tram stop diorama" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -184,6 +191,21 @@ Isometric 3D miniature diorama of a tiny banana-yellow tram stop on a cobbleston
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-stop-diorama) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Scientific illustration of a polychaete worm on coral
+
+`search-grounding`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A detailed scientific illustration of a Timarete thelxione polychaete worm resting on coral
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-70) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## More cases (link to original)
 

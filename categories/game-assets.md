@@ -6,7 +6,9 @@
 
 ### Generate a sprite sheet and encoded sound together
 
-`hex-lock` `mask` `multi-ref` `text-render` `transparent`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/gallery.gif" alt="Generate a sprite sheet and encoded sound together" width="420">
+
+`hex-lock` `layers` `mask` `multi-ref` `text-render` `transparent`
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -50,7 +52,9 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 ### Create ornate gothic lace lettering
 
-`text-render` `transparent`
+<img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="Create ornate gothic lace lettering" width="420">
+
+`layers` `text-render` `transparent`
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -64,6 +68,8 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 By [@nmatares](https://x.com/nmatares) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [Original post](https://x.com/nmatares/status/2130348780839215546) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Museum-Grade Carved Polished Marble Sculpture Transformation
+
+<img src="../images/a2000d1aed.webp" alt="Museum-Grade Carved Polished Marble Sculpture Transformation" width="420">
 
 `8k` `upscale` · 1:1 · 8K · 🖼️ ref
 
@@ -81,6 +87,8 @@ A photorealistic image of an ultra-detailed sculpture of the subject in image ma
 By [umesh_ai](https://x.com/umesh_ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#carved-polished-marble-sculpture-macro) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Ukiyoe Sumi-e Holographic Foil Collectible Trading Card Template
+
+<img src="../images/0214a243c4.webp" alt="Ukiyoe Sumi-e Holographic Foil Collectible Trading Card Template" width="420">
 
 `layers` · 3:4 · 4K
 
@@ -105,6 +113,8 @@ By [MANISH1027512](https://x.com/MANISH1027512) · Source [nexu-io/awesome-nano-
 
 ### Search-grounded Arsenal Champions League graphic
 
+<img src="../images/7e748b1f93.webp" alt="Search-grounded Arsenal Champions League graphic" width="420">
+
 `search-grounding`
 
 <details>
@@ -118,20 +128,9 @@ Make a simple but stylish graphic of last night's Arsenal game in the Champion's
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-56) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Isometric landmark in retro game style
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Take this location and make the landmark an isometric image (building only), in retro game style.
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-90) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Parameterized Fantasy RPG Character Status Screen UI Template
+
+<img src="../images/67fc9903ee.webp" alt="Parameterized Fantasy RPG Character Status Screen UI Template" width="420">
 
 9:16 · 4K · 🖼️ ref
 
@@ -153,21 +152,9 @@ The status screen should be rich and stylish, like a game from 2025.
 
 By [AI_Kei75](https://x.com/AI_Kei75) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#rpg-character-status-ui-card-template) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Search-grounded isometric pixel art of Tokyo Skytree
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Search the web for the Tokyo Skytree observation deck and surrounding riverfront,
-then generate an isometric detailed pixel art illustration of the landmark.
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-91) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Point-and-click adventure game background
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg" alt="Point-and-click adventure game background" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -181,6 +168,8 @@ A background in the style of a classic point-and-click adventure game like India
 By [@javilopen](https://x.com/javilopen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-395-point-and-click-adventure-game-background.md) (CC-BY-4.0) · [Original post](https://x.com/javilopen/status/2130805762167644368) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Sprite sheet: 3x3 jumping animation grid
+
+<img src="../images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -196,6 +185,8 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Convert a map pin into an isometric landmark
 
+<img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -206,6 +197,33 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 </details>
 
 By [@tetumemo](https://x.com/tetumemo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/convert-a-map-pin-into-an-isometric-landmark-c063.md) (CC-BY-4.0) · [Original post](https://x.com/tetumemo/status/2130457122223837379) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Isometric landmark in retro game style
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Take this location and make the landmark an isometric image (building only), in retro game style.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-90) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded isometric pixel art of Tokyo Skytree
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Search the web for the Tokyo Skytree observation deck and surrounding riverfront,
+then generate an isometric detailed pixel art illustration of the landmark.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-91) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## More cases (link to original)
 

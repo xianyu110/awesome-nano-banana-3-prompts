@@ -6,6 +6,8 @@
 
 ### Noir ink comic panel
 
+<img src="https://banana3.pro/prompts/ink-noir-comic-panel.webp" alt="Noir ink comic panel" width="420">
+
 `文字渲染`
 
 <details>
@@ -53,7 +55,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 海边喷绘风插画 | @RockGrokAI | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130411793990262925) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/airbrushed-beach-portrait.md) |
 | 紫色光影的动作漫画页 | @viyaan_mishra | 漫画与分镜案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-purple-lit-action-manhwa-page.md) |
 | 赤陶色与蓝色的树纹插画 | @Goycifer | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/Goycifer/status/2130461941995119098) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-patterned-tree-in-terracotta-and-blue.md) |
-| 东京斜坡上的滑板动画关键帧 | 数字生命卡兹克 | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md) |
+| 东京斜坡上的滑板动画关键帧 | 数字生命卡兹克 | 漫画与分镜案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md) |
 | 俯瞰地球的玻璃花园 | @V_vekdubey | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/V_vekdubey/status/2130372963467931693) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-glass-garden-overlooking-earth.md) |
 | 黑白少女漫画页 | @mitsumane_mb | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/mitsumane_mb/status/2130464192285065277) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-black-and-white-shojo-manga-page.md) |
 | 展示台上的任天堂角色全家福 | @yygqdkqk | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/yygqdkqk/status/2130315215724224703) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nintendo-figurines.md) |

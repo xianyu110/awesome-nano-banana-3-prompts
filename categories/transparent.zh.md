@@ -61,6 +61,44 @@ A single centered 3D tactile frosted-glass camera aperture icon with a glowing w
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/transparent-rgba.json#rgba-3d-clay-ui-icon-set) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集
+
+<img src="../images/890f5b9c35.webp" alt="透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集" width="420">
+
+`多图参考` `透明` · 1:1 · 4K · 🖼️ 需参考图
+
+> 将任意上传角色转化为可直接导入游戏引擎的 4×4 透明底像素战斗序列帧，严格锁定角色比例、地面基线与循环衔接。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Using the uploaded character reference image, generate a crisp 16-bit game-style pixel-art combat sprite sheet on a genuinely transparent background (pure clean alpha cutout, zero checkerboard pattern, zero grid lines, zero text or frame numbers). Arrange exactly 4 columns × 4 rows (16 equal-sized cells playing left-to-right, top-to-bottom) forming one coherent combat animation loop: ready stance → anticipation → strike with flowing water-slash energy arcs → impact peak → effect dissipation → smooth recovery back to frame 1. Translate the character's exact hairstyle, outfit pattern, colors, and weapon into consistent chibi pixel proportions with sharp pixel edges, fixed camera scale, stable ground baseline, and generous transparent padding so no weapon or effect crosses cell boundaries.
+```
+
+</details>
+
+作者 [Kiki](https://x.com/Mayz1169) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#transparent-4x4-16-bit-pixel-art-combat-sprite-sheet) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质
+
+<img src="../images/b156a1b39c.webp" alt="扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质" width="420">
+
+`SVG` `透明` · 1:1 · 4K · 🖼️ 需参考图
+
+> 保留品牌原有配色，将扁平矢量标志转化为柔软蓬松的毛绒立体公仔质感，悬浮于纯净浅灰棚拍空间中。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Convert a simple flat vector logo into a soft, fluffy 3D object. Use original colors. The object is completely covered in fur, with hyper-realistic fur texture and soft shadows. It is located in the center of a clean light gray background, floating gently in the air. The style is surreal, tactile and modern, creating a comfortable and playful feeling. Use studio lighting and high-resolution rendering.
+```
+
+</details>
+
+作者 [toolfolio](https://x.com/toolfolio) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#fluffy-plush-fur-3d-logo-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 等距视角独立游戏道具：炼金药水瓶
 
 <img src="../images/c8ccbcdada.webp" alt="等距视角独立游戏道具：炼金药水瓶" width="420">
@@ -80,60 +118,9 @@ Hand-painted stylized 2.5D RPG game inventory item: an ornate crystal alchemist 
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/transparent-rgba.json#rgba-isometric-rpg-prop) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）
-
-<img src="../images/13ab050a85.webp" alt="2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）" width="420">
-
-`透明` · 1:1
-
-> 生成 4 枚具有空间磨砂玻璃折射质感的 3D SaaS UI 图标（云同步、盾牌锁、闪电、AI 星芒），原生真透明通道可直接拖入设计稿合成。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: translucent cobalt blue cloud sync icon with cyan core. Top-right: frosted emerald shield lock icon with silver metallic ring. Bottom-left: amber-orange lightning bolt icon inside a rounded glass squircle. Bottom-right: violet four-point sparkle magic star icon with soft luminous core. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.
-```
-
-</details>
-
-作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/002-transparent-frosted-glass-3d-icons.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集
-
-`多图参考` `透明` · 1:1 · 4K · 🖼️ 需参考图
-
-> 将任意上传角色转化为可直接导入游戏引擎的 4×4 透明底像素战斗序列帧，严格锁定角色比例、地面基线与循环衔接。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Using the uploaded character reference image, generate a crisp 16-bit game-style pixel-art combat sprite sheet on a genuinely transparent background (pure clean alpha cutout, zero checkerboard pattern, zero grid lines, zero text or frame numbers). Arrange exactly 4 columns × 4 rows (16 equal-sized cells playing left-to-right, top-to-bottom) forming one coherent combat animation loop: ready stance → anticipation → strike with flowing water-slash energy arcs → impact peak → effect dissipation → smooth recovery back to frame 1. Translate the character's exact hairstyle, outfit pattern, colors, and weapon into consistent chibi pixel proportions with sharp pixel edges, fixed camera scale, stable ground baseline, and generous transparent padding so no weapon or effect crosses cell boundaries.
-```
-
-</details>
-
-作者 [Kiki](https://x.com/Mayz1169) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#transparent-4x4-16-bit-pixel-art-combat-sprite-sheet) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质
-
-`SVG` `透明` · 1:1 · 4K · 🖼️ 需参考图
-
-> 保留品牌原有配色，将扁平矢量标志转化为柔软蓬松的毛绒立体公仔质感，悬浮于纯净浅灰棚拍空间中。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Convert a simple flat vector logo into a soft, fluffy 3D object. Use original colors. The object is completely covered in fur, with hyper-realistic fur texture and soft shadows. It is located in the center of a clean light gray background, floating gently in the air. The style is surreal, tactile and modern, creating a comfortable and playful feeling. Use studio lighting and high-resolution rendering.
-```
-
-</details>
-
-作者 [toolfolio](https://x.com/toolfolio) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#fluffy-plush-fur-3d-logo-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 高折射透明水晶玻璃 3D 图标与拍立得质感资产
+
+<img src="../images/02673f4a62.webp" alt="高折射透明水晶玻璃 3D 图标与拍立得质感资产" width="420">
 
 `透明` · 1:1 · 4K
 
@@ -154,7 +141,28 @@ The overall aesthetic style is minimalist, modern, and clean, presenting the vis
 
 作者 [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#translucent-crystal-glass-3d-object-icon) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）
+
+<img src="../images/13ab050a85.webp" alt="2x2 空间磨砂玻璃 3D SaaS 图标套件（真透明 PNG）" width="420">
+
+`透明` · 1:1
+
+> 生成 4 枚具有空间磨砂玻璃折射质感的 3D SaaS UI 图标（云同步、盾牌锁、闪电、AI 星芒），原生真透明通道可直接拖入设计稿合成。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even spacing, isolated on a completely transparent background with alpha transparency, no solid background, no checkerboard. Top-left: translucent cobalt blue cloud sync icon with cyan core. Top-right: frosted emerald shield lock icon with silver metallic ring. Bottom-left: amber-orange lightning bolt icon inside a rounded glass squircle. Bottom-right: violet four-point sparkle magic star icon with soft luminous core. Spatial glassmorphism material, smooth specular highlights, clean crisp edges for UI compositing.
+```
+
+</details>
+
+作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/002-transparent-frosted-glass-3d-icons.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Red-box markup: extract only the marked bottle
+
+<img src="../images/29d761a951.webp" alt="Red-box markup: extract only the marked bottle" width="420">
 
 `透明` · 🖼️ 需参考图
 
@@ -169,22 +177,9 @@ Image 1 is the clean original photo. Image 2 has a red box around one specific b
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#segment-visual-markup) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-40) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Edit a transparent compass: verdigris copper with gold rivets
-
-`透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Turn the brass into weathered verdigris copper with subtle gold rivets around the bezel. Keep the original silhouette and transparency intact.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-73) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）
+
+<img src="../images/4dec32f727.webp" alt="旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）" width="420">
 
 `透明` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -211,22 +206,9 @@ Avoid: black silhouette figure, blacked-out face, dark featureless head, portrai
 
 作者 [Emmma__0](https://x.com/Emmma__0) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#travel-souvenir-enamel-pin-badge-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Extract 3 candy objects as centered cutouts
-
-`透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Extract these 3 objects into 3 separate centered transparent RGBA cutouts: (1) the colorful swirl lollipop in its white ceramic holder, (2) the green gummy bear, and (3) the gold-wrapped dark chocolate piece. Remove the wooden table background and loose sugar crumbs.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-78) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### macOS 轻拟物圆角矩形（Squircle）应用图标设计
+
+<img src="../images/6fb8e41a75.webp" alt="macOS 轻拟物圆角矩形（Squircle）应用图标设计" width="420">
 
 `透明` · 1:1 · 4K
 
@@ -245,6 +227,8 @@ A macOS app icon for an app named 'Bichon Shop'. A single squircle icon with smo
 
 ### Extract 3 living-room objects in one call
 
+<img src="../images/750faff63a.webp" alt="Extract 3 living-room objects in one call" width="420">
+
 `透明` · 🖼️ 需参考图
 
 <details>
@@ -259,6 +243,8 @@ Extract 3 separate full-canvas transparent cutouts from this image, returning on
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#segment-multiple-objects) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-39) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edit a transparent PNG: brass compass to verdigris copper
+
+<img src="../images/872af10108.webp" alt="Edit a transparent PNG: brass compass to verdigris copper" width="420">
 
 `透明`
 
@@ -275,6 +261,8 @@ Turn the brass into weathered verdigris copper. Keep the original silhouette and
 
 ### Extract the red espresso machine onto transparency
 
+<img src="../images/892338a0ef.webp" alt="Extract the red espresso machine onto transparency" width="420">
+
 `透明` · 🖼️ 需参考图
 
 <details>
@@ -289,6 +277,8 @@ Segment and extract only the red espresso machine onto a transparent background.
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#segment-single-object) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-38) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 原生透明底等距视角 RPG 道具图标（零白边直进引擎）
+
+<img src="../images/96cf709004.webp" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="420">
 
 `透明` · 1:1 · 4K
 
@@ -307,6 +297,8 @@ Generate a single centered isometric RPG inventory icon of a crystal mana elixir
 
 ### 扁平标志转哑光充气气球 3D 膨胀质感图标
 
+<img src="../images/a3509a19c1.webp" alt="扁平标志转哑光充气气球 3D 膨胀质感图标" width="420">
+
 `透明` · 1:1 · 4K · 🖼️ 需参考图
 
 > 将上传 Logo 转化为饱满有弹性的哑光充气抱枕质感，细腻还原面料缝线褶皱与柔和体积光影。
@@ -324,6 +316,8 @@ Create a high-resolution 3D rendering of the logo in the attachment, the shape s
 
 ### 哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）
 
+<img src="../images/a8501b1823.webp" alt="哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）" width="420">
+
 `透明` · 3:2 · 4K
 
 > 生成圆润软萌的哑光黏土潮玩风 3D 角色资产，纯色极简影棚背景便于一键透明抠图，适配 App 引导页与游戏吉祥物。
@@ -338,6 +332,165 @@ Cute 3D render of a streetwear vinyl-toy character wearing a ribbed purple beani
 </details>
 
 作者 [Amira Zairi](https://x.com/azed_ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matte-kneaded-clay-3d-character-icon-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标
+
+<img src="../images/c6286e9998.webp" alt="蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标" width="420">
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A brass steampunk compass game icon with crisp silhouette edges, zero white outline, zero outer glow, and zero drop shadow.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#generate-transparent-asset) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-33) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 角色专属白边模切贴纸套组（适配表情包与周边）
+
+<img src="../images/c76920b5f8.webp" alt="角色专属白边模切贴纸套组（适配表情包与周边）" width="420">
+
+`透明` · 1:1 · 4K · 🖼️ 需参考图
+
+> 基于上传人像或 IP 角色一键生成多表情、带干净白色描边的模切贴纸合集，可直接用于社群表情包或实体贴纸印制。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Help me turn the character into a white outline sticker similar to Figure 2. The character needs to be transformed into a web illustration style, and add a playful white outline short phrase describing Figure 1.
+```
+
+</details>
+
+作者 [op7418](https://x.com/op7418) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#custom-die-cut-character-sticker-pack) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 3×3 触感 3D 主题图标/表情包套系纯白底批量网格
+
+<img src="../images/df5ff75428.webp" alt="3×3 触感 3D 主题图标/表情包套系纯白底批量网格" width="420">
+
+`多图参考` · 1:1 · 4K
+
+> 单次生成 9 枚材质、光影与比例高度统一的彩色雕塑感 3D 图标，纯白无干扰底色便于程序自动九宫格切图与抠底。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a cohesive collection of 9 distinct tactile 3D icons representing "dogs with different emotions" so they clearly belong together as a single unified design system. Arrange them evenly in a clean, well-spaced 3×3 grid on a pure solid white background with generous padding between icons. Render every icon in a colorful, expressive, sculpted clay-and-matte-vinyl 3D style with soft diffused studio lighting, rich micro-texture, consistent front-facing scale, and subtle ambient occlusion. Zero text, zero grid lines, zero drop shadows bleeding across cells.
+```
+
+</details>
+
+作者 [Nano Banana 2.1](https://x.com/NanoBanana) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#3x3-tactile-3d-themed-icon-pack-grid-on-white) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出
+
+<img src="../images/ea315eb399.webp" alt="米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出" width="420">
+
+`透明` · 4:3 · 2K
+
+> 高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Extract the textured cream boucle armchair from the studio photograph onto a true alpha-transparent RGBA PNG canvas, preserving soft woven wool edge fibers with zero white halo or background color spill.
+```
+
+</details>
+
+作者 [OpenDesign Studio](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-transparent-boucle-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 童趣 3D 等距黏土风节庆悬浮资产边框页
+
+<img src="../images/ed9a6adbee.webp" alt="童趣 3D 等距黏土风节庆悬浮资产边框页" width="420">
+
+`透明` · 16:9 · 4K
+
+> 画面底部铺陈低多边形雪景，四周环绕樱桃红与冰蓝 3D 黏土质感礼盒、拐杖糖与星星，中央留出大面积纯色圆形文案区。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A whimsical 3D isometric Christmas slide design. The layout features a low-poly snowy landscape at the bottom of the frame. Floating stylized 3D gift boxes, candy canes, and glowing stars around the edges, leaving a large solid-color circular area in the center for content. Vibrant colors: Cherry red, bright cyan, and snowy white. Playful clay-morphism style, soft shadows, high-quality rendering.
+```
+
+</details>
+
+作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#whimsical-3d-isometric-clay-diorama-frame) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Kawaii red panda sticker
+
+<img src="../images/a2a628300e.webp" alt="Kawaii red panda sticker" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A kawaii-style sticker of a happy red panda wearing a tiny bamboo hat. It's munching on a green bamboo leaf. The design features bold, clean outlines, simple cel-shading, and a vibrant color palette. The background must be white.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#2-stylized-illustrations-stickers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-51) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare three models on LINE sticker tasks
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="Compare three models on LINE sticker tasks" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+参照画像の羊のキャラクター「メェちゃん」を、やわらかい水彩風のLINEスタンプにしてください。正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままに、両手を頬の横で小さく喜ばせ、うれしそうな笑顔にしてください。キャラクターは左側に大きく、右側に大きな丸ゴシック太字で白い縁取りの文字で「メェっちゃうれしい！」と縦に読みやすく入れてください。全体に白いステッカー風の縁取り、小さなピンクのハートを2つだけ飾ってください。背景は透明にしてください。
+
+参照画像の羊のキャラクター「メェちゃん」を、やわらかい水彩風のLINEスタンプにしてください。正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままに、お辞儀をする姿勢で、目は開いて微笑んでください。キャラクターは左側、右側に大きな丸ゴシック太字で白い縁取りの文字で「かしこまりました」と入れてください。文字は省略も言い換えもしないでください。全体に白いステッカー風の縁取り、背景は透明にしてください。
+
+参照画像の羊のキャラクター「メェちゃん」が、淡いラベンダー色の革とダマスク柄の布で作られたカルトナージュのティッシュボックスを、両手で大切に持っている画像を作ってください。やわらかい水彩風、正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままにしてください。布のダマスク柄と革の質感は変えないでください。背景は明るいアトリエで、窓からの自然光にしてください。文字は入れないでください。
+
+添付画像の文字だけを「ありがとう！」に変えてください。キャラクターの顔、ポーズ、メガネ、マフラー、色、構図は一切変えないでください。背景は透明のままで、文字と絵の間に白い部分を残さないでください。出力は透明背景のPNGにしてください。
+```
+
+</details>
+
+作者 [@CartonnageArt_Y](https://x.com/CartonnageArt_Y) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-212-compare-three-models-on-line-sticker-tasks.md) (CC-BY-4.0) · [原帖](https://x.com/CartonnageArt_Y/status/2130698737785954728) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit a transparent compass: verdigris copper with gold rivets
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Turn the brass into weathered verdigris copper with subtle gold rivets around the bezel. Keep the original silhouette and transparency intact.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-73) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Extract 3 candy objects as centered cutouts
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Extract these 3 objects into 3 separate centered transparent RGBA cutouts: (1) the colorful swirl lollipop in its white ceramic holder, (2) the green gummy bear, and (3) the gold-wrapped dark chocolate piece. Remove the wooden table background and loose sugar crumbs.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-78) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Mini-figurine on a desk
 
@@ -355,38 +508,6 @@ Next to the screen is a collectible packaging box with flat illustrations.
 </details>
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-85) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 蒸汽朋克黄铜指南针原生 RGBA 透明底游戏图标
-
-`透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A brass steampunk compass game icon with crisp silhouette edges, zero white outline, zero outer glow, and zero drop shadow.
-```
-
-</details>
-
-作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#generate-transparent-asset) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-33) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 角色专属白边模切贴纸套组（适配表情包与周边）
-
-`透明` · 1:1 · 4K · 🖼️ 需参考图
-
-> 基于上传人像或 IP 角色一键生成多表情、带干净白色描边的模切贴纸合集，可直接用于社群表情包或实体贴纸印制。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Help me turn the character into a white outline sticker similar to Figure 2. The character needs to be transformed into a web illustration style, and add a playful white outline short phrase describing Figure 1.
-```
-
-</details>
-
-作者 [op7418](https://x.com/op7418) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#custom-die-cut-character-sticker-pack) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Red-box markup: extract the marked object
 
@@ -418,57 +539,6 @@ Extract the primary foreground product (insulated ceramic travel tumbler with cu
 
 作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ecom-rgba-product-cutout) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 3×3 触感 3D 主题图标/表情包套系纯白底批量网格
-
-`多图参考` · 1:1 · 4K
-
-> 单次生成 9 枚材质、光影与比例高度统一的彩色雕塑感 3D 图标，纯白无干扰底色便于程序自动九宫格切图与抠底。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a cohesive collection of 9 distinct tactile 3D icons representing "dogs with different emotions" so they clearly belong together as a single unified design system. Arrange them evenly in a clean, well-spaced 3×3 grid on a pure solid white background with generous padding between icons. Render every icon in a colorful, expressive, sculpted clay-and-matte-vinyl 3D style with soft diffused studio lighting, rich micro-texture, consistent front-facing scale, and subtle ambient occlusion. Zero text, zero grid lines, zero drop shadows bleeding across cells.
-```
-
-</details>
-
-作者 [Nano Banana 2.1](https://x.com/NanoBanana) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#3x3-tactile-3d-themed-icon-pack-grid-on-white) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出
-
-`透明` · 4:3 · 2K
-
-> 高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Extract the textured cream boucle armchair from the studio photograph onto a true alpha-transparent RGBA PNG canvas, preserving soft woven wool edge fibers with zero white halo or background color spill.
-```
-
-</details>
-
-作者 [OpenDesign Studio](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-transparent-boucle-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 童趣 3D 等距黏土风节庆悬浮资产边框页
-
-`透明` · 16:9 · 4K
-
-> 画面底部铺陈低多边形雪景，四周环绕樱桃红与冰蓝 3D 黏土质感礼盒、拐杖糖与星星，中央留出大面积纯色圆形文案区。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A whimsical 3D isometric Christmas slide design. The layout features a low-poly snowy landscape at the bottom of the frame. Floating stylized 3D gift boxes, candy canes, and glowing stars around the edges, leaving a large solid-color circular area in the center for content. Vibrant colors: Cherry red, bright cyan, and snowy white. Playful clay-morphism style, soft shadows, high-quality rendering.
-```
-
-</details>
-
-作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#whimsical-3d-isometric-clay-diorama-frame) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Extract only the car onto transparency
 
 `透明`
@@ -498,38 +568,6 @@ Utilize a limited, flat color palette characteristic of 1960s comic books.
 </details>
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-86) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Kawaii red panda sticker
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A kawaii-style sticker of a happy red panda wearing a tiny bamboo hat. It's munching on a green bamboo leaf. The design features bold, clean outlines, simple cel-shading, and a vibrant color palette. The background must be white.
-```
-
-</details>
-
-作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#2-stylized-illustrations-stickers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-51) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Compare three models on LINE sticker tasks
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-参照画像の羊のキャラクター「メェちゃん」を、やわらかい水彩風のLINEスタンプにしてください。正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままに、両手を頬の横で小さく喜ばせ、うれしそうな笑顔にしてください。キャラクターは左側に大きく、右側に大きな丸ゴシック太字で白い縁取りの文字で「メェっちゃうれしい！」と縦に読みやすく入れてください。全体に白いステッカー風の縁取り、小さなピンクのハートを2つだけ飾ってください。背景は透明にしてください。
-
-参照画像の羊のキャラクター「メェちゃん」を、やわらかい水彩風のLINEスタンプにしてください。正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままに、お辞儀をする姿勢で、目は開いて微笑んでください。キャラクターは左側、右側に大きな丸ゴシック太字で白い縁取りの文字で「かしこまりました」と入れてください。文字は省略も言い換えもしないでください。全体に白いステッカー風の縁取り、背景は透明にしてください。
-
-参照画像の羊のキャラクター「メェちゃん」が、淡いラベンダー色の革とダマスク柄の布で作られたカルトナージュのティッシュボックスを、両手で大切に持っている画像を作ってください。やわらかい水彩風、正方形。クリーム色の巻き毛、大きな丸い金縁メガネ、ピンクのハートのヘアピン、ハート付きのピンクの編みマフラーはそのままにしてください。布のダマスク柄と革の質感は変えないでください。背景は明るいアトリエで、窓からの自然光にしてください。文字は入れないでください。
-
-添付画像の文字だけを「ありがとう！」に変えてください。キャラクターの顔、ポーズ、メガネ、マフラー、色、構図は一切変えないでください。背景は透明のままで、文字と絵の間に白い部分を残さないでください。出力は透明背景のPNGにしてください。
-```
-
-</details>
-
-作者 [@CartonnageArt_Y](https://x.com/CartonnageArt_Y) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-212-compare-three-models-on-line-sticker-tasks.md) (CC-BY-4.0) · [原帖](https://x.com/CartonnageArt_Y/status/2130698737785954728) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 更多案例（链接到原文）
 

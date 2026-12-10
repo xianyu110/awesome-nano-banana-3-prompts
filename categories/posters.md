@@ -4,6 +4,73 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
+### WPA Vintage National Park Screenprint Landscape Poster
+
+<img src="../images/fa73d5fa5e.webp" alt="WPA Vintage National Park Screenprint Landscape Poster" width="420">
+
+`8k` `svg` `text-render` `upscale` · 16:9 · 8K
+
+> Capture heroic mountain silhouettes, hazy atmospheric layers, authentic screen-print ink grain, and bold vintage poster typography in burnt orange, sage, and navy.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+WPA National Park poster style, flat vector illustration, majestic mountain landscape, limited color palette of burnt orange, sage green, and navy blue, screen print texture, bold vintage typography, hazy atmospheric perspective, heroic and timeless
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#wpa-national-park-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign
+
+<img src="../images/56cf53f89f.webp" alt="Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign" width="420">
+
+`8k` `text-render` `upscale` · 3:4 · 8K
+
+> Stage a relaxed model leaning against a giant sculpted clog on a glossy reflective studio floor backed by a sky-blue-to-lavender gradient and towering behind-subject typography.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.
+
+Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject.
+
+Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.
+
+Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.
+
+Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you."
+
+Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
+```
+
+</details>
+
+By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#giant-futuristic-comfort-clog-campaign) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Single-SKU to 3x3 Multi-Scene Lifestyle & Commercial Ad Grid
+
+<img src="../images/050e7b2dce.webp" alt="Single-SKU to 3x3 Multi-Scene Lifestyle & Commercial Ad Grid" width="420">
+
+`multi-ref` `text-render` · 1:1 · 4K · 🖼️ ref
+
+> Expand one clean SKU photo into nine distinct commercial photography setups—home, outdoor, macro label, hands-on use, minimal studio, flat-lay, and hero ad—in a single batch generation.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using the uploaded reference photo of this azure glass eau de parfum bottle, generate a crisp 3×3 grid collage displaying 9 distinct, photorealistic commercial product photography scenes while strictly locking the exact bottle shape, cap finish, glass color, and label typography across every frame. Include these nine dedicated frames: 1) Home shelf lifestyle use, 2) Outdoor nature stream scene, 3) Extreme macro label & cap detail shot, 4) Real hands-on usage by a person, 5) Minimal architectural studio plinth setup, 6) Premium botanical water-ripple advertising scene, 7) Everyday desk practical usage, 8) Creative overhead geometric flat-lay composition, and 9) Dramatic backlit product hero shot. Clean separated square tiles, consistent commercial DSLR lighting, natural shadows, ultra-realistic 4K advertising quality.
+```
+
+</details>
+
+By [Ur Meer](https://x.com/UrMeer289) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### High-Speed Sparkling Yuzu Can Splash Shot
 
 <img src="../images/56fbf3f70d.webp" alt="High-Speed Sparkling Yuzu Can Splash Shot" width="420">
@@ -42,68 +109,9 @@ High-converting DTC social media performance ad (4:5) for a minimalist ergonomic
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-dtc-performance-ad-split) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### WPA Vintage National Park Screenprint Landscape Poster
-
-`8k` `svg` `text-render` `upscale` · 16:9 · 8K
-
-> Capture heroic mountain silhouettes, hazy atmospheric layers, authentic screen-print ink grain, and bold vintage poster typography in burnt orange, sage, and navy.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-WPA National Park poster style, flat vector illustration, majestic mountain landscape, limited color palette of burnt orange, sage green, and navy blue, screen print texture, bold vintage typography, hazy atmospheric perspective, heroic and timeless
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#wpa-national-park-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign
-
-`8k` `text-render` `upscale` · 3:4 · 8K
-
-> Stage a relaxed model leaning against a giant sculpted clog on a glossy reflective studio floor backed by a sky-blue-to-lavender gradient and towering behind-subject typography.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.
-
-Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject.
-
-Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.
-
-Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.
-
-Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you."
-
-Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
-```
-
-</details>
-
-By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#giant-futuristic-comfort-clog-campaign) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Single-SKU to 3x3 Multi-Scene Lifestyle & Commercial Ad Grid
-
-`multi-ref` `text-render` · 1:1 · 4K · 🖼️ ref
-
-> Expand one clean SKU photo into nine distinct commercial photography setups—home, outdoor, macro label, hands-on use, minimal studio, flat-lay, and hero ad—in a single batch generation.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Using the uploaded reference photo of this azure glass eau de parfum bottle, generate a crisp 3×3 grid collage displaying 9 distinct, photorealistic commercial product photography scenes while strictly locking the exact bottle shape, cap finish, glass color, and label typography across every frame. Include these nine dedicated frames: 1) Home shelf lifestyle use, 2) Outdoor nature stream scene, 3) Extreme macro label & cap detail shot, 4) Real hands-on usage by a person, 5) Minimal architectural studio plinth setup, 6) Premium botanical water-ripple advertising scene, 7) Everyday desk practical usage, 8) Creative overhead geometric flat-lay composition, and 9) Dramatic backlit product hero shot. Clean separated square tiles, consistent commercial DSLR lighting, natural shadows, ultra-realistic 4K advertising quality.
-```
-
-</details>
-
-By [Ur Meer](https://x.com/UrMeer289) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Risograph music festival poster
+
+<img src="https://banana3.pro/prompts/riso-music-festival-poster.webp" alt="Risograph music festival poster" width="420">
 
 `layers` `text-render`
 
@@ -119,6 +127,8 @@ Vertical event poster for a fictional open-air music festival. At the top, a hug
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#riso-music-festival-poster) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Native 8K Monochrome Macro Study of Grand Piano Strings
+
+<img src="../images/6d87619128.webp" alt="Native 8K Monochrome Macro Study of Grand Piano Strings" width="420">
 
 `8k` `upscale` · 4:3 · 8K
 
@@ -137,6 +147,8 @@ By [Robert Cavlovic (Unsplash)](https://unsplash.com/photos/close-up-of-piano-st
 
 ### 2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock
 
+<img src="../images/935b98289d.webp" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="420">
+
 `8k` `upscale` · 16:9 · 8K · 🖼️ ref
 
 > Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
@@ -153,6 +165,8 @@ Perform lossless 2K-to-8K super-resolution upscaling on the uploaded 2K approved
 By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#native-8k-billboard-hero-lossless-upscale) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### New Chinese Minimalist Ink-Wash & Gold-Leaf Zen Illustration
+
+<img src="../images/9cb138592d.webp" alt="New Chinese Minimalist Ink-Wash & Gold-Leaf Zen Illustration" width="420">
 
 `8k` `upscale` · 16:9 · 8K
 
@@ -171,6 +185,8 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 ### Design magazine cover
 
+<img src="https://banana3.pro/prompts/design-magazine-cover.webp" alt="Design magazine cover" width="420">
+
 `text-render`
 
 <details>
@@ -186,6 +202,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Mid-century island travel poster
 
+<img src="https://banana3.pro/prompts/retro-island-travel-poster.webp" alt="Mid-century island travel poster" width="420">
+
 `text-render`
 
 <details>
@@ -200,6 +218,8 @@ Mid-century travel poster for a fictional island, in a flat screen-print style w
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#retro-island-travel-poster) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Full-System Lifestyle Brand Touchpoint & Packaging Presentation Board
+
+<img src="../images/2863643c19.webp" alt="Full-System Lifestyle Brand Touchpoint & Packaging Presentation Board" width="420">
 
 `text-render` · 3:4 · 4K
 
@@ -262,6 +282,8 @@ By [Preda2005](https://x.com/Preda2005) · Source [nexu-io/awesome-nano-banana-3
 
 ### Sci-fi movie poster
 
+<img src="https://banana3.pro/prompts/scifi-movie-poster-astronaut.webp" alt="Sci-fi movie poster" width="420">
+
 `text-render`
 
 <details>
@@ -276,6 +298,8 @@ Cinematic poster for a fictional science-fiction film. A lone astronaut in a wea
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#scifi-movie-poster-astronaut) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Swiss-style jazz night poster
+
+<img src="https://banana3.pro/showcase/poster.webp" alt="Swiss-style jazz night poster" width="420">
 
 `text-render`
 
@@ -292,6 +316,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Social ad banner for plant delivery
 
+<img src="https://banana3.pro/prompts/plant-delivery-ad-banner.webp" alt="Social ad banner for plant delivery" width="420">
+
 `text-render`
 
 <details>
@@ -306,6 +332,8 @@ Wide social media ad banner for a fictional houseplant delivery service. The lef
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#plant-delivery-ad-banner) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 2x2 Four-Season Packaging Campaign Grid With Locked Silhouette
+
+<img src="../images/de3ca93ad0.webp" alt="2x2 Four-Season Packaging Campaign Grid With Locked Silhouette" width="420">
 
 `multi-ref` · 1:1 · 4K
 
@@ -329,6 +357,8 @@ By [SRKDAN](https://x.com/SRKDAN) · Source [nexu-io/awesome-nano-banana-3-promp
 
 ### Poster from a YouTube video
 
+<img src="../images/077c562a81.webp" alt="Poster from a YouTube video" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -341,6 +371,8 @@ Generate a poster image that captures the key themes of this video.
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#video-to-image) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-48) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Render Japanese magazine spread with text
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg" alt="Render Japanese magazine spread with text" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -355,6 +387,8 @@ By [@toshikaz55](https://x.com/toshikaz55) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 ### Misty old-growth forest with light rays
 
+<img src="https://banana3.pro/prompts/misty-forest-light-rays.webp" alt="Misty old-growth forest with light rays" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -368,6 +402,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Alpine meadow at sunrise
 
+<img src="https://banana3.pro/prompts/alpine-meadow-sunrise.webp" alt="Alpine meadow at sunrise" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -379,20 +415,9 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Vintage movie poster from a video
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Generate a vintage movie poster inspired by the scenes in this video
-```
-
-</details>
-
-By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-82) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Generate vertical book spines from anime posters
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg" alt="Generate vertical book spines from anime posters" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -407,6 +432,8 @@ By [@aimikoda](https://x.com/aimikoda) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 ### Generate a recursive record sleeve
 
+<img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="Generate a recursive record sleeve" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -420,6 +447,8 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 ### Dew-covered dragonfly macro
 
+<img src="https://banana3.pro/prompts/dewy-dragonfly-macro.webp" alt="Dew-covered dragonfly macro" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -432,6 +461,8 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#dewy-dragonfly-macro) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Archival Science & Space Documentary Macro Plate Batch
+
+<img src="../images/7a7cf762ee.webp" alt="Archival Science & Space Documentary Macro Plate Batch" width="420">
 
 1:1 · 4K
 
@@ -450,6 +481,8 @@ By [NASA (Public Domain)](https://images.nasa.gov/details/as11-40-5903) · Sourc
 
 ### Japandi living room interior
 
+<img src="https://banana3.pro/showcase/interior.webp" alt="Japandi living room interior" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -462,6 +495,8 @@ Architectural interior photograph of a calm Japandi living room: a low oak sofa 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#japandi-living-room) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Design a silver-brutalist flyer
+
+<img src="https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg" alt="Design a silver-brutalist flyer" width="420">
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -476,6 +511,8 @@ By [@blueemi99](https://x.com/blueemi99) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 ### Literary novel book cover
 
+<img src="https://banana3.pro/prompts/lighthouse-novel-book-cover.webp" alt="Literary novel book cover" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -486,6 +523,19 @@ Front cover design for a fictional literary novel, shown flat and straight on, n
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#lighthouse-novel-book-cover) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Vintage movie poster from a video
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a vintage movie poster inspired by the scenes in this video
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-82) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## More cases (link to original)
 

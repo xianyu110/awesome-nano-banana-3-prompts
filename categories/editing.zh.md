@@ -4,83 +4,9 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-### 电商产品换景重打光（锁定原始包装文字）
-
-<img src="../images/d4b87d1d83.webp" alt="电商产品换景重打光（锁定原始包装文字）" width="420">
-
-`深度/重打光` `HEX 锁色` `文字渲染` · 4:5 · 4K
-
-> 将白底棚拍商品无缝迁入阳光泳池石桌场景并重新计算真实反光与投影，同时 100% 锁定瓶身原有 Logo 和小字不失真。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Keep the uploaded sunscreen bottle product 100% intact — preserve its exact silhouette, cap geometry, brand logo, and every line of printed label typography with zero distortion. Replace the plain white studio background with a sunlit Mediterranean limestone poolside table, soft azure water bokeh (#0284C7) in the distance, and dappled palm frond shadows. Add physically accurate warm golden-hour rim light and subtle contact shadow beneath the bottle base.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-product-relight-keep-label) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 多轮服装替换（人脸与姿态零漂移）
-
-<img src="../images/c0c27d7bca.webp" alt="多轮服装替换（人脸与姿态零漂移）" width="420">
-
-`HEX 锁色` `多图参考` · 3:4 · 2K
-
-> 在电商换装多轮编辑中仅替换模特外套，严格锁定人物五官、发丝、站姿与街景背景，避免前代常见的人脸崩坏。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Edit the uploaded street-style portrait by isolating ONLY the model's outer jacket. Replace the denim jacket with a tailored oversized charcoal wool trench coat (#27272A) with matte horn buttons and natural shoulder drape. Strictly preserve the model's exact face, expression, hairstyle, hands, white t-shirt underneath, trousers, pose, and the blurred Tokyo street background with identical natural overcast lighting.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-multi-turn-fashion-lookbook) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 像素边界级沙发材质与颜色局部替换
-
-<img src="../images/62e78a1c5c.webp" alt="像素边界级沙发材质与颜色局部替换" width="420">
-
-`HEX 锁色` · 16:9 · 2K
-
-> 仅将客厅沙发的布艺材质精准替换为焦糖色粒面真皮，地毯、绿植、自然采光与画面构图 100% 保持原样不漂移。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Using the uploaded living room photo, isolate ONLY the 3-seater sofa along its exact pixel boundary. Replace the beige linen upholstery with supple full-grain cognac leather (#9A4B26) featuring natural subtle creases and realistic matte sheen. Keep every other element in the room — including the throw pillows, wooden coffee table, oak floor, sunlit window shadows, wall art, and camera perspective — completely unchanged. Match the existing warm afternoon light direction on the new leather surface.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-object-isolated-sofa-material) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 自然窗光无磨皮人物肖像（拒绝塑料感）
-
-<img src="../images/ad76cbbb68.webp" alt="自然窗光无磨皮人物肖像（拒绝塑料感）" width="420">
-
-4:5 · 4K
-
-> 还原真实皮肤毛孔、细微雀斑、杂乱发丝与柔和窗光衰减，彻底告别 AI 常见的过度磨皮与塑料反光。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Intimate unretouched editorial portrait photographed on Hasselblad 500C/M medium format with 80mm f/2.8 lens on Ilford HP5 / muted color negative look. A 34-year-old ceramicist seated beside a dusty north-facing workshop window, clay dust on her linen apron and fingers, natural expression looking slightly off-camera. Visible real skin pores, fine laugh lines, stray hairs catching soft overcast daylight, muted earthy shadow roll-off, authentic subtle film grain. No airbrushed beauty retouching, no glossy commercial studio lighting, no overly saturated AI color grading.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-natural-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 复古棕褐双重曝光高定杂志时尚肖像
+
+<img src="../images/a3c76442cd.webp" alt="复古棕褐双重曝光高定杂志时尚肖像" width="420">
 
 `图层` `蒙版` `透明` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -101,7 +27,28 @@ Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazi
 
 作者 [Anaya_Ai12](https://x.com/Anaya_Ai12) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#double-exposure-editorial-fashion-portrait) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 电商产品换景重打光（锁定原始包装文字）
+
+<img src="../images/d4b87d1d83.webp" alt="电商产品换景重打光（锁定原始包装文字）" width="420">
+
+`深度/重打光` `HEX 锁色` `文字渲染` · 4:5 · 4K
+
+> 将白底棚拍商品无缝迁入阳光泳池石桌场景并重新计算真实反光与投影，同时 100% 锁定瓶身原有 Logo 和小字不失真。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Keep the uploaded sunscreen bottle product 100% intact — preserve its exact silhouette, cap geometry, brand logo, and every line of printed label typography with zero distortion. Replace the plain white studio background with a sunlit Mediterranean limestone poolside table, soft azure water bokeh (#0284C7) in the distance, and dappled palm frond shadows. Add physically accurate warm golden-hour rim light and subtle contact shadow beneath the bottle base.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-product-relight-keep-label) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 3D 面部激光扫描网格与护肤科技指标叠加图
+
+<img src="../images/15728c2640.webp" alt="3D 面部激光扫描网格与护肤科技指标叠加图" width="420">
 
 `蒙版` `透明` · 4:5 · 4K · 🖼️ 需参考图
 
@@ -120,6 +67,8 @@ Create a hyper-realistic, high-resolution portrait infographic based on (your ph
 
 ### 宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）
 
+<img src="../images/1b239ced24.webp" alt="宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）" width="420">
+
 `深度/重打光` `蒙版` · 16:9 · 4K
 
 > 融合祭坛暖金烛火、暗黑石柱发光裂纹与镜面石板倒影，内置 5 个可调变量一键切换奇幻过场与大片分镜。
@@ -136,6 +85,8 @@ A highly detailed, cinematic wide shot of a grand, dark gothic hall with a dark 
 作者 [nomen_machine](https://x.com/nomen_machine) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#gothic-hall-volumetric-altar-relighting) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 长文一键转「温暖学术人文风」系列 PPT 批处理模板
+
+<img src="../images/434fe4fe31.webp" alt="长文一键转「温暖学术人文风」系列 PPT 批处理模板" width="420">
 
 `多图参考` `文字渲染` · 4:5 · 4K
 
@@ -173,6 +124,8 @@ Article content is: []
 作者 [op7418](https://x.com/op7418) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#article-to-warm-editorial-ppt-deck-pipeline) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 极简黑白奢品级面部美学分析仪表盘报告
+
+<img src="../images/508d0fa2aa.webp" alt="极简黑白奢品级面部美学分析仪表盘报告" width="420">
 
 `蒙版` `文字渲染` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -213,6 +166,8 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 ### 暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片
 
+<img src="../images/5995da2b6b.webp" alt="暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片" width="420">
+
 `8K` `深度/重打光` · 2:3 · 8K
 
 > 以单盏定向柔光主灯结合克制的肩部轮廓光，在无缝深炭灰背景下雕塑出高反差奢侈品男装光影层次与毛料细节。
@@ -228,22 +183,9 @@ A high-end luxury menswear studio campaign portrait of a young European male mod
 
 作者 [Johnn](https://x.com/john_my07) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#low-key-charcoal-studio-rembrandt-rim-light-menswear) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 密集视觉感知自动实例分割 → 零手绘直出二值编辑遮罩闭环
-
-`蒙版` `超分` · 2K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-[task='instance_segmentation', target='accent armchair'] Segment the primary upholstered accent armchair in the foreground along with its direct floor contact shadow into a clean flat-color pixel-aligned instance mask so it can be thresholded into a lossless binary PNG edit mask. Ignore wall artwork and potted plants.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-mask) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）
+
+<img src="../images/7b9e58013a.webp" alt="晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）" width="420">
 
 `深度/重打光` `图层` · 16:9 · 4K
 
@@ -262,6 +204,8 @@ Cinematic wide-angle establishing film still at first light over layered hillsid
 
 ### 暗黑影棚 35mm 柔光箱汽车时尚大片多点布光
 
+<img src="../images/803ea1a196.webp" alt="暗黑影棚 35mm 柔光箱汽车时尚大片多点布光" width="420">
+
 `8K` `深度/重打光` · 3:4 · 8K
 
 > 通过 45° 巨型柔光箱主光、车顶轮廓背光与金属侧板补光精确控制暗黑影棚景深与反光层次，呈现柯达 Portra 400 胶片级大片质感。
@@ -278,6 +222,8 @@ A realistic 35mm film photograph of a young woman standing confidently beside a 
 作者 [Heisenberg](https://x.com/rovvmut_) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#moody-black-studio-35mm-softbox-automotive-fashion-relighting) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 实拍城市天际线蒙版植入巨型霓虹插画生物
+
+<img src="../images/8b78419769.webp" alt="实拍城市天际线蒙版植入巨型霓虹插画生物" width="420">
 
 `图层` `蒙版` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -309,6 +255,8 @@ Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration cre
 
 ### 伦敦地铁站里的二维码广告
 
+<img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="伦敦地铁站里的二维码广告" width="420">
+
 `HEX 锁色` `文字渲染`
 
 <details>
@@ -323,6 +271,8 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/add-a-qr-code-to-an-underground-advertisement-c076.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130366047903740068) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 破损历史老照片高保真修复与原生 4K/8K 全彩超分
+
+<img src="../images/b025007f78.webp" alt="破损历史老照片高保真修复与原生 4K/8K 全彩超分" width="420">
 
 `8K` `超分` · 1:1 · 8K · 🖼️ 需参考图
 
@@ -339,7 +289,28 @@ Faithfully restore this damaged archival photograph with maximum fidelity to mod
 
 作者 [Nano Banana 2.1](https://x.com/NanoBanana) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#archival-damaged-photo-restoration-and-4k-color-upscale) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 多轮服装替换（人脸与姿态零漂移）
+
+<img src="../images/c0c27d7bca.webp" alt="多轮服装替换（人脸与姿态零漂移）" width="420">
+
+`HEX 锁色` `多图参考` · 3:4 · 2K
+
+> 在电商换装多轮编辑中仅替换模特外套，严格锁定人物五官、发丝、站姿与街景背景，避免前代常见的人脸崩坏。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Edit the uploaded street-style portrait by isolating ONLY the model's outer jacket. Replace the denim jacket with a tailored oversized charcoal wool trench coat (#27272A) with matte horn buttons and natural shoulder drape. Strictly preserve the model's exact face, expression, hairstyle, hands, white t-shirt underneath, trousers, pose, and the blurred Tokyo street background with identical natural overcast lighting.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-multi-turn-fashion-lookbook) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）
+
+<img src="../images/da166005ad.webp" alt="科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）" width="420">
 
 `深度/重打光` `HEX 锁色` · 16:9 · 2K · 🖼️ 需参考图
 
@@ -358,6 +329,8 @@ Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic 
 
 ### 自然侧窗光陶艺师工作室杂志感人像
 
+<img src="../images/02eea48e97.webp" alt="自然侧窗光陶艺师工作室杂志感人像" width="420">
+
 `深度/重打光` · 3:4 · 4K
 
 > 左侧高窗柔和自然光精准塑形人物五官、亚麻围裙织纹与沾泥双手，暖赭石墙面营造真实匠人纪录片质感。
@@ -375,6 +348,8 @@ Naturalistic editorial portrait of a ceramic artist with short dark curly hair i
 
 ### Transfer an illustration style to horseback riders
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="Transfer an illustration style to horseback riders" width="420">
+
 `图层`
 
 <details>
@@ -389,6 +364,8 @@ The mountain landscape scene with horseback riders in <Picture 1> is <Subject 1>
 作者 [@ttywisp](https://x.com/ttywisp) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-451-transfer-an-illustration-style-to-horseback-riders.md) (CC-BY-4.0) · [原帖](https://x.com/ttywisp/status/2130831898741965087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影
+
+<img src="../images/4c35e8c2a5.webp" alt="基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影" width="420">
 
 `深度/重打光` · 16:9 · 2K · 🖼️ 需参考图
 
@@ -407,6 +384,8 @@ Infer depth map and surface normals of the boucle armchair interior and relight 
 
 ### Hard mask edit: cracked blue mug to terracotta mug
 
+<img src="../images/4d43621b8f.webp" alt="Hard mask edit: cracked blue mug to terracotta mug" width="420">
+
 `蒙版`
 
 <details>
@@ -420,22 +399,28 @@ Replace the cracked blue mug inside the masked area with a matte terracotta cera
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#hard-mask-editing) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-45) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Hard mask edit: car to vintage red convertible
+### 像素边界级沙发材质与颜色局部替换
 
-`蒙版`
+<img src="../images/62e78a1c5c.webp" alt="像素边界级沙发材质与颜色局部替换" width="420">
+
+`HEX 锁色` · 16:9 · 2K
+
+> 仅将客厅沙发的布艺材质精准替换为焦糖色粒面真皮，地毯、绿植、自然采光与画面构图 100% 保持原样不漂移。
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Replace the car inside the masked area with a vintage red convertible sports car, matching the scene lighting.
+Using the uploaded living room photo, isolate ONLY the 3-seater sofa along its exact pixel boundary. Replace the beige linen upholstery with supple full-grain cognac leather (#9A4B26) featuring natural subtle creases and realistic matte sheen. Keep every other element in the room — including the throw pillows, wooden coffee table, oak floor, sunlit window shadows, wall art, and camera perspective — completely unchanged. Match the existing warm afternoon light direction on the new leather surface.
 ```
 
 </details>
 
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-76) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-object-isolated-sofa-material) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 一键商业级自动修图（提亮光影、增强对比与构图裁剪）
+
+<img src="../images/65c4c5828e.webp" alt="一键商业级自动修图（提亮光影、增强对比与构图裁剪）" width="420">
 
 `蒙版` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -454,6 +439,8 @@ This photo is very boring and plain. Enhance it! Increase the contrast, boost th
 
 ### 保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅
 
+<img src="../images/69dbf325fd.webp" alt="保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅" width="420">
+
 `蒙版` · 4:3 · 2K · 🖼️ 需参考图
 
 > 保持白色复古音箱本体与金色旋钮零像素变动，只把纯白摄影棚背景置入木桌与鼠尾草绿沙发客厅。
@@ -471,6 +458,8 @@ Keep the white retro speaker body and brass dial 100% pixel-locked; replace only
 
 ### 美妆与人像精修红笔批注分析图（锁底图画标注）
 
+<img src="../images/736d51ecaf.webp" alt="美妆与人像精修红笔批注分析图（锁底图画标注）" width="420">
+
 `蒙版` · 9:16 · 4K · 🖼️ 需参考图
 
 > 在完全锁定原人像底图的前提下，用醒目红笔圈注与箭头标出妆容、眉形及光影可优化细节。
@@ -487,6 +476,8 @@ Analyze the uploaded portrait photograph while locking 100% of the subject's ori
 作者 [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#red-pen-makeup-retouch-critique-overlay) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）
+
+<img src="../images/7afcbca4fd.webp" alt="深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）" width="420">
 
 `深度/重打光` · 3:4 · 4K
 
@@ -507,6 +498,8 @@ Shot in a vertical 3:4 frame at slightly above eye level, medium close-up to thr
 
 ### 深度图感知黄金时刻重打光 + 大理石台面物理植入
 
+<img src="../images/9689c4027b.webp" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="420">
+
 `深度/重打光` · 4:5 · 4K · 🖼️ 需参考图
 
 > 剥离原白底棚拍平光，依据深度图与表面法线给精华瓶重打百叶窗暖阳逆光，自动生成接触阴影与瓶液透光。
@@ -523,6 +516,8 @@ Using depth-map and surface-normal relighting, physically ground the uploaded fl
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#depth-relighting-golden-hour-skincare-insertion) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 哑光黑骑行水壶湿润玄武岩雾气轮廓重打光
+
+<img src="../images/96f4e22e25.webp" alt="哑光黑骑行水壶湿润玄武岩雾气轮廓重打光" width="420">
 
 `深度/重打光` · 4:3 · 4K
 
@@ -541,6 +536,8 @@ Commercial hero product photograph of a sleek matte-black insulated cycling bott
 
 ### 35mm 柯达 Portra 胶片感暖调漏光户外生活摄影
 
+<img src="../images/97bcd73a99.webp" alt="35mm 柯达 Portra 胶片感暖调漏光户外生活摄影" width="420">
+
 `深度/重打光` · 16:9 · 4K
 
 > 细腻 35mm 胶片颗粒、柔和柯达 Portra 暖色调、边缘轻度漏光与角落复古日期戳，还原真实抓拍的温度与松弛感。
@@ -558,6 +555,8 @@ Analog film photography aesthetic, 35mm film grain, outdoor lifestyle shot, slig
 
 ### Upscale a portrait while editing only skin
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754993531535677/gallery.gif" alt="Upscale a portrait while editing only skin" width="420">
+
 `超分`
 
 <details>
@@ -572,6 +571,8 @@ tengo esta imagen en 1080p, 16:9. Podrías ajustarla para hacer upscailing a 4k?
 作者 [@juan_torralbo_](https://x.com/juan_torralbo_) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-293-upscale-a-portrait-while-editing-only-skin.md) (CC-BY-4.0) · [原帖](https://x.com/juan_torralbo_/status/2130754993531535677) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 冷调浓雾幽暗森林徒步者氛围感大片
+
+<img src="../images/9ec7614800.webp" alt="冷调浓雾幽暗森林徒步者氛围感大片" width="420">
 
 `深度/重打光` · 16:9 · 4K
 
@@ -590,6 +591,8 @@ Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated
 
 ### 三根彩色香蕉上的圆珠笔字
 
+<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="三根彩色香蕉上的圆珠笔字" width="420">
+
 `文字渲染`
 
 <details>
@@ -604,6 +607,8 @@ a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, wr
 作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）
+
+<img src="../images/b0c794d56b.webp" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="420">
 
 `蒙版` · 4:5 · 4K · 🖼️ 需参考图
 
@@ -622,6 +627,8 @@ Apply precision mask editing strictly inside the uploaded binary mask covering t
 
 ### 网页截图精准贴屏与桌面环境定向替换 Mockup
 
+<img src="../images/b2403261d7.webp" alt="网页截图精准贴屏与桌面环境定向替换 Mockup" width="420">
+
 `蒙版` · 16:9 · 4K · 🖼️ 需参考图
 
 > 将第二张图中的网站界面精准映射到显示器屏幕内，同时定向替换窗外场景与桌面材质，使整套样机氛围与网站视觉统一。
@@ -637,22 +644,9 @@ Place the website UI from the second uploaded photo accurately onto the computer
 
 作者 [Tanzim](https://x.com/tanzim31) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#website-screen-mockup-and-desk-environment-replacement) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 二值硬遮罩商拍换景（100% 锁定商品原像素与微距小字不重绘）
-
-`蒙版` · 3:4 · 2K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Replace ONLY the white-masked background area around the skincare serum bottle with a sunlit minimalist bathroom vanity of honed cream limestone, soft morning window light entering from upper-left, and a natural crisp contact shadow directly beneath the bottle base. Keep the black-masked glass dropper bottle, foil seal, and all fine ingredient text 100% pixel-identical with zero distortion.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 精准锁脸 2 寸蓝底职业证件照精修（自动换正装）
+
+<img src="../images/e1e5ecf718.webp" alt="精准锁脸 2 寸蓝底职业证件照精修（自动换正装）" width="420">
 
 `蒙版` · 1:1 · 4K · 🖼️ 需参考图
 
@@ -675,6 +669,8 @@ Crop the head and create a 2-inch ID photo with:
 
 ### Edit: product photo to sale banner
 
+<img src="https://banana3.pro/showcase/ec-sneaker-banner.webp" alt="Edit: product photo to sale banner" width="420">
+
 `文字渲染`
 
 <details>
@@ -689,6 +685,8 @@ Turn this product photo into a wide promotional banner for an online store: the 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-sale-banner) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 高精度人物局部换装（锁死姿势、五官与环境光影）
+
+<img src="../images/e9b0c8fde5.webp" alt="高精度人物局部换装（锁死姿势、五官与环境光影）" width="420">
 
 `多图参考` · 4:5 · 4K · 🖼️ 需参考图
 
@@ -707,6 +705,8 @@ Replace the person's clothing in the input image with the target clothing shown 
 
 ### 局部点选角色酒红马甲与袖口改材质（保留神态与火光）
 
+<img src="../images/f237859b38.webp" alt="局部点选角色酒红马甲与袖口改材质（保留神态与火光）" width="420">
+
 `深度/重打光` · 4:3 · 2K · 🖼️ 需参考图
 
 > 点选角色身上的酒红皮革马甲与白衬衫袖口调整材质纹理，保留人物神态、帽子与暖火粒子光效不变。
@@ -724,6 +724,8 @@ Use local click selection to isolate ONLY the character's crimson leather vest a
 
 ### Edit: change the text on a poster
 
+<img src="https://banana3.pro/showcase/poster-text.webp" alt="Edit: change the text on a poster" width="420">
+
 `文字渲染`
 
 <details>
@@ -738,6 +740,8 @@ Change only the headline text to read exactly "BANANA NIGHTS" and the line below
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-change-poster-text) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 锁定实拍主体叠加互动感手绘涂鸦创意贴层
+
+<img src="../images/f977b23de0.webp" alt="锁定实拍主体叠加互动感手绘涂鸦创意贴层" width="420">
 
 `图层` · 3:4 · 4K · 🖼️ 需参考图
 
@@ -756,6 +760,8 @@ Analyze the uploaded photograph and strictly preserve the original subject, hand
 
 ### Edit: combine a product and a room
 
+<img src="https://banana3.pro/showcase/combine.webp" alt="Edit: combine a product and a room" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -768,6 +774,8 @@ Place the green ceramic coffee dripper from the first image on the oak coffee ta
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-combine-two-images) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）
+
+<img src="../images/1cab932942.webp" alt="局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）" width="420">
 
 4:3 · 4K · 🖼️ 需参考图
 
@@ -785,6 +793,8 @@ Use local object selection to isolate ONLY the mid-century lounge armchair cente
 作者 [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#velvet-armchair-living-room-local-restyle) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 「品牌包络」四步法：把任意商品图无缝植入统一品牌世界
+
+<img src="../images/2fc572e834.webp" alt="「品牌包络」四步法：把任意商品图无缝植入统一品牌世界" width="420">
 
 1:1 · 4K · 🖼️ 需参考图
 
@@ -812,6 +822,8 @@ Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
 
 ### Photosynthesis kids-cookbook infographic, then translated to Spanish
 
+<img src="../images/33c6e79ced.webp" alt="Photosynthesis kids-cookbook infographic, then translated to Spanish" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -825,6 +837,8 @@ Create a vibrant infographic that explains photosynthesis as if it were a recipe
 
 ### Edit: sneaker on a rainy night street
 
+<img src="https://banana3.pro/showcase/sneaker-street.webp" alt="Edit: sneaker on a rainy night street" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -837,6 +851,8 @@ Place this exact sneaker on a rain-wet city sidewalk at night, colorful shop-sig
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-sneaker-night-street) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）
+
+<img src="../images/4160e0cc48.webp" alt="整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）" width="420">
 
 9:16 · 4K · 🖼️ 需参考图
 
@@ -855,6 +871,8 @@ Choose the person in Image 1 and dress them in all the clothing and accessories 
 
 ### Change one price on a restaurant flyer
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/gallery.gif" alt="Change one price on a restaurant flyer" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -867,6 +885,8 @@ Choose the person in Image 1 and dress them in all the clothing and accessories 
 作者 [@kicdcry](https://x.com/kicdcry) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-420-change-one-price-on-a-restaurant-flyer.md) (CC-BY-4.0) · [原帖](https://x.com/kicdcry/status/2130815003389542484) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 悬浮物体拦腰切开 + 卡通核爆特效创意广告
+
+<img src="../images/4509570d7e.webp" alt="悬浮物体拦腰切开 + 卡通核爆特效创意广告" width="420">
 
 1:1 · 4K
 
@@ -887,6 +907,8 @@ The outside of the [OBJECT] remains photorealistic with detailed texture and lig
 
 ### Inpainting: blue sofa to brown leather chesterfield
 
+<img src="../images/479e5cb572.webp" alt="Inpainting: blue sofa to brown leather chesterfield" width="420">
+
 🖼️ 需参考图
 
 <details>
@@ -902,6 +924,8 @@ Using the provided image of a living room, change only the blue sofa to be a vin
 
 ### Potter laughing at the wheel
 
+<img src="https://banana3.pro/showcase/portrait.webp" alt="Potter laughing at the wheel" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -914,6 +938,8 @@ Editorial portrait photo of a woman in her sixties with short silver curly hair 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#potter-studio-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 局部点选外套面料替换（保留内搭、发型与自然褶皱）
+
+<img src="../images/67d068bace.webp" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="420">
 
 3:4 · 4K · 🖼️ 需参考图
 
@@ -930,20 +956,9 @@ Use local object selection to isolate ONLY the outer workwear jacket worn by the
 
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#local-selection-jacket-fabric-texture-swap) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Colorize and restore a photograph
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Restore and colorize this photograph, adding natural, realistic colors and atmospheric lighting.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-88) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Edit: restore and colorize an old photo
+
+<img src="https://banana3.pro/showcase/oldphoto-restored.webp" alt="Edit: restore and colorize an old photo" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -956,20 +971,24 @@ Restore this old photo: remove the creases, scratches, dust spots and yellowing,
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-restore-old-photo) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Einstein infographic in Spanish, then translated to Japanese
+### Swap the brand in a vertical film template
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/gallery.gif" alt="Swap the brand in a vertical film template" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Make an infographic explaining Einstein's theory of General Relativity suitable for a 6th grader in Spanish
+[Follow the agentic template in https://t.co/EOnZZHUyls and create a 9:16 Brand On Film micro-film for: [BRAND NAME]]
 ```
 
 </details>
 
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-72) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@AmirMushich](https://x.com/AmirMushich) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-471-swap-the-brand-in-a-vertical-film-template.md) (CC-BY-4.0) · [原帖](https://x.com/AmirMushich/status/2130669294908277159) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 动漫角色定制跑车痛车涂装实拍（自然曲面反光）
+
+<img src="../images/9e067aad7c.webp" alt="动漫角色定制跑车痛车涂装实拍（自然曲面反光）" width="420">
 
 16:9 · 4K · 🖼️ 需参考图
 
@@ -988,6 +1007,8 @@ Create a professional photograph of a sporty car with anime-style character artw
 
 ### Edit: clean white-background product shot
 
+<img src="https://banana3.pro/showcase/ec-serum-white.webp" alt="Edit: clean white-background product shot" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -999,7 +1020,28 @@ Create a new e-commerce packshot of this exact serum bottle: the bottle standing
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-white-background-packshot) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 自然窗光无磨皮人物肖像（拒绝塑料感）
+
+<img src="../images/ad76cbbb68.webp" alt="自然窗光无磨皮人物肖像（拒绝塑料感）" width="420">
+
+4:5 · 4K
+
+> 还原真实皮肤毛孔、细微雀斑、杂乱发丝与柔和窗光衰减，彻底告别 AI 常见的过度磨皮与塑料反光。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Intimate unretouched editorial portrait photographed on Hasselblad 500C/M medium format with 80mm f/2.8 lens on Ilford HP5 / muted color negative look. A 34-year-old ceramicist seated beside a dusty north-facing workshop window, clay dust on her linen apron and fingers, natural expression looking slightly off-camera. Visible real skin pores, fine laugh lines, stray hairs catching soft overcast daylight, muted earthy shadow roll-off, authentic subtle film grain. No airbrushed beauty retouching, no glossy commercial studio lighting, no overly saturated AI color grading.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-natural-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Edit: translate a packaging label to Chinese
+
+<img src="https://banana3.pro/showcase/ec-coffee-bag-zh.webp" alt="Edit: translate a packaging label to Chinese" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -1014,6 +1056,8 @@ Change only the label text "MORNING ROAST" to the Chinese words "晨光烘焙" i
 
 ### Change a portrait to an Einstein-like expression
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130768603888939330/image-1.jpg" alt="Change a portrait to an Einstein-like expression" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -1026,6 +1070,8 @@ Change the expression of the person to have him tongue out like Einstein
 作者 [@imzodev](https://x.com/imzodev) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-318-change-a-portrait-to-an-einstein-like-expression.md) (CC-BY-4.0) · [原帖](https://x.com/imzodev/status/2130768603888939330) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Replace one flower and one logo label
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130816183071019269/gallery.gif" alt="Replace one flower and one logo label" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -1069,20 +1115,9 @@ Change the expression of the person to have him tongue out like Einstein
 
 作者 [@konmari_tweet](https://x.com/konmari_tweet) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-422-replace-one-flower-and-one-logo-label.md) (CC-BY-4.0) · [原帖](https://x.com/konmari_tweet/status/2130816183071019269) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Toy fox figurine: three-turn conversational edit
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor next to wooden blocks
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-71) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Edit: flat lay to on-model photo
+
+<img src="https://banana3.pro/showcase/ec-sweater-on-model.webp" alt="Edit: flat lay to on-model photo" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -1097,6 +1132,8 @@ Show this exact oatmeal cable-knit sweater worn by a woman in her twenties with 
 
 ### Fashion editorial on a salt flat
 
+<img src="https://banana3.pro/prompts/cobalt-suit-salt-flat-editorial.webp" alt="Fashion editorial on a salt flat" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -1109,6 +1146,8 @@ Fashion editorial photograph for a magazine feature. A tall man in his late twen
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#cobalt-suit-salt-flat-editorial) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edit: holiday gift scene for a product
+
+<img src="https://banana3.pro/showcase/ec-dripper-holiday.webp" alt="Edit: holiday gift scene for a product" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -1123,6 +1162,8 @@ Place this exact coffee dripper in a cozy Christmas gift scene: on a wooden tabl
 
 ### Edit: put a product into a café scene
 
+<img src="https://banana3.pro/showcase/product-cafe.webp" alt="Edit: put a product into a café scene" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -1133,6 +1174,184 @@ Place this exact coffee dripper on a wooden café counter in the middle of brewi
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-cafe-scene) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: remove people and objects
+
+<img src="https://banana3.pro/showcase/bridge-clean.webp" alt="Edit: remove people and objects" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Remove all the people on the bridge and the red scooter in the foreground. Fill those areas naturally with the bridge stones, cobblestones and water so nothing looks edited. Change nothing else.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-remove-people-objects) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景
+
+<img src="../images/f8bf823069.webp" alt="IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景" width="420">
+
+3:4 · 4K · 🖼️ 需参考图
+
+> 将上传的宠物或 IP 形象转化为短绒针织毛绒公仔并塞满明亮的日式电玩城娃娃机，画面干净无多余文字。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output.
+```
+
+</details>
+
+作者 [googlejapan](https://x.com/googlejapan) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#japanese-arcade-claw-machine-plush-swap) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: turn a room into a winter evening
+
+<img src="https://banana3.pro/showcase/interior-winter.webp" alt="Edit: turn a room into a winter evening" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Turn this room into a snowy winter evening: snow falling on the bamboo garden outside the window, blue dusk light outside, the paper lamp glowing warmly, a chunky knitted throw on the sofa and a steaming mug on the table. Keep the furniture, layout and camera angle the same.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-room-winter-evening) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: product held in hand
+
+<img src="https://banana3.pro/showcase/ec-serum-in-hand.webp" alt="Edit: product held in hand" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Show this exact serum bottle held in a woman's hand above a white bathroom sink, soft morning light from a window, folded towels and a small plant softly blurred in the background, lifestyle product photo. Keep the bottle, label and dropper exactly as they are.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-in-hand) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: swap the model, keep the outfit
+
+<img src="https://banana3.pro/showcase/model-swap.webp" alt="Edit: swap the model, keep the outfit" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Replace the woman with a man in his thirties with short curly brown hair and a neatly trimmed beard. Keep the exact same camel wool coat, cream turtleneck, blue jeans, white sneakers, pose, framing, studio backdrop and lighting unchanged.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-swap-model-keep-outfit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: one product in four colorways
+
+<img src="https://banana3.pro/showcase/ec-sneaker-colorways.webp" alt="Edit: one product in four colorways" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sage green, navy blue and sand beige. Same shoe shape, materials, angle, lighting and light grey background in every cell. No text, no logos.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-colorways-grid) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 密集视觉感知自动实例分割 → 零手绘直出二值编辑遮罩闭环
+
+`蒙版` `超分` · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+[task='instance_segmentation', target='accent armchair'] Segment the primary upholstered accent armchair in the foreground along with its direct floor contact shadow into a clean flat-color pixel-aligned instance mask so it can be thresholded into a lossless binary PNG edit mask. Ignore wall artwork and potted plants.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-mask) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hard mask edit: car to vintage red convertible
+
+`蒙版`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Replace the car inside the masked area with a vintage red convertible sports car, matching the scene lighting.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-76) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 二值硬遮罩商拍换景（100% 锁定商品原像素与微距小字不重绘）
+
+`蒙版` · 3:4 · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Replace ONLY the white-masked background area around the skincare serum bottle with a sunlit minimalist bathroom vanity of honed cream limestone, soft morning window light entering from upper-left, and a natural crisp contact shadow directly beneath the bottle base. Keep the black-masked glass dropper bottle, foil seal, and all fine ingredient text 100% pixel-identical with zero distortion.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Colorize and restore a photograph
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Restore and colorize this photograph, adding natural, realistic colors and atmospheric lighting.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-88) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Einstein infographic in Spanish, then translated to Japanese
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Make an infographic explaining Einstein's theory of General Relativity suitable for a 6th grader in Spanish
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-72) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Toy fox figurine: three-turn conversational edit
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor next to wooden blocks
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-71) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 带 Keep Clause 的单物体精准替换模板
 
@@ -1160,88 +1379,6 @@ Combine everything in these images to create a 60s inspired fashion editorial ph
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-87) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Edit: remove people and objects
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Remove all the people on the bridge and the red scooter in the foreground. Fill those areas naturally with the bridge stones, cobblestones and water so nothing looks edited. Change nothing else.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-remove-people-objects) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景
-
-3:4 · 4K · 🖼️ 需参考图
-
-> 将上传的宠物或 IP 形象转化为短绒针织毛绒公仔并塞满明亮的日式电玩城娃娃机，画面干净无多余文字。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output.
-```
-
-</details>
-
-作者 [googlejapan](https://x.com/googlejapan) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#japanese-arcade-claw-machine-plush-swap) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: turn a room into a winter evening
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Turn this room into a snowy winter evening: snow falling on the bamboo garden outside the window, blue dusk light outside, the paper lamp glowing warmly, a chunky knitted throw on the sofa and a steaming mug on the table. Keep the furniture, layout and camera angle the same.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-room-winter-evening) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: product held in hand
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Show this exact serum bottle held in a woman's hand above a white bathroom sink, soft morning light from a window, folded towels and a small plant softly blurred in the background, lifestyle product photo. Keep the bottle, label and dropper exactly as they are.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-in-hand) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: swap the model, keep the outfit
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Replace the woman with a man in his thirties with short curly brown hair and a neatly trimmed beard. Keep the exact same camel wool coat, cream turtleneck, blue jeans, white sneakers, pose, framing, studio backdrop and lighting unchanged.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-swap-model-keep-outfit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: one product in four colorways
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sage green, navy blue and sand beige. Same shoe shape, materials, angle, lighting and light grey background in every cell. No text, no logos.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-colorways-grid) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 更多案例（链接到原文）
 
 _这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
@@ -1263,7 +1400,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Editorial keyboard photo, then "change the lamp shade to brushed brass" | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 精准编辑与蒙版案例，涉及 蒙版, 文字渲染，完整提示词见原文（需要参考图）。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-40) |
 | 《长歌行》与小字号阅读题 | @ysoke145 | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/ysoke145/status/2130225506180325425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ballad-of-long-song.md) |
 | 深色模式的金融 SaaS 数据看板 | @halshin (hal-shin) | 精准编辑与蒙版案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/15-fintech-ui-dashboard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-15-fintech-ui-dashboard.md) |
-| 撕纸与油墨的 VERTIGO 戏剧海报 | 数字生命卡兹克 | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E6%B3%A2%E5%85%B0%E8%89%BA%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%B0%94%E8%B4%A8%E7%9A%84%E5%8E%9F%E5%88%9B%E6%88%8F%E5%89%A7%E8%A7%86) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md) |
+| 撕纸与油墨的 VERTIGO 戏剧海报 | 数字生命卡兹克 | 精准编辑与蒙版案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E6%B3%A2%E5%85%B0%E8%89%BA%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%B0%94%E8%B4%A8%E7%9A%84%E5%8E%9F%E5%88%9B%E6%88%8F%E5%89%A7%E8%A7%86) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md) |
 | 《枫桥夜泊》与水墨河景 | @lingo24 | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/lingo24/status/2130208158769660191) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/maple-bridge.md) |
 | Mask-bounded keyboard swap vs. a "keep" clause | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 精准编辑与蒙版案例，涉及 蒙版，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-39) |
 | Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
