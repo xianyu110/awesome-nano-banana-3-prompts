@@ -1,0 +1,293 @@
+# 🛍️ Product & e-commerce
+
+[← Back to README](../README.md)
+
+🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
+
+### Minimalist Food Packaging Blending Photorealism & Printed Line Art
+
+<img src="../images/cd6faf4a2a.webp" alt="Minimalist Food Packaging Blending Photorealism & Printed Line Art" width="420">
+
+`hex-lock` `layers` `text-render` · 4:3
+
+> Seamlessly aligns a photorealistic flaky butter croissant emerging from a kraft bakery sleeve with minimalist black contour line art printed directly on the paper surface.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Minimalist editorial studio flat-lay photograph on a pure matte off-white surface (#F7F5F0), 4:3 horizontal composition. A freshly baked golden-brown flaky butter croissant emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half of the croissant outside the paper bag is 100% hyper-realistic food photography with crisp laminated pastry layers and tiny crumbs; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real croissant silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads "ATELIER FARINE · PARIS". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.
+```
+
+</details>
+
+By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/007-minimalist-packaging-lineart-blend.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Exploded-View Wireless Earbuds Feature Graphic
+
+<img src="../images/4a2ae1db14.webp" alt="Exploded-View Wireless Earbuds Feature Graphic" width="420">
+
+`hex-lock` · 16:9 · 4K
+
+> Renders an Apple-style precision exploded engineering view of wireless earbuds with clean leader lines and technical callout labels.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-clean studio commercial product render showing an exploded mechanical view of a flagship matte-titanium wireless earbud suspended diagonally against a smooth neutral studio gradient (#F1F5F9 to #CBD5E1). Clearly separated internal components aligned along a central axis: outer acoustic mesh, 11mm beryllium dynamic driver, precision copper voice coil, ANC microphone module, and sculpted silicone ear tip. Add razor-thin dark slate leader lines (#334155) pointing to crisp minimalist labels: '11mm Beryllium Driver', 'Hybrid ANC 48dB', 'Titanium Acoustic Shell'. Precision industrial design lighting, 4K sharpness.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-exploded-tech-earbuds) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Coffee bag with spilled beans
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Product photograph of a stand-up matte black coffee bag with a simple cream paper label that reads "DARK ROAST" in clean serif capitals, and nothing else printed on it. The bag stands on a dark wooden counter with roasted coffee beans spilling from a small scoop in front of it, a ceramic cup of black coffee steaming to one side. Moody morning window light, rich browns, natural texture on the beans and paper. No other text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#coffee-bag-dark-roast) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Generate a brand-specific authenticity card
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Front view
+
+Brand: [BRAND NAME]
+
+Ultra-luxury macro studio photograph of an exclusive vertical collector's authenticity card for the specified brand, presented flat-lay dead-center against a pure pitch-black void background with generous dark negative space around the edges.
+
+Material & Color Adaptation: The card is crafted from ultra-heavyweight, tactile, matte cotton-rag archival paper with visible organic micro-fibers and fine mineral grain. The paper stock is dyed in a deep, moody, dark-luxury interpretation of the brand's iconic signature color palette—rich, velvety, and refined enough to feel like a bespoke collector's dark edition while unmistakably honoring the brand's colors. Sweeping across the lower two-thirds of the surface, intricate blind-debossed guilloché contour waves are deeply pressed into the paper fibers, forming sculptural ridges that catch grazing light.
+
+Centerpiece Seal: Positioned in the exact center is a richly detailed, three-dimensional hot-stamped metallic foil authenticity medallion with an octagonal scalloped border and fine radiating fluted security ridges. At the recessed center of the medallion sits the brand's unmistakable iconic emblem/logo embossed in crisp high relief, encircled by micro-engraved rim text reading "AUTHENTIC • CERTIFIED". The metallic finish of the seal and foil accents (such as brushed champagne gold, liquid platinum, burnished copper, or dark chrome) automatically harmonizes with the brand's visual identity, showing realistic beveled edges, subtle micro-grain, and luminous specular reflections.
+
+Typography & Footer: Near the upper section, the brand's official wordmark is deeply debossed in matching metallic foil, partially veiled in shadow so only the razor-sharp metallic edges glint subtly in the dark. Along the bottom edge, balanced minimalist print details are stamped in crisp micro-foil: a tiny, refined two-line authenticity statement on the lower left and a delicate handwritten-style metallic signature flourish paired with a subtle edition mark on the lower right.
+
+Lighting & Physics: Dramatic low-key chiaroscuro studio lighting. A soft, directional raking light enters from the lower right, skimming diagonally across the card to expose the raw paper fibers, cast delicate micro-shadows inside the debossed wave grooves, and ignite iridescent metallic glints across the 3D seal. The illumination falls off smoothly into deep, velvety darkness toward the top of the card, blending naturally into the black background.
+
+Camera & Composition: Shot straight overhead on a medium-format camera with a 100mm macro lens, razor-sharp focus across paper grain and metallic embossing, authentic optical light falloff, high micro-contrast, zero artificial plastic gloss, pure luxury print editorial aesthetic. Vertical 3:4 aspect ratio.
+```
+
+</details>
+
+By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-brand-specific-authenticity-card-c062.md) (CC-BY-4.0) · [Original post](https://x.com/AmirMushich/status/2130392121224081425) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Amazon KDP Clean Black-Ink Coloring Interior (Zero Grayscale Shading)
+
+`hex-lock` · 3:4 · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Black-and-white adult coloring book interior page illustration, 3:4 portrait trim with generous clean white outer page margins. Subject: a cozy enchanted apothecary greenhouse filled with labeled botanical apothecary jars, hanging terracotta planters, climbing ivy vines, and a sleeping tabby cat on a wooden potting bench. Render strictly in crisp, uniform-weight solid black ink outlines (#000000) on a pure flat white background (#FFFFFF) with completely closed enclosed regions ready for markers or colored pencils. Strictly NO grayscale shading, NO gradients, NO crosshatching, NO filled black shadows, NO stippling, and NO borders.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-coloring-300dpi) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Lipstick trio on rose acrylic
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Beauty product photograph of three unbranded lipsticks in brushed gold cases, uncapped to show creamy bullets in nude, rose and deep berry. They stand on a glossy rose-pink acrylic surface with soft reflections, a few loose petals around them, against a blush gradient backdrop. Soft diffused key light from the left with a crisp highlight on the metal. Macro-level detail in the lipstick texture, no text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#lipstick-trio-rose-acrylic) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Granola bar packaging shot
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Packaging photograph for a fictional snack. A single granola bar in a matte kraft-paper wrapper with a simple illustrated oat sprig and the words "OAT & HONEY" printed in dark brown capitals across the front. Beside it, one unwrapped bar broken in half shows clusters of oats, honey and almonds. Warm wooden table, honey dipper and a scatter of oats, soft morning side light. No other text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#granola-bar-packaging) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Headphones on pastel color blocks
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Playful tech product photograph of over-ear wireless headphones in matte sand-beige with soft cushioned ear cups, resting at an angle on a stack of pastel geometric blocks: a mint cylinder, a peach cube and a pale yellow arch. Plain pastel blue backdrop, bright soft light with gentle shadows, clean commercial style. Visible fine texture on the fabric headband and ear pads. No logos, no text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#beige-headphones-color-blocks) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Combine a dress image and a model image
+
+🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a professional e-commerce fashion photo. Take the blue floral dress from the first image and let the woman from the second image wear it. Generate a realistic, full-body shot of the woman wearing the dress, with the lighting and shadows adjusted to match the outdoor environment.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-advanced-composition-combining-multiple-images) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-60) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Art-direct a macro product photograph
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+SUBJECT: [YOUR BRAND/PRODUCT]
+
+[1. ART DIRECTION & SUBJECT INTERPRETATION]
+Ultra-premium editorial industrial design macro photograph capturing an iconic tactile fragment of the SUBJECT.
+If SUBJECT is a brand alone, automatically select that brand's most iconic flagship physical product and isolate its single most recognizable engineering or craftsmanship detail, strictly faithful to the brand's true design language, signature colorway, materials, and authentic subtle hardware markings.
+If SUBJECT is a product or object, envision a museum-grade flagship industrial design edition of it and isolate its most sculptural, tactile hero detail.
+If SUBJECT is a brand + product, render the authentic signature micro-architecture of that exact product.
+Never show the full product centered in a catalog packshot. Show only a tightly cropped 15%–25% architectural fragment of the object, transforming a small functional detail (such as a knurled dial, chamfered edge, recessed acoustic mesh, stitched joint, precision seam, lens ring, turbine fin, or woven contour) into a monumental sculptural composition.
+
+[2. UNCONVENTIONAL CAMERA ANGLE & FRAMING]
+Choose one bold, unexpected, high-design editorial macro angle that best reveals the 3D sculptural relief of this specific SUBJECT:
+either a steep oblique grazing angle (15°–30°) skimming across repeating micro-geometry into rapid depth, an exact 90-degree orthographic profile splitting the frame against generous clean negative space, an asymmetric rising-horizon corner crop, a dramatic 35-degree tilted diagonal composition, or a full-bleed edge-to-edge topographic material landscape with zero background.
+Create strong graphic tension through asymmetry, deliberate edge cropping, and decisive figure-ground balance.
+
+[3. EXTREME MATERIALITY & MICRO-SURFACE TACTILITY]
+Obsessive, hyper-tactile physical realism — surfaces so richly detailed they look irresistibly touchable. Emphasize the close juxtaposition of 2–3 contrasting authentic finishes native to the SUBJECT (for example: bead-blasted matte metal meeting a razor-thin mirror-chamfered bezel; directional brushed or radially spun metallic micro-grooves beside supple pebbled leather, knitted textile fibers, open-pore wood grain, precision diamond knurling, or soft-touch matte elastomer).
+Render true sub-millimeter manufacturing precision: tight 0.2mm assembly seams with dark ambient occlusion shadows, microscopic surface grain, realistic Fresnel edge reflections, crisp micro-bevels, and fine engraved, embossed, or woven brand/technical details that naturally follow the 3D surface curvature and light falloff.
+
+[4. STUDIO LIGHTING & SCULPTURAL CONTRAST]
+Master-level luxury commercial tabletop lighting. Use a large overhead and grazing diffused stripbox to paint smooth, liquid specular roll-offs and anisotropic light gradients across curved surfaces and metallic ridges. Place tight black flags (negative fill) just out of frame to carve deep, velvety contact shadows inside recessed ports, grooves, seams, and knurled textures, giving the materials dense physical weight and 3D relief.
+Backdrop: select the most high-contrast minimal studio environment for the SUBJECT's palette — either seamless bright alabaster-white/cool-gray studio negative space, a deep velvety obsidian/warm-espresso dark gradient void, or zero background (full-bleed surface crop).
+
+[5. CAMERA, LENS & 3D DEPTH PHYSICS]
+Shot on a medium-format digital studio camera (Hasselblad / Phase One) with a 120mm macro prime lens. Extremely crisp, razor-thin plane of focus locked strictly onto the primary micro-textured hero edge or tactile focal point, transitioning naturally into creamy, physically accurate optical bokeh across both closer foreground edges and receding background geometry to maximize the sensation of 3D space and macro scale.
+Authentic photographic rendering: natural optical micro-contrast, true lens physics, ultra-fine organic sensor texture, calibrated editorial color grading. Strictly avoid glossy CGI plastic sheen, artificial neon rim lights, floating dust clichés, water droplets, busy lifestyle props, or full-object e-commerce framing.
+```
+
+</details>
+
+By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/art-direct-a-macro-product-photograph-c011.md) (CC-BY-4.0) · [Original post](https://x.com/AmirMushich/status/2130427864667615647) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sneaker on a concrete pedestal
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Product hero shot of a chunky running sneaker in off-white mesh with pale lilac and soft grey panels, standing on a round raw-concrete pedestal. The background is a smooth lilac-to-peach gradient, with one hard spotlight from above casting a crisp shadow down the pedestal. Three-quarter side view, every stitch and mesh texture sharp, a slightly heroic low camera angle. No logos, no brand marks, no text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sneaker-concrete-pedestal) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### White leather sneaker on grey
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Studio product photo of a single plain white leather low-top sneaker with no logos and no text, three-quarter side view, on a seamless light grey background, soft even lighting, gentle shadow, crisp stitching detail
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#white-sneaker-studio) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Green-dial watch on wet slate
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Luxury product photograph of a minimalist stainless steel wristwatch with a deep green sunburst dial and plain baton hour markers, no brand name or text on the dial. It lies on a dark wet slate surface scattered with fine water droplets. A single narrow strip light grazes the case and creates a sharp highlight along the bezel, the rest falls into soft darkness. Macro detail, rich contrast, true metal reflections.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#green-dial-watch-slate) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Skincare flat lay with eucalyptus
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Top-down flat lay for a skincare brand's social feed: a frosted glass dropper bottle, an open jar of white cream with a smooth swirl, and a squeeze tube, all in matching soft white packaging with blank labels. They are arranged on pale travertine with eucalyptus sprigs, a folded linen cloth and a few water droplets. Bright, soft natural daylight with delicate shadows, calm spa mood, no text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#skincare-flatlay-eucalyptus) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Amber perfume bottle in desert light
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Fragrance campaign still life of a heavy faceted glass perfume bottle filled with amber liquid, with a smooth stone-colored cap and a plain label-free surface. It stands on a rippled sand dune sculpture in a studio, with warm late-sun light coming in low from the side so the glass throws a glowing golden caustic shadow across the sand. Minimal, warm and luxurious, crisp edges on the glass, no text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#amber-perfume-desert-light) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Studio product shot of a matte black ceramic mug
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A high-resolution, studio-lit product photograph of a minimalist ceramic coffee mug in matte black, presented on a polished concrete surface. The lighting is a three-point softbox setup designed to create soft, diffused highlights and eliminate harsh shadows. The camera angle is a slightly elevated 45-degree shot to showcase its clean lines. Ultra-realistic, with sharp focus on the steam rising from the coffee. Square image.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-product-mockups-commercial-photography) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-53) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## More cases (link to original)
+
+_These sources do not license prompt text for redistribution, so we only list the case and link to the original._
+
+| Case | Author | About | Links |
+|---|---|---|---|
+| A terracotta jar in window light | @Peter05704721 (hx23840) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/04-ecommerce-packaging-logo-lock.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/terra-skincare-jar.md) |
+| A desk arranged in front of a mirror | @Peter05704721 (hx23840) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/07-strict-spatial-logic-reflection.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/mirror-on-a-desk.md) |
+| Rough Napkin Sketch → Photoreal Industrial Render | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/37-sketch-to-render-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-37-sketch-to-render.md) |
+| Ink-filled teacup and its mirror reflection | @vectro | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/vectro/status/2130523745999565283) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ink-filled-teacup-and-its-mirror-reflection.md) |
+| The watchmaker’s wrist | @Peter05704721 (hx23840) | Product & e-commerce case using 8k - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/02-8k-skin-and-watch-macro.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/watchmaker-wrist.md) |
+| Luxury walk-in closet at night | [@DavidLi36143625](https://x.com/DavidLi36143625) | Product & e-commerce case using transparent - see the original for the full prompt. | [Original post](https://x.com/DavidLi36143625/status/2130364982282043650) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0013) |
+| Pocket Modular Synthesizer | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/08-modular-synth-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-08-modular-synth.md) |
+| Gulab jamun served in a metal bowl | @chaturvedikun | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/chaturvedikun/status/2130504662990401626) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/gulab-jamun-served-in-a-metal-bowl.md) |
+| 3D-Printed Hardware Exploded Assembly Sheet | @halshin (hal-shin) | Product & e-commerce case using layers - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/40-3dprint-exploded-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-40-3dprint-exploded.md) |
+| A seaside destination framed inside a camera lens | @Naiknelofar788 | Product & e-commerce case using 8k, text-render - see the original for the full prompt. | [Original post](https://x.com/Naiknelofar788/status/2130528977622311152) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-seaside-destination-framed-inside-a-camera-lens.md) |
+| Product shot | kibovrwa | Product & e-commerce case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#2-product-shot) |
+| Kiri Matcha Brand Identity Flat-Lay | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/24-matcha-brand-flatlay-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-24-matcha-brand-flatlay.md) |
+| A sedan parked outside a modern house | @Ufdcqg | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/Ufdcqg/status/2130524904340570213) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-sedan-parked-outside-a-modern-house.md) |
+| A single banana in soft window light | @review_71 | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/review_71/status/2130362834643222754) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-single-banana-in-soft-window-light.md) |
+| Macro Tonkotsu Ramen Physics | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/06-tonkotsu-ramen-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-06-tonkotsu-ramen.md) |

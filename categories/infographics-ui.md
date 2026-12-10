@@ -1,0 +1,453 @@
+# 📊 Infographics, UI & diagrams
+
+[← Back to README](../README.md)
+
+🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
+
+### Dark-Mode AI Observability SaaS Dashboard UI Mockup
+
+<img src="../images/17c607f504.webp" alt="Dark-Mode AI Observability SaaS Dashboard UI Mockup" width="420">
+
+`hex-lock` `text-render` · 16:9
+
+> Generates a crisp 16:9 Linear/Vercel-inspired dark-mode SaaS dashboard UI mockup inside a frameless macOS browser with legible KPI cards, area chart, and model latency table.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "PulseTrace", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "LLM Production Overview" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ("gemini-nano-banana-3", "gemini-4-neon", green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
+```
+
+</details>
+
+By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Swiss Tourbillon Watch Exploded-View Engineering Blueprint
+
+<img src="../images/d16825b7ba.webp" alt="Swiss Tourbillon Watch Exploded-View Engineering Blueprint" width="420">
+
+`hex-lock` · 16:9
+
+> Renders a diagonal axial exploded-view CAD assembly of a mechanical tourbillon watch on a dark drafting grid with copper-dot leader lines and accurate technical callouts.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background (#11161D) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: "SAPPHIRE CRYSTAL", "TITANIUM BEZEL", "TOURBILLON CAGE", "RUBY BEARINGS", "MAINSPRING BARREL", "AUTOMATIC ROTOR". Top-left minimal technical header: "CALIBRE NB-03" with subtitle "MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.
+```
+
+</details>
+
+By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/004-mechanical-watch-exploded-blueprint.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map
+
+`8k` `text-render` `upscale` · 1:1 · 8K
+
+> Blend a printed vintage city map seamlessly into a golden-hour 3D tilt-shift diorama with a realistic vehicle curving toward iconic skyline landmarks.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a highly detailed cinematic miniature tilt-shift travel scene of [CITY NAME] featuring a realistic [VEHICLE NAME] driving along a winding elevated road that emerges naturally from a printed vintage-style city map. The road should curve dramatically toward the background skyline and landmarks of [CITY NAME], while the vehicle remains the clear focal point in the foreground.
+
+Blend the real city seamlessly with the illustrated map surface so the road appears integrated into the map itself. Include recognizable local landmarks, waterways, architecture, vegetation, and atmosphere associated with [CITY NAME], but keep the composition clean and uncluttered.
+
+Show large bold typography of "[CITY NAME]" printed directly on the map in the foreground. Use warm golden-hour lighting, shallow depth of field, realistic textures, cinematic shadows, aerial perspective, and photorealistic detail. The overall aesthetic should feel like a premium Instagram travel poster mixed with a miniature diorama.
+
+Aspect ratio 1:1.
+```
+
+</details>
+
+By [SimplyAnnisa](https://x.com/SimplyAnnisa) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#miniature-tilt-shift-city-map-diorama-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Zero-shot depth map / surface normal / mask extraction
+
+`depth-relight` `mask`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+From [Reference Image 1: street-level architectural photo], output a strictly pixel-aligned tangent-space 3D surface normal map covering the entire frame with exact same dimensions and camera perspective. Encode surface orientations cleanly using standard RGB normal visualization with sharp geometric edges along building facades, window recesses, curbs, and foreground objects. Do not reframe, hallucinate extra structures, add labels, borders, or drop shadows.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-perception-depth-normal-maps) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Monocular Metric Depth & Camera-Space Normals for Glass/Liquid Staging
+
+`transparent` `upscale` · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[task='metric_depth' or 'surface_normals'] Treat the transparent crystal perfume bottle and glass cap as solid opaque outer surfaces rather than seeing through to the background stone wall behind them. Preserve crisp geometric silhouette edges along the beveled bottle shoulders and atomizer neck.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-depth-relight) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Monocular metric depth map (rainbow gradient)
+
+`depth-relight` `transparent` · 🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Produce a metric depth map of this image using a continuous rainbow gradient: black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Blend depth smoothly without original colors, textures, or shadows. For transparent surfaces like glass, ignore them and predict the depth of the scene behind them.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#monocular-metric-depth) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-42) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Structured Bento-grid technical explainer infographic
+
+`hex-lock` `svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a clean 16:9 editorial Bento-grid infographic on a pale slate background (#F1F5F9) with crisp white rounded cards (#FFFFFF) and hairline borders (#CBD5E1). Title at top left: "How Pour-Over Extraction Works" with subtitle "Four variables that balance sweetness and clarity". Include four numbered minimalist diagram cards using charcoal ink (#0F172A) and amber highlights (#D97706): (1) "01 · Grind Size" showing fine vs medium-coarse particles, (2) "02 · Water Temp" showing "92–96°C" thermometer icon, (3) "03 · Bloom" showing "0:00–0:45" CO2 release arrows, and (4) "04 · Drawdown" showing "2:45–3:15" target finish. Flat vector editorial clarity, accurate spelling, ample whitespace.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-bento-explainer-infographic) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Geographic Map-to-3D Miniature City Relief Macro Diorama
+
+`8k` `upscale` · 1:1 · 8K
+
+> Render an ultra-detailed tilt-shift macro photograph where iconic landmarks of a real city rise physically as a 3D miniature sculpture directly from its exact coordinates on a vintage printed map.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A realistic, ultra-detailed macro photograph of a vintage printed geographic map viewed from an elevated oblique angle, accurately depicting the coastline and street grid of California, United States. Rising seamlessly out of the paper map surface at its true geographic coordinates is an intricately sculpted 3D miniature architectural diorama of San Francisco, featuring recognizable bridges, skyscrapers, historic row houses, tiny cable cars, water bay resin, and lush miniature trees. Ultra-realistic physical model materials, crisp micro-architectural detail, shallow macro depth of field, warm directional studio daylight with soft contact shadows, square 1:1 composition, 8K clarity.
+```
+
+</details>
+
+By [Mo](https://x.com/Kerroudjm) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#geographic-map-to-3d-miniature-city-relief-macro-diorama) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Two-Stage 2K Master -> 8K Large-Format Merch & Billboard Upsample
+
+`8k` `upscale` · 16:9 · 8K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[Two-Stage Upsample Payload Spec] Prerequisite: verify approved input master in image_urls[0] is >= 2K tier (if 1K, first run upsample at resolution='2K'). Then submit POST to google/nano-banana-3/upsample with image_urls=[approved_2k_master_url], resolution='8K', output_format='png'. Do NOT pass prompt or aspect_ratio parameters.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-upsample-2k-to-8k-print) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Infographic card: stay hydrated
+
+`svg` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Clean infographic-style card for social media about drinking water. A title at the top reads "STAY HYDRATED". Below it, three evenly spaced rows, each with a simple flat icon on the left and a short label on the right: a water glass with "8 GLASSES A DAY", a sun with "MORE WHEN IT'S HOT", and a lemon slice with "ADD SOME FRUIT". Soft aqua and white palette, rounded sans-serif type, plenty of white space, flat vector style. No other text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#hydration-infographic-card) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 2x2 Haute Horlogerie Mechanical Watch Technical Brochure Grid
+
+`transparent` · 16:9 · 4K
+
+> Use a structured object-oriented prompt schema to render four exploded Swiss mechanical timepieces with sapphire cases, rose-gold gears, and crisp technical data panels.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:
+
+class Haute_Horlogerie_DNA:
+    def __init__(self):
+        self.subject = "[TIMEPIECE]"
+        self.parents = {
+            "composition_parent": "Exploded movement diagram with transparent case",
+            "material_parent": "Brushed titanium, sapphire crystal, rose gold gears, alligator leather",
+            "graphic_parent": "Swiss manufacture technical brochure with elegant data panels",
+            "atmosphere_parent": "Crisp daylight studio, pure white background, subtle reflection on polished surfaces"
+        }
+        self.mutations = {
+            "semantic_mutation": "The balance wheel reveals a miniature cosmos ticking inside",
+            "information_mutation": "Power reserve indicator, frequency, complication callouts, hand-finishing grades, assembly timeline",
+            "medium_mutation": "Smooth matte premium paper with embossed logo",
+            "scale_mutation": "Grain-level view of Côtes de Genève finishing and jewel bearings"
+        }
+        self.style_mix = [0.30, 0.30, 0.25, 0.10, 0.05]
+
+    def generate_subject(self):
+        subject = """
+        [TIMEPIECE] shown in its full mechanical glory. The dial, hands, movement,
+        and strap float in perfect alignment against a bright, clean background.
+        Every gear and spring is highlighted with exacting clarity.
+        """
+        return render(
+            subject,
+            format="luxury watch advertisement with technical insert",
+            title="[MODEL REFERENCE]",
+            subtitle="[MANUFACTURE / COLLECTION]",
+            constraints="bright white space, metallic brilliance, hyper-detailed, modern elegance"
+        )
+```
+
+</details>
+
+By [Gdgtify](https://x.com/Gdgtify) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#haute-horlogerie-2x2-watch-spec-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Starship Cockpit Maps and Relighting
+
+`depth-relight`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+1. 法线图 Normal
+Convert this exact 16:9 image into a clean, physically accurate view-space RGB surface normal map, preserving EVERY SINGLE PIXEL POSITION, silhouette, perspective line, and object geometry with 100% strict pixel-for-pixel alignment. Do not move, resize, crop, or omit any object. Flat horizontal floor facing up is bright green (RGB ~128,255,128), surfaces facing straight toward the camera are periwinkle blue-purple (RGB ~128,128,255), left walls facing right are cyan-teal, right walls facing left are pink-coral-orange, curved cylindrical energy canisters and spheres have smooth normal gradients. No lighting, no shadows, no albedo textures, no text, pure RGB normal map only.
+
+2. 深度图 Depth
+Convert this exact 16:9 image into a clean, smooth monochrome grayscale depth map, preserving EVERY SINGLE PIXEL POSITION, silhouette, perspective line, and object geometry with 100% strict pixel-for-pixel alignment. Closest foreground objects are bright white, midground walls, energy racks, and warp core smoothly transition through mid-gray, far back console is dark gray, and outer deep space through the central viewport is pure black (RGB 0,0,0). Smooth continuous depth gradients, clean sharp edges at silhouettes, pure grayscale only, no color, no lighting highlights, no textures.
+
+3. 空架子图 Empty Shelf
+Edit this exact 16:9 pixel art image while preserving EVERY OTHER PIXEL with 100% strict pixel-for-pixel alignment: REMOVE ONLY all the glowing energy core canisters and glowing crystals sitting on the four recessed side wall shelf racks (left and right walls), replacing them cleanly with empty dark recessed metallic shelf interiors matching the exact pixel art style and lighting. KEEP EVERYTHING ELSE 100% IDENTICAL AND UNMOVED.
+```
+
+</details>
+
+By [@ALSK_ai](https://x.com/ALSK_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-250-starship-cockpit-maps-and-relighting.md) (CC-BY-4.0) · [Original post](https://x.com/ALSK_ai/status/2130707662077898957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline
+
+`hex-lock` · 1:1 · 4K · 🖼️ ref
+
+> Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653] and views [front-hero, 45-degree-left, top-flatlay], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/ using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#batch-gcs-ecommerce-sku-colorway-matrix) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded 5-day San Francisco weather chart
+
+`search-grounding`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Visualize the current weather forecast for the next 5 days in San Francisco as a clean, modern weather chart. Add a visual on what I should wear each day
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-with-grounding) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-47) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Relight a Tokyo jazz bar with four generated maps
+
+`depth-relight`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo jazz bar counter, peeling plaster and exposed brick wall, antique mirror, chrome espresso machine, copper kettle, brass lamp, floating shelf with whiskey decanters and fern, turntable, two bentwood barstools in front. Soft flat overcast daylight, minimal shadows, no glowing lights.
+```
+
+</details>
+
+By [@m4lkxx](https://x.com/m4lkxx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/relight-a-tokyo-jazz-bar-with-four-generated-maps-u003.md) (CC-BY-4.0) · [Original post](https://x.com/m4lkxx/status/2130493992408437166) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Extract pose, depth, clothes and background
+
+`depth-relight`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+背景、人物、人物が着けているもの（アングルを維持）、OpenPose、Depth Mapで分けます
+```
+
+</details>
+
+By [@riddi0908](https://x.com/riddi0908) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/extract-pose-depth-clothes-and-background-c017.md) (CC-BY-4.0) · [Original post](https://x.com/riddi0908/status/2130465534869410204) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded 5-day Tokyo weather chart
+
+`search-grounding`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Visualize the current weather forecast for the next 5 days in Tokyo as a clean, modern weather chart. Add visual icons for each day.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-69) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Use an inverted depth map to design a landscape
+
+`depth-relight`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+make a photo of the 3D floating graffiti "fofr", make a depth map of it, invert the depth map then use that as the basis of a vast landscape image
+```
+
+</details>
+
+By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/use-an-inverted-depth-map-to-design-a-landscape-c064.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130455749734363175) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Camera-space 3D surface normals of a vintage portrait
+
+`depth-relight` · 🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of this image (+x right, +y up, +z toward viewer; R = (1 - nx)/2 * 255, G = (1 + ny)/2 * 255, B = (1 + nz)/2 * 255): camera-facing (+Z) is light blue (128, 128, 255), left-facing (-X) is pinkish red (255, 128, 128), right-facing (+X) is teal (0, 128, 128), upward-facing (+Y) is light green (128, 255, 128), downward-facing (-Y) is purple (128, 0, 128), tilted up+camera is pale cyan (128, 218, 218), tilted left+camera is orchid pink (218, 128, 218), and tilted right+camera is medium blue (37, 128, 218), blending smoothly across curves while stripping away all lighting, shadows, and textures. Ignore the paper cracks and creases, and predict the 3D surface normals of the person depicted in the photograph.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#surface-normals) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-43) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Instance segmentation: color-coded corn kernels
+
+🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Segment each corn kernel in a distinct solid color, the other pixels will be solid black. No gradients, no borders, just solid colors.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-41) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sonnets infographic with a banana sonnet
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Show me an infographic about how sonnets work, using a sonnet about bananas written in it,
+along with a lengthy literary analysis of the poem. Good vintage aesthetics.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-92) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Request four render passes in PixVerse Canvas
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+output パス名 ( color , normal , depth , segments )
+```
+
+</details>
+
+By [@tea_story_hoshi](https://x.com/tea_story_hoshi) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-385-request-four-render-passes-in-pixverse-canvas.md) (CC-BY-4.0) · [Original post](https://x.com/tea_story_hoshi/status/2130799901579813060) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Generate an Avala Tower image from a map link
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+a birdview photo of https://t.co/7qFctHmAU3
+```
+
+</details>
+
+By [@GoranMitic](https://x.com/GoranMitic) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-364-generate-an-avala-tower-image-from-a-map-link.md) (CC-BY-4.0) · [Original post](https://x.com/GoranMitic/status/2130792479515431064) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Google Map: view from the red arrow
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Show me what you see from the red arrow perspective looking towards the landmark.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-89) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Build a browser dungeon game with generated assets
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+帮我做一个地下城与勇士的网页游戏，图片素材通过 Nano Banana 3 的能力生成
+```
+
+</details>
+
+By [@akokoi1](https://x.com/akokoi1) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [Original post](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## More cases (link to original)
+
+_These sources do not license prompt text for redistribution, so we only list the case and link to the original._
+
+| Case | Author | About | Links |
+|---|---|---|---|
+| How an LLM Predicts the Next Word | @halshin (hal-shin) | Infographics, UI & diagrams case using svg, text-render - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |
+| Web-grounded "Bean to Bar" process slide | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using 8k, search-grounding, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0024) |
+| Localize every label on a slide into Spanish | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using text-render - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#localization) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0023) |
+| 19th-Century Natural History Plate | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
+| Exact Counting & Color-Binding Tabletop | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
+| Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
+| Espresso Machine Cutaway Blueprint | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
+| Individual seeds isolated in flat colors | @pratishhhhh | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
+| Individual corn kernels in a segmentation map | 数字生命卡兹克 | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
+| The Espresso Ratio Cheat-Sheet | @halshin (hal-shin) | Infographics, UI & diagrams case using layers, svg - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |
+| Kyoto in 48 Hours — Illustrated Map | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-34-infographic-kyoto-map.md) |
+| Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |
+| Jet engine cutaway (3D + engineering knowledge) | neshath | Infographics, UI & diagrams case using hex-lock, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
+| 3-Turn Interior Staging Sequence + Final 4K Upscale Discipline | @roosnewsletter | Infographics, UI & diagrams case using upscale - see the original for the full prompt. | [Original post](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
+| Chinese textbook page for the poem "Shu Dao Nan" | [@Miku_010603](https://x.com/Miku_010603) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Miku_010603/status/2130301582290161976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0033) |

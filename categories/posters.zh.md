@@ -1,0 +1,497 @@
+# 🖼️ 海报与版式
+
+[← 返回首页](../README_zh.md)
+
+🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+
+### 高速快门柚子气泡水飞溅商业主图
+
+<img src="../images/56fbf3f70d.webp" alt="高速快门柚子气泡水飞溅商业主图" width="420">
+
+`HEX 锁色` `文字渲染` · 4:5 · 4K
+
+> 高速凝固水花、冰块与鲜柚切片，铝罐表面冷凝水珠细腻逼真，罐身品牌字样完整清晰。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Commercial high-speed studio beverage photography of a sleek matte-white 330ml aluminum sparkling yuzu drink can tilted dynamically at 15 degrees. Crisp printed can design featuring bold minimal green lettering 'YUZU SPARK' (#15803D) and a clean yellow citrus circle (#FACC15). Cold condensation droplets beading on the chilled metal surface. Dynamic crystal-clear sparkling water splash, floating translucent ice cubes, and fresh yuzu slices frozen mid-air around the can. Bright sunlit citrus yellow backdrop (#FEF08A), razor-sharp 1/4000s freeze-motion strobe lighting.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-beverage-splash-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 高点击率 DTC 品牌信息流对比广告图
+
+<img src="../images/6088201553.webp" alt="高点击率 DTC 品牌信息流对比广告图" width="420">
+
+`HEX 锁色` `文字渲染` · 4:5 · 2K
+
+> 专为 Meta / Instagram 信息流投放设计的 4:5 转化广告图，内置卖点标注与留白区，出图即用。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+High-converting DTC social media performance ad (4:5) for a minimalist ergonomic desk lamp. Clean warm off-white editorial background (#F8F7F4). Center-right: matte black anodized aluminum desk lamp (#18181B) casting a warm 3000K amber glow across a tidy walnut desk corner. Left side clean typography stack: bold sans-serif headline 'ZERO GLARE. PURE FOCUS.' in #111111, three crisp minimal checkmark callouts ('CRI 98+ True Color', 'Touchless Dimming', 'USB-C Power'), and a subtle pill badge at bottom-left reading '30-DAY HOME TRIAL' in #D97706. Balanced commercial hierarchy, zero clutter.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-dtc-performance-ad-split) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### WPA 复古美国国家公园丝网印刷风景海报
+
+`8K` `SVG` `文字渲染` `超分` · 16:9 · 8K
+
+> 以焦橙、鼠尾草绿与海军蓝限定三色呈现壮阔山峦、空气透视层次、细腻丝网印墨肌理与复古粗体标题。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+WPA National Park poster style, flat vector illustration, majestic mountain landscape, limited color palette of burnt orange, sage green, and navy blue, screen print texture, bold vintage typography, hazy atmospheric perspective, heroic and timeless
+```
+
+</details>
+
+作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#wpa-national-park-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）
+
+`8K` `文字渲染` `超分` · 3:4 · 8K
+
+> 身着米白运动休闲装的模特惬意斜倚巨型洞洞鞋，天蓝至淡紫渐变背景后嵌超大竖排标语，8K 棚拍地面镜面反射。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.
+
+Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject.
+
+Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.
+
+Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.
+
+Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you."
+
+Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
+```
+
+</details>
+
+作者 [iamaiistudio](https://x.com/iamaiistudio) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#giant-futuristic-comfort-clog-campaign) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 单张商品图裂变 3×3 九大商业广告与生活场景矩阵图
+
+`多图参考` `文字渲染` · 1:1 · 4K · 🖼️ 需参考图
+
+> 仅凭 1 张标准商品图，一次生成居家、户外、微距特写、真人手持、极简棚拍、创意俯拍与主视觉广告等 9 大电商转化场景。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Using the uploaded reference photo of this azure glass eau de parfum bottle, generate a crisp 3×3 grid collage displaying 9 distinct, photorealistic commercial product photography scenes while strictly locking the exact bottle shape, cap finish, glass color, and label typography across every frame. Include these nine dedicated frames: 1) Home shelf lifestyle use, 2) Outdoor nature stream scene, 3) Extreme macro label & cap detail shot, 4) Real hands-on usage by a person, 5) Minimal architectural studio plinth setup, 6) Premium botanical water-ripple advertising scene, 7) Everyday desk practical usage, 8) Creative overhead geometric flat-lay composition, and 9) Dramatic backlit product hero shot. Clean separated square tiles, consistent commercial DSLR lighting, natural shadows, ultra-realistic 4K advertising quality.
+```
+
+</details>
+
+作者 [Ur Meer](https://x.com/UrMeer289) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Risograph music festival poster
+
+`图层` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Vertical event poster for a fictional open-air music festival. At the top, a huge bold condensed headline reading "TIDE FEST"; at the bottom, one line reading "JULY 18-20  HARBOR PARK". Between them, a risograph-style illustration of a sun setting into layered ocean waves, printed in coral, teal and mustard on off-white paper with slight misregistration and grain. Strong poster grid with generous margins. No other text; all lettering crisp and spelled exactly as written.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#riso-music-festival-poster) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样
+
+`8K` `超分` · 4:3 · 8K
+
+> 黑白大三角钢琴金属琴弦、弦枕与阻尼音锤微距摄影，原生 8K 直接上采样呈现极高锐度且无伪影。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Black-and-white architectural macro photograph of concert grand piano wound copper-steel strings, cast-iron harp pins, and felt damper hammers; perform lossless native 8K upscaling preserving razor-sharp metallic ridges, brushed grain, and shallow optical depth of field with zero hallucinated artifacts.
+```
+
+</details>
+
+作者 [Robert Cavlovic (Unsplash)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-8k-grand-piano-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）
+
+`8K` `超分` · 16:9 · 8K · 🖼️ 需参考图
+
+> 将定稿 2K 战役图无损放大至 8K 印刷精度，拉丝金属与极小免责声明文字纤毫毕现，零额外幻觉涂改。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Perform lossless 2K-to-8K super-resolution upscaling on the uploaded 2K approved campaign draft for large-format 300 DPI outdoor billboard printing. Faithfully resolve fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.
+```
+
+</details>
+
+作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#native-8k-billboard-hero-lossless-upscale) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 新中式极简水墨皴法与金箔留白意境插画
+
+`8K` `超分` · 16:9 · 8K
+
+> 黛瓦白径层次构图，融入传统水墨山石皴法、古松隐院与极微人物比例，在黑白大留白中点缀克制鎏金。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+New Chinese-style minimalist illustration, hierarchical composition of dark wall and winding white path. Color palette: Black, white, and gold accents. Textures: Soft light and shadow transitions, traditional ink wash rock textures (Cunfa technique). Elements: Ancient pines, hidden courtyard, tiny figures for scale. Vibe: Ethereal, tranquil, elegant, heavy use of negative space (Liubai), zen-like atmosphere.
+```
+
+</details>
+
+作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#new-chinese-ink-wash-minimalist-courtyard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Design magazine cover
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Cover of a fictional design magazine, flat and straight on. The masthead runs across the top in huge bold sans-serif letters reading "FORMA". The cover image is a sculptural terracotta lounge chair on a sand-colored set, lit by hard sunlight that throws a long graphic shadow. One coverline in the lower left reads "THE NEW CRAFT ISSUE", and a small label in the top right corner reads "NO. 12". No barcode and no other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#design-magazine-cover) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Mid-century island travel poster
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Mid-century travel poster for a fictional island, in a flat screen-print style with a limited palette of turquoise, sand, coral and navy. A small red cable car climbs above a curved harbor with pastel houses, sailboats and palm silhouettes, drawn in bold simplified shapes on subtly textured paper. Large art-deco lettering at the bottom reads "LUMA ISLAND", with a smaller word above it reading "VISIT". No other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#retro-island-travel-poster) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 「MATCHA MODE」全触点品牌视觉系统与包装陈列板
+
+`文字渲染` · 3:4 · 4K
+
+> 一张 4A 提案级视觉板统筹陶瓷碗主图、外带纸杯/玻璃瓶、礼盒、帆布袋、封口贴纸与带标价菜单，全套品牌资产一次对齐。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a premium “Matcha Brand Touchpoint System” visual board for a modern lifestyle brand called:
+
+“MATCHA MODE”
+
+Build a full brand identity system, not a single image.
+
+HERO SCENE:
+
+A hyper-realistic matcha drink in a ceramic cup placed on a clean natural surface.
+
+– vibrant green matcha foam with micro-bubbles
+– bamboo whisk (chasen) nearby
+– soft natural light
+– slight matcha powder dust on the surface
+– minimal Japanese aesthetic
+ATMOSPHERE:
+– calm, warm, soft daylight
+– clean background (off-white or beige)
+– subtle shadows and reflections
+– feeling of wellness and luxury
+FULL BRAND SYSTEM:
+– takeout cups (paper + glass bottles)
+– packaging boxes (minimalist design)
+– tote bags (premium lifestyle)
+– labels, stickers, seals
+– menu cards with pricing ($6.50, $8.90, etc.)
+– small typography everywhere
+– subtle imperfections (realism)
+
+DESIGN LANGUAGE:
+
+– modern minimalist typography
+– Japanese-inspired layout
+– soft green palette
+– elegant spacing
+
+INCLUDE:
+– matcha latte
+– iced matcha
+– matcha desserts
+– combo sets
+– lifestyle shots
+The composition must feel like a high-end design agency presentation.
+
+Ultra-detailed, realistic, clean, aesthetic, and highly shareable.
+```
+
+</details>
+
+作者 [Preda2005](https://x.com/Preda2005) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matcha-brand-complete-touchpoint-system-board) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sci-fi movie poster
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Cinematic poster for a fictional science-fiction film. A lone astronaut in a weathered orange suit stands small on a red desert dune, seen from behind, facing a gigantic ringed planet rising over the horizon. Teal and orange color grade, drifting dust in the air, epic sense of scale. The title in wide-spaced sans-serif capitals near the bottom reads "DUST OF ORION", with one small line beneath reading "COMING SOON". No credits block, no other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#scifi-movie-poster-astronaut) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Swiss-style jazz night poster
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Retro Swiss-style concert poster for a fictional jazz night. Large bold sans-serif headline reading exactly "MIDNIGHT ORCHARD", smaller line below reading exactly "LIVE JAZZ  FRIDAY 9 PM". Geometric composition of circles and a stylized saxophone silhouette in banana yellow, deep ink black and cream paper, subtle halftone print texture, clean grid layout, all text sharp and correctly spelled
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#swiss-jazz-night-poster) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Social ad banner for plant delivery
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Wide social media ad banner for a fictional houseplant delivery service. The left half shows a bright photo of three potted houseplants in white ceramic pots on a pastel sage background with soft shadows. The right half has a bold rounded headline reading "FRESH PLANTS, FAST", a smaller line below reading "FREE DELIVERY THIS WEEK", and a dark green pill-shaped button reading "ORDER NOW". Clean layout, no logo, no other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#plant-delivery-ad-banner) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 锁死瓶型的 2×2 四季包装战役视觉矩阵
+
+`多图参考` · 1:1 · 4K
+
+> 单张 2×2 宫格同步呈现春夏秋冬四套截然不同的色板与道具场景，同时在四个象限中严格锁定同一商品包装轮廓。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+PHASE 1 - PRODUCT: [ITEM] in [MATERIAL] packaging, minimal label design
+PHASE 2 - GRID: 2x2 seasonal grid, four distinct brand worlds
+PHASE 3 - COMPOSITION: each quadrant a full campaign scene with props and environment
+PHASE 4 - CONSISTENCY: same product silhouette, four distinct palettes
+
+Swap: [ITEM] / [MATERIAL] / [LABEL STYLE]
+```
+
+</details>
+
+作者 [SRKDAN](https://x.com/SRKDAN) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#four-season-packaging-campaign-matrix) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Poster from a YouTube video
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a poster image that captures the key themes of this video.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#video-to-image) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-48) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Render Japanese magazine spread with text
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2005年夏の架空雑誌の走る以外で躍動感のあるポーズの見開きページ画像を生成してください。ファッションモデルがアップで載っています。全員の全身画像を表示する必要はありません。背景は渋谷の街に変えてください
+```
+
+</details>
+
+作者 [@toshikaz55](https://x.com/toshikaz55) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-397-render-japanese-magazine-spread-with-text.md) (CC-BY-4.0) · [原帖](https://x.com/toshikaz55/status/2130806126996590868) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Misty old-growth forest with light rays
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Quiet nature photograph inside an old-growth temperate rainforest just after rain. Towering moss-covered trunks fill the frame, young ferns unfurl in the foreground, and soft beams of sunlight cut diagonally through lingering fog between the trees. Shot at 35mm on a tripod at eye level, deep greens with gentle highlights, wet bark and leaves showing natural texture, a calm, almost hushed mood.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#misty-forest-light-rays) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Alpine meadow at sunrise
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Wide landscape photograph for a travel magazine spread. Jagged limestone peaks rise above a high alpine meadow at first light, and a winding gravel trail leads the eye from wildflowers in the foreground toward the mountains, with low mist pooling in the valley below. Shot from a low vantage point on a full-frame camera at 24mm, soft pink and gold sunrise light grazing the rock faces. Crisp detail from front to back, natural color without oversaturation.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Vintage movie poster from a video
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a vintage movie poster inspired by the scenes in this video
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-82) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Generate vertical book spines from anime posters
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a book spine design based on this poster. The title is rotated 90 degrees counterclockwise, reading from bottom to top along the book spine.
+```
+
+</details>
+
+作者 [@aimikoda](https://x.com/aimikoda) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-390-generate-vertical-book-spines-from-anime-posters.md) (CC-BY-4.0) · [原帖](https://x.com/aimikoda/status/2130802788535845104) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 无限递归的唱片店抓拍
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo "Recursive Records", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded "Nano" tattoo visible on her forearm, she has large golden monstera leaf earrings
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-recursive-record-sleeve-u173.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130355228239122825) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Dew-covered dragonfly macro
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Macro photograph of a dew-covered dragonfly resting on a single blade of grass at sunrise, shot with a 100mm macro lens close to life size. The compound eyes and veined wings are tack sharp, tiny water droplets catch pinpoint highlights, and the background melts into smooth green and gold bokeh. Side-lit by low natural sun, true color, fine natural detail with no oversharpened halos.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#dewy-dragonfly-macro) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 博物馆级科普与航天档案高精度视觉批量流水线直存 GCS
+
+1:1 · 4K
+
+> 博物馆级高精度科普与太空档案可视化批量生成，结果直写 gs://brand-assets-bucket/nb3/ 便于长视频与课件流水线调用。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate museum-grade archival space and science documentary visual plates inspired by Apollo 11 Hasselblad medium-format photography with authentic crisp lunar shadows and visor reflections; run as a structured batch job exporting directly to gs://brand-assets-bucket/nb3/archival-series/.
+```
+
+</details>
+
+作者 [NASA (Public Domain)](https://images.nasa.gov/details/as11-40-5903) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-gcs-archival-apollo-batch) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Japandi living room interior
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Architectural interior photograph of a calm Japandi living room: a low oak sofa with off-white linen cushions, a round paper floor lamp, a ceramic vase with a single branch, a large window looking onto a bamboo garden, soft afternoon light, natural textures, wide angle, magazine quality
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#japandi-living-room) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Design a silver-brutalist flyer
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a flyer in silverbrutalist with Nano Banana 3 model
+```
+
+</details>
+
+作者 [@blueemi99](https://x.com/blueemi99) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/design-a-silver-brutalist-flyer-u103.md) (CC-BY-4.0) · [原帖](https://x.com/blueemi99/status/2130379485128134925) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Literary novel book cover
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Front cover design for a fictional literary novel, shown flat and straight on, not as a mockup. A lone lighthouse stands on a dark cliff, its beam cutting through a stormy indigo sky, painted in textured gouache with visible brush marks. The title sits in elegant serif capitals in the upper third, reading "THE LAST LIGHTHOUSE". The author name sits small at the bottom, reading "MARA ELLING". No other text, no publisher logo.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#lighthouse-novel-book-cover) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## 更多案例（链接到原文）
+
+_这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
+
+| 案例 | 作者 | 简介 | 链接 |
+|---|---|---|---|
+| One-sentence "creative, artistic poster" (CN prompt) | [@0xbawan](https://x.com/0xbawan) | 海报与版式案例，完整提示词见原文。 | [原帖](https://x.com/0xbawan/status/2130493321730781360) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-67) |
+| Japanese anime-style girl (one-line JP prompt) | [@gomdanjp](https://x.com/gomdanjp) | 海报与版式案例，完整提示词见原文。 | [原帖](https://x.com/gomdanjp/status/2130520129939337345) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-66) |

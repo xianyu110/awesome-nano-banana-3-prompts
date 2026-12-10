@@ -1,0 +1,216 @@
+# 🎮 游戏素材与 Live2D
+
+[← 返回首页](../README_zh.md)
+
+🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+
+### 透明底像素精灵帧 + 同步声谱图
+
+`HEX 锁色` `蒙版` `多图参考` `文字渲染` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:
+
+TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND):
+A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves.
+Arrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.
+
+Frame-by-frame motion:
+- Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth.
+- Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed.
+- Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly.
+- Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly.
+- Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly.
+- Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling.
+- Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter.
+- Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body.
+- Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.
+
+BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM):
+The bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.
+
+Exact time-frequency acoustic content aligned to Frames 1 through 9:
+- Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence.
+- Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:
+  1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.
+  2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.
+  3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz.
+- Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.
+
+STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM:
+NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-261-generate-a-sprite-sheet-and-encoded-sound-together.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130742061485711704) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Create ornate gothic lace lettering
+
+`文字渲染` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and bananas woven into a dense pattern, the phrase "Nano Banana 3" formed by these motifs clustering in blackletter-like shapes. No typeface, no font, letters lopsided and hand-worked, barely legible at first glance. Fine see-through mesh, intricate detail. Transparent background, no background, isolated cutout.
+```
+
+</details>
+
+作者 [@nmatares](https://x.com/nmatares) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [原帖](https://x.com/nmatares/status/2130348780839215546) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 博物馆级高抛光大理石雕像微距质感重塑
+
+`8K` `超分` · 1:1 · 8K · 🖼️ 需参考图
+
+> 将上传人物或主体雕琢为温润光洁的汉白玉大理石雕塑，清晰呈现天然石材脉络、抛光折射与美术馆柔和塑形光。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A photorealistic image of an ultra-detailed sculpture of the subject in image made of shining marble. The sculpture should display smooth and reflective marble surface, emphasizing its luster and artistic craftsmanship. The design is elegant, highlighting the beauty and depth of marble. The lighting in the image should enhance the sculpture's contours and textures, creating a visually stunning and mesmerizing effect
+```
+
+</details>
+
+作者 [umesh_ai](https://x.com/umesh_ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#carved-polished-marble-sculpture-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 日式浮世绘水墨镭射闪卡集换式卡牌系列模板
+
+`图层` · 3:4 · 4K
+
+> 融合浮世绘木版画粗细墨线、水墨元素特效、传统和风纹样边框与底层镭射闪卡反光，支持按角色表批量产卡。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Core Instruction: A Japanese Ukiyoe style collectible trading card design, vertical composition. The illustration style needs to closely mimic the visual aesthetics of "Demon Slayer", features include: ink outlines with varying thickness, traditional woodblock print color schemes, and dramatic dynamic composition.
+
+Subject Description: The card protagonist is {Character Name} (Title: {Hashira Name/Title}), in a dynamic fighting pose, holding {Weapon Description}. The character is performing {Breathing Style Move Name}, surrounded by {Visual Effect Description} (e.g., giant flames / water dragon / whirlwind), these effects need to be presented in Traditional Japanese Sumi-e style.
+
+Background and Material: The background needs to blend textured Holographic Foil effect, shimmering beneath the traditional ink elements.
+
+Border: The image should have a decorative border composed of Traditional Japanese Patterns (such as Seigaiha or Asanoha). At the bottom, there is a stylized banner with "{Japanese Kanji Name}" written in ancient Japanese calligraphy.
+```
+
+</details>
+
+作者 [MANISH1027512](https://x.com/MANISH1027512) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#ukiyoe-holographic-trading-card-series) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded Arsenal Champions League graphic
+
+`搜索增强`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Make a simple but stylish graphic of last night's Arsenal game in the Champion's League
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-56) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Isometric landmark in retro game style
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Take this location and make the landmark an isometric image (building only), in retro game style.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-90) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 幻想 RPG 角色属性面板 UI 卡牌批处理模板
+
+9:16 · 4K · 🖼️ 需参考图
+
+> 保留原图角色特征并自动换装幻想 RPG 战袍，左右分栏呈现精美角色立绘与包含属性雷达、技能图标的现代游戏状态面板。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Use the character in the original image to create a character status screen for an RPG game.
+Keep the character design and style from the original image, but change the costume to one from a fantasy RPG. Also, change the pose to suit the situation.
+Display the character from the original image and the status screen side by side.
+The status screen will list various parameters, skills, icons, etc.
+The background should be a fantasy background that matches the style of the original image.
+The status screen should be rich and stylish, like a game from 2025.
+```
+
+</details>
+
+作者 [AI_Kei75](https://x.com/AI_Kei75) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#rpg-character-status-ui-card-template) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded isometric pixel art of Tokyo Skytree
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Search the web for the Tokyo Skytree observation deck and surrounding riverfront,
+then generate an isometric detailed pixel art illustration of the landmark.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-91) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Point-and-click adventure game background
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A background in the style of a classic point-and-click adventure game like Indiana Jones and the Fate of Atlantis. Background only, no people or text. Pixel-perfect retro pixel art.
+```
+
+</details>
+
+作者 [@javilopen](https://x.com/javilopen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-395-point-and-click-adventure-game-background.md) (CC-BY-4.0) · [原帖](https://x.com/javilopen/status/2130805762167644368) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sprite sheet: 3x3 jumping animation grid
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Sprite sheet of a jumping illustration, 3x3 grid, white background, sequence,
+frame-by-frame animation, square aspect ratio.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-81) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Convert a map pin into an isometric landmark
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この場所を使って、ランドマークをアイソメトリック画像（建物のみ）にし、ゲーム『Theme Park』のスタイルで作成してください。
+```
+
+</details>
+
+作者 [@tetumemo](https://x.com/tetumemo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/convert-a-map-pin-into-an-isometric-landmark-c063.md) (CC-BY-4.0) · [原帖](https://x.com/tetumemo/status/2130457122223837379) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## 更多案例（链接到原文）
+
+_这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
+
+| 案例 | 作者 | 简介 | 链接 |
+|---|---|---|---|
+| Pokémon HG/SS-style overworld tileset / sprite sheet | [u/Reasonable_Tea_1229 (image); prompt by commenter u/maxneuds](https://www.reddit.com/user/Reasonable_Tea_1229) | 游戏素材与 Live2D案例，完整提示词见原文。 | [原帖](https://www.reddit.com/r/GeminiAI/comments/1yg3ixx/nano_banana_3_seems_great/) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-70) |

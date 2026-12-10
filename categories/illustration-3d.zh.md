@@ -1,0 +1,205 @@
+# 🧊 3D、等距与插画
+
+[← 返回首页](../README_zh.md)
+
+🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+
+### 45° 等距剖面微缩东京深夜拉面馆景观模型
+
+<img src="../images/4d53d60d7d.webp" alt="45° 等距剖面微缩东京深夜拉面馆景观模型" width="420">
+
+1:1
+
+> 45 度等距俯视视角打造东京小巷深夜拉面店微缩剖面建筑模型，完整呈现暖光红灯笼、蒸汽铜锅、L 型桧木吧台与雨后石板路自行车细节。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night Tokyo alleyway ramen shop on a clean square floating base, 45-degree isometric camera angle against a soft neutral slate-gray studio background. Exterior details: weathered cedar wood facade, glowing warm red paper lantern with crisp kanji "拉麺", navy blue noren fabric curtain, miniature vending machine, rain-dampened cobblestone corner with a tiny red bicycle and potted fern. Cutaway interior reveals a cozy L-shaped warm cypress wooden counter with five tiny stools, steaming copper broth pot behind the counter, miniature bowls of tonkotsu ramen with sliced chashu and soft-boiled egg, neatly stacked ceramic bowls, tiny spice jars, and warm tungsten pendant lamps casting cozy golden reflections. Tactile handcrafted architectural model aesthetic, subtle tilt-shift depth, studio softbox key light plus glowing practical interior lanterns, museum-grade miniature detail.
+```
+
+</details>
+
+作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/005-isometric-cyber-ramen-diorama.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Scientific illustration of a polychaete worm on coral
+
+`搜索增强`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A detailed scientific illustration of a Timarete thelxione polychaete worm resting on coral
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-70) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Glossy 3D app icon set
+
+`多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey background: a cloud, a chat bubble, a camera, a music note, a calendar and a padlock. Each icon is rounded and chunky, made of smooth candy-like plastic in a vibrant gradient of blue, purple and pink, with soft reflections and subtle shadows. Consistent lighting and angle across all icons, no text or letters.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#glossy-3d-icon-set) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Flat vector co-working hero
+
+`SVG`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Flat vector illustration for a website hero section: a bright co-working space where four diverse people work together, one at a standing desk, one on a beanbag with a laptop, two chatting at a table with coffee cups. Plants, shelves and a large window with a city view. Simple geometric shapes, no outlines, limited palette of indigo, coral, soft yellow and off-white, subtle grain texture. No text or logos on screens.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Storybook hedgehog picnic
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Children's picture book illustration of a small hedgehog and a rabbit sharing a picnic under a big oak tree at dusk, a lantern glowing between them, berries and tiny sandwiches on a checkered cloth, fireflies drifting in the grass. Gentle gouache and colored pencil textures, soft rounded shapes, warm and cozy palette, plenty of quiet space at the top for a line of text later. No text in the image.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#storybook-hedgehog-picnic) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Anime rooftop greenhouse in the rain
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Anime-style scene of a young man reading a book inside a small glass greenhouse on a city rooftop at night while rain falls. Warm lamplight glows among potted plants and hanging vines, raindrops streak down the glass, and beyond it the city skyline glimmers in blues and purples. Detailed painted background, clean line art and cel shading, cozy and quiet atmosphere, wide composition.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-rooftop-greenhouse-rain) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Colored-Pencil Butterfly Illustration
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+附件图片转换为儿童彩色铅笔潦草涂鸦，底板背景为纯白色，保留生物，颜色、光线、光泽还原要真实，如果附件图片中包含生物相关的场景背景则保留原背景否则不保留（背景要稍微淡化，充满整个画面），不要图片任何文字，排版不变，尺寸 4:3，内容居中，你来帮我生成图片
+```
+
+</details>
+
+作者 [@boss_leo_liu](https://x.com/boss_leo_liu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-218-colored-pencil-butterfly-illustration.md) (CC-BY-4.0) · [原帖](https://x.com/boss_leo_liu/status/2130699717059449209) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Retro 80s synthwave drive
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Retro 1980s synthwave illustration: a sleek wedge-shaped sports car with no badges drives down an endless road toward a huge striped sunset sun, with neon pink and cyan grid lines stretching across the ground, palm tree silhouettes on both sides and purple mountains on the horizon. Airbrushed chrome highlights, glowing horizon, subtle VHS grain, rich magenta and violet palette. No text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#synthwave-sunset-drive) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Anime seaside bike ride
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Anime illustration of a teenage girl with a short bob riding a bicycle along a seaside road at golden hour, a small orange tabby cat sitting in the front basket, towering summer clouds, guardrail and wildflowers, sparkling ocean, detailed painted background, clean cel shading, warm nostalgic colors
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-seaside-bike-ride) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Toy-like 3D camper van
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Cute toy-like 3D render of a chubby little camper van with exaggerated rounded proportions, oversized wheels and a tiny surfboard on the roof. Pastel mint body with a cream roof, glossy soft-plastic material like a designer vinyl toy. It sits on a small patch of sandy road with two tiny palm trees, against a plain pale yellow background. Soft studio lighting, gentle shadows, three-quarter front view, no text, no license plate.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#toy-camper-van-3d) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Miniature winter train station diorama
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Miniature diorama of a tiny mountain train station in winter, built on a round wooden base. A red two-car train waits at a small timber platform with a glowing lamp, snow-covered pine trees, a frozen pond and a little cabin with smoke curling from the chimney. Tilt-shift macro photography look, shallow depth of field, cotton-like snow, warm windows against cool blue light, dark neutral background.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#winter-train-station-diorama) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Isometric cozy reading room
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Isometric 3D render of a cozy reading room shown as a cutaway cube with two walls and a floor. Inside: a mustard armchair with a knitted blanket, tall bookshelves packed with colorful books, a round rug, a floor lamp, hanging plants and a small window with rain outside. Soft global illumination, warm lamp glow, smooth matte materials, a clean pastel background. Cute but detailed, no text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#isometric-reading-nook) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Miniature tram stop diorama
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Isometric 3D miniature diorama of a tiny banana-yellow tram stop on a cobblestone street corner, with a flower kiosk, a bakery with a striped awning, warm street lamps at dusk, tiny people waiting, soft clay-like materials, tilt-shift depth of field, cute but detailed, clean light background
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-stop-diorama) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## 更多案例（链接到原文）
+
+_这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
+
+| 案例 | 作者 | 简介 | 链接 |
+|---|---|---|---|
+| 波纹沙地上的蛇 | @aditya4f | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/aditya4f/status/2130361532446081089) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-desert-snake-on-rippled-sand.md) |
+| Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
+| Chess in ice and obsidian (3D + spatial logic) | neshath | 3D、等距与插画案例，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
+| Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
+| 儿童涂色卡（附彩色参考小图） | [@woleswoosh](https://x.com/woleswoosh) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
+| Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |
+| Chain reaction, frozen mid-action (3D + cause and effect) | neshath | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#5-chain-reaction-frozen-mid-action-3d--cause-and-effect) |
+| 宋代工笔画表现郑愁予《错误》意境 | [@jiangding01](https://x.com/jiangding01) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/jiangding01/status/2130520650330878218) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034) |
+| Floating weather-bureau diorama (3D) | neshath | 3D、等距与插画案例，涉及 HEX 锁色, 图层, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
+| 把巴别塔重想成古代人工智能 | [@hanaponodata](https://x.com/hanaponodata) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
+| 雨后便利店门口的日系动画场景 | [@cwww2332](https://x.com/cwww2332) | 3D、等距与插画案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
+| 冷门孔版印刷插画书内页 | [@offxaii](https://x.com/offxaii) | 3D、等距与插画案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

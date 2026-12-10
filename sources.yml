@@ -1,0 +1,133 @@
+# Source registry for awesome-nano-banana-3-prompts
+# mode:
+#   full      – prompt text (and images shipped inside the source repo) are copied, with attribution
+#   link-only – only a title, our own short description and a link to the original are kept
+#   mixed     – per entry: entries the source itself authored (or official Google docs) are full, third-party posts are link-only
+#   skip      – watched but not imported (reason in note)
+# License decisions were made by reading each repository's LICENSE / README terms on 2026-12-10.
+
+- id: magiccodelab
+  repo: magiccodelab/awesome-nano-banana-3-prompts
+  license: MIT
+  mode: full
+  parser: magiccodelab
+  note: Prompts and showcase images written and verified by magiccodelab; MIT with no carve-out.
+
+- id: liamghenry
+  repo: liamghenry/awesome-nano-banana-3-prompts
+  license: MIT
+  mode: full
+  parser: liamghenry
+  note: Original prompts by GetNanoBanana3; MIT with no carve-out.
+
+- id: xianzhi2023
+  repo: xianzhi2023/nano-banana-3-prompts
+  license: MIT
+  mode: full
+  parser: xianzhi2023
+  note: MIT prompt collection. Preview images are hosted outside the repo, so they are linked, not copied.
+
+- id: nexu-io
+  repo: nexu-io/awesome-nano-banana-3-prompts
+  license: CC-BY-4.0
+  mode: full
+  parser: nexu
+  note: LICENSE states the prompt collection is CC BY 4.0. Attribution to OpenDesign Lab & contributors; entries adapted (re-formatted).
+
+- id: evolinkai
+  repo: EvoLinkAI/Awesome-Nano-Banana-3-prompt-library
+  license: CC-BY-4.0
+  mode: full
+  parser: evolink
+  note: README licenses the collection under CC BY 4.0 (LICENSE file is Apache-2.0). Prompt text is copied with credit to the original X creator; images are X-hosted and only linked.
+
+- id: raphaelai
+  repo: RaphaelAI-OpenLab/awesome-nano-banana-3-prompts
+  license: MIT (own templates only)
+  mode: mixed
+  parser: raphael
+  note: MIT covers RaphaelAI's own templates (full). Third-party community prompts belong to their creators (link-only).
+
+- id: plykitai
+  repo: plykitai/awesome-nano-banana-3-prompts
+  license: MIT (own blueprints only)
+  mode: mixed
+  parser: plykit
+  note: Plykit-lab authored blueprints are full; community / Google-guide prompts are credited to third parties and kept link-only.
+
+- id: borealbit
+  repo: borealbit/awesome-nano-banana-3-prompts
+  license: none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs)
+  mode: mixed
+  parser: borealbit
+  note: Repo has no license. Entries quoted from Gemini API docs (ai.google.dev, CC BY 4.0) and the Gemini cookbook (Apache-2.0) are taken from Google with Google attribution; Google Cloud Blog / DeepMind pages are link-only.
+
+- id: ailingqu
+  repo: ailingqu/awesome-nano-banana-3-prompts
+  license: MIT (code only)
+  mode: link-only
+  parser: ailingqu
+  note: README says all prompts and images belong to the original creators.
+
+- id: gptproto
+  repo: GPTProto/awesome-nano-banana-3-prompts
+  license: MIT (curation only)
+  mode: link-only
+  parser: gptproto
+  note: RIGHTS.md - prompts, images and code belong to their authors.
+
+- id: beatapi
+  repo: BeatAPI/awesome-nano-banana-3-prompts
+  license: MIT tooling + CC BY 4.0 captions; third-party prompts retain rights
+  mode: link-only
+  parser: beatapi
+  note: Creator prompts and media remain the property of the original creators.
+
+- id: freebeatfit
+  repo: freebeatfit/awesome-nano-banana-3-prompts
+  license: MIT (code only)
+  mode: link-only
+  parser: freebeatfit
+  note: Prompts belong to creators. Only entries tagged Nano Banana 3 are imported (none yet - current entries are older models).
+
+- id: evalcases
+  repo: evalcases/awesome-nano-banana-3-cases
+  license: none
+  mode: link-only
+  parser: evalcases
+  note: No license; prompts and outputs belong to the original authors.
+
+- id: kibovrwa
+  repo: kibovrwa/nano-banana-3-prompts
+  license: none
+  mode: link-only
+  parser: kibovrwa
+  note: No license.
+
+- id: neshath
+  repo: neshath/nano-banana-3-prompts
+  license: none
+  mode: link-only
+  parser: neshath
+  note: No license.
+
+- id: songtianlun
+  repo: songtianlun/awesome-prompts
+  license: MIT
+  mode: full
+  parser: songtianlun
+  note: Multi-model library; only cases whose model is nano-banana-3 are imported (none yet).
+
+- id: coderlim
+  repo: CoderLim/awesome-nano-banana-3-prompts
+  license: MIT (third-party excluded)
+  mode: skip
+  parser: none
+  note: General multi-source index that re-hosts other libraries (mostly non-NB3); third-party content excluded from its license.
+
+- id: sqwu
+  repo: sqwu/awesome-nano-banana-3
+  license: MIT (content belongs to original authors)
+  mode: skip
+  parser: none
+  note: Resource list of products/demos, not prompt cases.

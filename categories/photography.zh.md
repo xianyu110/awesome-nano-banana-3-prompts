@@ -1,0 +1,1081 @@
+# 📷 摄影与人像
+
+[← 返回首页](../README_zh.md)
+
+🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+
+### 变形宽银幕独立电影剧照（黄金时刻）
+
+<img src="../images/c2cfdc002f.webp" alt="变形宽银幕独立电影剧照（黄金时刻）" width="420">
+
+21:9 · 2K
+
+> 还原真实电影胶片剧照的克制色彩、柔和宽银幕边缘像差与自然高光滚落，避免过度锐化的 CG 感。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Authentic 2.39:1 anamorphic 35mm motion picture film still shot on ARRI Alexa 35 with vintage Cooke Anamorphic lenses. Two travelers standing beside an old dusty station wagon parked along an empty coastal highway in northern California at late golden hour, ocean mist softening the distant cliffs. Restrained natural film color palette, gentle highlight roll-off, subtle organic 35mm film grain, mild anamorphic lens falloff at the corners. Unposed naturalistic cinematography; avoid digital CGI sheen, teal-and-orange clichés, or hyper-sharp commercial advertising aesthetics.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-cinema-still) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 去光滑感·35mm 胶片雨夜街头纪实摄影
+
+<img src="../images/cc533de226.webp" alt="去光滑感·35mm 胶片雨夜街头纪实摄影" width="420">
+
+3:2 · 2K
+
+> 针对社区反馈的 3 代默认“太光滑/偏商业插画感”，通过 35mm 粗颗粒、自然眩光与非摆拍构图找回真实胶片味。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Raw candid 35mm documentary street photograph captured on a Leica M6 with a 35mm f/2 Summicron lens on Kodak Portra 800 film. A tired chef stepping outside a tiny steam-filled ramen shop alleyway in Osaka during light evening rain, holding a clear vinyl umbrella. Authentic unretouched skin texture, damp fabric folds, natural tungsten neon halation on wet asphalt, subtle chromatic aberration at frame edges, organic film grain, slight motion blur in passing umbrella. Strictly avoid glossy commercial polish, plastic skin smoothing, HDR over-sharpening, or synthetic studio rim lighting.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-35mm-street) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare macro views of an openworked watch
+
+`8K` `图层` `文字渲染` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "prompt_type": "photorealistic_luxury_watch_macro",
+  "subject": {
+    "primary_object": "Audemars Piguet Royal Oak Openworked (Skeleton) stainless steel luxury wristwatch",
+    "orientation": "Tilted slightly counterclockwise (approximately 10-15 degrees), held upright in a vertical portrait orientation",
+    "condition": "Pristine, mint condition with crisp brushed metal grain and mirror-polished chamfers"
+  },
+  "watch_details": {
+    "case": {
+      "material": "Stainless steel",
+      "shape": "Iconic octagonal Royal Oak case with angular, integrated lugs",
+      "finish": "Vertical satin-brushed flat surfaces paired with mirror-polished beveled edges (chamfers) reflecting dark and bright highlights",
+      "crown": "Hexagonal stainless steel crown positioned at 3 o'clock, featuring brushed and polished facets"
+    },
+    "bezel": {
+      "shape": "Flat octagonal bezel",
+      "finish": "Fine vertical satin-brushed top surface with a sharp, mirror-polished sloped outer bevel",
+      "screws": "8 hexagonal slotted screws recessed symmetrically around the bezel, each slot precisely aligned tangentially to the circular dial opening"
+    },
+    "dial_and_movement": {
+      "style": "Fully openworked (skeletonized) mechanical movement with deep three-dimensional layering",
+      "bridges_and_plates": "Intricately hand-finished, rhodium-toned silver-grey openworked bridges with polished beveled edges, circular graining, and fine cutouts",
+      "gears_and_components": "Exposed brass and gold-toned gear trains visible beneath the silver bridges (most prominent around 7 to 8 o'clock and 10 to 11 o'clock), visible balance wheel/escapement details, and tiny metallic screws",
+      "jewels": "Multiple vibrant magenta-red ruby pivot jewels visible at key mechanical junctions (notably near 7:30, 10:30, and 1:30)",
+      "chapter_ring": "Dark anthracite-grey metallic outer minute track ring with crisp white minute hash marks",
+      "hour_markers": "Applied polished white gold baton hour markers with luminous inserts around the outer ring",
+      "typography": {
+        "top_arc": "'AUDEMARS PIGUET' printed in crisp, curved white serif capital letters at 12 o'clock on the dark chapter ring",
+        "bottom_arc": "'SWISS MADE' printed in tiny white capital letters flanking the 6 o'clock position"
+      },
+      "hands": {
+        "style": "Two-hand Royal Oak baton-style hour and minute hands in polished metal with central white luminescent strips",
+        "time_displayed": "Approximately 10:10 (hour hand pointing toward 10, minute hand pointing toward 2)"
+      },
+      "crystal": "Flat, anti-reflective sapphire crystal with ultra-clear visibility into the movement and minimal subtle glare"
+    },
+    "bracelet": {
+      "type": "Integrated stainless steel Royal Oak tapering link bracelet",
+      "finish": "Horizontal satin-brushed main links with mirror-polished bevels and mirror-polished intermediate connecting links (studs) that catch bright white highlights and dark contrasting reflections"
+    }
+  },
+  "hand_and_glove": {
+    "pose": "A left hand entering from the left side of the frame, holding the watch delicately between the index finger (positioned behind the upper bracelet links) and the thumb (curled underneath the lower-left case and bracelet), with the middle finger partially visible curled behind the watch case",
+    "glove": {
+      "type": "Fitted matte black microfiber/cotton watchmaker's handling glove",
+      "texture": "Fine visible fabric weave, natural creases and folds around the knuckles and palm, and subtle stitched seams running along the edges of the fingers"
+    }
+  },
+  "background": {
+    "surface": "Light, natural beige-tan wooden tabletop or surface with soft, subtle wood grain running diagonally from bottom-left to top-right",
+    "blur": "Heavily softened with creamy, shallow depth-of-field bokeh so the background remains unobtrusive and neutral"
+  },
+  "composition_and_framing": {
+    "aspect_ratio": "3:4 vertical portrait",
+    "framing": "Tight close-up product shot; the watch sits slightly right of center, filling roughly 60% of the vertical frame, balanced by the black-gloved hand on the left",
+    "angle": "Slightly angled top-down perspective, almost straight-on to the watch face"
+  },
+  "lighting_and_atmosphere": {
+    "lighting_type": "Soft, diffused natural daylight from the upper-left and front",
+    "reflections": "Clean, bright specular highlights across the brushed steel and polished bracelet studs; deep, high-contrast dark reflections in the polished bezel bevels",
+    "shadows": "Soft, natural micro-shadows within the layered openworked movement and beneath the watch against the gloved fingers"
+  },
+  "camera_and_photography_style": {
+    "style": "Authentic, unretouched luxury horology photography (watch collector / boutique showcase aesthetic)",
+    "lens": "Macro lens (equivalent to 85mm–100mm) at a wide aperture (f/2.8–f/4)",
+    "focus": "Tack-sharp focus on the skeletonized dial, hands, and octagonal bezel, with gentle optical falloff toward the far ends of the bracelet and complete blur on the background",
+    "color_palette": "Cool metallic silvers, charcoal greys, and matte black contrasted against warm neutral beige wood tones and subtle accents of gold gears and ruby red jewels",
+    "quality": "8k resolution, ultra-detailed micro-textures, natural filmic grain, no artificial HDR or CGI sheen"
+  }
+}
+```
+
+</details>
+
+作者 [@maxxmalist](https://x.com/maxxmalist) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-macro-views-of-an-openworked-watch-u106.md) (CC-BY-4.0) · [原帖](https://x.com/maxxmalist/status/2130378622100009461) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 粉彩游戏卧室人像
+
+`8K` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "prompt_name": "Cozy Gamer Girl Bedroom Portrait",
+  "image_type": "Ultra-photorealistic lifestyle photography",
+  "aspect_ratio": "3:4",
+  "reference_identity": {
+    "instruction": "Use the uploaded photograph as the primary facial identity reference.",
+    "preserve": [
+      "Exact facial identity and facial proportions",
+      "Natural eye color and eye shape",
+      "Nose and lip structure",
+      "Natural skin tone and texture",
+      "Original hair color and length",
+      "Natural body proportions"
+    ]
+  },
+  "character": {
+    "description": "A beautiful young adult woman with long, voluminous platinum-blonde hair, delicate facial features and a charming, relaxed expression.",
+    "hairstyle": "Long, softly curled blonde hair with a natural center part, flowing elegantly over her shoulders and across the bedsheets.",
+    "makeup": {
+      "eyes": "Defined black winged eyeliner, shimmering champagne eyeshadow and long curled eyelashes",
+      "skin": "Natural luminous complexion with realistic skin texture",
+      "cheeks": "Soft rosy-pink blush",
+      "lips": "Glossy nude-pink lipstick"
+    },
+    "expression": "Gentle closed-mouth smile with relaxed, confident eye contact toward the camera."
+  },
+  "outfit": {
+    "dress": "A beautiful pastel light-blue dress featuring a fitted bodice, delicate white floral embroidery, subtle pearl embellishments and a softly flowing skirt.",
+    "neckline": "Elegant square neckline with delicate lace detailing",
+    "sleeves": "Short translucent puff sleeves",
+    "fabric": "Premium lightweight chiffon with soft satin lining",
+    "accessories": [
+      "Delicate silver butterfly necklace",
+      "Small pearl earrings",
+      "Thin silver bracelet",
+      "Elegant silver anklets"
+    ],
+    "footwear": "Barefoot, no shoes, no socks"
+  },
+  "pose": {
+    "position": "Lying comfortably on her side across a luxurious bed instead of lying on the floor.",
+    "upper_body": "Upper body slightly elevated against a large fluffy pillow.",
+    "head": "Head gently tilted toward the camera.",
+    "right_hand": "Holding a pastel-blue wireless gaming controller.",
+    "left_hand": "Resting naturally beside her on the bedsheet.",
+    "legs": "Both legs extended diagonally across the bed with one knee gently bent.",
+    "feet": "Both bare feet naturally visible within the full-body composition, with relaxed positioning and anatomically accurate proportions.",
+    "body_language": "Casual, comfortable, playful and naturally elegant."
+  },
+  "environment": {
+    "location": "A luxurious, cozy gamer girl's bedroom",
+    "color_palette": [
+      "Pastel baby blue",
+      "Soft lavender",
+      "Warm white",
+      "Blush pink",
+      "Subtle cyan"
+    ],
+    "bed": "Large upholstered bed with white satin bedsheets, pastel-blue pillows and a fluffy white blanket.",
+    "gaming_setup": {
+      "desk": "Modern white gaming desk positioned beside the bed",
+      "monitors": "Dual ultrawide monitors displaying beautiful pastel anime landscapes",
+      "computer": "White transparent gaming PC with customizable pink and cyan RGB lighting",
+      "keyboard": "Pastel-blue mechanical keyboard with illuminated keys",
+      "mouse": "White RGB gaming mouse",
+      "chair": "Premium white and pastel-blue gaming chair",
+      "headphones": "White wireless gaming headset with subtle illuminated cat ears"
+    },
+    "decorations": [
+      "Warm fairy lights along the walls",
+      "Cute plush toys arranged on shelves",
+      "Small decorative indoor plants",
+      "Pastel anime figurines",
+      "Glowing butterfly-shaped wall lights",
+      "Soft lavender LED strips",
+      "Sheer white window curtains"
+    ]
+  },
+  "lighting": {
+    "primary": "Soft natural daylight entering through a large bedroom window.",
+    "secondary": "Subtle pink, lavender and cyan RGB ambient lighting from the gaming setup.",
+    "skin_lighting": "Soft diffused illumination preserving realistic facial details and natural skin texture.",
+    "atmosphere": "Dreamy, cozy, feminine and aesthetically pleasing."
+  },
+  "camera": {
+    "device": "High-end smartphone camera",
+    "angle": "Slightly elevated three-quarter angle from the side of the bed",
+    "lens": "28mm equivalent wide-angle lens",
+    "framing": "Full-body environmental portrait including her face, dress, both legs, bare feet and gaming setup.",
+    "composition": "Natural diagonal composition with the woman in the foreground and the illuminated gaming station in the background.",
+    "focus": "Sharp facial details with gently softened background elements",
+    "perspective": "Natural proportions without exaggerated wide-angle distortion"
+  },
+  "visual_style": {
+    "aesthetic": "Luxury pastel gamer girl aesthetic",
+    "realism": "Extremely photorealistic",
+    "quality": "8K ultra-detailed photography",
+    "textures": "Realistic skin pores, individual hair strands, delicate dress embroidery and natural fabric folds",
+    "color_grading": "Soft pastel tones with balanced highlights and gentle contrast",
+    "overall_feeling": "Authentic candid lifestyle photograph rather than an artificial AI-generated image"
+  },
+  "negative_prompt": [
+    "Altered facial identity",
+    "Different face",
+    "Artificial plastic skin",
+    "Excessive beauty filters",
+    "Unnatural body proportions",
+    "Extra fingers or toes",
+    "Malformed hands or feet",
+    "Duplicated limbs",
+    "Cropped feet",
+    "Shoes",
+    "Socks",
+    "Lying on the floor",
+    "Unnatural body positioning",
+    "Distorted gaming equipment",
+    "Oversaturated RGB lighting",
+    "Excessive background blur",
+    "Cartoon appearance",
+    "CGI appearance",
+    "Watermark",
+    "Text overlays",
+    "Low resolution"
+  ]
+}
+```
+
+</details>
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-gaming-room-portraits-across-two-versions-c094.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2130379048442593657) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare back-seat selfies at night
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A casual iPhone front-camera selfie of a young woman in her early 20s sitting in the back seat of a car at night, holding an iced coffee, tired smile, hoodie, hair tied up loosely, a few strands falling on her face. Lit only by passing streetlights and her phone screen, slightly grainy low-light quality, natural skin texture with small blemishes, a little motion blur. Through the window behind her, blurry city lights and a bus stop sign that reads "Stop 14". Her friend asleep against the window next to her, half cut off by the frame. Muted, natural colors, no filter, unedited, looks like a real photo posted on a private story.
+```
+
+</details>
+
+作者 [@Octoberry](https://x.com/Octoberry) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-back-seat-selfies-at-night-u111.md) (CC-BY-4.0) · [原帖](https://x.com/Octoberry/status/2130376200535322638) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Qipao Portrait across Image Models
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+国风摄影，一位年轻东亚女生，身穿浅粉色暗纹长款旗袍，斜靠在古街青砖墙角，一只脚轻抬，姿态温婉自然，长发披肩，妆容清淡。背景是江南古镇石板老街，两侧是徽派木质古建筑、飞檐雕花、沿街商铺，黄昏柔和霞光，暖调氛围感，远处零星行人，写实人像，景深虚化，高清，8k，胶片质感，自然光，细节细腻，构图舒服
+
+### 负面提示词
+畸形手脚，多手指，扭曲五官，模糊，低画质，水印，文字，夸张变形，卡通，油画，丑陋，脸部崩坏
+```
+
+</details>
+
+作者 [@XuShifu100](https://x.com/XuShifu100) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-247-qipao-portrait-across-image-models.md) (CC-BY-4.0) · [原帖](https://x.com/XuShifu100/status/2130706537761161631) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 小众摄影集里的一页
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-pages-from-an-imaginary-photography-book-c072.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130381776535347616) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 怀表机芯里的微缩城市
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Extreme macro photograph, focus-stacked and razor-sharp, of the open movement of an antique gold pocket watch lying on a green leather watchmaker's bench. A tiny, busy city of 2-millimetre-tall people lives inside the movement.
+
+THE WATCH: The enamel dial is half-visible at the left edge and shows exactly 10:08, with the thin blued-steel second hand pointing at 37. The brushed steel bridge plate is engraved in fine serif capitals: "FAIT À LA MAIN · GENÈVE · Nº 0417". Exactly 17 blood-red ruby jewels sit in gold settings, each with one pinpoint highlight. Every screw head is heat-blued, with a clean straight slot.
+
+THE CITY: The round mainspring barrel is an amphitheatre with tiered seats packed with spectators. The balance wheel is a carousel with exactly 8 brass horses; only the carousel is motion-blurred. A woman in a yellow raincoat holding a red umbrella crosses a footbridge made from the coiled hairspring. A lamplighter on a ladder lights a gas lamp mounted on a blued screw head, and its glow reflects in the polished steel beside it. Workers in white overalls oil the escape wheel; each of its 15 hooked teeth is clearly separated. A hand-painted sign hanging on a gear spoke reads "NO WINDING AFTER MIDNIGHT".
+
+THE HAND: Polished steel tweezers enter from the upper right, held by a watchmaker's fingertips, with visible fingerprint ridges and a small healed cut on the thumb. The tweezers grip one brass gear with exactly 12 teeth, and a worker hangs from that gear by one hand. The mirror-polished tip of the tweezers reflects the watchmaker's eye, tiny and curved.
+
+THE OPTICS: One water droplet sits on a curved sapphire crystal at the lower left. Through it the whole city appears upside-down and shrunk, as real refraction would show it. A faint smudged fingerprint on the crystal catches the lamp light.
+
+SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre ticks, numbered 0, 10, 20, 30, 40, showing that the whole city is under 4 cm wide. Warm 2700K lamp light comes from the left and cool blue window light from the right, so every polished surface carries one warm and one cool highlight. Dust motes float in the beam. Brass, blued steel, ruby and enamel. Hyper-detailed micro textures, 4:5.
+```
+
+</details>
+
+作者 [@RezAIT00](https://x.com/RezAIT00) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-miniature-city-inside-a-pocket-watch-u204.md) (CC-BY-4.0) · [原帖](https://x.com/RezAIT00/status/2130350139990511650) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare twilight portraits at the author’s stated per-image cost
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate an ultra-photorealistic candid smartphone photograph of a young woman in a snowy Alpine mountain landscape at dusk.
+
+COMPOSITION: Vertical 4:5 image, waist-up framing. The woman occupies the lower central-right portion, extending beyond the bottom and right edges. Her head starts approximately 42% down the image, with the mountain horizon at 55%. Vast twilight sky, generous negative space, slightly asymmetrical and spontaneous framing.
+
+SUBJECT: Naturally attractive woman in her mid-20s, long slightly messy dark chestnut-brown hair, oval face, soft cheekbones, light olive skin, brown eyes, naturally thick eyebrows and subtle pink lips. Visible pores, fine skin texture, minor imperfections, cold-flushed cheeks and nose, minimal makeup.
+
+Her head is slightly lowered and turned toward the camera, playfully winking with one eye while maintaining direct eye contact with the other. Subtle asymmetric closed-mouth smile, naturally compressed cheek and realistic expression lines.
+
+OUTFIT: Dark burgundy knitted beanie with a thick ribbed cuff, black reflective wraparound sports sunglasses resting across the beanie above her forehead. Oversized matte-black technical winter jacket zipped up to her chin, hood behind her neck, natural fabric folds and thick black gloves. Loose hair falling naturally over both shoulders. No branding.
+
+POSE: Torso angled three-quarters toward the right, face turned back toward the camera. Slightly hunched shoulders from the cold. One arm raised toward the right edge, partially cropped, with subtle motion blur around the glove and sleeve. Relaxed, playful, mid-gesture body language.
+
+ENVIRONMENT: Remote high-altitude Alpine landscape. Uneven compacted snow, subtle footprints, icy textures and blue-gray shadows. Sloping ridge on the left with exposed brown earth, rocks and sparse evergreen trees. Deep valley surrounded by multiple layers of rugged snow-covered mountains and dark forested slopes. No buildings, vehicles or other people.
+
+SKY: Vast clear twilight sky transitioning from desaturated slate blue to dusty lavender, pale peach and muted salmon pink near the horizon. Tiny pale-yellow waxing gibbous moon near the horizontal center, 4% below the top edge, slightly soft and naturally overexposed. No dramatic clouds or intense sunset colors.
+
+LIGHTING: Authentic blue-hour lighting shortly after sunset. Soft diffuse skylight, subtle residual warmth on her face, cool blue snow reflections and naturally dark clothing. Slight underexposure, imperfect shadow detail, natural shadows beneath the beanie and chin. No flash or artificial lighting.
+
+CAMERA: Handheld smartphone rear camera, 26mm equivalent lens, chest-to-eye-level perspective from approximately 1.5 meters away. Moderately deep depth of field, recognizable mountains softened by atmospheric perspective. Subtle handheld imperfections, localized motion blur, low-light softness, realistic sensor noise, fine luminance grain and mild digital compression.
+
+AESTHETIC: Muted nostalgic Pinterest travel photography. Low saturation, slightly faded colors, deep charcoal blacks, compressed shadows, soft tonal transitions and subtle analog-inspired grain. Intimate, spontaneous and emotionally warm despite the cold. An authentic personal winter memory casually captured by a friend, indistinguishable from a real smartphone photograph.
+
+NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exaggerated expressions, distorted anatomy, extra fingers, duplicated accessories, artificial hair, CGI, cinematic lighting, professional fashion photography, excessive HDR, oversaturation, oversized moon, artificial bokeh, excessive sharpening, fake snow, text, watermarks or logos.
+```
+
+</details>
+
+作者 [@simonecanciello](https://x.com/simonecanciello) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-twilight-portraits-at-the-authors-stated-per-image-cost-c093.md) (CC-BY-4.0) · [原帖](https://x.com/simonecanciello/status/2130379137022075200) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 餐厅卡座里的夜间抓拍
+
+`超分`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "metadata": {
+    "camera_setup": "iPhone handheld capture from seated eye level, tilted slightly down, with direct on-camera flash.",
+    "aspect_ratio": "3:4",
+    "style": "Candid nighttime restaurant photo with deep focus, punchy HDR, slight motion blur on background lights, and true-to-life warm indoor colors."
+  },
+  "subject": {
+    "demographics": "Woman in her late 20s with blue-green eyes, fair skin with natural texture and light flash reflection, and long, straight-to-slightly-wavy blonde hair parted down the middle.",
+    "pose_and_expression": "Seated side-on in a pink booth, leaning her left arm over the top of the velvet banquette backrest, right hand resting on her lap, turning her head toward the camera with a relaxed, closed-mouth smile.",
+    "outfit_and_accessories": {
+      "dress": "Sleeveless black satin slip dress with a V-neckline, gathered waist, and a pale pink ruffled fabric detail visible at her left shoulder.",
+      "jewelry": "Long dangling rhinestone/crystal earring on her right ear, a statement oval ring on her left index finger, a thin gold band on her left ring finger, and a rectangular pale stone ring on her right ring finger.",
+      "nails": "Short oval nails painted light pink."
+    }
+  },
+  "environment": {
+    "setting": "Dimly lit, upscale restaurant or supper club dining room at night.",
+    "foreground_and_midground": [
+      "Plush dusty-pink velvet banquette seating with a visible dark stain on the lower cushion.",
+      "Long dining table covered in a patterned pink jacquard tablecloth.",
+      "Tableware including silver candlesticks with lit white taper candles, stemmed wine glasses, short cut-crystal water tumblers, and glass bottles."
+    ],
+    "background": [
+      "Out-of-focus diners seated further down the long table.",
+      "Two tall rectangular selenite or frosted stone pillar lamps topped with dark brown fringed fabric shades against a textured bronze-brown wall.",
+      "Warm orange-amber wall sconces glowing near the upper right ceiling."
+    ]
+  },
+  "lighting": {
+    "primary_source": "Direct iPhone flash from the front-right, creating sharp highlights on her forehead, cheekbones, nose, and shoulder.",
+    "ambient_source": "Warm, dim tungsten glow from table candles, pillar lamps, and overhead sconces, showing slight handheld camera shake trails."
+  },
+  "generation_prompt": {
+    "prose": "A real candid photo a friend took on an iPhone at dinner. Seated right next to her at eye level on a plush dusty-pink velvet restaurant banquette, the camera is angled slightly down with the iPhone flash turned on. A woman in her late 20s with long blonde hair parted in the middle, blue-green eyes, and natural skin with visible texture and slight shine from the flash leans her left arm casually along the top of the pink velvet backrest, turning toward the lens with a relaxed closed-mouth smile. She wears a sleeveless black satin V-neck dress with a pale pink ruffle detail at the left shoulder, a long crystal drop earring, multiple rings on both hands, and light pink manicured nails. Beside her is a long dining table draped in a patterned pink tablecloth cluttered with lit white taper candles in silver holders, wine glasses, cut-glass tumblers, and bottles, with blurred diners further down the table. Behind her are two tall frosted stone pillar lamps with dark fringed shades against a textured brown wall and warm amber sconces. Hard direct iPhone flash lighting mixed with dim warm ambient candlelight showing slight handheld motion trails. The look of an iPhone photo: crisp foreground focus, punchy HDR, slight wide-angle distortion at the edges, and true-to-life colors. CRITICAL: not a fashion editorial, no studio light, no cinematic colour grade, no artificial bokeh, no airbrushed skin, no readable brand names.",
+    "negative_constraints": [
+      "not a fashion editorial",
+      "no studio light",
+      "no cinematic colour grade",
+      "no artificial bokeh",
+      "no airbrushed skin",
+      "no readable brand names"
+    ]
+  }
+}
+```
+
+</details>
+
+作者 [@katedeyneka](https://x.com/katedeyneka) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-nighttime-restaurant-portrait-u118.md) (CC-BY-4.0) · [原帖](https://x.com/katedeyneka/status/2130373826408226819) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare four models for UGC-style portrait realism
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a highly photorealistic front-facing smartphone selfie of an adult woman standing indoors. She has a fair, warm complexion, a softly rounded oval face, gently defined cheeks, a narrow straight nose and naturally shaped pink lips. Her eyes are light hazel-green, framed by fine lashes and softly defined eyebrows. Subtle lines around her eyes and mouth give her a natural mature appearance. Preserve her facial proportions, asymmetry and visible skin texture.
+Her shoulder-length hair is voluminous light blonde, with darker beige-blonde roots and lighter champagne highlights. It has a slightly off-centre part and a loose front section swept across her forehead. Her hair is styled in a layered blowout, lifted at the crown, gently curled outward around the sides, with large loose curls and feathered bends at the ends. The layers frame her cheeks and curl around her shoulders, fuller on the viewer's left. Retain separated strands and natural irregularity, not uniform curls.
+She wears small silver hoop earrings and a fine silver chain necklace with a tiny cross pendant at the centre of her upper chest. Her outfit is a black tailored blazer with structured lapels, worn open over a black top with a low V-shaped neckline. Preserve the matte fabrics, subtle tailoring, natural folds and relaxed fit. Do not add jewellery or embellishments.
+She faces the phone directly, shoulders slightly angled and head upright. She gives the camera a gentle closed-mouth smile, looking into the lens. One arm extends toward the camera from the lower-right foreground as she holds the phone; her other arm rests beside her body and is partly cropped.
+Use a close, slightly elevated smartphone perspective, framing her from just above the head to around the waist. Her face is near the upper centre, her hair spreads around her shoulders and the black blazer fills the lower frame. Maintain natural perspective and the original camera distance.
+The setting is a simple hallway with pale warm-beige walls. A light-coloured paneled door or doorframe is directly behind her, with recessed rectangular moulding above and around her head. A vertical strip of dark reddish-brown wooden trim appears along the far-right edge. Keep the background uncluttered.
+Soft, warm indoor lighting illuminates her face evenly, creating gentle highlights across her forehead, cheeks and blonde hair, with mild shadows beneath her chin. Preserve warm neutral colours and natural exposure. The result should resemble an authentic unfiltered smartphone photograph, with realistic skin pores, fine hair strands, fabric texture and subtle jewellery reflections. Avoid beauty filters, skin smoothing, exaggerated makeup, altered features, extra accessories, invented furniture, dramatic studio lighting or cinematic grading. Strictly vertical 9:16 portrait composition.
+```
+
+</details>
+
+作者 [@DavidRunsAds](https://x.com/DavidRunsAds) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-four-models-for-ugc-style-portrait-realism-c095.md) (CC-BY-4.0) · [原帖](https://x.com/DavidRunsAds/status/2130372434050072600) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare results from an indoor selfie prompt
+
+`HEX 锁色`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "meta": {
+    "image_quality": "High",
+    "image_type": "Photo",
+    "resolution_estimation": "Approximately 900x1600"
+  },
+  "global_context": {
+    "scene_description": "A close-up selfie of a young woman indoors in a bedroom setting. She is sitting upright in the foreground facing the camera with a neutral to slightly inquisitive expression, dressed nicely and modestly in a tailored emerald green long-sleeve dress with a high crew neckline that provides full coverage. Behind her is a bed with pillows and a blanket, a desk with stacked books or notebooks, and a wall decorated with string lights emitting a warm glow. The room appears casual and lived-in.",
+    "time_of_day": "Night (inferred from artificial lighting and warm indoor ambiance)",
+    "weather_atmosphere": "Indoor",
+    "lighting": {
+      "source": "Artificial",
+      "direction": "Front-facing and slightly overhead",
+      "quality": "Soft",
+      "color_temp": "Warm"
+    }
+  },
+  "color_palette": {
+    "dominant_hex_estimates": ["#CFA08C", "#A67C6B", "#E3C7B8", "#1E5631", "#6A5A54", "#B8AFA8"],
+    "accent_colors": ["emerald green", "pink", "beige", "brown", "gray"],
+    "contrast_level": "Medium"
+  },
+  "composition": {
+    "camera_angle": "Eye-level",
+    "framing": "Medium close-up",
+    "depth_of_field": "Shallow",
+    "focal_point": "The woman's face"
+  },
+  "objects": [
+    {
+      "id": "obj_001",
+      "label": "woman",
+      "category": "Person",
+      "location": "Center foreground",
+      "prominence": "Foreground",
+      "visual_attributes": {
+        "color": "Light skin tone with pink undertones",
+        "texture": "Smooth skin with slight natural texture and redness on cheeks",
+        "material": "Biological",
+        "state": "Natural",
+        "dimensions_relative": "Dominant in frame"
+      },
+      "micro_details": [
+        "Subtle redness on both cheeks",
+        "Defined eyebrows with individual hair strands visible",
+        "Long eyelashes enhanced with mascara",
+        "Slight shine on nose and forehead from lighting",
+        "Lips slightly parted with natural pink tone",
+        "Small shadow under lower lip",
+        "Fine baby hairs visible near hairline",
+        "Delicate gold necklace worn over the high neckline"
+      ],
+      "pose_or_orientation": "Sitting upright, facing directly forward at eye level",
+      "text_content": null
+    },
+    {
+      "id": "obj_002",
+      "label": "dress",
+      "category": "Clothing",
+      "location": "Lower center foreground",
+      "prominence": "Foreground",
+      "visual_attributes": {
+        "color": "Emerald green",
+        "texture": "Soft matte woven cotton-blend fabric",
+        "material": "Fabric",
+        "state": "Neat, modest, and well-tailored",
+        "dimensions_relative": "Fully covering shoulders, chest, and arms"
+      },
+      "micro_details": [
+        "High, modest crew neckline with full coverage",
+        "Structured long sleeves",
+        "Clean stitching along the collar and shoulders",
+        "Natural soft fabric folds"
+      ],
+      "pose_or_orientation": "Worn by the woman",
+      "text_content": null
+    }
+  ]
+}
+```
+
+</details>
+
+作者 [@Bhavani_00007](https://x.com/Bhavani_00007) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-results-from-an-indoor-selfie-prompt-u175.md) (CC-BY-4.0) · [原帖](https://x.com/Bhavani_00007/status/2130355094504046741) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Chalkboard café menu board
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photograph of a chalkboard menu board for a fictional café, hanging straight on against an exposed brick wall. At the top, hand-lettered chalk heading reading "DAILY BREW". Below it, three neatly lettered lines with prices: "ESPRESSO 3", "OAT LATTE 5" and "CHAI 4". Small chalk doodles of coffee beans and a steaming cup decorate the corners. Warm café light, realistic chalk dust and smudges. Every word spelled exactly as written, no other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#chalkboard-cafe-menu) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Kid building a cardboard rocket
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Warm lifestyle portrait of a curious eight-year-old Latino boy at a kitchen table, building a cardboard rocket with tape, scissors and colored markers. He wears a striped T-shirt and oversized safety goggles pushed up on his forehead, grinning proudly at his creation. Soft daylight from a nearby window, a cluttered but cozy home background softly blurred, 35mm lens, candid documentary feel, natural colors.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#kid-cardboard-rocket-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 一句话让模型秀写实、风格切换和幽默
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a image so that world can see how good you are at realism , style switching, humour
+```
+
+</details>
+
+作者 [@chetaslua](https://x.com/chetaslua) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/ask-for-realism-style-switching-and-humour-u254.md) (CC-BY-4.0) · [原帖](https://x.com/chetaslua/status/2130344335061454889) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Siamese cat with mismatched eyes
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a photorealistic image of a siamese cat with a green left eye and a blue right one and red patches on his face and a black and pink nose
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-64) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Elderly woodworker in his workshop
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Environmental portrait of an eighty-year-old Japanese woodworker in his small workshop. He stands at a worn workbench holding a wooden hand plane, curls of pale shavings at his feet and rows of chisels on the wall behind him. He looks into the camera with a calm, proud expression. Warm afternoon light falls through a single dusty window, 50mm lens, natural skin texture with deep wrinkles, earthy browns and soft shadows.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#woodworker-workshop-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Add a knitted wizard hat to a cat photo
+
+🖼️ 需参考图
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Using the provided image of my cat, please add a small, knitted wizard hat on its head. Make it look like it's sitting comfortably and not falling off.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#1-adding-and-removing-elements) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-57) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Y2K shoe collage from reference photos
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+extract and isolate the shoes from the images, and create an aesthetic y2k collage
+```
+
+</details>
+
+作者 [@ayaboch](https://x.com/ayaboch) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-235-y2k-shoe-collage-from-reference-photos.md) (CC-BY-4.0) · [原帖](https://x.com/ayaboch/status/2130703813321359773) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fragmented figure with indigo photographic lighting
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+An enigmatic figure caught between disappearance and physical presence, dozens of temporal fragments arranged into an almost impossible visual composition, fragments of movement appearing like memories rather than motion blur, monumental empty space, sophisticated photographic abstraction, intense indigo shadows, silver highlights and a tiny acidic yellow intervention
+```
+
+</details>
+
+作者 [@RiiTiiTi](https://x.com/RiiTiiTi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-280-fragmented-figure-with-indigo-photographic-lighting.md) (CC-BY-4.0) · [原帖](https://x.com/RiiTiiTi/status/2130751533063245953) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare candid portraits from Nano Banana and GPT
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Candid iPhone photo of a beautiful young woman with long dark brown hair sitting at a sunny café terrace in Paris in the late afternoon. She wears a fitted cream knit top and small gold earrings, holds a tiny espresso cup near her lips and looks at the camera with a soft smile. On the small round marble table: a croissant on a plate and a glass of orange juice. Haussmann buildings, wicker chairs and blurred passersby in the background. Natural golden light, real skin texture, shot on iPhone, no filter.
+```
+
+</details>
+
+作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-389-compare-candid-portraits-from-nano-banana-and-gpt.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2130802364919451969) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Photorealistic coral reef with a sea turtle
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A photorealistic wide-angle shot of a vibrant coral reef teeming with tropical fish. Crystal-clear turquoise water with sunbeams filtering down from the surface, illuminating a sea turtle gliding gracefully over the coral. Shot from a low perspective with a wide-angle lens. Aspect ratio 16:9.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#1-photorealistic-scenes) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-50) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare neon-lit retro armor portraits
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A warrior in heavy sci-fi armor glares right with gritted teeth. Vivid green neon light reflects off his buzzed silver hair against a dark cityscape. Retro animation style with high contrast.
+```
+
+</details>
+
+作者 [@jeff_brito](https://x.com/jeff_brito) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-286-compare-neon-lit-retro-armor-portraits.md) (CC-BY-4.0) · [原帖](https://x.com/jeff_brito/status/2130753204337938805) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Back to the 80s
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a photograph of the person in this image as if they were living in the 1980s.
+The photograph should capture the distinct fashion, hairstyles, and atmosphere.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-84) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Winter Café Portrait Lighting Comparison
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2:3竖版，超写实自然光女性人像摄影，Photorealistic Editorial Portrait，Natural Skin Texture，Soft Cinematic Daylight，Kodak Portra 400。
+
+画面主体是一位25岁的成年东亚女性，拥有清秀自然的东方五官，柔和的鹅蛋脸、深棕色杏眼、自然眉形、小巧秀气的鼻梁和淡樱粉色嘴唇。
+
+深黑色及胸长发，蓬松自然，部分碎发轻轻垂落在脸颊两侧。采用接近素颜的淡妆，保留真实皮肤毛孔、细微绒毛、自然肤色变化、轻微黑眼圈及嘴唇纹理，不进行过度磨皮。
+
+人物穿着奶油白色柔软羊绒针织毛衣，坐在冬日咖啡馆的木质窗边，身体自然朝向镜头，一只手轻轻托住脸颊，另一只手自然握住陶瓷咖啡杯。
+
+人物微微侧头，目光安静地注视镜头，露出自然、克制的浅笑，具有真实生活中偶然被拍摄到的亲切感。
+
+窗外冬日下午的自然光从画面左侧照入，在头发边缘形成柔和透光效果，面部具有自然的明暗过渡。
+
+使用全画幅相机、85mm人像镜头、f/2.0光圈，采用胸像至腰部的半身构图，眼睛精准对焦，背景呈现自然柔和的光学虚化。
+
+整体明亮通透，奶油暖白与自然肤色相互协调，避免整图发黄、灰蒙、塑料皮肤、网红式五官、过度锐化或夸张电影调色。
+
+真实摄影作品质感，不是插画、动漫或3D渲染，不出现任何文字与水印。
+```
+
+</details>
+
+作者 [@liyue_ai](https://x.com/liyue_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-219-winter-caf-portrait-lighting-comparison.md) (CC-BY-4.0) · [原帖](https://x.com/liyue_ai/status/2130700561976844799) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare park-bench lifestyle photographs
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "meta_data": {
+    "style": "iPhone Pro Max Photography",
+    "aspect_ratio": "9:16"
+  },
+  "prompt_components": {
+    "subject": "Young woman, early-to-mid 20s, straight blonde hair falling past shoulders, wearing a black beret, oversized chunky cream/off-white knit sweater, light blue distressed raw-hem cropped jeans, leopard print ankle cowboy boots with block heel. Seated on a wooden park bench in a relaxed candid pose, left elbow resting on knee, head tilted and resting on hand, right hand placed on knee, smiling softly and naturally at camera. Small black leather mini crossbody bag placed on bench beside her.",
+    "environment": "Urban park promenade, row of weathered dark wooden park benches along a concrete walkway, overgrown wild grass and shrubs to the left. Background shows a modern glass-and-steel high-rise apartment building, older brick urban buildings, street with parked cars and traffic lights, mature trees with muted autumn foliage. Fall season, New York City energy.",
+    "lighting": "Overcast natural daylight, flat soft diffused light from cloudy sky, cool color temperature, no harsh shadows on face, slight sky overexposure typical of mobile HDR, Smart HDR balancing subject exposure against bright background",
+    "camera_gear": "iPhone 16 Pro Max, Main Camera 24mm f/1.78, shot by companion at eye level, slight downward angle, full body visible with environmental context, subject positioned slightly left of center",
+    "processing": "Apple ProRAW, Deep Fusion skin detail, Shot on iPhone, natural color science with slightly desaturated cool tones matching overcast day, no filters applied",
+    "imperfections": "Authentic skin texture and natural complexion, slightly blown-out overcast sky, subtle digital noise in shadow areas, candid friend-took-my-photo framing energy, genuine relaxed expression not forced or posed"
+  },
+  "full_prompt_string": "Young blonde woman early-to-mid 20s, black beret, oversized chunky cream knit sweater, distressed raw-hem light blue cropped jeans, leopard print ankle cowboy boots, seated relaxed on weathered wooden park bench, elbow on knee head resting on hand, smiling naturally at camera, small black leather mini bag beside her on bench, urban park promenade, modern glass high-rise building in background, older brick buildings, autumn trees, parked cars, overcast cloudy sky, flat soft diffused natural daylight, cool color temperature, Smart HDR, Apple ProRAW color science, Deep Fusion skin detail, iPhone 16 Pro Max 24mm main camera, shot by companion at eye level, plandid influencer aesthetic, authentic lifestyle photography, slight sky overexposure, natural skin texture, digital noise in shadows, Shot on iPhone",
+  "negative_prompt": "professional camera, DSLR, bokeh balls, anamorphic, cinema lighting, studio lighting, artificial lighting, ring light, flash photography, heavily edited, oversaturated, retouched skin, perfect symmetrical lighting, model pose, fashion editorial, stock photo feel"
+}
+```
+
+</details>
+
+作者 [@sulfursz](https://x.com/sulfursz) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-park-bench-lifestyle-photographs-u105.md) (CC-BY-4.0) · [原帖](https://x.com/sulfursz/status/2130378711027618257) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pencil sketch of a car to a polished concept-car photo
+
+🖼️ 需参考图
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Turn this rough pencil sketch of a futuristic car into a polished photo of the finished concept car in a showroom. Keep the sleek lines and low profile from the sketch but add metallic blue paint and neon rim lighting.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#6-bring-something-to-life) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-62) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Reconstruct a landmark under construction
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+An architectural blueprint of [YOUR BUILDING] placed on a weathered wooden drafting table, with a photorealistic miniature of [YOUR BUILDING] emerging from it, only half built, with its real shape and proportions. The lower part is finished, the upper part is an exposed steel frame with missing panels, tiny cranes on top lifting the next sections, tiny workers in hard hats welding beams, stacks of building materials on the paper, and the building's name written on the blueprint. All elements grow from the blueprint like a 3D architectural diorama, steel beams rising from the drawn lines, scaffolding threading through the paper. Studio soft lighting, cinematic depth.
+
+Format 9:16
+```
+
+</details>
+
+作者 [@Preda2005](https://x.com/Preda2005) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-365-reconstruct-a-landmark-under-construction.md) (CC-BY-4.0) · [原帖](https://x.com/Preda2005/status/2130792721384431774) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Style transfer: city street in Van Gogh “Starry Night” style
+
+🖼️ 需参考图
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Transform the provided photograph of a modern city street at night into the artistic style of Vincent van Gogh's 'Starry Night'. Preserve the original composition of buildings and cars, but render all elements with swirling, impasto brushstrokes and a dramatic palette of deep blues and bright yellows.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#3-style-transfer) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-59) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare a watchmaker scene on twenty-one criteria
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.
+```
+
+</details>
+
+作者 [@Inmerson](https://x.com/Inmerson) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-watchmaker-scene-on-twenty-one-criteria-c103.md) (CC-BY-4.0) · [原帖](https://x.com/Inmerson/status/2130334358170968540) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Watercolor flower market
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Loose watercolor painting of a morning flower market on a narrow street, buckets of tulips, peonies and sunflowers under a striped awning, a vendor arranging a bouquet and a bicycle leaning against the wall. Soft color bleeds, wet-in-wet skies, visible pencil sketch lines and white paper showing through, on textured cold-press paper. Fresh, airy palette with pops of pink and yellow, no text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#watercolor-flower-market) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Film portrait by a tram window
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Portrait shot on 35mm color negative film of a South Asian woman in her twenties riding a city tram, sitting by the window and glancing toward the camera with a soft half-smile. She wears a mustard scarf and a denim jacket; the blurred city slides past outside. Warm late-afternoon window light, visible film grain, slightly lifted blacks and gentle halation around highlights, an intimate and quiet everyday moment.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-window-film-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Head chef in a busy kitchen
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Environmental portrait of a Middle Eastern woman in her fifties, the head chef of a busy restaurant, standing at the pass in a white chef's jacket with sleeves rolled up and a folded towel over her shoulder. She looks at the camera with a warm, no-nonsense expression while cooks move in a soft blur behind her. Copper pans, steam and stainless steel, warm practical lights mixed with cool daylight, 35mm lens, natural skin texture.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#head-chef-kitchen-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare two models across nine visual scenarios
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A raw, candid handheld documentary photograph taken from the perspective of a
+commuter stepping out of a car during a bumper-to-bumper evening rush-hour
+traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
+right after heavy rain. Wet asphalt glistens with smeared red brake lights from
+rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
+an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
+midground. Dozens of ordinary commuters in damp raincoats and jackets have
+stepped out onto the wet highway, frozen in silent awe, staring upward and
+holding up smartphones—whose glowing tiny screens visibly capture the sky above.
+Dominating the entire upper sky, partially veiled behind drifting dark gray
+stratocumulus rain clouds and faded realistically through Earth's thick
+atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
+planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
+icy rings arc across half the horizon, casting an eerie, cold, low-contrast
+eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
+full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
+grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
+real-world news photograph from the end of history.
+```
+
+</details>
+
+作者 [@ZondarkAI](https://x.com/ZondarkAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Red fox in falling snow
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Wildlife photograph of a red fox sitting alert in a snowy birch forest while large snowflakes fall. The fox looks straight into the lens, its thick winter coat showing every strand of fur, with snow resting on its back. Shot from a low angle at 400mm, the birch trunks behind it soften into a creamy white and grey background. Soft overcast light, natural colors, sharp eyes.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#red-fox-snowfall) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Black-and-white café street scene
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Candid black-and-white street photograph of a corner café in a European old town at midday. A waiter in a long white apron carries a tray past seated customers while strong sunlight carves hard diagonal shadows across the cobblestones, and a cyclist passes in the background with slight motion blur. Shot at 28mm from across the street, high contrast, fine film grain, a decisive-moment composition. Any signs stay out of focus and unreadable.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sunlit-cafe-street-bw) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four Models under Two Photographic Briefs
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A piece of Chinese documentary-style, narrative photography: an elderly local man, dressed in a faded dark-blue jacket, sits on a plastic stool beside a roadside vegetable stall. Before him lie bamboo baskets and flattened cardboard boxes, holding fresh leafy greens, potatoes, and tomatoes; a weighing scale also rests on the stall. The scene is set in a small-town market, where the plaster on the buildings is peeling away, revealing wooden door frames, a tangle of overhead electrical wires, and an old bicycle. The composition is solemn and unpretentious, rendered in true-to-life proportions. The man’s expression is calm and natural. Bathed in the soft, understated light of morning, the image carries the delicate grain of 35mm film--it is an entirely candid capture, devoid of any trace of staging.
+
+Chinese documentary and narrative-style photography: capturing authentic local figures--such as an elderly man selling vegetables--with natural proportions and expressions, contemporary attire, and a setting that exudes a genuine, lived-in atmosphere. The overall aesthetic is dignified and unpretentious, revealing the subtle traces of everyday life. A gentle visual tension is cultivated through the arrangement of objects and color, while the use of natural light lends a tangible, realistic texture. The images feature soft tones and a delicate film-grain quality; they are inherently narrative in nature and entirely free from deliberate staging.
+```
+
+</details>
+
+作者 [@kalamimi27](https://x.com/kalamimi27) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-254-four-models-under-two-photographic-briefs.md) (CC-BY-4.0) · [原帖](https://x.com/kalamimi27/status/2130708673668538776) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Overhead tonkotsu ramen
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Overhead food photography of a bowl of tonkotsu ramen with chashu pork slices, a halved soft-boiled egg with jammy yolk, scallions, nori and sesame, steam rising, chopsticks resting on the bowl, dark walnut table, moody side light, rich detail
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tonkotsu-ramen-overhead) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare six models with one portrait prompt
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+写实电影摄影，温暖精致的法式复古室内书房场景，奶油白墙面、胡桃木书桌、黄铜台灯、柔软织物与少量鲜切小花点缀，柔和暖调室内灯光，一位丰满的气质优雅的年轻中国美女坐在木质书桌前，身着米白色针织开衫，双手自然放在桌面边缘，手指舒展、姿态放松，十只手指完整清晰可见，指甲涂有精致亮蓝色指甲油，但一只手食指指甲油是红色，另外一只手中指是指甲油是白底红点波点，形成细微层次，手部皮肤自然、关节结构准确、指节比例真实。背景墙面上有一个圆形挂钟，挂钟位于人物背后，清晰显示时间为三点整。桌面摆放一只大半杯拿铁的白色瓷杯，一只半杯清水的玻璃杯，以及一只空的透明玻璃杯，三个杯子都清晰可见，位于双手侧边，物件层次清楚，不遮挡双手。浅景深，细腻皮肤质感，针织织物、瓷器、木质桌面和黄铜材质清晰，柔和通透色调，胶片质感，细腻颗粒，电影剧照构图，高级写实，自然光影。
+```
+
+</details>
+
+作者 [@xulijian1994](https://x.com/xulijian1994) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-six-models-with-one-portrait-prompt-c085.md) (CC-BY-4.0) · [原帖](https://x.com/xulijian1994/status/2130468549370187948) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### City skyline with traffic light trails
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Night cityscape photograph taken from a high rooftop just after blue hour. A dense downtown skyline glows with lit office windows, and streaks of red and white light trails from traffic sweep along an elevated highway that curves through the lower third of the frame. Long exposure on a tripod at 24mm, deep blue sky against warm city light, buildings sharp and straight, a faint haze catching the glow. No readable signage or logos.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#blue-hour-skyline-light-trails) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Marketing photoshoot of items on a wooden table
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a marketing photoshoot of these items arranged on a modern minimalist wooden table. Focus on the items and replace backgrounds.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-75) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Reinterpret an older Midjourney scene as photography
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+I want you to take this old midjourney image and make it look like a photoreal place. Use my original prompt to have context for what this is supposed to be:
+
+blue and white blockbuster video store covered in giant yellow mushrooms, Evening moon, concept art, interior design, high detail interior, oil painting.
+```
+
+</details>
+
+作者 [@wartech_ari](https://x.com/wartech_ari) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-260-reinterpret-an-older-midjourney-scene-as-photography.md) (CC-BY-4.0) · [原帖](https://x.com/wartech_ari/status/2130741532475203591) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Traveler on a rooftop above a seaside village
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Vertical travel photograph for a destination guide. A traveler seen from behind, in a loose linen shirt and straw hat, stands on a terracotta rooftop terrace looking over a maze of whitewashed houses and blue domes that tumble down a hillside to a calm sea. Golden hour sun from the side, warm stone and cool blue water, a few potted bougainvillea in the corner of the frame. Natural colors and realistic skin and fabric, 35mm lens.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#rooftop-village-golden-hour) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Low-key portrait of a woman in her seventies
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Low-key fine-art portrait of a woman in her seventies with a long silver braid over one shoulder, wrapped in a hand-knit indigo shawl. She sits beside a tall window that provides the only light, turning her face gently toward it, eyes calm and thoughtful. Deep shadow background, painterly chiaroscuro, rich texture in the wool and in her skin, muted blues and warm skin tones, shot at 85mm.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#silver-braid-window-light) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Golden hour portrait in a sunflower field
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Outdoor portrait of a man in his thirties with vitiligo patches on his face and hands, laughing naturally as he stands among tall sunflowers at golden hour. He wears a faded olive work shirt and a straw hat pushed back. Low warm backlight creates a glowing rim around him, the sunflowers fade into soft bokeh behind. 85mm lens, natural skin texture, true-to-life color, an honest joyful mood.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sunflower-field-golden-hour-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## 更多案例（链接到原文）
+
+_这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
+
+| 案例 | 作者 | 简介 | 链接 |
+|---|---|---|---|
+| 蓝调时刻的冰岛渔港人像 | @halshin (hal-shin) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/01-icelandic-fisherman-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-01-icelandic-fisherman.md) |
+| 索科特拉岛的龙血树 | Google DeepMind | 摄影与人像案例，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/Mpg_NQWtHyhzr9hNorsn08fXIDvMYK_m6sq0GDtpVrnXNGz1TMANa7PnNOSjP-7KaJ0Dn3z1xsQW_7JtjBFQT6EaqxHLdFU3iK8HA8Th5VVRu6bS=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/socotra-dragon-tree.md) |
+| Photorealistic scene | kibovrwa | 摄影与人像案例，完整提示词见原文。 | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#1-photorealistic-scene) |
+| 白裙日光街拍 | @Aimi_kute | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/Aimi_kute/status/2130533048978726927) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-street-portrait-in-a-white-dress.md) |
+| Rain-soaked late-night Tokyo ramen bar (CineStill 800T) | [@mhdfaran](https://x.com/mhdfaran) | 摄影与人像案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/mhdfaran/status/2130368817985634508) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-81) |
+| Cinematic fashion portrait of a young man | [@rovvmut_](https://x.com/rovvmut_) | 摄影与人像案例，涉及 8K, 图层，完整提示词见原文。 | [原帖](https://x.com/rovvmut_/status/2130514411542696435) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-83) |
+| 舞池旁独饮的女人 | @Kinzhixun | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/Kinzhixun/status/2130531539117298159) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-quiet-drink-beside-a-busy-dance-floor.md) |
+| 香港茶餐厅门口的直闪人像 | 数字生命卡兹克 | 摄影与人像案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E9%A6%99%E6%B8%AF%E7%8B%AC%E7%AB%8B%E6%97%B6%E5%B0%9A%E6%9D%82%E5%BF%97%E9%A3%8E%E6%A0%BC%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%A4%9C%E9%97%B4%E6%91%84) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hong-kong-cafe-flash.md) |
+| 赛博朋克士兵与重启的无人机 | [@Noctis_Frame](https://x.com/Noctis_Frame) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/Noctis_Frame/status/2130395185347445129) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0011) |
+| 雾中阶梯上的红光 | @jerrod_lew | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/jerrod_lew/status/2130416239139078480) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-light-on-a-foggy-stairway.md) |
+| 丹麦唱片店的直闪抓拍 | @pichalabs | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/pichalabs/status/2130369157715661141) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lemvig-record-shop.md) |
+| 咖啡师手冲咖啡特写 | @Peter05704721 (hx23840) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/06-hands-complex-interaction.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/barista-hand-pour.md) |
+| 埃舍尔风格的现代主义错视庭院 | @halshin (hal-shin) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/22-escher-courtyard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-22-escher-courtyard.md) |
+| 水杯中铅笔的折射 | Google DeepMind | 摄影与人像案例，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/VtBn_ZJCFKUooDL_eiz4smh6A0Xi704_P-QV-jszSSeWzEV83xWLOwLvObG4IhYjoin89b8aBlBKAYLQ-sZDiTcj081VYklzwF1uKTJL68e8SfD0wQ=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/pencil-refraction.md) |
+| "Korean clean girl" lifestyle portrait at a home desk | [@dedeyuanzhang](https://x.com/dedeyuanzhang) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/dedeyuanzhang/status/2130509032591102235) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-86) |
+| 故宫雪中的织金马面裙 | [@0xbawan](https://x.com/0xbawan) | 摄影与人像案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/0xbawan/status/2130481639793033574) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-98) |
+| 夕阳下的近距离自拍 | @kaanakz | 摄影与人像案例，涉及 蒙版，完整提示词见原文。 | [原帖](https://x.com/kaanakz/status/2130415468095955172) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/sunlit-closeup.md) |
+| 红洋葱细胞的质壁分离 | Google DeepMind | 摄影与人像案例，涉及 图层，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/HkOC0fyNOlfOEwirrEJS_WQCLyIj4Yvj1X_fkZ8tvGbxXUx8gtWlicZ6Gh1WGMgzJKGnqeAKQlSv9K8iR4LAercTyGZQFAjCkcCEMb_J3OqyaLasVQ=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-onion-cells.md) |
+| 胡椒水中的表面张力 | Google DeepMind | 摄影与人像案例，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/slzIs8MYMyfvhZRCA1_Z8hOSnzGzrelj-eDtN0z1QUwdSQ6AN80O5t9j7kqYo4l_uNQJonepcoTFxVaYwf08ulJovNrQydc9aqjM07XV81dX28nEog=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/soap-drop-street-physics.md) |
+| 水下粗野主义美术馆红丝绸高定时装大片 | fal | 摄影与人像案例，完整提示词见原文。 | [原帖](https://fal.ai/models/google/nano-banana-3/examples) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/fal-brutalist-museum-fashion.md) |
+| 混凝土与玻璃构成的悬挑图书馆 | @halshin (hal-shin) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/05-brutalist-library-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-05-brutalist-library.md) |
+| 暮色中的金门大桥 | @yash_patidar_ai | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/yash_patidar_ai/status/2130438220253176140) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/golden-gate-bridge-at-dusk.md) |
+| 澳门公寓里的护肤抓拍 | @pichalabs | 摄影与人像案例，涉及 蒙版，完整提示词见原文。 | [原帖](https://x.com/pichalabs/status/2130351666561999063) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/macau-skincare-snapshot.md) |
+| 雨后街头慢门追拍与充气泡泡轮廓字 | Google Cloud | 摄影与人像案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#image-generation) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-street-bubble-type.md) |
+| 牛排馆里的烛光约会 | @ItsGoharr | 摄影与人像案例，涉及 超分，完整提示词见原文。 | [原帖](https://x.com/ItsGoharr/status/2130436880030384323) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/steakhouse-date.md) |
+| 巴黎烛光小酒馆 iPhone 抓拍人像 | @zvx_exe | 摄影与人像案例，涉及 超分，完整提示词见原文。 | [原帖](https://x.com/zvx_exe/status/2130447580077469972) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/paris-candlelit-dinner-portrait.md) |
+| 盐滩上一扇通往大海的门 | @halshin (hal-shin) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/16-surreal-ocean-door-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-16-surreal-ocean-door.md) |
+| 变量式提示词：粗野主义室内西装大片 | [@Dav338876](https://x.com/Dav338876) | 摄影与人像案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Dav338876/status/2130535701351686175) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0031) |
+| 显微镜下的叶片气孔 | Google DeepMind | 摄影与人像案例，涉及 SVG，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/7Ze3KegG2k-pTxXQopuQesFrsoF41Hkz2G5ngUeKUYfL176lQ4tBFWYHAKAj4MMnKKmc5LPx4AcrvaRZppkeLsZMcPnON-mm_lcUOSzfgG3Mg_DG=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/leaf-stomata.md) |
+| 高速快门下的金色管浪冲浪 | @halshin (hal-shin) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/23-surfer-barrel-wave-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-23-surfer-barrel-wave.md) |
+| 钴蓝与橘红的先锋时装广告 | 数字生命卡兹克 | 摄影与人像案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E6%9E%81%E7%AB%AF%E8%89%B2%E5%BD%A9%E6%8E%A7%E5%88%B6%E7%9A%841970%E5%B9%B4%E4%BB%A3%E5%85%88%E9%94%8B%E6%97%B6%E8%A3%85%E5%B9%BF) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cobalt-orange-fashion.md) |
+| 露天咖啡座的模特 | @Ghostaisystems | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/Ghostaisystems/status/2130394231827222575) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cafe-terrace-portrait.md) |
+| 斯瓦尔巴冰封峡湾上的极光 | @RockGrokAI | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130457656880157169) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/aurora-over-an-icy-svalbard-fjord.md) |
+| 给迷你版自己改衣服的裁缝 | [@aniyaintel](https://x.com/aniyaintel) | 摄影与人像案例，涉及 8K，完整提示词见原文。 | [原帖](https://x.com/aniyaintel/status/2130526893984403503) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0027) |
+| 韩式美妆四格表情照 | @Goodmanprotocol | 摄影与人像案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/Goodmanprotocol/status/2130516889487200373) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-expressions-in-a-korean-beauty-editorial.md) |
+| 白日城市街头人像 | u/NTC21HD_ | 摄影与人像案例，完整提示词见原文。 | [原帖](https://www.reddit.com/r/GeminiAI/comments/1ygarxd/2_simple_prompts_nano_banana_21_first_2_vs_nano/) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-city-walk.md) |

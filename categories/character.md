@@ -1,0 +1,384 @@
+# 🧑‍🎨 Characters & multi-reference consistency
+
+[← Back to README](../README.md)
+
+🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
+
+### Brand Merch Kit Flat-Lay (4 Locked Colors)
+
+<img src="../images/1a97610b93.webp" alt="Brand Merch Kit Flat-Lay (4 Locked Colors)" width="420">
+
+`hex-lock` `multi-ref` · 4:3 · 4K
+
+> Generates a cohesive brand identity kit (tote bag, enamel pin, notebook, and coffee cup) sharing the exact same 4-color HEX palette.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Overhead editorial flat-lay of a cohesive startup brand merchandise kit arranged on a matte warm stone surface (#E7E5E4). Items include a heavy canvas tote bag, a hardcover notebook, an insulated tumbler, and a woven lanyard. Lock brand colors consistently across every item: primary ink black (#18181B), signature acid yellow (#EAB308), crisp off-white (#FAFAF9), and slate gray (#52525B). Print the geometric wordmark 'BANANA LABS' in Futura Bold on the tote and notebook cover with natural fabric and paper embossing. Soft even overhead daylight, crisp commercial brand-book aesthetic.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/brand-control.json#brand-merch-tote-flatlay) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fantasy Sunset Sky-Island Storyboard & Multilingual Posters
+
+`layers` `multi-ref` `text-render` · 16:9 · 2K · 🖼️ ref
+
+> Generate consistent fantasy world-building sunset keyframes localized into EN/ZH/JA editable poster layers.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an epic painterly sunset floating sky-island fantasy landscape keyframe with warm golden atmospheric haze, cascading waterfalls, and silhouetted airships; preserve identical composition across 3 localized campaign poster variants (EN / ZH / JA) with clean editable typography layers.
+```
+
+</details>
+
+By [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-floating-island-multilang) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Cyberpunk Anime Techwear Hacker Character Design Sheet
+
+`layers` `multi-ref` `text-render` · 4:3 · 4K
+
+> Assemble a polished cel-shaded turnaround (front, side, back) for "NEO // RIN" with translucent cyber visor, gadget close-ups, BYTE//NULL decals, and neon cyan/pink swatches.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-detailed cyberpunk anime character design sheet of a teenage genius hacker girl named “NEO // RIN”, full body turnaround (front, side, back) plus close-up portrait and accessory callouts. Short silver-white bob haircut with neon cyan and magenta gradient streaks, glowing translucent cyber visor over one eye, pale skin, sharp violet eyes, calm confident expression. Oversized techwear jacket with black tactical cargo pants, belts, straps, dangling utility tags, cropped top, futuristic sneakers, holographic accessories, barcode decals, warning symbols, “BYTE//NULL” typography, hacker aesthetic.
+Color palette: matte black, dark gray, white, neon cyan, neon pink.
+Style inspired by high-end Japanese concept art, futuristic streetwear, cyberpunk fashion, Akira + Ghost in the Shell + modern anime key visual aesthetics.
+Include clean character reference sheet layout with labeled details, logo designs, UI graphics, gadget closeups, and color palette on white background.
+Highly polished cel shading, crisp lineart, soft glow effects, intricate clothing folds, layered accessories, dynamic fashion silhouette, professional game concept art quality, 4k, ultra detailed.
+```
+
+</details>
+
+By [Kashberg_0](https://x.com/Kashberg_0) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#cyberpunk-anime-hacker-character-design-sheet) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Deep-Sea Salvage Diver 3-View Turnaround & Expression Sheet
+
+`hex-lock` `multi-ref` · 4:3 · 4K
+
+> Generate a production-grade character bible featuring front, side, and back orthographic turnarounds, a close-up portrait, and three locked expressions on neutral studio gray.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Production-grade realistic character concept turnaround sheet for "WREN — DEEP-SEA SALVAGE DIVER" on a clean neutral #D8DADC studio backdrop. Left half displays three aligned full-body orthographic views labeled "Front View", "Side View", and "Back View" wearing a weathered black-and-olive neoprene diving suit, brass collar ring, leather cross-body harness with analog pressure gauge, utility pouches, carabiners, and mud-scuffed heavy boots. Upper-right displays a sharp "Face Close-Up" portrait with messy dark updo and light freckles; lower-right shows three aligned "Expressions" panels labeled "Neutral", "Smirk", and "Angry" maintaining 100% facial identity and gear continuity across every view.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#deep-sea-salvage-diver-character-turnaround) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 8-Angle 360° Product Turnaround Sheet (45° Clockwise 2x4 Grid)
+
+`multi-ref` `text-render` · 4:3 · 4K · 🖼️ ref
+
+> Rotate any uploaded physical SKU across eight exact 45° studio angles while locking curved label typography, nutrition tables, barcodes, and specular material finish.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a 360° product turnaround reference sheet of the exact physical object in the uploaded reference image. Show eight full-object studio views arranged in a clean 2 × 4 grid, rotating the exact same object 45° clockwise per view: front (0°), front-right (45°), right side (90°), rear-right (135°), back (180°), rear-left (225°), left side (270°), and front-left (315°). Strictly preserve the object's exact silhouette, proportions, brand colors, metallic/matte materials, curved wraparound logos, nutrition facts, barcode, and micro-lettering across every angle. Keep the entire product centered at identical scale and camera height in every panel on a seamless light-gray studio background with consistent soft natural lighting, subtle contact shadows, and zero added text.
+```
+
+</details>
+
+By [Simone Canc](https://x.com/simonecanciello) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#8-angle-360-degree-product-turnaround-sheet-2x4-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hand-Drawn Fashion Character & Lifestyle Accessory Deconstruction
+
+`layers` `multi-ref` · 16:9 · 4K · 🖼️ ref
+
+> Center a full-body character surrounded by zoomed clothing layers, fabric swatches, 3–4 facial expressions, and an open handbag flat-lay with handwritten material callouts.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Hand-drawn style fashion concept breakdown diagram.
+
+Center: A full-body shot of a stylish, confident, slightly sexy (but not explicit) female character, with a natural and energetic pose.
+
+Surrounding: Structured layout of her key elements:
+
+• Clothing layers—showing coat, underwear, leggings (lace, tulle material), shapewear, and zooming in on detail patterns.
+
+• Expression sheet—3-4 facial expressions (neutral, shy, surprised, focused).
+
+• Close-up shots—fabric fold textures, skin details, hand gestures.
+
+• Lifestyle and accessories—opened handbag containing daily items: lipstick, perfume, compact powder, hand cream, diary, health supplements.
+
+• Material annotations—handwritten style notes next to each item (e.g., "soft lace", "matte leather", "shade #520").
+
+Background: Soft beige or parchment texture, creating a design sketch atmosphere.
+
+Lighting: Clean and soft shadows, making the image integrated.
+
+Output: 4K HD 2D illustration, combining sexiness and fashion sense.
+
+Language: Chinese and English labels.
+```
+
+</details>
+
+By [cheerselflin](https://x.com/cheerselflin) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#hand-drawn-fashion-character-deconstruction-sheet) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 12-Reference Omnichannel Brand Campaign Hero & Packaging Lock
+
+`multi-ref` `text-render` · 16:9 · 4K · 🖼️ ref
+
+> Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Synthesize an editorial hero visual set inside a sunlit architectural pop-up flagship display table strictly governed by all 12 uploaded brand references: lock Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#multi-ref-12img-brand-campaign-suite) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet
+
+`multi-ref` `text-render` · 16:9 · 4K
+
+> Direct a 6-beat short film on one annotated contact sheet—locking the baker's likeness, cool moonlight-vs-warm-oven color script, and camera progression from wide to close-up.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper with numbered shot captions and brief camera-composition notes beneath each 16:9 frame, telling the quiet morning story of a female artisan baker starting work at 3:00 AM. Panel 1: "EMPTY BAKERY KITCHEN — 3:00 AM" (static wide shot, cool blue moonlight through tall windows). Panel 2: "SHAPING DOUGH" (side medium shot, warm overhead lamp on hands and flour). Panel 3: "SLIDING TRAYS INTO THE OVEN" (over-shoulder medium shot, golden oven glow). Panel 4: "WAITING BY THE WINDOW" (calm profile holding a mug looking at rainy streetlamps). Panel 5: "FIRST CUSTOMER AT THE DOOR" (over-shoulder backlit silhouette at glass entry). Panel 6: "WARM BREAD & SHUTTERS RISE" (low close-up on steaming sourdough loaves beside a chalkboard reading "Fresh Bread 3AM"). Maintain strict character, apron, kitchen layout, and blue-amber color continuity across all six panels.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#six-panel-3am-bakery-cinematic-storyboard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Character consistency: profile view of a man
+
+`multi-ref` · 🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A studio portrait of this man against white, in profile looking right
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#7-character-consistency-360-view) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-63) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### All-in-One Character Concept Bible (Proportions, 3-View, Expressions & Poses)
+
+`multi-ref` · 4:3 · 4K · 🖼️ ref
+
+> Expand a single character reference into a complete production sheet covering head-to-body ratio guides, front/side/back views, expressions, action poses, and costume callouts.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate character design for me (Character Design)
+
+Proportion design (different height comparisons, head-to-body ratio, etc.)
+
+Three views (front, side, back)
+
+Expression design (Expression Sheet) → like the image you sent
+
+Pose design (Pose Sheet) → various common poses
+
+Costume design (Costume Design)
+```
+
+</details>
+
+By [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#complete-character-concept-design-bible) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Labeled multi-reference creator & product lifestyle shot
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: ceramic travel tumbler], and [Reference Image 3: sunlit Nordic bakery counter], generate a candid waist-up lifestyle photograph of the exact person from Image 1 smiling naturally while holding the tumbler from Image 2 near chest height with the printed logo facing the camera. Dress them in a relaxed charcoal knit sweater. Shoot on a 35mm documentary lens with warm morning light streaming across the counter from Image 3, natural skin texture without plastic smoothing, and slight background bokeh. Preserve the person's facial structure, glasses, and the tumbler's exact proportions and label.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-multi-ref-character-product) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Multi-Reference Model, Vehicle, Garments & Pet Composite Scene
+
+`multi-ref` · 16:9 · 4K · 🖼️ ref
+
+> Bind 5+ independent reference items—model, car, outfit, handbag keychain, shoulder parrot, and pug with headphones—into one coherent studio scene without dropping details.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A model is posing and leaning against a pink bmw. She is wearing the following items, the scene is against a light grey background. The green alien is a keychain and it's attached to the pink handbag. The model also has a pink parrot on her shoulder. There is a pug sitting next to her wearing a pink collar and gold headphones.
+```
+
+</details>
+
+By [MrDavids1](https://x.com/MrDavids1) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#multi-reference-fashion-props-scene-fusion) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 14-Reference Cohesive Portrait, Sculpture & Architecture Trio
+
+`multi-ref` · 16:9 · 2K · 🖼️ ref
+
+> Blend portrait, sculptural texture, and architectural references into one visually unified editorial campaign suite.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Bind up to 14 brand art-direction references (warm editorial portrait lighting, matte ochre sculptural ceramic surfaces, and cool architectural slate-concrete steps) to generate a cohesive 3-panel luxury campaign showcase with unified color grading, grain structure, and tonal balance.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-14ref-editorial-trio-campaign) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare four models using one identity reference
+
+`hex-lock`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebrows, hairline, beard pattern, skin tone and skin texture. No beautifying, no age change, calm natural expression.
+Tight close-up of him sitting alone at a kitchen table after midnight, looking slightly off-camera, lost in thought. 85mm lens, f/1.8, eye-level, face filling the upper two thirds of the frame. Single bare tungsten bulb above and camera-left at 2800K creating a clear Rembrandt triangle on the shadow cheek, key-to-fill ratio 8:1, no fill light, background falling into deep shadow. Warm amber skin against near-black olive shadows. Shot on Kodak Vision3 500T, visible fine grain, slight halation around the bulb highlight, real skin pores, no retouching. Aspect ratio 3:4, vertical.
+```
+
+</details>
+
+By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-four-models-using-one-identity-reference-c101.md) (CC-BY-4.0) · [Original post](https://x.com/ozansihay/status/2130337478460469424) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Office group photo from up to 14 reference images
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+An office group photo of these people, they are making funny faces.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-46) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### RPG Character 4-Stage Level Evolution Progression Lineup
+
+`multi-ref` · 4:3 · 4K · 🖼️ ref
+
+> Evolve an uploaded base hero across four side-by-side tiers—Beginner, Intermediate, Advanced, and Elite—escalating armor craft and aura while locking core identity.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Game design illustration. Based on the reference image, create four versions of the character: beginner, intermediate, advanced, and elite. Each version should have a unique appearance and be arranged in order. Character name: [ A ]
+```
+
+</details>
+
+By [KanaWorks_AI](https://x.com/KanaWorks_AI) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#rpg-character-four-tier-level-evolution) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 24-Panel Photorealistic Film-Production Character Consistency Bible
+
+`multi-ref` · 1:1 · 4K · 🖼️ ref
+
+> Generate an identity-locked master production sheet from one portrait—combining head/body turnarounds, macro facial close-ups, outfit breakdown, expressions, and skin-tone swatches.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using the uploaded reference image as the ONLY definitive source for the character's identity. Do NOT redesign, beautify, or alter facial structure, eyes, nose, lips, skin tone, hairline, or body proportions. Organize cleanly on a neutral studio reference board with thin borders and minimal uppercase labels: 1) Large front portrait close-up, 2) Head views (front, 3/4 left, 3/4 right, left profile, right profile, back), 3) Full-body turnaround views (front, 3/4 left, side, 3/4 right, back), 4) Macro detail close-ups (eyes, eyebrows, nose, lips, jewelry/accessories, clothing details), 5) Isolated outfit & footwear flat-lay reference, 6) Hair parting/texture panels, 7) Expression strip (neutral, smile, soft smile, look left, look right), and 8) Color palette & skin-tone texture swatch. Soft realistic studio lighting, authentic pores, zero CGI or plastic skin.
+```
+
+</details>
+
+By [M. Asif](https://x.com/meAsifAi) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#24-panel-photorealistic-film-character-consistency-bible) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Clay cactus character
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Claymation-style 3D character of a small, round cactus with a cheerful face, tiny stubby arms, a pink flower on its head and a little straw hat, standing in a terracotta pot. Handmade plasticine look with visible fingerprints and tool marks, soft rounded edges. Warm studio light with gentle shadows on a plain peach background, centered composition. No text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Keep a character’s identity in a 1970s portrait
+
+🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform my attached character into an ultra-realistic 1970s-style photograph. Dress him in authentic 70s fashion (brown corduroy blazer, vintage floral shirt, flared trousers) with a realistic cat sitting naturally alongside him. Preserve my character's exact facial features, hairstyle, glasses, and identity. Use a cozy vintage 1970s interior, warm natural lighting, realistic skin pores, individual hair and fur strands, detailed fabric textures, natural shadows, and authentic 35mm film photography. Make every detail look like a real photograph, not AI-generated. Ultra photorealistic.
+```
+
+</details>
+
+By [@SahilPanhotra](https://x.com/SahilPanhotra) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/keep-a-characters-identity-in-a-1970s-portrait-u209.md) (CC-BY-4.0) · [Original post](https://x.com/SahilPanhotra/status/2130349850973933890) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 3-panel noir comic from a character image
+
+🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Make a 3 panel comic in a gritty, noir art style with high-contrast black and white inks. Put the character in a humurous scene.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#6-sequential-art-comic-panel-storyboard) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-55) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## More cases (link to original)
+
+_These sources do not license prompt text for redistribution, so we only list the case and link to the original._
+
+| Case | Author | About | Links |
+|---|---|---|---|
+| Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
+| Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | Characters & multi-reference consistency case using layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
+| Character final-form mech evolution poster | @edizkan_ | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
+| 180° Back-Side Camera Orbit of Existing Diorama | @halshin (hal-shin) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
+| Five-frame cinematic sunset portrait series | [@harboriis](https://x.com/harboriis) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
+| "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
+| Reference image rendered as a blackwork calf tattoo | [@RockGrokAI](https://x.com/RockGrokAI) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
+| Three-panel Y2K editorial photo collage | [@john_my07](https://x.com/john_my07) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

@@ -1,0 +1,1272 @@
+# 🎯 Precision editing & masks
+
+[← Back to README](../README.md)
+
+🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
+
+### Product Background & Lighting Swap (Label Locked)
+
+<img src="../images/d4b87d1d83.webp" alt="Product Background & Lighting Swap (Label Locked)" width="420">
+
+`depth-relight` `hex-lock` `text-render` · 4:5 · 4K
+
+> Moves a raw studio product shot onto a sunlit poolside stone table while keeping every millimeter of the original packaging label intact.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Keep the uploaded sunscreen bottle product 100% intact — preserve its exact silhouette, cap geometry, brand logo, and every line of printed label typography with zero distortion. Replace the plain white studio background with a sunlit Mediterranean limestone poolside table, soft azure water bokeh (#0284C7) in the distance, and dappled palm frond shadows. Add physically accurate warm golden-hour rim light and subtle contact shadow beneath the bottle base.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-product-relight-keep-label) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Multi-Turn Model Outfit Swap (Identity Locked)
+
+<img src="../images/c0c27d7bca.webp" alt="Multi-Turn Model Outfit Swap (Identity Locked)" width="420">
+
+`hex-lock` `multi-ref` · 3:4 · 2K
+
+> Changes a fashion model's jacket across iterative edits while preserving exact facial identity, hair strands, pose, and street background.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Edit the uploaded street-style portrait by isolating ONLY the model's outer jacket. Replace the denim jacket with a tailored oversized charcoal wool trench coat (#27272A) with matte horn buttons and natural shoulder drape. Strictly preserve the model's exact face, expression, hairstyle, hands, white t-shirt underneath, trousers, pose, and the blurred Tokyo street background with identical natural overcast lighting.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-multi-turn-fashion-lookbook) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pixel-Boundary Sofa Fabric & Color Swap
+
+<img src="../images/62e78a1c5c.webp" alt="Pixel-Boundary Sofa Fabric & Color Swap" width="420">
+
+`hex-lock` · 16:9 · 2K
+
+> Swaps only the living room sofa's upholstery from linen to cognac leather while keeping rugs, lighting, plants, and perspective 100% locked.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using the uploaded living room photo, isolate ONLY the 3-seater sofa along its exact pixel boundary. Replace the beige linen upholstery with supple full-grain cognac leather (#9A4B26) featuring natural subtle creases and realistic matte sheen. Keep every other element in the room — including the throw pillows, wooden coffee table, oak floor, sunlit window shadows, wall art, and camera perspective — completely unchanged. Match the existing warm afternoon light direction on the new leather surface.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-object-isolated-sofa-material) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Unretouched Window-Light Editorial Portrait
+
+<img src="../images/ad76cbbb68.webp" alt="Unretouched Window-Light Editorial Portrait" width="420">
+
+4:5 · 4K
+
+> Achieves believable pores, stray hairs, and soft natural falloff on medium-format film without AI airbrushed gloss.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Intimate unretouched editorial portrait photographed on Hasselblad 500C/M medium format with 80mm f/2.8 lens on Ilford HP5 / muted color negative look. A 34-year-old ceramicist seated beside a dusty north-facing workshop window, clay dust on her linen apron and fingers, natural expression looking slightly off-camera. Visible real skin pores, fine laugh lines, stray hairs catching soft overcast daylight, muted earthy shadow roll-off, authentic subtle film grain. No airbrushed beauty retouching, no glossy commercial studio lighting, no overly saturated AI color grading.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-natural-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Cinematic Sepia Double-Exposure Editorial Fashion Portrait
+
+`layers` `mask` `transparent` · 3:4 · 4K · 🖼️ ref
+
+> Blend a translucent close-up profile with a full-body studio stance using 100% facial reference lock, warm sepia grading, and a golden upper-right light leak.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A cinematic double-exposure fashion portrait featuring a woman with the uploaded face used 100% as reference, wearing stylish metallic aviator sunglasses. The composition artfully blends a large, semi-transparent close-up profile of her face on the left with her full-body figure standing confidently on the right. She wears an open, light-grey textured corduroy shirt layered over a dark grey fitted t-shirt and dark denim jeans, posing naturally with her hands in her pockets. She has long, flowing dark hair, flawless skin, elegant feminine features, and a confident, sophisticated expression.
+
+The background is a minimalist neutral studio setting, allowing the double-exposure composition to remain the visual focus. The color grading features a sophisticated warm desaturated sepia and charcoal palette, enhanced by a soft golden-orange light-leak flare in the upper-right corner. Professional 85mm lens photography with high-contrast yet soft cinematic lighting accentuates the fabric textures, facial details, and layered portrait effect.
+
+Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazine-cover quality, subtle film grain, cinematic depth, elegant shadows, refined color grading, modern retro-inspired styling, masterpiece composition, ultra-sharp focus, visually striking storytelling, high-end commercial fashion campaign look.
+```
+
+</details>
+
+By [Anaya_Ai12](https://x.com/Anaya_Ai12) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#double-exposure-editorial-fashion-portrait) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 3D Laser Facial Scan & Skincare Telemetry Overlay
+
+`mask` `transparent` · 4:5 · 4K · 🖼️ ref
+
+> Lock the subject's real portrait and superimpose a translucent 3D facial contour mesh, laser scan line, and five clinical skincare metric callouts.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a hyper-realistic, high-resolution portrait infographic based on (your photo). Keep the identity, hairstyle, clothing, and natural skin tone of the person in (your photo) unchanged, and use a neutral studio background. Overlay a subtle semi-transparent facial analysis grid on the entire face, similar to a 3D facial scan grid: fine, soft white lines extending along the facial contours, slightly glossy but not obscuring skin details. Add a clear vertical red laser line on one side of the face, like a futuristic scanning effect. All analysis lines must be soft, concise, and elegant, like a beauty technology advertisement. Create a concise medical beauty infographic using global data percentages to evaluate 5 aging factors: 1. Fine lines and wrinkles; 2. Skin texture and elasticity; 3. Facial volume and sagging; 4. Signs of aging around eyes; 5. Skin tone and pigmentation: For each factor, place a small label with a thin line pointing to the corresponding facial area, and write a short title and a 0-100% actual percentage score (based on global data) next to it, for example: "Fine lines and wrinkles - 18%" "Skin texture and elasticity - 72%" "Facial volume and sagging - 35%" "Signs of aging around eyes - 41%" "Skin tone and pigmentation - 63%". Use concise, modern sans-serif fonts and small technical style text, similar to scientific facial analysis user interface. In the bottom center of the image, display the estimated real age based on the analysis in bold large characters, for example: "Estimated Age: (random number based on facial analysis)". Overall style: Futuristic AI-guided skincare analysis, minimalist, high-end editorial lighting, gender-neutral, suitable for any face.
+```
+
+</details>
+
+By [Samann_ai](https://x.com/Samann_ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#clinical-facial-age-scan-infographic-overlay) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Grand Gothic Hall Candlelight & Glowing Pillar Volumetric Relighting
+
+`depth-relight` `mask` · 16:9 · 4K
+
+> Combine warm golden altar candlelight with eerie glowing stone-pillar cracks and mirror-wet floor reflections in a parameterized dark-fantasy wide shot.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A highly detailed, cinematic wide shot of a grand, dark gothic hall with a dark fantasy aesthetic. In the center, a single figure wearing a long white robe kneels on a highly reflective stone floor, facing an ornate golden altar illuminated by a row of lit candles. To the right of the kneeling figure, a single wooden violin rests on the ground. The cavernous room is framed by massive dark stone pillars detailed with glowing blue ethereal cracks and veins. Suspended from the high ceiling are dozens of white porcelain theatrical masks hanging on thin strings, filling the upper half of the space and creating a haunting, surreal atmosphere. The lighting is dramatic and moody, featuring a rich color palette of deep blacks, tarnished golds, and cool blue accents. Format 16:9.
+```
+
+</details>
+
+By [nomen_machine](https://x.com/nomen_machine) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#gothic-hall-volumetric-altar-relighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Article-to-Warm-Humanist Editorial PPT Deck Generation Pipeline
+
+`multi-ref` `text-render` · 4:5 · 4K
+
+> Convert any long-form article into a structured multi-slide deck locked to warm cream paper (#F3F0E9), serif titles, crisp sans-serif body text, and unified illustration style.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Help me create a set of Chinese PPTs that middle school students can understand based on the article below.
+
+First write a PPT outline, planning the content of each PPT page.
+
+Then throw the content of each PPT page to Nana Banana pro to generate the corresponding PPT page, ensuring consistent style.
+
+The specific style of the PPT should be "Anthropic/Claude style" "Warm Academic Humanism" design.
+
+Background: Use warm beige/cream (# F3F0E9) as the base color, mimicking high-quality paper texture.
+
+Font: Use elegant Serif for titles, and modern Sans-serif for body text.
+
+Color Scheme: Main colors are Terracotta Red (# D67052) and Mustard Yellow (# F0B857), with Dark Navy Blue as accents. Avoid neon colors or pure black.
+
+Visual Elements: Use a typography-focused grid layout, illustration style should be abstract, organic black hand-drawn line art, placed on solid Terracotta Red blocks, some key information uses card layout.
+
+Charts: Flat, minimalist bar charts, emphasizing data contrast, removing excess borders.
+
+Both text and images are generated by Nano Banana Pro, also do not turn the PPT into a single image, one image per page.
+
+Article content is: []
+```
+
+</details>
+
+By [op7418](https://x.com/op7418) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#article-to-warm-editorial-ppt-deck-pipeline) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Apple-Refined Monochrome Facial Aesthetics Analysis Report
+
+`mask` `text-render` · 3:4 · 4K · 🖼️ ref
+
+> Transform an uploaded portrait into a minimalist black-and-white cosmetic consultation dashboard complete with contour line art, proportion meters, and styling advice.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a clean, minimal, luxury-style facial aesthetics analysis report based on the uploaded portrait photo.
+Design style:
+Ultra-modern black and white interface, premium editorial aesthetic, thin elegant divider lines, soft rounded cards, subtle shadows, spacious layout, luxury skincare / fashion magazine vibe, monochrome palette, Apple-style UI refinement.
+Include:
+– A simple contour line-art drawing of the face based on the subject
+– Facial symmetry analysis
+– Face shape identification
+– Proportional analysis (eyes, nose, jawline, lips, forehead)
+– Skin texture observations
+– Hairstyle compatibility suggestions
+– Grooming and fashion recommendations
+– Honest attractiveness evaluation with balanced critique
+– Strengths and weaker facial areas explained objectively
+– Actionable glow-up recommendations
+– Confidence score and facial harmony score shown with elegant charts or meters
+Style notes:
+Keep the report data-driven, visually refined, realistic, and not overly flattering.
+Avoid exaggerated praise.
+Use clean typography, premium spacing, modern infographics, subtle geometric accents, and professional cosmetic consultation aesthetics.
+Visual composition:
+Magazine-quality presentation, luxury beauty report dashboard, highly organized layout, cinematic monochrome feel, minimalist infographic design, realistic facial structure interpretation, modern masculine beauty analytics.
+Rendering:
+Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated editorial presentation, high-end branding aesthetic, 4K quality.
+```
+
+</details>
+
+By [saniaspeaks_](https://x.com/saniaspeaks_) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#monochrome-luxury-facial-aesthetics-dashboard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign
+
+`8k` `depth-relight` · 2:3 · 8K
+
+> Sculpt high-contrast luxury menswear portraits using a single directional key softbox and subtle shoulder rim light against a seamless dark charcoal backdrop.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A high-end luxury menswear studio campaign portrait of a young European male model standing with calm authority against a seamless dark matte charcoal backdrop. He wears a razor-sharp bespoke deep black wool suit, crisp white dress shirt, black silk tie with silver tie bar, and white pocket square. Cinematic low-key lighting setup featuring a single directional softbox sculpting soft Rembrandt highlights across his cheekbones and crisp white collar, paired with a restrained rear rim light separating the black wool lapels from the dark background. Captured on 85mm f/1.8 DSLR lens, tack-sharp focus on natural skin pores and tailored fabric grain, deep rich shadows, editorial magazine cover color grading, RAW 8K photorealism.
+```
+
+</details>
+
+By [Johnn](https://x.com/john_my07) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#low-key-charcoal-studio-rembrandt-rim-light-menswear) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Dense Perception Instance Segmentation -> Zero-Paint Binary Edit Mask
+
+`mask` `upscale` · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[task='instance_segmentation', target='accent armchair'] Segment the primary upholstered accent armchair in the foreground along with its direct floor contact shadow into a clean flat-color pixel-aligned instance mask so it can be thresholded into a lossless binary PNG edit mask. Ignore wall artwork and potted plants.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-mask) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Misty Dawn Terraced Rice Fields Cinematic Establishing Keyframe
+
+`depth-relight` `layers` · 16:9 · 4K
+
+> Capture layered Z-depth atmospheric fog, low-angle sunrise flare peeking over mountain ridges, and mirror-calm terraced water reflecting pale dawn sky.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Cinematic wide-angle establishing film still at first light over layered hillside rice terraces veiled in drifting valley mist. Low-angle warm sunrise peeks over a distant mountain saddle at upper-left, skimming across dew-beaded foreground grass blades and turning flooded terrace pools into cool silver-blue mirrors. A lone farmer in a conical straw hat walks along a narrow earthen ridge in the midground silhouette, with hazy blue-grey mountain peaks receding into natural atmospheric Z-depth.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#misty-dawn-rice-terraces-cinematic-keyframe) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Moody Black-Studio 35mm Softbox Automotive Fashion Relighting
+
+`8k` `depth-relight` · 3:4 · 8K
+
+> Direct five-point studio lighting (45° softbox key, low fill, shoulder rim, rear flood, and metallic accent) on Kodak Portra 400 film stock for dark-cyclorama automotive lookbooks.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A realistic 35mm film photograph of a young woman standing confidently beside a brushed-steel Tesla Cybertruck inside a cavernous matte-black photo studio with slightly reflective dark concrete flooring. Full-body shot, one hand casually in pocket, wearing a matte black puffer jacket, black cargo pants, and chunky black boots. Precision studio lighting setup: large 5500K softbox key light visible at 45° front-left casting soft directional falloff, subtle opposite reflector fill, warm rim backlight behind the roofline creating specular edge glow across the vehicle's stainless steel body panels and the concrete floor. Shot on 35mm f/1.8 lens with Kodak Portra 400 color grading, organic fine film grain, rich tonal shadows, cinematic fashion-editorial realism, 8K.
+```
+
+</details>
+
+By [Heisenberg](https://x.com/rovvmut_) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#moody-black-studio-35mm-softbox-automotive-fashion-relighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Skyline-Masked Giant Neon Mural Creature Over Real City Photo
+
+`layers` `mask` · 3:4 · 4K · 🖼️ ref
+
+> Keep every real building, street, and pedestrian untouched while inserting a towering flat-graphic neon creature seamlessly occluded behind rooftop edges.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use the uploaded city photo as the base map. Do not change the real buildings, streets, vehicles or people in the photo. Maintain the authenticity of the photo. Add a very huge, stylized illustration creature in the sky above and behind the buildings, as if it is overlooking the entire city. The creature should be drawn in a flat graphic style, with clear outlines, and use limited neon colors (such as soft neon green, neon yellow and lime green), similar to murals or poster illustrations.
+Creature Design:
+- Fantasy whimsical world, not horror or violent
+- Composed of layered shapes, scales, hair or floral patterns
+- Long arms or hair hanging beside the buildings
+- Huge horns or other peculiar features clearly visible against the sky
+Fusion with photo:
+- Place the creature behind the edge of the building, making part of its body appear behind the edge of the building, pay attention to perspective relationship
+- Use correct overlapping methods: building edge in front, creature behind, making it blend into the scene
+- If necessary, add very soft shadows or color reflections on the surface of nearby buildings, but keep it subtle
+- Maintain the original brightness of the sky, making the illustration clearly stand out
+Optional:
+- Add some small, simple illustration figures (flat, minimalist style) on the street, such as walking a dog or crossing the road, but do not block real people.
+Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration creature appears above realistic buildings, combining real photos with simple modern illustrations.
+```
+
+</details>
+
+By [AI_GIRL_DESIGN](https://x.com/AI_GIRL_DESIGN) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#giant-neon-creature-city-skyline-mask) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Add a QR code to an Underground advertisement
+
+`hex-lock` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano Banana 3 on the London Underground at King's Cross. Use a photo of a bunch of 3 bananas in the ad. No embellishments, but make it a compelling ad.
+```
+
+</details>
+
+By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/add-a-qr-code-to-an-underground-advertisement-c076.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130366047903740068) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### High-Fidelity Archival Photo Restoration & Native 4K Color Upscale
+
+`8k` `upscale` · 1:1 · 8K · 🖼️ ref
+
+> Repair severe creases, tears, water stains, and fading on century-old portraits while faithfully restoring natural skin texture, fabric weave, and 4K/8K photographic clarity.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Faithfully restore this damaged archival photograph with maximum fidelity to modern studio photograph quality in authentic full natural color with museum-grade portrait lighting, upscaling natively to 4K/8K clarity. Completely remove all paper creases, cracks, scratches, water stains, dust, and sepia fading while strictly preserving the subject's exact historical facial structure, age lines, expression, hair parting, lace collar details, and wool jacket weave without modernizing or beautifying the face.
+```
+
+</details>
+
+By [Nano Banana 2.1](https://x.com/NanoBanana) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#archival-damaged-photo-restoration-and-4k-color-upscale) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)
+
+`depth-relight` `hex-lock` · 16:9 · 2K · 🖼️ ref
+
+> High-detail sci-fi editorial campaign adapted across 1:1, 9:16, and 16:9 formats with metallic reflections and locked HEX.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic directional rim lighting, reflective metallic visor surfaces, and crisp brand HEX color locking, adapted cleanly across 1:1 social square, 9:16 vertical story, and 16:9 widescreen hero compositions.
+```
+
+</details>
+
+By [NASA / OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-scifi-editorial-campaign) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Directional Window-Lit Ceramic Artist Studio Editorial Portrait
+
+`depth-relight` · 3:4 · 4K
+
+> Sculpt authentic skin tones, linen apron weave, and clay-dusted fingers using soft directional north-window daylight against a warm ochre pottery studio wall.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Naturalistic editorial portrait of a ceramic artist with short dark curly hair in her sunlit pottery studio, wearing a chunky charcoal wool sweater beneath a weathered raw-linen apron as her clay-dusted hands gently shape a small piece of wet stoneware. Soft directional daylight streams from a tall mullioned window on the left, modeling subtle cheek contours, natural skin pores, and rough linen fibers against a warm muted ochre plaster wall with blurred ceramic vessels on wooden shelves behind.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#window-lit-ceramic-artist-natural-portrait) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Transfer an illustration style to horseback riders
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+The mountain landscape scene with horseback riders in <Picture 1> is <Subject 1>. The vibrant, painterly digital illustration style and luminous color palette of <Picture 2> is <Subject 2>. The target image shows a full transcreation of <Subject 1> rendered entirely in the artistic medium and aesthetic of <Subject 2>. <Subject 1> is partially preserved; its overall composition, spatial hierarchy of foreground meadow, autumn trees, rocky ridges, snow-capped peaks, and the arrangement of the riders on horseback are retained, while its photographic realism is completely transformed into a stylized illustration. <Subject 2> supplies the painterly brushwork, simplified geometric forms, and glowing atmospheric lighting transferred to <Subject 1>. Across the entire canvas, photographic textures are replaced by smooth, expressive digital brushstrokes with soft edges and clean, layered color blocks. In the foreground, the dry grass becomes lush, stylized blades painted in warm golden-yellow and olive tones with bright sunlit highlights. The horses and riders are simplified into charming, rounded illustrative silhouettes with flat-shaded garments in muted blues, browns, and reds, losing fine anatomical or fabric detail in favor of cohesive storybook shapes. Behind them, the line of autumn foliage is rendered as billowy clusters of vibrant amber, gold, and lime-green paint strokes. The mid-ground dark scrubland and pale rock formations are translated into sweeping, faceted planes of cool slate-blue, lavender-gray, and warm ochre shadows. At the top, the towering snow-covered mountains feature crisp, angular facets of icy blue and violet shadow contrasted against creamy white snowfields, all bathed under a soft, diffused sky transitioning from pale periwinkle to a warm, glowing cream near the horizon.
+```
+
+</details>
+
+By [@ttywisp](https://x.com/ttywisp) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-451-transfer-an-illustration-style-to-horseback-riders.md) (CC-BY-4.0) · [Original post](https://x.com/ttywisp/status/2130831898741965087) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight
+
+`depth-relight` · 16:9 · 2K · 🖼️ ref
+
+> Relight the armchair scene using inferred depth normals from overcast cool gray to warm golden-hour sidelight.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Infer depth map and surface normals of the boucle armchair interior and relight the scene from cool overcast diffuse light into dramatic low-angle golden-hour sunset sidelight entering from the right, casting physically accurate warm specular highlights and elongated soft shadows across the wall and floor.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-depth-relight-golden-hour-sofa) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hard mask edit: cracked blue mug to terracotta mug
+
+`mask`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Replace the cracked blue mug inside the masked area with a matte terracotta ceramic mug with a carved leaf pattern, matching the soft workshop lighting.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#hard-mask-editing) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-45) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hard mask edit: car to vintage red convertible
+
+`mask`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Replace the car inside the masked area with a vintage red convertible sports car, matching the scene lighting.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-76) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### One-Pass Automatic Commercial Photo Retouch & Crop Polish
+
+`mask` · 3:4 · 4K · 🖼️ ref
+
+> Elevate flat, under-lit product or lifestyle shots by boosting contrast, tonal depth, and framing while removing distracting background clutter.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+This photo is very boring and plain. Enhance it! Increase the contrast, boost the colors, and improve the lighting to make it richer,You can crop and delete details that affect the composition.
+```
+
+</details>
+
+By [op7418](https://x.com/op7418) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#auto-photo-color-contrast-retouch) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pixel-Locked Retro Speaker Scene Swap
+
+`mask` · 4:3 · 2K · 🖼️ ref
+
+> Keep the white retro speaker pixel-locked while replacing the studio sweep with a sunlit oak table living room.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Keep the white retro speaker body and brass dial 100% pixel-locked; replace only the plain white studio sweep with a sunlit warm oak table inside a sage-green minimalist living room with soft natural shadows.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-inpaint-retro-speaker-room) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Red-Pen Beauty & Makeup Critique Annotation Overlay
+
+`mask` · 9:16 · 4K · 🖼️ ref
+
+> Lock the underlying portrait photograph and draw crisp red-pen editorial callouts highlighting exact facial zones for makeup or retouch refinement.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Analyze the uploaded portrait photograph while locking 100% of the subject's original face, skin texture, and lighting. Overlay crisp red-pen editorial annotations, contour arrows, and concise callout notes pinpointing specific areas where makeup balance, brow symmetry, lip tone, or lighting retouching can be improved.
+```
+
+</details>
+
+By [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#red-pen-makeup-retouch-critique-overlay) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Late-Night Smartphone Screen-Glow Intimate Sofa Portrait
+
+`depth-relight` · 3:4 · 4K
+
+> Light a dim late-night living room almost exclusively with the cool directional glow of a foreground smartphone screen reflecting off thin metal glasses.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A young adult woman with soft refined features, thin metal glasses, and shoulder-length dark tousled hair, leaning forward across a dark upholstered couch at night. She wears a pale cream lace-trim camisole with thin straps and matching soft shorts. One hand holds a smartphone close to the foreground, the screen glow casting cool reflections on her fingers and glasses lenses. Her expression is dreamy and softly tired, eyes lifted toward the camera as if she just looked up from scrolling, lips gently closed in a relaxed pout.
+
+Shot in a vertical 3:4 frame at slightly above eye level, medium close-up to three-quarter portrait. Warm dim tungsten room light mixed with cool phone-screen reflections, no flash, soft falloff across the couch and wall. Shallow depth of field, soft low-light grain, slight motion blur, natural imperfect sharpness. Background: plain beige-gray wall, minimal decor, late-night atmosphere. Soft glam makeup: subtle eyeliner, long lashes, smooth skin, glossy pink-nude lips. Realistic social-media night portrait aesthetic.
+```
+
+</details>
+
+By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#late-night-phone-glow-sofa-portrait-relight) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion
+
+`depth-relight` · 4:5 · 4K · 🖼️ ref
+
+> Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a wet honed travertine bathroom vanity beside a linen towel. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with 3200K golden hour rim light streaming through Venetian blinds. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#depth-relighting-golden-hour-skincare-insertion) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Matte Black Cycling Bottle on Wet Basalt With Atmospheric Rim Light
+
+`depth-relight` · 4:3 · 4K
+
+> Illuminate a knurled matte-black insulated bottle with cool mist backlighting, crisp specular water droplets, wet volcanic stone reflections, and blurred cycling gear behind.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Commercial hero product photograph of a sleek matte-black insulated cycling bottle featuring a precision diamond-knurled mid-grip band and brushed gunmetal collar ring, standing on a wet dark volcanic basalt ledge. Relight the scene with dramatic cool studio backlighting cutting through drifting morning mist to carve a razor-sharp rim highlight along the bottle cylinder and condensation droplets, casting glossy reflections across the wet rock surface. Keep a matte-black road bike handlebar, ventilated cycling helmet, and technical pack softly out of focus in the right background.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matte-black-cycling-bottle-volcanic-rim-light) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Nostalgic 35mm Kodak Portra Analog Film Light-Leak Aesthetic
+
+`depth-relight` · 16:9 · 4K
+
+> Infuse candid outdoor lifestyle photography with muted Kodak Portra warmth, fine 35mm emulsion grain, subtle edge light leaks, and a classic corner date stamp.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Analog film photography aesthetic, 35mm film grain, outdoor lifestyle shot, slight light leak, vintage date stamp in corner, muted Kodak Portra color palette, candid hiking moment, nostalgic and authentic, soft focus.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#analog-35mm-kodak-portra-film-lighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Upscale a portrait while editing only skin
+
+`upscale`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+tengo esta imagen en 1080p, 16:9. Podrías ajustarla para hacer upscailing a 4k? No quiero que toques absolutamente nada salvo mejorar la piel.
+```
+
+</details>
+
+By [@juan_torralbo_](https://x.com/juan_torralbo_) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-293-upscale-a-portrait-while-editing-only-skin.md) (CC-BY-4.0) · [Original post](https://x.com/juan_torralbo_/status/2130754993531535677) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Moody Atmospheric Fog & Dark Pine Forest Hiker Keyframe
+
+`depth-relight` · 16:9 · 4K
+
+> Use heavy depth-layered forest fog and desaturated slate-blue lighting to frame a lone hiker silhouette wearing technical outdoor gear.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated blue and grey tones, silhouette of a hiker, cinematic lighting, mystery and solitude, high end technical gear
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#moody-misty-forest-hiker-atmospheric-lighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Place handwriting on one of three coloured bananas
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
+```
+
+</details>
+
+By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Luxury Watch Dial & Bezel Swap Inside Binary Mask
+
+`mask` · 4:5 · 4K · 🖼️ ref
+
+> Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with sunburst emerald guilloché and render razor-sharp baton hour markers and dauphine hands in brushed 18k rose gold, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#precision-mask-watch-dial-bezel-swap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Website Screen Insertion & Desk-Environment Mockup Replacement
+
+`mask` · 16:9 · 4K · 🖼️ ref
+
+> Composite a live website screenshot accurately onto a desktop monitor while masking and replacing the room view and desk material to match the site's visual mood.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Place the website UI from the second uploaded photo accurately onto the computer monitor screen in the first photo, preserving realistic screen perspective, glass reflections, and bezel edges. Replace only the surrounding background with a quiet architectural office looking out at moonlit grassy mountains and hills that complements the aesthetic and color tone of the website. Change the desk surface to warm white oak and brushed aluminum while keeping the monitor geometry, keyboard, and ambient studio lighting physically coherent.
+```
+
+</details>
+
+By [Tanzim](https://x.com/tanzim31) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#website-screen-mockup-and-desk-environment-replacement) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hard-Mask Background Restage (100% Pixel-Locked Product Label)
+
+`mask` · 3:4 · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Replace ONLY the white-masked background area around the skincare serum bottle with a sunlit minimalist bathroom vanity of honed cream limestone, soft morning window light entering from upper-left, and a natural crisp contact shadow directly beneath the bottle base. Keep the black-masked glass dropper bottle, foil seal, and all fine ingredient text 100% pixel-identical with zero distortion.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Studio 2-Inch Professional ID Portrait With Formal Attire Swap
+
+`mask` · 1:1 · 4K · 🖼️ ref
+
+> Preserve the uploaded person's exact facial likeness while cleanly replacing clothing with tailored business attire and a seamless studio blue backdrop.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Crop the head and create a 2-inch ID photo with:
+  1. Blue background
+  2. Professional business attire
+  3. Frontal face
+  4. Slight smile
+```
+
+</details>
+
+By [songguoxiansen](https://x.com/songguoxiansen) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-two-inch-id-portrait-mask) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: product photo to sale banner
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Turn this product photo into a wide promotional banner for an online store: the exact sneaker on the right side on a soft lilac-to-peach gradient background, a bold headline on the left reading exactly "NEW ARRIVALS" and a smaller line below it reading exactly "UP TO 30% OFF". Clean modern layout, no other text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-sale-banner) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Photorealistic Virtual Try-On Clothing Swap With Pose & Scene Lock
+
+`multi-ref` · 4:5 · 4K · 🖼️ ref
+
+> Swap only the subject's outfit to match a second reference garment photo while locking identity, pose, lighting direction, and background.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Replace the person's clothing in the input image with the target clothing shown in the reference image. Keep the person's pose, facial expression, background, and overall realism unchanged. Make the new outfit look natural, well-fitted, and consistent with lighting and shadows. Do not alter the person's identity or the environment — only change the clothes.
+```
+
+</details>
+
+By [skirano](https://x.com/skirano) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#character-clothing-outfit-swap-lock) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Click-to-Edit Character Vest Texture Swap
+
+`depth-relight` · 4:3 · 2K · 🖼️ ref
+
+> Select only the crimson vest and cuffs to restyle fabric texture while keeping face, hat, and firelight untouched.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use local click selection to isolate ONLY the character's crimson leather vest and white shirt cuffs; refine fabric grain and stitched trim while keeping facial expression, wizard hat, hair strands, and warm firelight embers 100% unchanged.
+```
+
+</details>
+
+By [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-click-edit-crimson-vest) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: change the text on a poster
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Change only the headline text to read exactly "BANANA NIGHTS" and the line below it to read exactly "LIVE JAZZ  SATURDAY 8 PM". Keep the same typeface, size, layout, colors, saxophone artwork and halftone print texture unchanged.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-change-poster-text) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Subject-Locked Interactive Hand-Drawn Doodle Overlay
+
+`layers` · 3:4 · 4K · 🖼️ ref
+
+> Keep 100% of an original candid product or lifestyle photo intact while layering playful white hand-drawn doodles that react directly to the subject's silhouette.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Analyze the uploaded photograph and strictly preserve the original subject, hands, background signage, composition, and natural lighting without altering a single underlying photographic detail. Layer playful, expressive hand-drawn doodles (bold white chalk-marker superhero arms, tiny face, star emblem, cape, and cartoon boots) that interact directly with the main object's silhouette, posture, and gesture—mimicking motion lines, sparkles, and character limbs that respond naturally to the real photo.
+```
+
+</details>
+
+By [Oogie](https://x.com/oggii_0) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#subject-locked-interactive-hand-drawn-doodle-overlay) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: combine a product and a room
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Place the green ceramic coffee dripper from the first image on the oak coffee table in the living room from the second image, next to the vase, matching the room's soft afternoon light and shadows. Keep the room, furniture and camera angle exactly as they are.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-combine-two-images) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Forest-Green Velvet Armchair Material & Upholstery Local Swap
+
+4:3 · 4K · 🖼️ ref
+
+> Isolate only the mid-century armchair in a sunlit plaster room to reupholster it in deep forest-green velvet with walnut legs while locking floor shadows and decor.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use local object selection to isolate ONLY the mid-century lounge armchair centered in the sunlit living room. Reupholster the cushions and armrests in rich deep forest-green cotton velvet with warm tapered walnut wood legs, capturing crisp window sunlight raking across the velvet nap and soft contact shadows on the pale oak planks. Keep the plaster wall, framed artwork, potted plant on the windowsill, woven rug corner, and stacked design books on the right completely untouched.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#velvet-armchair-living-room-local-restyle) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### The Brand Envelope: Wrap Any Product Photo in a Locked Brand World
+
+1:1 · 4K · 🖼️ ref
+
+> A 4-phase commercial framework that anchors palette, texture, and signature mood first, then injects any uploaded SKU cleanly into that unified brand world.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+The Brand Envelope | GPT Image-2 Prompt #89
+
+This takes any product photo and wraps it in your specific brand world. Different product each time. Same brand, every time.
+
+PHASE 1 / ANCHOR: Describe [BRAND IDENTITY] in 2 lines. Palette, texture, mood.
+PHASE 2 / INJECT: Place [PRODUCT] inside that brand world, not the reverse.
+PHASE 3 / FORMAT: Set [OUTPUT FORMAT]. Hero, square ad, or story.
+PHASE 4 / SIGNATURE: Apply [BRAND ELEMENT]. Grain, shadow, or overlay.
+
+Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
+```
+
+</details>
+
+By [SRKDAN](https://x.com/SRKDAN) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#brand-envelope-world-product-wrapper) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Photosynthesis kids-cookbook infographic, then translated to Spanish
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a vibrant infographic that explains photosynthesis as if it were a recipe for a plant's favorite food. Show the "ingredients" (sunlight, water, CO2) and the "finished dish" (sugar/energy). The style should be like a page from a colorful kids' cookbook, suitable for a 4th grader.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#multi-turn-image-editing) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-32) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: sneaker on a rainy night street
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Place this exact sneaker on a rain-wet city sidewalk at night, colorful shop-sign reflections in the puddles, shallow depth of field, cinematic product shot. Keep the shoe's shape, material and color unchanged, no logos or readable text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-sneaker-night-street) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Full-Body Street-Style OOTD Outfit & Accessories Transfer
+
+9:16 · 4K · 🖼️ ref
+
+> Transfer every garment and accessory from a flat-lay board onto a reference person in a cohesive natural-light street-style full-body lookbook shot.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Choose the person in Image 1 and dress them in all the clothing and accessories from Image 2. Shoot a series of realistic OOTD-style photos outdoors, using natural lighting, a stylish street style, and clear full-body shots. Keep the person's identity and pose from Image 1, but show the complete outfit and accessories from Image 2 in a cohesive, stylish way.
+```
+
+</details>
+
+By [302.AI](https://medium.com/@302.AI) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#street-style-ootd-full-outfit-transfer) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Change one price on a restaurant flyer
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+ぶり大根の値段を『720円』に変える。それ以外は変えない。
+```
+
+</details>
+
+By [@kicdcry](https://x.com/kicdcry) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-420-change-one-price-on-a-restaurant-flyer.md) (CC-BY-4.0) · [Original post](https://x.com/kicdcry/status/2130815003389542484) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Mid-Air Sliced Object With Stylized Cartoon Explosion Core
+
+1:1 · 4K
+
+> Cleanly bisect any everyday product or icon in mid-air and insert a vibrant graphic cartoon shockwave cloud bursting between the floating halves.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+cut cleanly THE [OBJECT] in half across the middle, the top and bottom halves slightly separated and floating apart.  
+Between the halves, instead of the natural inside, there is a stylized cartoon nuclear explosion effect: a central vertical column of glowing yellow-orange bubble smoke, with a wide horizontal shockwave ring of round bubbly clouds spreading to the sides, fiery glowing highlights above and below the shockwave, creating the impression of intense heat and energy
+The outside of the [OBJECT] remains photorealistic with detailed texture and lighting, while the inner effect is highly graphic and playful, giving a striking contrast between realism and cartoon. Studio lighting, centered composition
+```
+
+</details>
+
+By [Arminn_Ai](https://x.com/Arminn_Ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#sliced-object-cartoon-explosion-cutaway) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Inpainting: blue sofa to brown leather chesterfield
+
+🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using the provided image of a living room, change only the blue sofa to be a vintage, brown leather chesterfield sofa. Keep the rest of the room, including the pillows on the sofa and the lighting, unchanged.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#2-inpainting-semantic-masking) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-58) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Potter laughing at the wheel
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Editorial portrait photo of a woman in her sixties with short silver curly hair and laugh lines, wearing a mustard yellow knit cardigan, laughing while shaping a clay bowl on a pottery wheel in a sunlit studio, clay on her hands, shelves of handmade ceramics softly blurred behind her, 85mm lens, shallow depth of field, natural skin texture, warm window light
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#potter-studio-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Click-Select Jacket Fabric Swap to Waxed Canvas
+
+3:4 · 4K · 🖼️ ref
+
+> Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into heavyweight olive waxed canvas finished with matte antique brass snaps with tobacco contrast stitching, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#local-selection-jacket-fabric-texture-swap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Colorize and restore a photograph
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Restore and colorize this photograph, adding natural, realistic colors and atmospheric lighting.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-88) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: restore and colorize an old photo
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Restore this old photo: remove the creases, scratches, dust spots and yellowing, rebuild the torn corner, sharpen the faces naturally and colorize it with realistic 1950s colors. Keep the people, their faces, poses, the house and the composition exactly the same.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-restore-old-photo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Einstein infographic in Spanish, then translated to Japanese
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Make an infographic explaining Einstein's theory of General Relativity suitable for a 6th grader in Spanish
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-72) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Custom Anime Itasha Sports Car Livery Wrap at Scenic Landmark
+
+16:9 · 4K · 🖼️ ref
+
+> Apply bold anime character decals across a sports car's curved body panels with realistic clear-coat reflections in natural landmark daylight.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a professional photograph of a sporty car with anime-style character artwork as itasha (painted car) design, shot at a famous tourist destination or scenic landmark. The car features large, prominently displayed anime character illustrations with simple, clean design composition. The character artwork should be painted in vibrant anime art style with bold colors and clear details. Position the vehicle at a recognizable tourist spot or scenic location with good natural lighting that showcases both the car's sporty appearance and the character artwork. Use professional automotive photography techniques with proper depth of field to highlight the itasha design while incorporating the scenic background for tourism appeal, suitable for promotional or enthusiast marketing materials.
+```
+
+</details>
+
+By [riddi0908](https://x.com/riddi0908) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#custom-anime-itasha-sports-car-wrap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: clean white-background product shot
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a new e-commerce packshot of this exact serum bottle: the bottle standing alone in the center of a seamless pure white studio backdrop, nothing else in the frame, a soft natural shadow beneath it. Keep the bottle's shape, frosted glass, blank label and black dropper cap exactly the same, with clean, even studio lighting.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-white-background-packshot) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: translate a packaging label to Chinese
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Change only the label text "MORNING ROAST" to the Chinese words "晨光烘焙" in a matching bold serif style, same size and position. Keep the bag, label, colors, lighting and everything else exactly unchanged. No other text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-translate-label-chinese) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Change a portrait to an Einstein-like expression
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Change the expression of the person to have him tongue out like Einstein
+```
+
+</details>
+
+By [@imzodev](https://x.com/imzodev) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-318-change-a-portrait-to-an-einstein-like-expression.md) (CC-BY-4.0) · [Original post](https://x.com/imzodev/status/2130768603888939330) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Replace one flower and one logo label
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+**[AI Instruction: Japanese Magazine Cover Ultra Dense Design]**
+
+アップロードされた画像を基に、日本の雑誌特有の「情報量が多くて賑やか（ビジー）で、かつプロフェッショナルに洗練された」スタイルの表紙画像を生成します。
+
+**[Processing Steps]**
+
+**Step 1: 画像分析とターゲットアスペクト比（3:4）への適合**
+- 入力画像の被写体、ムード、色彩、構図を分析し、3:4の縦長アスペクト比に最適化します。
+- 日本の雑誌スタイル（ファッション、美容、ライフスタイル等）に適したテーマを特定します。
+- 元画像が3:4でない場合、主要な被写体を活かすようにクロップするか、画像のスタイルと一致する背景をシームレスに生成・拡張してフレームを埋めます。
+
+**Step 2: 英語の架空メインタイトルの生成とデザイン設定**
+- 画像のテーマに基づき、キャッチーな英語の架空雑誌名を考案します。
+- 視認性が高く洗練された強力な英語フォント（例：太字サンセリフ、エレガントなセリフ、ディスプレイ書体）を選定します。
+- 画像から抽出した複数の色、グラデーション、フチ取り、影などを組み合わせ、立体的で魅力的な配色を指定します。
+
+**Step 3: 日本語サブテキストとグラフィック要素の大量生成**
+- テキスト内容：サブタイトル、特集見出し、ミニコラム、リード文、キャッチコピー、架空のブランド・人物名など。
+- 必須要素：発行日、価格、出版社ロゴ、バーコード、URL、SNSアカウントなど。
+- スタイル：ゴシック、明朝、手書き風など多様なフォントを混在させ、サイズも極大から極小まで幅を持たせます。色も背景とのコントラストを保ちつつカラフルに設定します。
+- グラフィック：矢印、星、丸、点線、吹き出し、ライン、抽象シェイプなど。
+
+**Step 4: 画像と全要素のシームレスな統合と高密度レイアウトの実装**
+- メインタイトルを最大化し、被写体の背後に部分的に隠すなどして奥行きを出します。
+- サブテキストやグラフィックは、ブロックを重ねる、斜めに配置する、縦横を混在させるなどして、紙面を埋め尽くす「雑多感」を演出します。
+- テキストが被写体に回り込む、光の影響を受けるなど、単なるオーバーレイではない深い相互作用を持たせます。
+- 視覚的階層、バランス、整列、近接性を駆使し、情報過多でありながら視線がスムーズに流れる洗練された構成を実現します。
+
+**[Output]**
+- Format: image
+- Aspect Ratio: 3:4
+- 指定されたアスペクト比で、ベース画像と全てのテキスト・グラフィック要素がシームレスかつ立体的に統合された雑誌表紙画像。英語のメインタイトルと、画面を埋め尽くす日本語の多様な要素が、高い視認性と色彩豊かなデザインで配置され、情報満載でエネルギッシュな日本のプレミアム雑誌の雰囲気を完璧に再現していること。
+```
+
+</details>
+
+By [@konmari_tweet](https://x.com/konmari_tweet) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-422-replace-one-flower-and-one-logo-label.md) (CC-BY-4.0) · [Original post](https://x.com/konmari_tweet/status/2130816183071019269) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Toy fox figurine: three-turn conversational edit
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor next to wooden blocks
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-71) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: flat lay to on-model photo
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Show this exact oatmeal cable-knit sweater worn by a woman in her twenties with short black hair, standing in a bright minimalist studio and wearing light straight-leg jeans, framed from the knees up for an online store. Keep the sweater's color, cable pattern, texture and fit exactly as in the photo.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-flat-lay-to-on-model) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial on a salt flat
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Fashion editorial photograph for a magazine feature. A tall man in his late twenties with deep brown skin and short twists stands on a vast white salt flat, wearing an oversized cobalt-blue suit with no shirt collar showing, hands in pockets, gazing off to the side. The horizon sits low, a pale cloudless sky fills the frame. Hard midday sun with crisp shadows, saturated blue against white, clean minimal composition, natural skin texture.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#cobalt-suit-salt-flat-editorial) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: holiday gift scene for a product
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Place this exact coffee dripper in a cozy Christmas gift scene: on a wooden table with wrapped gift boxes, pine branches, a few red berries and warm fairy lights softly blurred behind. Keep the dripper's shape, color and texture unchanged.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-holiday-gift-scene) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: put a product into a café scene
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Place this exact coffee dripper on a wooden café counter in the middle of brewing: hot water pouring from a gooseneck kettle, a glass server below filling with coffee, warm morning light, blurred café background. Keep the dripper's shape, color and texture unchanged.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-cafe-scene) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Single-object interior replacement with strict keep clause
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+In [Reference Image 1: living room photo], replace only the blue velvet armchair near the window with a low-profile walnut and cognac leather lounge chair scaled realistically to the rug. Match the soft diffused afternoon daylight from the left window and cast an accurate floor shadow underneath the walnut legs. Keep the walls, herringbone wood floor, potted ficus, curtains, coffee table, framing, and film grain completely identical. Change nothing else.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-single-object-keep-clause) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 60s fashion editorial fusion
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Combine everything in these images to create a 60s inspired fashion editorial photoshoot.
+```
+
+</details>
+
+By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-87) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: remove people and objects
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Remove all the people on the bridge and the red scooter in the foreground. Fill those areas naturally with the bridge stones, cobblestones and water so nothing looks edited. Change nothing else.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-remove-people-objects) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Custom Mascot Plushies Inside a Japanese Arcade UFO Claw Machine
+
+3:4 · 4K · 🖼️ ref
+
+> Turn any character or pet reference into soft short-pile polyester plushies stocked inside a bright Japanese game-center claw machine with zero text clutter.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output.
+```
+
+</details>
+
+By [googlejapan](https://x.com/googlejapan) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#japanese-arcade-claw-machine-plush-swap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: turn a room into a winter evening
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Turn this room into a snowy winter evening: snow falling on the bamboo garden outside the window, blue dusk light outside, the paper lamp glowing warmly, a chunky knitted throw on the sofa and a steaming mug on the table. Keep the furniture, layout and camera angle the same.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-room-winter-evening) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: product held in hand
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Show this exact serum bottle held in a woman's hand above a white bathroom sink, soft morning light from a window, folded towels and a small plant softly blurred in the background, lifestyle product photo. Keep the bottle, label and dropper exactly as they are.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-in-hand) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: swap the model, keep the outfit
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Replace the woman with a man in his thirties with short curly brown hair and a neatly trimmed beard. Keep the exact same camel wool coat, cream turtleneck, blue jeans, white sneakers, pose, framing, studio backdrop and lighting unchanged.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-swap-model-keep-outfit) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edit: one product in four colorways
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sage green, navy blue and sand beige. Same shoe shape, materials, angle, lighting and light grey background in every cell. No text, no logos.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-colorways-grid) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+## More cases (link to original)
+
+_These sources do not license prompt text for redistribution, so we only list the case and link to the original._
+
+| Case | Author | About | Links |
+|---|---|---|---|
+| Jason character design sheet | @craftian_keskin | Precision editing & masks case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/craftian_keskin/status/2130381902729331107) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/jason-character-sheet.md) |
+| Google AI: Nano Banana 3 as a precision editing workflow | [@GoogleAI](https://x.com/GoogleAI) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/GoogleAI/status/2130347339936088108) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googleai-nano-banana-3-workflow-2130347339936088108.md) |
+| Anti-Plastic Candid Phone Snapshot (Structured Field Labels) | @sloosh_ai | Precision editing & masks case - see the original for the full prompt. | [Original post](https://sloosh.ai/blog/nano-banana-3-prompting-guide) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#sloosh-candid-phone-kitchen-portrait) |
+| Coffee from seed to cup | @Peter05704721 (hx23840) | Precision editing & masks case using svg - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/09-search-grounded-infographic.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/seed-to-cup-coffee.md) |
+| Flat shot → 90° overhead camera move | [@maobao_ai](https://x.com/maobao_ai) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/maobao_ai/status/2130512358292509051) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-38) |
+| Mask edit: replace masked jeans with a pleated midi skirt | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-10) |
+| An illustrated field guide to the electric guitar | @GlennHasABeard | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/GlennHasABeard/status/2130418790982668410) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/electric-guitar-field-guide.md) |
+| Sketch annotation: move a lounge chair and swap a cube for a floor lamp | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Precision editing & masks case using depth-relight, mask - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-09) |
+| The Road to Shu in an illustrated poetry textbook | @meishengsimon | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/meishengsimon/status/2130271172717593072) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/the-road-to-shu.md) |
+| The solo developer starter pack | @EmmaHotakainen | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/EmmaHotakainen/status/2130423873846084029) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/solo-dev-starter-pack.md) |
+| Eye-level photo → high-angle bird's-eye view (Chinese prompt) | [@hchunchun4](https://x.com/hchunchun4) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/hchunchun4/status/2130540862476288484) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-41) |
+| Click-to-edit: recolor the coin, then two edits in one pass | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | Precision editing & masks case using mask - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
+| Editorial keyboard photo, then "change the lamp shade to brushed brass" | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask, text-render - see the original for the full prompt (needs a reference image). | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-40) |
+| Ballad of the Long Song with small-print reading questions | @ysoke145 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/ysoke145/status/2130225506180325425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ballad-of-long-song.md) |
+| Dark-Mode SaaS Analytics Dashboard | @halshin (hal-shin) | Precision editing & masks case using text-render - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/15-fintech-ui-dashboard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-15-fintech-ui-dashboard.md) |
+| VERTIGO in torn paper and ink | 数字生命卡兹克 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E6%B3%A2%E5%85%B0%E8%89%BA%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%B0%94%E8%B4%A8%E7%9A%84%E5%8E%9F%E5%88%9B%E6%88%8F%E5%89%A7%E8%A7%86) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md) |
+| Night Mooring by Maple Bridge with an ink landscape | @lingo24 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/lingo24/status/2130208158769660191) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/maple-bridge.md) |
+| Mask-bounded keyboard swap vs. a "keep" clause | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask - see the original for the full prompt. | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-39) |
+| Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
+| Seattle Sasquatch logo, two-turn chat edit | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Precision editing & masks case using mask, svg, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-28) |
+| High-CTR Tech YouTube Thumbnail | @halshin (hal-shin) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/03-youtube-thumbnail-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-03-youtube-thumbnail.md) |
+| Shanghai skyline in a photo and a miniature painting | @jixinzi | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/jixinzi/status/2130537025724142051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |

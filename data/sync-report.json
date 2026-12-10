@@ -1,0 +1,76 @@
+{
+ "added": 0,
+ "total": 595,
+ "sources": {
+  "magiccodelab": {
+   "status": "ok",
+   "parsed": 10
+  },
+  "liamghenry": {
+   "status": "ok",
+   "parsed": 24
+  },
+  "xianzhi2023": {
+   "status": "ok",
+   "parsed": 75
+  },
+  "nexu-io": {
+   "status": "ok",
+   "parsed": 113
+  },
+  "evolinkai": {
+   "status": "ok",
+   "parsed": 61
+  },
+  "raphaelai": {
+   "status": "ok",
+   "parsed": 43
+  },
+  "plykitai": {
+   "status": "ok",
+   "parsed": 29
+  },
+  "borealbit": {
+   "status": "ok",
+   "parsed": 94
+  },
+  "ailingqu": {
+   "status": "ok",
+   "parsed": 33
+  },
+  "gptproto": {
+   "status": "ok",
+   "parsed": 101
+  },
+  "beatapi": {
+   "status": "ok",
+   "parsed": 157
+  },
+  "freebeatfit": {
+   "status": "ok",
+   "parsed": 0
+  },
+  "evalcases": {
+   "status": "ok",
+   "parsed": 18
+  },
+  "kibovrwa": {
+   "status": "ok",
+   "parsed": 5
+  },
+  "neshath": {
+   "status": "ok",
+   "parsed": 5
+  },
+  "songtianlun": {
+   "status": "ok",
+   "parsed": 0
+  },
+  "coderlim": {
+   "status": "skipped"
+  },
+  "sqwu": {
+   "status": "skipped"
+  }
+ }
+}
