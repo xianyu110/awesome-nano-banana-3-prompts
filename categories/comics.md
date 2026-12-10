@@ -6,6 +6,8 @@
 
 ### Noir ink comic panel
 
+<img src="https://banana3.pro/prompts/ink-noir-comic-panel.webp" alt="Noir ink comic panel" width="420">
+
 `text-render`
 
 <details>
@@ -53,7 +55,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | An airbrushed seaside illustration | @RockGrokAI | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2130411793990262925) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/airbrushed-beach-portrait.md) |
 | A purple-lit action manhwa page | @viyaan_mishra | Comics & storyboards case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/viyaan_mishra/status/2130378417615077425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-purple-lit-action-manhwa-page.md) |
 | A patterned tree in terracotta and blue | @Goycifer | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/Goycifer/status/2130461941995119098) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-patterned-tree-in-terracotta-and-blue.md) |
-| A skateboard rushes down a Tokyo hill | 数字生命卡兹克 | Comics & storyboards case - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md) |
+| A skateboard rushes down a Tokyo hill | 数字生命卡兹克 | Comics & storyboards case using text-render - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md) |
 | A glass garden overlooking Earth | @V_vekdubey | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/V_vekdubey/status/2130372963467931693) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-glass-garden-overlooking-earth.md) |
 | A black-and-white shōjo manga page | @mitsumane_mb | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/mitsumane_mb/status/2130464192285065277) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-black-and-white-shojo-manga-page.md) |
 | Nintendo characters on a figurine stand | @yygqdkqk | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/yygqdkqk/status/2130315215724224703) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/nintendo-figurines.md) |

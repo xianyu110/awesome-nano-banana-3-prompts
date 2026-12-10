@@ -4,45 +4,9 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-### Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机
-
-<img src="../images/17c607f504.webp" alt="Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机" width="420">
-
-`HEX 锁色` `文字渲染` · 16:9
-
-> 16:9 无边框 macOS 浏览器暗色 SaaS 控制台 UI 演示样机，包含左侧导航、4 张玻璃 KPI 卡片、双线面积图与模型耗时明细表，界面文字清晰可用。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "PulseTrace", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "LLM Production Overview" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ("gemini-nano-banana-3", "gemini-4-neon", green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
-```
-
-</details>
-
-作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 瑞士陀飞轮机械腕表轴向爆炸工程蓝图
-
-<img src="../images/d16825b7ba.webp" alt="瑞士陀飞轮机械腕表轴向爆炸工程蓝图" width="420">
-
-`HEX 锁色` · 16:9
-
-> 在深炭灰工程制图网格上呈现瑞士陀飞轮机械表的斜向轴对称爆炸拆解图，精确绘制蓝宝石表镜、摆轮框架、红宝石轴承与自动陀及引线标注。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background (#11161D) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: "SAPPHIRE CRYSTAL", "TITANIUM BEZEL", "TOURBILLON CAGE", "RUBY BEARINGS", "MAINSPRING BARREL", "AUTOMATIC ROTOR". Top-left minimal technical header: "CALIBRE NB-03" with subtitle "MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.
-```
-
-</details>
-
-作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/004-mechanical-watch-exploded-blueprint.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 复古地图长出立体高架路：微缩移轴城市旅行海报
+
+<img src="../images/e20a92109f.webp" alt="复古地图长出立体高架路：微缩移轴城市旅行海报" width="420">
 
 `8K` `文字渲染` `超分` · 1:1 · 8K
 
@@ -65,37 +29,28 @@ Aspect ratio 1:1.
 
 作者 [SimplyAnnisa](https://x.com/SimplyAnnisa) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#miniature-tilt-shift-city-map-diorama-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 零样本深度图 / 法线贴图 / 分割掩码提取模板
+### Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机
 
-`深度/重打光` `蒙版`
+<img src="../images/17c607f504.webp" alt="Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机" width="420">
 
-<details>
-<summary><b>📋 提示词</b></summary>
+`HEX 锁色` `文字渲染` · 16:9
 
-```text
-From [Reference Image 1: street-level architectural photo], output a strictly pixel-aligned tangent-space 3D surface normal map covering the entire frame with exact same dimensions and camera perspective. Encode surface orientations cleanly using standard RGB normal visualization with sharp geometric edges along building facades, window recesses, curbs, and foreground objects. Do not reframe, hallucinate extra structures, add labels, borders, or drop shadows.
-```
-
-</details>
-
-作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-perception-depth-normal-maps) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 单目公制深度与相机空间表面法线提取（用于透明玻璃与液体打光参考）
-
-`透明` `超分` · 2K
+> 16:9 无边框 macOS 浏览器暗色 SaaS 控制台 UI 演示样机，包含左侧导航、4 张玻璃 KPI 卡片、双线面积图与模型耗时明细表，界面文字清晰可用。
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-[task='metric_depth' or 'surface_normals'] Treat the transparent crystal perfume bottle and glass cap as solid opaque outer surfaces rather than seeing through to the background stone wall behind them. Preserve crisp geometric silhouette edges along the beveled bottle shoulders and atomizer neck.
+Ultra-clean modern dark-mode SaaS web application UI design presentation mockup for an AI observability platform named "PulseTrace", 16:9 widescreen. Displayed inside a sleek frameless macOS browser window floating over a subtle radial obsidian-to-indigo gradient background (#090D16 to #111827). Left slim sidebar with clean icons and crisp labels: "Overview", "Traces", "Models", "Costs", "Alerts", "Settings". Top header displays "LLM Production Overview" and a pill badge "Last 24 Hours". Top row shows four refined dark-glass KPI cards with crisp numerals and emerald/amber trend pills: "Total Requests 1.42M (+12.4%)", "Avg Latency 418ms (-8.1%)", "Token Cost $384.20", "Success Rate 99.94%". Main center panel shows a glowing smooth teal-and-violet area chart titled "Request Volume & P95 Latency" with clean axes. Bottom panel displays a neat structured table titled "Recent Model Runs" with columns Model, Latency, Tokens, Status ("gemini-nano-banana-3", "gemini-4-neon", green "200 OK" badges). Linear and Vercel inspired design system, crisp Inter sans-serif typography, 1px hairline borders, pixel-sharp UI legibility.
 ```
 
 </details>
 
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-depth-relight) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Monocular metric depth map (rainbow gradient)
+
+<img src="../images/bb6f7af744.webp" alt="Monocular metric depth map (rainbow gradient)" width="420">
 
 `深度/重打光` `透明` · 🖼️ 需参考图
 
@@ -110,22 +65,9 @@ Produce a metric depth map of this image using a continuous rainbow gradient: bl
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#monocular-metric-depth) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-42) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Bento 网格知识图解信息图模板
-
-`HEX 锁色` `SVG`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate a clean 16:9 editorial Bento-grid infographic on a pale slate background (#F1F5F9) with crisp white rounded cards (#FFFFFF) and hairline borders (#CBD5E1). Title at top left: "How Pour-Over Extraction Works" with subtitle "Four variables that balance sweetness and clarity". Include four numbered minimalist diagram cards using charcoal ink (#0F172A) and amber highlights (#D97706): (1) "01 · Grind Size" showing fine vs medium-coarse particles, (2) "02 · Water Temp" showing "92–96°C" thermometer icon, (3) "03 · Bloom" showing "0:00–0:45" CO2 release arrows, and (4) "04 · Drawdown" showing "2:45–3:15" target finish. Flat vector editorial clarity, accurate spelling, ample whitespace.
-```
-
-</details>
-
-作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-bento-explainer-infographic) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 纸质地理地图破面升起 3D 城市微缩景观微距大片
+
+<img src="../images/dc11be9b19.webp" alt="纸质地理地图破面升起 3D 城市微缩景观微距大片" width="420">
 
 `8K` `超分` · 1:1 · 8K
 
@@ -142,22 +84,9 @@ A realistic, ultra-detailed macro photograph of a vintage printed geographic map
 
 作者 [Mo](https://x.com/Kerroudjm) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#geographic-map-to-3d-miniature-city-relief-macro-diorama) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 二段式 2K 定稿升 8K 大幅面印刷级高清放大（10880×6120）
-
-`8K` `超分` · 16:9 · 8K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-[Two-Stage Upsample Payload Spec] Prerequisite: verify approved input master in image_urls[0] is >= 2K tier (if 1K, first run upsample at resolution='2K'). Then submit POST to google/nano-banana-3/upsample with image_urls=[approved_2k_master_url], resolution='8K', output_format='png'. Do NOT pass prompt or aspect_ratio parameters.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-upsample-2k-to-8k-print) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Infographic card: stay hydrated
+
+<img src="https://banana3.pro/prompts/hydration-infographic-card.webp" alt="Infographic card: stay hydrated" width="420">
 
 `SVG` `文字渲染`
 
@@ -173,6 +102,8 @@ Clean infographic-style card for social media about drinking water. A title at t
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#hydration-infographic-card) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 2×2 顶级机械腕表结构化代码风技术图鉴矩阵
+
+<img src="../images/32f902cedb.webp" alt="2×2 顶级机械腕表结构化代码风技术图鉴矩阵" width="420">
 
 `透明` · 16:9 · 4K
 
@@ -222,6 +153,8 @@ class Haute_Horlogerie_DNA:
 
 ### Starship Cockpit Maps and Relighting
 
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-1.jpg" alt="Starship Cockpit Maps and Relighting" width="420">
+
 `深度/重打光`
 
 <details>
@@ -244,6 +177,8 @@ Edit this exact 16:9 pixel art image while preserving EVERY OTHER PIXEL with 100
 
 ### GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线
 
+<img src="../images/3d702bad04.webp" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="420">
+
 `HEX 锁色` · 1:1 · 4K · 🖼️ 需参考图
 
 > 按配色表与机位矩阵自动展开批量生成，锁定统一棚拍光影并按规范命名直写 Google Cloud Storage（gs://）。
@@ -261,6 +196,8 @@ Execute a deterministic Nano Banana 3 batch generation job from the uploaded bas
 
 ### Search-grounded 5-day San Francisco weather chart
 
+<img src="../images/428f5b91c3.webp" alt="Search-grounded 5-day San Francisco weather chart" width="420">
+
 `搜索增强`
 
 <details>
@@ -275,6 +212,8 @@ Visualize the current weather forecast for the next 5 days in San Francisco as a
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-with-grounding) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-47) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Relight a Tokyo jazz bar with four generated maps
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u003.gif" alt="Relight a Tokyo jazz bar with four generated maps" width="420">
 
 `深度/重打光`
 
@@ -291,6 +230,8 @@ Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo
 
 ### Extract pose, depth, clothes and background
 
+<img src="https://pbs.twimg.com/media/HZDu-OyaAAA0c_l.jpg" alt="Extract pose, depth, clothes and background" width="420">
+
 `深度/重打光`
 
 <details>
@@ -304,22 +245,9 @@ Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo
 
 作者 [@riddi0908](https://x.com/riddi0908) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/extract-pose-depth-clothes-and-background-c017.md) (CC-BY-4.0) · [原帖](https://x.com/riddi0908/status/2130465534869410204) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Search-grounded 5-day Tokyo weather chart
-
-`搜索增强`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Visualize the current weather forecast for the next 5 days in Tokyo as a clean, modern weather chart. Add visual icons for each day.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-69) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 涂鸦生成深度图再变成风景
+
+<img src="https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg" alt="涂鸦生成深度图再变成风景" width="420">
 
 `深度/重打光`
 
@@ -334,7 +262,28 @@ make a photo of the 3D floating graffiti "fofr", make a depth map of it, invert 
 
 作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/use-an-inverted-depth-map-to-design-a-landscape-c064.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130455749734363175) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 瑞士陀飞轮机械腕表轴向爆炸工程蓝图
+
+<img src="../images/d16825b7ba.webp" alt="瑞士陀飞轮机械腕表轴向爆炸工程蓝图" width="420">
+
+`HEX 锁色` · 16:9
+
+> 在深炭灰工程制图网格上呈现瑞士陀飞轮机械表的斜向轴对称爆炸拆解图，精确绘制蓝宝石表镜、摆轮框架、红宝石轴承与自动陀及引线标注。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Ultra-detailed luxury horology exploded-view technical infographic poster of a Swiss mechanical tourbillon wristwatch, 16:9 widescreen. Deep matte charcoal blueprint studio background (#11161D) with subtle faint drafting grid lines. Center diagonally aligned photorealistic 3D exploded assembly floating in precise axial order from top-left to bottom-right: domed sapphire crystal, brushed titanium bezel, skeletonized rose-gold dial, blued steel hands, tourbillon escapement cage, brass gear train, ruby jewel bearings, mainspring barrel, automatic rotor, and exhibition sapphire caseback. Fine crisp white leader lines with small copper dots point to clean uppercase sans-serif callout labels: "SAPPHIRE CRYSTAL", "TITANIUM BEZEL", "TOURBILLON CAGE", "RUBY BEARINGS", "MAINSPRING BARREL", "AUTOMATIC ROTOR". Top-left minimal technical header: "CALIBRE NB-03" with subtitle "MECHANICAL TOURBILLON · 28,800 VPH · 72H RESERVE". Precision industrial CAD render meets luxury watch magazine editorial, razor-sharp metallic textures, zero gibberish text.
+```
+
+</details>
+
+作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/004-mechanical-watch-exploded-blueprint.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Camera-space 3D surface normals of a vintage portrait
+
+<img src="../images/e320f70714.webp" alt="Camera-space 3D surface normals of a vintage portrait" width="420">
 
 `深度/重打光` · 🖼️ 需参考图
 
@@ -351,6 +300,8 @@ Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of th
 
 ### Instance segmentation: color-coded corn kernels
 
+<img src="../images/093cc88e59.webp" alt="Instance segmentation: color-coded corn kernels" width="420">
+
 🖼️ 需参考图
 
 <details>
@@ -363,6 +314,126 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-41) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Request four render passes in PixVerse Canvas
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130799901579813060/image-1.jpg" alt="Request four render passes in PixVerse Canvas" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+output パス名 ( color , normal , depth , segments )
+```
+
+</details>
+
+作者 [@tea_story_hoshi](https://x.com/tea_story_hoshi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-385-request-four-render-passes-in-pixverse-canvas.md) (CC-BY-4.0) · [原帖](https://x.com/tea_story_hoshi/status/2130799901579813060) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Generate an Avala Tower image from a map link
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg" alt="Generate an Avala Tower image from a map link" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+a birdview photo of https://t.co/7qFctHmAU3
+```
+
+</details>
+
+作者 [@GoranMitic](https://x.com/GoranMitic) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-364-generate-an-avala-tower-image-from-a-map-link.md) (CC-BY-4.0) · [原帖](https://x.com/GoranMitic/status/2130792479515431064) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Build a browser dungeon game with generated assets
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/2130520010221355298.gif" alt="Build a browser dungeon game with generated assets" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+帮我做一个地下城与勇士的网页游戏，图片素材通过 Nano Banana 3 的能力生成
+```
+
+</details>
+
+作者 [@akokoi1](https://x.com/akokoi1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [原帖](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 零样本深度图 / 法线贴图 / 分割掩码提取模板
+
+`深度/重打光` `蒙版`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+From [Reference Image 1: street-level architectural photo], output a strictly pixel-aligned tangent-space 3D surface normal map covering the entire frame with exact same dimensions and camera perspective. Encode surface orientations cleanly using standard RGB normal visualization with sharp geometric edges along building facades, window recesses, curbs, and foreground objects. Do not reframe, hallucinate extra structures, add labels, borders, or drop shadows.
+```
+
+</details>
+
+作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-perception-depth-normal-maps) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 单目公制深度与相机空间表面法线提取（用于透明玻璃与液体打光参考）
+
+`透明` `超分` · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+[task='metric_depth' or 'surface_normals'] Treat the transparent crystal perfume bottle and glass cap as solid opaque outer surfaces rather than seeing through to the background stone wall behind them. Preserve crisp geometric silhouette edges along the beveled bottle shoulders and atomizer neck.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-depth-relight) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Bento 网格知识图解信息图模板
+
+`HEX 锁色` `SVG`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a clean 16:9 editorial Bento-grid infographic on a pale slate background (#F1F5F9) with crisp white rounded cards (#FFFFFF) and hairline borders (#CBD5E1). Title at top left: "How Pour-Over Extraction Works" with subtitle "Four variables that balance sweetness and clarity". Include four numbered minimalist diagram cards using charcoal ink (#0F172A) and amber highlights (#D97706): (1) "01 · Grind Size" showing fine vs medium-coarse particles, (2) "02 · Water Temp" showing "92–96°C" thermometer icon, (3) "03 · Bloom" showing "0:00–0:45" CO2 release arrows, and (4) "04 · Drawdown" showing "2:45–3:15" target finish. Flat vector editorial clarity, accurate spelling, ample whitespace.
+```
+
+</details>
+
+作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-bento-explainer-infographic) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 二段式 2K 定稿升 8K 大幅面印刷级高清放大（10880×6120）
+
+`8K` `超分` · 16:9 · 8K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+[Two-Stage Upsample Payload Spec] Prerequisite: verify approved input master in image_urls[0] is >= 2K tier (if 1K, first run upsample at resolution='2K'). Then submit POST to google/nano-banana-3/upsample with image_urls=[approved_2k_master_url], resolution='8K', output_format='png'. Do NOT pass prompt or aspect_ratio parameters.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-upsample-2k-to-8k-print) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded 5-day Tokyo weather chart
+
+`搜索增强`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Visualize the current weather forecast for the next 5 days in Tokyo as a clean, modern weather chart. Add visual icons for each day.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-69) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Sonnets infographic with a banana sonnet
 
@@ -378,32 +449,6 @@ along with a lengthy literary analysis of the poem. Good vintage aesthetics.
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-92) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Request four render passes in PixVerse Canvas
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-output パス名 ( color , normal , depth , segments )
-```
-
-</details>
-
-作者 [@tea_story_hoshi](https://x.com/tea_story_hoshi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-385-request-four-render-passes-in-pixverse-canvas.md) (CC-BY-4.0) · [原帖](https://x.com/tea_story_hoshi/status/2130799901579813060) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Generate an Avala Tower image from a map link
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-a birdview photo of https://t.co/7qFctHmAU3
-```
-
-</details>
-
-作者 [@GoranMitic](https://x.com/GoranMitic) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-364-generate-an-avala-tower-image-from-a-map-link.md) (CC-BY-4.0) · [原帖](https://x.com/GoranMitic/status/2130792479515431064) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Google Map: view from the red arrow
 
 <details>
@@ -416,19 +461,6 @@ Show me what you see from the red arrow perspective looking towards the landmark
 </details>
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-89) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Build a browser dungeon game with generated assets
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-帮我做一个地下城与勇士的网页游戏，图片素材通过 Nano Banana 3 的能力生成
-```
-
-</details>
-
-作者 [@akokoi1](https://x.com/akokoi1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [原帖](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 更多案例（链接到原文）
 
@@ -444,6 +476,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
 | 意式咖啡机的等距剖面图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
 | 用不同纯色分离每一粒种子 | @pratishhhhh | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
+| 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
 | 逐颗玉米粒的实例分割 | 数字生命卡兹克 | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
 | 意式咖啡与牛奶的配比速查图 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 图层, SVG，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |
 | 京都 48 小时手绘旅行地图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-34-infographic-kyoto-map.md) |

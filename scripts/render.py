@@ -131,7 +131,8 @@ def card(c, lang, depth=0):
     up = "../" * depth
     out = ["### %s" % title_of(c, lang).replace("\n", " "), ""]
     if c.get("image"):
-        out += ['<img src="%s%s" alt="%s" width="420">' % (up, c["image"], title_of(c, lang).replace('"', "'")), ""]
+        src_img = c["image"] if c["image"].startswith("https://") else up + c["image"]
+        out += ['<img src="%s" alt="%s" width="420">' % (src_img, title_of(c, lang).replace('"', "'")), ""]
     meta = [caps_text(c.get("capabilities", []), lang)]
     if c.get("aspect_ratio"):
         meta.append(c["aspect_ratio"])

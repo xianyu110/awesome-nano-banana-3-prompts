@@ -6,6 +6,8 @@
 
 ### 85mm 超微距实拍质感：藏在真实发丝间的微型城市
 
+<img src="../images/275c7d1442.webp" alt="85mm 超微距实拍质感：藏在真实发丝间的微型城市" width="420">
+
 `8K` `超分` · 3:4 · 8K
 
 > 无任何 CGI 塑料光泽，真实还原额头毛孔、发根肌理、略显斑驳的微型建筑与穿梭在发丝街道间的微小行人。
@@ -22,6 +24,8 @@ Macro photograph of a miniature city hidden in human hair, clearly on a real hum
 作者 [krafterlab](https://x.com/krafterlab) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#hyper-macro-miniature-city-in-human-hair) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 《清明上河图》散点透视现代都市超高密度绢本长卷
+
+<img src="../images/6e8db7f337.webp" alt="《清明上河图》散点透视现代都市超高密度绢本长卷" width="420">
 
 `8K` `超分` · 21:9 · 8K
 
@@ -41,6 +45,23 @@ Human Activity: The Riverwalk and sidewalks by the bridge are crowded with hundr
 
 作者 [dotey](https://x.com/dotey) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#qingming-scroll-modern-city-ultra-panorama) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Da Vinci-style anatomical Monarch butterfly (up to 8K)
+
+<img src="../images/5e008b3585.webp" alt="Da Vinci-style anatomical Monarch butterfly (up to 8K)" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Da Vinci style anatomical sketch of a dissected Monarch butterfly. Detailed drawings of the head, wings, and legs on textured parchment with notes in English.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#generate-4k-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-49) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Da Vinci-style Monarch butterfly (resolution settings)
 
 `8K`
@@ -55,21 +76,6 @@ Da Vinci style anatomical sketch of a dissected Monarch butterfly on textured pa
 </details>
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-66) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Da Vinci-style anatomical Monarch butterfly (up to 8K)
-
-`8K`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Da Vinci style anatomical sketch of a dissected Monarch butterfly. Detailed drawings of the head, wings, and legs on textured parchment with notes in English.
-```
-
-</details>
-
-作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#generate-4k-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-49) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Alpine cabin: 1K draft, refine, then direct 4K upscale
 

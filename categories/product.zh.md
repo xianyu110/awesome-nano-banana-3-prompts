@@ -23,6 +23,23 @@ Minimalist editorial studio flat-lay photograph on a pure matte off-white surfac
 
 作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/007-minimalist-packaging-lineart-blend.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Coffee bag with spilled beans
+
+<img src="https://banana3.pro/prompts/coffee-bag-dark-roast.webp" alt="Coffee bag with spilled beans" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Product photograph of a stand-up matte black coffee bag with a simple cream paper label that reads "DARK ROAST" in clean serif capitals, and nothing else printed on it. The bag stands on a dark wooden counter with roasted coffee beans spilling from a small scoop in front of it, a ceramic cup of black coffee steaming to one side. Moody morning window light, rich browns, natural texture on the beans and paper. No other text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#coffee-bag-dark-roast) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 无线耳机爆炸图结构卖点详情页主图
 
 <img src="../images/4a2ae1db14.webp" alt="无线耳机爆炸图结构卖点详情页主图" width="420">
@@ -42,22 +59,9 @@ Ultra-clean studio commercial product render showing an exploded mechanical view
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-exploded-tech-earbuds) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Coffee bag with spilled beans
-
-`文字渲染`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Product photograph of a stand-up matte black coffee bag with a simple cream paper label that reads "DARK ROAST" in clean serif capitals, and nothing else printed on it. The bag stands on a dark wooden counter with roasted coffee beans spilling from a small scoop in front of it, a ceramic cup of black coffee steaming to one side. Moody morning window light, rich browns, natural texture on the beans and paper. No other text.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#coffee-bag-dark-roast) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Generate a brand-specific authenticity card
+
+<img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="Generate a brand-specific authenticity card" width="420">
 
 `文字渲染`
 
@@ -86,22 +90,9 @@ Camera & Composition: Shot straight overhead on a medium-format camera with a 10
 
 作者 [@AmirMushich](https://x.com/AmirMushich) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-brand-specific-authenticity-card-c062.md) (CC-BY-4.0) · [原帖](https://x.com/AmirMushich/status/2130392121224081425) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Amazon KDP 涂色书纯净黑白线稿内页（零灰阶阴影 · 适配 4K 300 DPI 打印）
-
-`HEX 锁色` · 3:4 · 2K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Black-and-white adult coloring book interior page illustration, 3:4 portrait trim with generous clean white outer page margins. Subject: a cozy enchanted apothecary greenhouse filled with labeled botanical apothecary jars, hanging terracotta planters, climbing ivy vines, and a sleeping tabby cat on a wooden potting bench. Render strictly in crisp, uniform-weight solid black ink outlines (#000000) on a pure flat white background (#FFFFFF) with completely closed enclosed regions ready for markers or colored pencils. Strictly NO grayscale shading, NO gradients, NO crosshatching, NO filled black shadows, NO stippling, and NO borders.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-coloring-300dpi) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Lipstick trio on rose acrylic
+
+<img src="https://banana3.pro/prompts/lipstick-trio-rose-acrylic.webp" alt="Lipstick trio on rose acrylic" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -116,6 +107,8 @@ Beauty product photograph of three unbranded lipsticks in brushed gold cases, un
 
 ### Granola bar packaging shot
 
+<img src="https://banana3.pro/prompts/granola-bar-packaging.webp" alt="Granola bar packaging shot" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -129,6 +122,8 @@ Packaging photograph for a fictional snack. A single granola bar in a matte kraf
 
 ### Headphones on pastel color blocks
 
+<img src="https://banana3.pro/prompts/beige-headphones-color-blocks.webp" alt="Headphones on pastel color blocks" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -141,6 +136,8 @@ Playful tech product photograph of over-ear wireless headphones in matte sand-be
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#beige-headphones-color-blocks) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Combine a dress image and a model image
+
+<img src="../images/98363582a2.webp" alt="Combine a dress image and a model image" width="420">
 
 🖼️ 需参考图
 
@@ -156,6 +153,8 @@ Create a professional e-commerce fashion photo. Take the blue floral dress from 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-advanced-composition-combining-multiple-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-60) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Art-direct a macro product photograph
+
+<img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="Art-direct a macro product photograph" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -194,6 +193,8 @@ Authentic photographic rendering: natural optical micro-contrast, true lens phys
 
 ### Sneaker on a concrete pedestal
 
+<img src="https://banana3.pro/prompts/sneaker-concrete-pedestal.webp" alt="Sneaker on a concrete pedestal" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -206,6 +207,8 @@ Product hero shot of a chunky running sneaker in off-white mesh with pale lilac 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sneaker-concrete-pedestal) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### White leather sneaker on grey
+
+<img src="https://banana3.pro/showcase/sneaker.webp" alt="White leather sneaker on grey" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -220,6 +223,8 @@ Studio product photo of a single plain white leather low-top sneaker with no log
 
 ### Green-dial watch on wet slate
 
+<img src="https://banana3.pro/prompts/green-dial-watch-slate.webp" alt="Green-dial watch on wet slate" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -232,6 +237,8 @@ Luxury product photograph of a minimalist stainless steel wristwatch with a deep
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#green-dial-watch-slate) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Skincare flat lay with eucalyptus
+
+<img src="https://banana3.pro/prompts/skincare-flatlay-eucalyptus.webp" alt="Skincare flat lay with eucalyptus" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -246,6 +253,8 @@ Top-down flat lay for a skincare brand's social feed: a frosted glass dropper bo
 
 ### Amber perfume bottle in desert light
 
+<img src="https://banana3.pro/prompts/amber-perfume-desert-light.webp" alt="Amber perfume bottle in desert light" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -259,6 +268,8 @@ Fragrance campaign still life of a heavy faceted glass perfume bottle filled wit
 
 ### Studio product shot of a matte black ceramic mug
 
+<img src="../images/f603e85ae4.webp" alt="Studio product shot of a matte black ceramic mug" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -270,6 +281,21 @@ A high-resolution, studio-lit product photograph of a minimalist ceramic coffee 
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-product-mockups-commercial-photography) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-53) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Amazon KDP 涂色书纯净黑白线稿内页（零灰阶阴影 · 适配 4K 300 DPI 打印）
+
+`HEX 锁色` · 3:4 · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Black-and-white adult coloring book interior page illustration, 3:4 portrait trim with generous clean white outer page margins. Subject: a cozy enchanted apothecary greenhouse filled with labeled botanical apothecary jars, hanging terracotta planters, climbing ivy vines, and a sleeping tabby cat on a wooden potting bench. Render strictly in crisp, uniform-weight solid black ink outlines (#000000) on a pure flat white background (#FFFFFF) with completely closed enclosed regions ready for markers or colored pencils. Strictly NO grayscale shading, NO gradients, NO crosshatching, NO filled black shadows, NO stippling, and NO borders.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-coloring-300dpi) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ## 更多案例（链接到原文）
 
 _这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
@@ -279,7 +305,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 窗光里的陶土色面霜罐 | @Peter05704721 (hx23840) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/04-ecommerce-packaging-logo-lock.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/terra-skincare-jar.md) |
 | 镜子前的书桌静物 | @Peter05704721 (hx23840) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/07-strict-spatial-logic-reflection.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/mirror-on-a-desk.md) |
 | 把餐巾纸草图变成写实工业产品渲染图 | @halshin (hal-shin) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/37-sketch-to-render-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-37-sketch-to-render.md) |
-| 墨水茶杯与镜中倒影 | @vectro | 产品与电商案例，完整提示词见原文。 | [原帖](https://x.com/vectro/status/2130523745999565283) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ink-filled-teacup-and-its-mirror-reflection.md) |
+| 墨水茶杯与镜中倒影 | @vectro | 产品与电商案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/vectro/status/2130523745999565283) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ink-filled-teacup-and-its-mirror-reflection.md) |
 | 钟表匠腕上的机械表 | @Peter05704721 (hx23840) | 产品与电商案例，涉及 8K，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/02-8k-skin-and-watch-macro.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/watchmaker-wrist.md) |
 | 夜色里的奢华衣帽间 | [@DavidLi36143625](https://x.com/DavidLi36143625) | 产品与电商案例，涉及 透明，完整提示词见原文。 | [原帖](https://x.com/DavidLi36143625/status/2130364982282043650) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0013) |
 | 口袋大小的模块合成器 | @halshin (hal-shin) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/08-modular-synth-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-08-modular-synth.md) |

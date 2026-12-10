@@ -4,26 +4,9 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-### 四色精准锁控品牌周边平拍套装
-
-<img src="../images/1a97610b93.webp" alt="四色精准锁控品牌周边平拍套装" width="420">
-
-`HEX 锁色` `多图参考` · 4:3 · 4K
-
-> 生成帆布袋、徽章、笔记本与咖啡杯组成的完整品牌周边平拍图，4 个品牌色号在所有物料上高度统一。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Overhead editorial flat-lay of a cohesive startup brand merchandise kit arranged on a matte warm stone surface (#E7E5E4). Items include a heavy canvas tote bag, a hardcover notebook, an insulated tumbler, and a woven lanyard. Lock brand colors consistently across every item: primary ink black (#18181B), signature acid yellow (#EAB308), crisp off-white (#FAFAF9), and slate gray (#52525B). Print the geometric wordmark 'BANANA LABS' in Futura Bold on the tote and notebook cover with natural fabric and paper embossing. Soft even overhead daylight, crisp commercial brand-book aesthetic.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/brand-control.json#brand-merch-tote-flatlay) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报
+
+<img src="../images/00dd89a9ac.webp" alt="日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报" width="420">
 
 `图层` `多图参考` `文字渲染` · 16:9 · 2K · 🖼️ 需参考图
 
@@ -41,6 +24,8 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 作者 [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-floating-island-multilang) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 赛博朋克机能风动漫黑客少女全套角色设定表
+
+<img src="../images/f065a0bf30.webp" alt="赛博朋克机能风动漫黑客少女全套角色设定表" width="420">
 
 `图层` `多图参考` `文字渲染` · 4:3 · 4K
 
@@ -63,6 +48,8 @@ Highly polished cel shading, crisp lineart, soft glow effects, intricate clothin
 
 ### 深海打捞员角色全套正交三视图 + 特写与三表情设定表
 
+<img src="../images/15624c70cf.webp" alt="深海打捞员角色全套正交三视图 + 特写与三表情设定表" width="420">
+
 `HEX 锁色` `多图参考` · 4:3 · 4K
 
 > 中性灰棚拍底板上严格对齐呈现正/侧/背全身三视图、面部高清特写与平静/浅笑/愤怒三表情，装备与五官跨视角 100% 锁定。
@@ -78,7 +65,28 @@ Production-grade realistic character concept turnaround sheet for "WREN — DEEP
 
 作者 [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#deep-sea-salvage-diver-character-turnaround) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 四色精准锁控品牌周边平拍套装
+
+<img src="../images/1a97610b93.webp" alt="四色精准锁控品牌周边平拍套装" width="420">
+
+`HEX 锁色` `多图参考` · 4:3 · 4K
+
+> 生成帆布袋、徽章、笔记本与咖啡杯组成的完整品牌周边平拍图，4 个品牌色号在所有物料上高度统一。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Overhead editorial flat-lay of a cohesive startup brand merchandise kit arranged on a matte warm stone surface (#E7E5E4). Items include a heavy canvas tote bag, a hardcover notebook, an insulated tumbler, and a woven lanyard. Lock brand colors consistently across every item: primary ink black (#18181B), signature acid yellow (#EAB308), crisp off-white (#FAFAF9), and slate gray (#52525B). Print the geometric wordmark 'BANANA LABS' in Futura Bold on the tote and notebook cover with natural fabric and paper embossing. Soft even overhead daylight, crisp commercial brand-book aesthetic.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/brand-control.json#brand-merch-tote-flatlay) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）
+
+<img src="../images/1e672a0eb3.webp" alt="商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）" width="420">
 
 `多图参考` `文字渲染` · 4:3 · 4K · 🖼️ 需参考图
 
@@ -96,6 +104,8 @@ Create a 360° product turnaround reference sheet of the exact physical object i
 作者 [Simone Canc](https://x.com/simonecanciello) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#8-angle-360-degree-product-turnaround-sheet-2x4-grid) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）
+
+<img src="../images/4a6f2dbe61.webp" alt="手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）" width="420">
 
 `图层` `多图参考` · 16:9 · 4K · 🖼️ 需参考图
 
@@ -136,6 +146,8 @@ Language: Chinese and English labels.
 
 ### 12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）
 
+<img src="../images/bb60fb716f.webp" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="420">
+
 `多图参考` `文字渲染` · 16:9 · 4K · 🖼️ 需参考图
 
 > 一次绑定 12 张产品多角度、品牌色板与美术参考图，确保整套新品发布海报与陈列图零 Logo 漂移。
@@ -152,6 +164,8 @@ Synthesize an editorial hero visual set inside a sunlit architectural pop-up fla
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#multi-ref-12img-brand-campaign-suite) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）
+
+<img src="../images/fb682fab79.webp" alt="凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）" width="420">
 
 `多图参考` `文字渲染` · 16:9 · 4K
 
@@ -170,6 +184,8 @@ Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper 
 
 ### Character consistency: profile view of a man
 
+<img src="../images/0f9942a6c9.webp" alt="Character consistency: profile view of a man" width="420">
+
 `多图参考` · 🖼️ 需参考图
 
 <details>
@@ -184,6 +200,8 @@ A studio portrait of this man against white, in profile looking right
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#7-character-consistency-360-view) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-63) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）
+
+<img src="../images/167c429e86.webp" alt="单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）" width="420">
 
 `多图参考` · 4:3 · 4K · 🖼️ 需参考图
 
@@ -210,22 +228,9 @@ Costume design (Costume Design)
 
 作者 [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#complete-character-concept-design-bible) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 多参考图显式标注的人物 + 商品实拍模板
-
-`多图参考`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: ceramic travel tumbler], and [Reference Image 3: sunlit Nordic bakery counter], generate a candid waist-up lifestyle photograph of the exact person from Image 1 smiling naturally while holding the tumbler from Image 2 near chest height with the printed logo facing the camera. Dress them in a relaxed charcoal knit sweater. Shoot on a 35mm documentary lens with warm morning light streaming across the counter from Image 3, natural skin texture without plastic smoothing, and slight background bokeh. Preserve the person's facial structure, glasses, and the tumbler's exact proportions and label.
-```
-
-</details>
-
-作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-multi-ref-character-product) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）
+
+<img src="../images/5123b9df8a.webp" alt="多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）" width="420">
 
 `多图参考` · 16:9 · 4K · 🖼️ 需参考图
 
@@ -244,6 +249,8 @@ A model is posing and leaning against a pink bmw. She is wearing the following i
 
 ### 多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一
 
+<img src="../images/62600347eb.webp" alt="多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一" width="420">
+
 `多图参考` · 16:9 · 2K · 🖼️ 需参考图
 
 > 传入人物实拍、暖黄石雕质感与青灰混凝土台阶多张参考图，产出同体系杂志级三联大片。
@@ -261,6 +268,8 @@ Bind up to 14 brand art-direction references (warm editorial portrait lighting, 
 
 ### 午夜厨房胶片人像
 
+<img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="午夜厨房胶片人像" width="420">
+
 `HEX 锁色`
 
 <details>
@@ -277,6 +286,8 @@ Tight close-up of him sitting alone at a kitchen table after midnight, looking s
 
 ### Office group photo from up to 14 reference images
 
+<img src="../images/bcb982926f.webp" alt="Office group photo from up to 14 reference images" width="420">
+
 `多图参考`
 
 <details>
@@ -291,6 +302,8 @@ An office group photo of these people, they are making funny faces.
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-46) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）
+
+<img src="../images/e61e4286a7.webp" alt="RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）" width="420">
 
 `多图参考` · 4:3 · 4K · 🖼️ 需参考图
 
@@ -309,6 +322,8 @@ Game design illustration. Based on the reference image, create four versions of 
 
 ### 影视制作级 24 格超写实人物一致性总设定表（Character Bible）
 
+<img src="../images/e7992d07db.webp" alt="影视制作级 24 格超写实人物一致性总设定表（Character Bible）" width="420">
+
 `多图参考` · 1:1 · 4K · 🖼️ 需参考图
 
 > 从单张人像照片一键扩展出全套影视级人物锁定参考板，涵盖多角度头肩/全身三视图、五官与材质微距、服饰平铺、表情条与肤色色卡。
@@ -326,6 +341,8 @@ Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using th
 
 ### Clay cactus character
 
+<img src="https://banana3.pro/prompts/clay-cactus-character.webp" alt="Clay cactus character" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -338,6 +355,8 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Keep a character’s identity in a 1970s portrait
+
+<img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait" width="420">
 
 🖼️ 需参考图
 
@@ -354,6 +373,8 @@ Transform my attached character into an ultra-realistic 1970s-style photograph. 
 
 ### 3-panel noir comic from a character image
 
+<img src="../images/a6f41fbcbc.webp" alt="3-panel noir comic from a character image" width="420">
+
 🖼️ 需参考图
 
 <details>
@@ -367,6 +388,21 @@ Make a 3 panel comic in a gritty, noir art style with high-contrast black and wh
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#6-sequential-art-comic-panel-storyboard) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-55) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 多参考图显式标注的人物 + 商品实拍模板
+
+`多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: ceramic travel tumbler], and [Reference Image 3: sunlit Nordic bakery counter], generate a candid waist-up lifestyle photograph of the exact person from Image 1 smiling naturally while holding the tumbler from Image 2 near chest height with the printed logo facing the camera. Dress them in a relaxed charcoal knit sweater. Shoot on a 35mm documentary lens with warm morning light streaming across the counter from Image 3, natural skin texture without plastic smoothing, and slight background bokeh. Preserve the person's facial structure, glasses, and the tumbler's exact proportions and label.
+```
+
+</details>
+
+作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-multi-ref-character-product) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ## 更多案例（链接到原文）
 
 _这些来源没有授权转载提示词原文，这里只列出案例并链接到原文。_
@@ -374,6 +410,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
 | Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 角色终极机甲进化双人海报 | @edizkan_ | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
@@ -381,4 +418,4 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 五帧电影感日落人像组图 | [@harboriis](https://x.com/harboriis) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
 | Reference image rendered as a blackwork calf tattoo | [@RockGrokAI](https://x.com/RockGrokAI) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
-| 三联 Y2K 风时尚写真拼图 | [@john_my07](https://x.com/john_my07) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |
+| 三联 Y2K 风时尚写真拼图 | [@john_my07](https://x.com/john_my07) | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

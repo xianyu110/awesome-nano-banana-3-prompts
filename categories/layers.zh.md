@@ -4,79 +4,9 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-### 5 层高端护肤品广告可编辑场景
-
-<img src="../images/8440fcfe95.webp" alt="5 层高端护肤品广告可编辑场景" width="420">
-
-`HEX 锁色` `图层` `文字渲染` · 3:4 · 4K
-
-> 将洞石展台、磨砂玻璃精华瓶、植物光影、水珠与品牌文案拆分为 5 层，方便设计师在不重绘产品的前提下自由替换文案或挪动瓶身。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Design a luxury botanical skincare campaign key visual optimized for 5-layer decomposition. Layer 1 (Background): warm sunlit travertine stone wall (#EFEAE1) with soft natural studio light. Layer 2 (Pedestal): minimalist fluted travertine plinth centered in the lower third. Layer 3 (Hero Product): a frosted amber glass dropper serum bottle with brushed gold collar standing upright on the plinth, crisp specular highlights. Layer 4 (Atmospheric Overlay): delicate eucalyptus leaf shadow cast across the top-right corner and subtle translucent water mist. Layer 5 (Typography): refined serif headline 'BOTANICA SERUM' in #1F2421 at top center with generous negative space. Ensure clean edges on the bottle and pedestal for lossless layer repositioning.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 分层 SaaS 产品发布等距视觉图
-
-<img src="../images/b7411e4a58.webp" alt="分层 SaaS 产品发布等距视觉图" width="420">
-
-`HEX 锁色` `图层` `SVG` · 16:9 · 2K
-
-> 将深色模式 SaaS 主视觉拆分为渐变背景、悬浮 UI 卡片、玻璃质感徽章与标注层，可直接用于官网视差滚动动效。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate a modern dark-mode SaaS hero illustration structured into 4 distinct layers for web parallax animation. Layer 1 (Background): deep obsidian canvas (#0B0F19) with a soft radial indigo-cyan glow (#3B82F6 to #06B6D4) centered behind the scene. Layer 2 (Main UI Panel): sleek frosted-glass analytics dashboard card tilted slightly in isometric perspective showing clean revenue line chart and metric pills. Layer 3 (Floating Widgets): two smaller detached notification cards ('+42% Conversion', 'Live Sync Active') hovering in the foreground left and right. Layer 4 (Icon Accent): a luminous 3D glass lightning emblem in the upper right. Crisp vector-like edges, zero overlap clutter between layers.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-saas-bento-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 4 层可拆解球鞋首发商业海报
-
-<img src="../images/ec6c39ef87.webp" alt="4 层可拆解球鞋首发商业海报" width="420">
-
-`HEX 锁色` `图层` `文字渲染` · 4:5 · 2K
-
-> 将球鞋首发主视觉自动拆分为背景、悬浮球鞋、动感图形与标题文字 4 个独立图层，背景自动补全，方便直接进 PSD/Figma 调整构图。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a commercial sneaker launch poster structured for 4-layer decomposition (background, hero product, graphic accents, typography). Background layer: minimalist brutalist concrete studio backdrop with soft diagonal sunlight gradient (#F4F1EA to #E2DDD3). Foreground subject layer: a futuristic matte-chalk and cobalt-blue running sneaker floating at a 25-degree tilt with crisp natural contact shadow separated cleanly. Graphic accent layer: thin technical gridlines and a subtle speed-arc ring in #1D4ED8. Typography layer: bold condensed uppercase headline 'AERO PULSE 03' at top-left in #111111 and small spec metadata '218G / CARBON PLATE' at bottom-right. Keep clear spatial separation between subject and text for clean background infilling.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-sneaker-launch-poster) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）
-
-`HEX 锁色` `图层` `SVG` `文字渲染` · 4:5 · 2K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate a 4:5 social performance ad as a self-contained layered SVG with live editable <text> elements and separate named <g> groups using the attached product photo as the centered hero object on a clean #FAF8F5 studio backdrop. Top third centered headline in Inter Bold #111827: "MORNING RITUAL, REFINED". Upper-right price pill in #E04A26 with #FFFFFF text: "SAVE 20%". Bottom centered pill button in #111827 with #FFFFFF text: "Shop Starter Kit". Keep the product pixels untouched inside their own group and include natural soft tabletop contact shadows beneath the product. No other text.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 70 年代复古波普瑞士网格高密度信息海报
+
+<img src="../images/de4b54d41e.webp" alt="70 年代复古波普瑞士网格高密度信息海报" width="420">
 
 `HEX 锁色` `图层` `SVG` `文字渲染` · 16:9 · 4K
 
@@ -159,22 +89,9 @@ Draw CUSTOM flat pop-art illustrations for each concept:
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#retro-pop-swiss-grid-infographic-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Amazon KDP 全包裹封面分层 SVG（含正面主标题、书脊字与背面白底条码框）
-
-`HEX 锁色` `图层` `SVG` · 3:2 · 2K
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): "BOTANICAL COLORING STUDIO" and clean sans-serif subtitle in cream (#FAF5EE): "40 Mindful Greenhouse & Herb Illustrations". On the center vertical Spine, set rotated gold text: "BOTANICAL COLORING STUDIO". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text.
-```
-
-</details>
-
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### KYOTO poster decomposed into 4 registered layers
+
+<img src="../images/523246d047.webp" alt="KYOTO poster decomposed into 4 registered layers" width="420">
 
 `图层` `文字渲染` `透明` · 🖼️ 需参考图
 
@@ -191,6 +108,8 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 ### PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报
 
+<img src="../images/7d80fc93c6.webp" alt="PARIS JAZZ 2026 可编辑分层 SVG 爵士音乐节海报" width="420">
+
 `图层` `SVG` `文字渲染`
 
 <details>
@@ -204,22 +123,47 @@ A minimalist mid-century modern poster for a jazz festival in Paris, bold geomet
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#svg-layering) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-44) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 成品静态广告 4 层自动拆解（用于 4:5 转 9:16 安全区重构与视频动画）
+### 5 层高端护肤品广告可编辑场景
 
-`图层` `文字渲染` `透明` · 2K
+<img src="../images/8440fcfe95.webp" alt="5 层高端护肤品广告可编辑场景" width="420">
+
+`HEX 锁色` `图层` `文字渲染` · 3:4 · 4K
+
+> 将洞石展台、磨砂玻璃精华瓶、植物光影、水珠与品牌文案拆分为 5 层，方便设计师在不重绘产品的前提下自由替换文案或挪动瓶身。
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored.
+Design a luxury botanical skincare campaign key visual optimized for 5-layer decomposition. Layer 1 (Background): warm sunlit travertine stone wall (#EFEAE1) with soft natural studio light. Layer 2 (Pedestal): minimalist fluted travertine plinth centered in the lower third. Layer 3 (Hero Product): a frosted amber glass dropper serum bottle with brushed gold collar standing upright on the plinth, crisp specular highlights. Layer 4 (Atmospheric Overlay): delicate eucalyptus leaf shadow cast across the top-right corner and subtle translucent water mist. Layer 5 (Typography): refined serif headline 'BOTANICA SERUM' in #1F2421 at top center with generous negative space. Ensure clean edges on the bottle and pedestal for lossless layer repositioning.
 ```
 
 </details>
 
-作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 分层 SaaS 产品发布等距视觉图
+
+<img src="../images/b7411e4a58.webp" alt="分层 SaaS 产品发布等距视觉图" width="420">
+
+`HEX 锁色` `图层` `SVG` · 16:9 · 2K
+
+> 将深色模式 SaaS 主视觉拆分为渐变背景、悬浮 UI 卡片、玻璃质感徽章与标注层，可直接用于官网视差滚动动效。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a modern dark-mode SaaS hero illustration structured into 4 distinct layers for web parallax animation. Layer 1 (Background): deep obsidian canvas (#0B0F19) with a soft radial indigo-cyan glow (#3B82F6 to #06B6D4) centered behind the scene. Layer 2 (Main UI Panel): sleek frosted-glass analytics dashboard card tilted slightly in isometric perspective showing clean revenue line chart and metric pills. Layer 3 (Floating Widgets): two smaller detached notification cards ('+42% Conversion', 'Live Sync Active') hovering in the foreground left and right. Layer 4 (Icon Accent): a luminous 3D glass lightning emblem in the upper right. Crisp vector-like edges, zero overlap clutter between layers.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-saas-bento-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）
+
+<img src="../images/cbcc6c0df4.webp" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="420">
 
 `图层` `文字渲染` `透明` · 4:5 · 4K · 🖼️ 需参考图
 
@@ -236,7 +180,28 @@ Perform smart layer decomposition on the uploaded flattened campaign poster, sep
 
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#layer-decomp-campaign-poster-psd-split) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 4 层可拆解球鞋首发商业海报
+
+<img src="../images/ec6c39ef87.webp" alt="4 层可拆解球鞋首发商业海报" width="420">
+
+`HEX 锁色` `图层` `文字渲染` · 4:5 · 2K
+
+> 将球鞋首发主视觉自动拆分为背景、悬浮球鞋、动感图形与标题文字 4 个独立图层，背景自动补全，方便直接进 PSD/Figma 调整构图。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a commercial sneaker launch poster structured for 4-layer decomposition (background, hero product, graphic accents, typography). Background layer: minimalist brutalist concrete studio backdrop with soft diagonal sunlight gradient (#F4F1EA to #E2DDD3). Foreground subject layer: a futuristic matte-chalk and cobalt-blue running sneaker floating at a 25-degree tilt with crisp natural contact shadow separated cleanly. Graphic accent layer: thin technical gridlines and a subtle speed-arc ring in #1D4ED8. Typography layer: bold condensed uppercase headline 'AERO PULSE 03' at top-left in #111111 and small spec metadata '218G / CARBON PLATE' at bottom-right. Keep clear spatial separation between subject and text for clean background infilling.
+```
+
+</details>
+
+作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-sneaker-launch-poster) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 宣纸厚涂微缩景观墨迹 3D 浮雕学术海报
+
+<img src="../images/214c14f974.webp" alt="宣纸厚涂微缩景观墨迹 3D 浮雕学术海报" width="420">
 
 `图层` `文字渲染` · 16:9 · 4K
 
@@ -257,6 +222,8 @@ The main title features artistic calligraphy that is highly eye-catching. The su
 
 ### 半透明潮玩盲盒手办解剖拆解展示图
 
+<img src="../images/2899b4c7aa.webp" alt="半透明潮玩盲盒手办解剖拆解展示图" width="420">
+
 `图层` `透明` · 16:9 · 4K
 
 > 将桌面潮玩手办左右对半分层展示：左侧保留完整涂装外观，右侧切换透明外壳露出精密机械内构并配白色引线标注。
@@ -272,22 +239,9 @@ There is only one [Astro Boy] toy on the table. The toy is displayed split in ha
 
 作者 [ZeroZ_JQ](https://x.com/ZeroZ_JQ) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#half-transparent-collectible-toy-disassembly) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Studio scene (mug + eucalyptus) decomposed into 3 layers
-
-`图层` `透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Decompose this studio photo into 3 separate full-canvas registered layers, keeping every element at its exact original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted studio tabletop and backdrop with the mug and eucalyptus removed, (2) the ceramic coffee mug with its soft contact shadow isolated on a transparent background, and (3) the foreground eucalyptus sprig prop isolated on a transparent background.
-```
-
-</details>
-
-作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-scene-layers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-36) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）
+
+<img src="../images/4d524847de.webp" alt="混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）" width="420">
 
 `图层` `蒙版` · 16:9 · 4K
 
@@ -305,6 +259,8 @@ Travel journal collage, mixed media design, polaroid photo frames, handwritten m
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#mixed-media-travel-journal-collage-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 超写实食物分层悬浮爆炸信息图（带细线文字标注）
+
+<img src="../images/67b9a9039b.webp" alt="超写实食物分层悬浮爆炸信息图（带细线文字标注）" width="420">
 
 `8K` `图层` · 1:1 · 4K
 
@@ -339,6 +295,8 @@ Ultra-detailed food textures, premium commercial aesthetic, 8K.
 
 ### 意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）
 
+<img src="../images/704ec4cdb5.webp" alt="意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）" width="420">
+
 `8K` `图层` · 2:3 · 8K
 
 > 将一杯咖啡按垂直序列悬浮拆解为油脂水花、浓缩液层、烘焙咖啡豆、糖粒与白瓷杯五层，右侧配极简引线标注。
@@ -353,6 +311,193 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 </details>
 
 作者 [M-studioAi](https://x.com/Strength04_X) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#vertical-exploded-espresso-coffee-layer-infographic) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景
+
+<img src="../images/e756ce7af1.webp" alt="羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景" width="420">
+
+`图层` `透明` · 4:3 · 2K · 🖼️ 需参考图
+
+> 将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.
+```
+
+</details>
+
+作者 [OpenDesign Studio](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-layer-split-boucle-armchair) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 工业级硬件/整车 3D 爆炸视图与内部精密结构拆解
+
+<img src="../images/e9f9e8ed44.webp" alt="工业级硬件/整车 3D 爆炸视图与内部精密结构拆解" width="420">
+
+`图层` `多图参考` · 16:9 · 4K
+
+> 将复杂工业产品或新能源超跑沿统一透视轴精准分层拆解，清晰展示内部核心总成与干净的工程引线标注。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Industrial product design exploded-view technical diagram of an aero-EV carbon-fiber sports coupe with matte orange trim accents, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.
+```
+
+</details>
+
+作者 [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Low-poly lake and cabin scene
+
+<img src="https://banana3.pro/prompts/low-poly-lake-cabin.webp" alt="Low-poly lake and cabin scene" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Low-poly 3D landscape with flat-shaded triangular facets: layered mountains around a calm lake, pine trees along the shore, a small wooden cabin with a lit window and a tiny dock with a rowboat. Sunset sky in a soft gradient from peach to violet, faceted reflections in the water. Clean geometric style, soft ambient light, wide cinematic composition, no text.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Split a character and create replacement outfits
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
+```
+
+</details>
+
+作者 [@notoro_ai](https://x.com/notoro_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [原帖](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 专业单反相机精密硬件爆炸拆解结构图
+
+<img src="../images/69e4082459.webp" alt="专业单反相机精密硬件爆炸拆解结构图" width="420">
+
+`图层` · 16:9 · 4K
+
+> 沿光轴清晰展开单反相机镜片组、滤镜、传感器、电路板、取景器外壳与微距螺丝，保留经典红圈细节。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR
+```
+
+</details>
+
+作者 [AIimagined](https://x.com/AIimagined) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#dslr-camera-hardware-exploded-view) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Supercell storm over a wheat prairie
+
+<img src="https://banana3.pro/prompts/prairie-supercell-storm.webp" alt="Supercell storm over a wheat prairie" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Dramatic weather photograph of a rotating supercell thunderstorm over open prairie at sunset. The layered, shelf-like storm cloud fills the upper two thirds of the frame, a single lightning bolt strikes the horizon, and golden light breaks through beneath the storm onto wheat fields and a lone wooden windmill. Shot at 16mm from ground level, sharp foreground, moody natural contrast, the scale of the sky dominating everything.
+```
+
+</details>
+
+作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#prairie-supercell-storm) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 纯净白底 3D 产品内部结构爆炸拆解演示图
+
+<img src="../images/df8d59816e.webp" alt="纯净白底 3D 产品内部结构爆炸拆解演示图" width="420">
+
+`图层` · 16:9 · 4K
+
+> 以棚拍商业摄影质感将工业硬件或载具的内部精密组件分层悬浮拆解，纯净白底方便直接放进发布会 PPT。
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality
+```
+
+</details>
+
+作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）
+
+`HEX 锁色` `图层` `SVG` `文字渲染` · 4:5 · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a 4:5 social performance ad as a self-contained layered SVG with live editable <text> elements and separate named <g> groups using the attached product photo as the centered hero object on a clean #FAF8F5 studio backdrop. Top third centered headline in Inter Bold #111827: "MORNING RITUAL, REFINED". Upper-right price pill in #E04A26 with #FFFFFF text: "SAVE 20%". Bottom centered pill button in #111827 with #FFFFFF text: "Shop Starter Kit". Keep the product pixels untouched inside their own group and include natural soft tabletop contact shadows beneath the product. No other text.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Amazon KDP 全包裹封面分层 SVG（含正面主标题、书脊字与背面白底条码框）
+
+`HEX 锁色` `图层` `SVG` · 3:2 · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): "BOTANICAL COLORING STUDIO" and clean sans-serif subtitle in cream (#FAF5EE): "40 Mindful Greenhouse & Herb Illustrations". On the center vertical Spine, set rotated gold text: "BOTANICAL COLORING STUDIO". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 成品静态广告 4 层自动拆解（用于 4:5 转 9:16 安全区重构与视频动画）
+
+`图层` `文字渲染` `透明` · 2K
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored.
+```
+
+</details>
+
+作者 @plykitai · 来源 [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose) (MIT (own blueprints only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Studio scene (mug + eucalyptus) decomposed into 3 layers
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Decompose this studio photo into 3 separate full-canvas registered layers, keeping every element at its exact original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted studio tabletop and backdrop with the mug and eucalyptus removed, (2) the ceramic coffee mug with its soft contact shadow isolated on a transparent background, and (3) the foreground eucalyptus sprig prop isolated on a transparent background.
+```
+
+</details>
+
+作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-scene-layers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-36) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### KYOTO travel poster (source image for decomposition)
 
@@ -384,40 +529,6 @@ Generate a stylized 16:9 2D side-scroller forest scene directly as 3 separate fu
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-65) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景
-
-`图层` `透明` · 4:3 · 2K · 🖼️ 需参考图
-
-> 将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.
-```
-
-</details>
-
-作者 [OpenDesign Studio](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-layer-split-boucle-armchair) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 工业级硬件/整车 3D 爆炸视图与内部精密结构拆解
-
-`图层` `多图参考` · 16:9 · 4K
-
-> 将复杂工业产品或新能源超跑沿统一透视轴精准分层拆解，清晰展示内部核心总成与干净的工程引线标注。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Industrial product design exploded-view technical diagram of an aero-EV carbon-fiber sports coupe with matte orange trim accents, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.
-```
-
-</details>
-
-作者 [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 真透明 RGBA 贴纸与分层拆解模板
 
 `图层` `透明`
@@ -432,36 +543,6 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 </details>
 
 作者 RaphaelAI-OpenLab · 来源 [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-transparent-sticker-layers) (MIT (own templates only)) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Low-poly lake and cabin scene
-
-`图层`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Low-poly 3D landscape with flat-shaded triangular facets: layered mountains around a calm lake, pine trees along the shore, a small wooden cabin with a lit window and a tiny dock with a rowboat. Sunset sky in a soft gradient from peach to violet, faceted reflections in the water. Clean geometric style, soft ambient light, wide cinematic composition, no text.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Split a character and create replacement outfits
-
-`图层`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
-```
-
-</details>
-
-作者 [@notoro_ai](https://x.com/notoro_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [原帖](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Broadway theater program
 
@@ -479,38 +560,6 @@ professional and glossy, showing the cover and a page with the stage.
 
 作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-93) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 专业单反相机精密硬件爆炸拆解结构图
-
-`图层` · 16:9 · 4K
-
-> 沿光轴清晰展开单反相机镜片组、滤镜、传感器、电路板、取景器外壳与微距螺丝，保留经典红圈细节。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR
-```
-
-</details>
-
-作者 [AIimagined](https://x.com/AIimagined) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#dslr-camera-hardware-exploded-view) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Supercell storm over a wheat prairie
-
-`图层`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Dramatic weather photograph of a rotating supercell thunderstorm over open prairie at sunset. The layered, shelf-like storm cloud fills the upper two thirds of the frame, a single lightning bolt strikes the horizon, and golden light breaks through beneath the storm onto wheat fields and a lone wooden windmill. Shot at 16mm from ground level, sharp foreground, moody natural contrast, the scale of the sky dominating everything.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#prairie-supercell-storm) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Re-composite: swap the studio background layer
 
 `图层`
@@ -525,23 +574,6 @@ Replace the studio tabletop and backdrop with a warm sunlit travertine marble co
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#recomposite-layers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-37) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 纯净白底 3D 产品内部结构爆炸拆解演示图
-
-`图层` · 16:9 · 4K
-
-> 以棚拍商业摄影质感将工业硬件或载具的内部精密组件分层悬浮拆解，纯净白底方便直接放进发布会 PPT。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality
-```
-
-</details>
-
-作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 更多案例（链接到原文）
 
@@ -559,6 +591,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 把空房间布置成温暖的日式北欧客厅 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/29-staging-japandi-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-29-staging-japandi.md) |
 | 白色旗袍回眸自拍 | [@dannywayli](https://x.com/dannywayli) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/dannywayli/status/2130569483689603574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5172a23/README.md) |
 | 只改合成器旋钮颜色和 OLED 屏幕文字 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/26-edit-synth-hardware-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-26-edit-synth-hardware.md) |
+| 高定人像拆分出的人物图层 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356725471727760) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md) |
 | 精准改成克莱因蓝的沙发 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%8D%A2%E6%88%90%E5%85%8B%E8%8E%B1%E5%9B%A0%E8%93%9D%23002FA7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/klein-blue-sofa.md) |
 | Conference title card as a layered SVG with live text | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 HEX 锁色, 图层, SVG，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-24) |
 | Finished illustration → stackable layer assets (JP prompt) | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
@@ -573,7 +606,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 液态铬与玻璃花瓣高定人像 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356721843573015) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-14) |
 | 保留面部特征，替人像换装配眼镜 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/27-edit-portrait-wardrobe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-27-edit-portrait-wardrobe.md) |
 | 换成淡紫色与衬线字体的唱片封套 | Google DeepMind | 图层拆分案例，涉及 图层, 蒙版, 文字渲染，完整提示词见原文。 | [原帖](https://deepmind.google/models/nano-banana/nano-banana-3/#color-and-font-control) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lavender-record-sleeve.md) |
-| 冷萃咖啡海报的四个对齐图层 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
+| 冷萃咖啡海报的四个对齐图层 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
 | 保留原照片构图，把拉面变成浮世绘木版画 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-42-style-transfer-ukiyoe.md) |
 | 把 1980 年代住宅改成太平洋西北地区的现代民居 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/31-staging-house-exterior-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-31-staging-house-exterior.md) |
 | Runway ships Nano Banana 3 with 8K, layers, and SVG | [@runwayml](https://x.com/runwayml) | 图层拆分案例，涉及 8K, 图层, SVG，完整提示词见原文。 | [原帖](https://x.com/runwayml/status/2130350896899035367) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/runwayml-nano-banana-3-2130350896899035367.md) |
@@ -586,6 +619,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Whiteboard explainer: one transformer layer processing a token | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-73) |
 | 修复并上色一张 1920 年代的受损照片 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/41-photo-restoration-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-41-photo-restoration.md) |
 | 挂在圣诞树上的照片脸姜饼人 | @nonieengel | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文。 | [原帖](https://x.com/nonieengel/status/2130489684308680806) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/photo-face-gingerbread-ornaments-on-a-tree.md) |
+| 黑曜石与水花香水广告 | [@liyue_ai](https://x.com/liyue_ai) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130577356385550501) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4ba932a/README.md) |
 | 甩发人像背景移除 | [@patrickassale](https://x.com/patrickassale) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89943a27/README.md) |
 | Nano Banana 3 launch: isolate, layers, transparent backgrounds | [@GoogleDeepMind](https://x.com/GoogleDeepMind) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/GoogleDeepMind/status/2130347348953845824) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md) |
 | 把漫画镜头移到角色身后 | @amjustadam | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504083727397297) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/moving-the-manga-camera-behind-the-characters.md) |

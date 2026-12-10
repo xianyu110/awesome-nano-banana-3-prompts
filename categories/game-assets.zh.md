@@ -6,7 +6,9 @@
 
 ### 透明底像素精灵帧 + 同步声谱图
 
-`HEX 锁色` `蒙版` `多图参考` `文字渲染` `透明`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/gallery.gif" alt="透明底像素精灵帧 + 同步声谱图" width="420">
+
+`HEX 锁色` `图层` `蒙版` `多图参考` `文字渲染` `透明`
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -48,9 +50,11 @@ NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar,
 
 作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-261-generate-a-sprite-sheet-and-encoded-sound-together.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130742061485711704) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Create ornate gothic lace lettering
+### 哥特蕾丝黑体字图案
 
-`文字渲染` `透明`
+<img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="哥特蕾丝黑体字图案" width="420">
+
+`图层` `文字渲染` `透明`
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -64,6 +68,8 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 作者 [@nmatares](https://x.com/nmatares) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [原帖](https://x.com/nmatares/status/2130348780839215546) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 博物馆级高抛光大理石雕像微距质感重塑
+
+<img src="../images/a2000d1aed.webp" alt="博物馆级高抛光大理石雕像微距质感重塑" width="420">
 
 `8K` `超分` · 1:1 · 8K · 🖼️ 需参考图
 
@@ -81,6 +87,8 @@ A photorealistic image of an ultra-detailed sculpture of the subject in image ma
 作者 [umesh_ai](https://x.com/umesh_ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#carved-polished-marble-sculpture-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 日式浮世绘水墨镭射闪卡集换式卡牌系列模板
+
+<img src="../images/0214a243c4.webp" alt="日式浮世绘水墨镭射闪卡集换式卡牌系列模板" width="420">
 
 `图层` · 3:4 · 4K
 
@@ -105,6 +113,8 @@ Border: The image should have a decorative border composed of Traditional Japane
 
 ### Search-grounded Arsenal Champions League graphic
 
+<img src="../images/7e748b1f93.webp" alt="Search-grounded Arsenal Champions League graphic" width="420">
+
 `搜索增强`
 
 <details>
@@ -118,20 +128,9 @@ Make a simple but stylish graphic of last night's Arsenal game in the Champion's
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-56) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Isometric landmark in retro game style
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Take this location and make the landmark an isometric image (building only), in retro game style.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-90) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 幻想 RPG 角色属性面板 UI 卡牌批处理模板
+
+<img src="../images/67fc9903ee.webp" alt="幻想 RPG 角色属性面板 UI 卡牌批处理模板" width="420">
 
 9:16 · 4K · 🖼️ 需参考图
 
@@ -153,21 +152,9 @@ The status screen should be rich and stylish, like a game from 2025.
 
 作者 [AI_Kei75](https://x.com/AI_Kei75) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#rpg-character-status-ui-card-template) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Search-grounded isometric pixel art of Tokyo Skytree
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Search the web for the Tokyo Skytree observation deck and surrounding riverfront,
-then generate an isometric detailed pixel art illustration of the landmark.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-91) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Point-and-click adventure game background
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg" alt="Point-and-click adventure game background" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -181,6 +168,8 @@ A background in the style of a classic point-and-click adventure game like India
 作者 [@javilopen](https://x.com/javilopen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-395-point-and-click-adventure-game-background.md) (CC-BY-4.0) · [原帖](https://x.com/javilopen/status/2130805762167644368) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Sprite sheet: 3x3 jumping animation grid
+
+<img src="../images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
@@ -196,6 +185,8 @@ frame-by-frame animation, square aspect ratio.
 
 ### Convert a map pin into an isometric landmark
 
+<img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
+
 <details>
 <summary><b>📋 提示词</b></summary>
 
@@ -206,6 +197,33 @@ frame-by-frame animation, square aspect ratio.
 </details>
 
 作者 [@tetumemo](https://x.com/tetumemo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/convert-a-map-pin-into-an-isometric-landmark-c063.md) (CC-BY-4.0) · [原帖](https://x.com/tetumemo/status/2130457122223837379) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Isometric landmark in retro game style
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Take this location and make the landmark an isometric image (building only), in retro game style.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-90) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Search-grounded isometric pixel art of Tokyo Skytree
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Search the web for the Tokyo Skytree observation deck and surrounding riverfront,
+then generate an isometric detailed pixel art illustration of the landmark.
+```
+
+</details>
+
+作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-91) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 更多案例（链接到原文）
 

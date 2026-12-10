@@ -1,6 +1,6 @@
 {
- "added": 0,
- "total": 595,
+ "added": 6,
+ "total": 601,
  "sources": {
   "magiccodelab": {
    "status": "ok",
@@ -20,11 +20,11 @@
   },
   "evolinkai": {
    "status": "ok",
-   "parsed": 61
+   "parsed": 63
   },
   "raphaelai": {
    "status": "ok",
-   "parsed": 43
+   "parsed": 66
   },
   "plykitai": {
    "status": "ok",

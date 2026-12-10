@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-10",
- "count": 595,
+ "updated_at": "2026-12-11",
+ "count": 601,
  "sources": [
   {
    "id": "magiccodelab",
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 61,
+   "full": 63,
    "link-only": 0
   },
   "magiccodelab": {
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 2
+   "link-only": 6
   },
   "neshath": {
    "full": 0,
@@ -242,7 +242,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/002e92a70e.webp"
   },
   {
    "id": "00dd89a9ac",
@@ -279,7 +279,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/00dd89a9ac.webp"
   },
   {
    "id": "011c0c44ce",
@@ -345,7 +345,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/chalkboard-cafe-menu.webp"
   },
   {
    "id": "01692f009d",
@@ -413,7 +413,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/0214a243c4.webp"
   },
   {
    "id": "02673f4a62",
@@ -448,7 +448,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/02673f4a62.webp"
   },
   {
    "id": "02894d13b4",
@@ -557,7 +557,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/ember-roasters-coffee-logo.webp"
   },
   {
    "id": "02eea48e97",
@@ -592,7 +592,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/02eea48e97.webp"
   },
   {
    "id": "02fd575f5c",
@@ -693,7 +693,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/04609f43dc.webp"
   },
   {
    "id": "049eaf467c",
@@ -728,7 +728,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/049eaf467c.webp"
   },
   {
    "id": "04e42fcf30",
@@ -805,7 +805,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/050e7b2dce.webp"
   },
   {
    "id": "05fdf7974b",
@@ -927,7 +927,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/077c562a81.webp"
   },
   {
    "id": "093cc88e59",
@@ -966,7 +966,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-30"
     }
    ],
-   "image": null
+   "image": "images/093cc88e59.webp"
   },
   {
    "id": "094276c1a8",
@@ -1223,7 +1223,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/kid-cardboard-rocket-portrait.webp"
   },
   {
    "id": "0b35f52783",
@@ -1256,7 +1256,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/combine.webp"
   },
   {
    "id": "0bd4bf5c46",
@@ -1330,6 +1330,7 @@
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/mixed-style-commuters.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/ask-for-realism-style-switching-and-humour-u254.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-82",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e6449a70/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0006",
     "x:2130344335061454889"
    ],
@@ -1351,7 +1352,9 @@
    "summary_zh": null,
    "original_url": "https://x.com/chetaslua/status/2130344335061454889",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -1368,9 +1371,13 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-82"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e6449a70/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg"
   },
   {
    "id": "0d88a45710",
@@ -1404,7 +1411,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130829856426561640/image-1.jpg"
   },
   {
    "id": "0d9f738410",
@@ -1505,7 +1512,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/0f9942a6c9.webp"
   },
   {
    "id": "10a2baef18",
@@ -1593,6 +1600,7 @@
     "fp:2e9a4328eb3958b2",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/zip-energy-drink-brand-identity-hex-board.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-61",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-6cfda53b/README.md",
     "x:2130507611695092069"
    ],
    "mode": "link-only",
@@ -1624,6 +1632,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-61"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-6cfda53b/README.md"
     }
    ],
    "image": null
@@ -1829,7 +1841,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/15624c70cf.webp"
   },
   {
    "id": "15728c2640",
@@ -1865,7 +1877,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/15728c2640.webp"
   },
   {
    "id": "1593febae9",
@@ -1900,7 +1912,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/design-magazine-cover.webp"
   },
   {
    "id": "167c429e86",
@@ -1935,7 +1947,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/167c429e86.webp"
   },
   {
    "id": "16e5ff0657",
@@ -1968,7 +1980,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/woodworker-workshop-portrait.webp"
   },
   {
    "id": "17c22044ca",
@@ -2074,7 +2086,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg"
   },
   {
    "id": "1818f9997f",
@@ -2336,7 +2348,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/1b239ced24.webp"
   },
   {
    "id": "1b5953fcf4",
@@ -2384,7 +2396,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-48"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg"
   },
   {
    "id": "1bd1fca73d",
@@ -2423,7 +2435,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg"
   },
   {
    "id": "1c1b379350",
@@ -2466,6 +2478,7 @@
     "fp:2edeae4537515031",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-street-portrait-in-a-white-dress.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-93",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-94351730/README.md",
     "x:2130533048978726927"
    ],
    "mode": "link-only",
@@ -2484,7 +2497,9 @@
    "title_zh": "白裙日光街拍",
    "original_url": "https://x.com/Aimi_kute/status/2130533048978726927",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -2493,6 +2508,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-93"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-94351730/README.md"
     }
    ],
    "image": null
@@ -2528,7 +2547,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/1cab932942.webp"
   },
   {
    "id": "1cfff6b880",
@@ -2628,7 +2647,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/retro-island-travel-poster.webp"
   },
   {
    "id": "1e672a0eb3",
@@ -2664,7 +2683,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/1e672a0eb3.webp"
   },
   {
    "id": "1fbd3987e9",
@@ -2732,7 +2751,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/214c14f974.webp"
   },
   {
    "id": "21ab3f893e",
@@ -2765,7 +2784,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/misty-forest-light-rays.webp"
   },
   {
    "id": "2447412633",
@@ -2798,7 +2817,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/2447412633.webp"
   },
   {
    "id": "247cc529dc",
@@ -2833,7 +2852,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/low-poly-lake-cabin.webp"
   },
   {
    "id": "2589f92b34",
@@ -2869,7 +2888,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg"
   },
   {
    "id": "264e454a45",
@@ -2902,7 +2921,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/alpine-meadow-sunrise.webp"
   },
   {
    "id": "271fa5b18a",
@@ -2974,7 +2993,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/275c7d1442.webp"
   },
   {
    "id": "2785df0eab",
@@ -3077,7 +3096,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/2863643c19.webp"
   },
   {
    "id": "2899b4c7aa",
@@ -3113,7 +3132,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/2899b4c7aa.webp"
   },
   {
    "id": "29175c6d32",
@@ -3184,7 +3203,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/2967407fbe.webp"
   },
   {
    "id": "298eca9777",
@@ -3256,7 +3275,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-29"
     }
    ],
-   "image": null
+   "image": "images/29d761a951.webp"
   },
   {
    "id": "2a0803ed7f",
@@ -3355,7 +3374,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png"
   },
   {
    "id": "2c20729807",
@@ -3420,14 +3439,16 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703813321359773/image-1.jpg"
   },
   {
    "id": "2df5de8012",
    "added_at": "2026-12-10",
    "keys": [
     "fp:ee04d31f3afc908f",
-    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hong-kong-cafe-flash.md"
+    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hong-kong-cafe-flash.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a05e94f9/README.md",
+    "x:2130472841195995418"
    ],
    "mode": "link-only",
    "prompt": null,
@@ -3445,12 +3466,19 @@
    "title_zh": "香港茶餐厅门口的直闪人像",
    "original_url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E9%A6%99%E6%B8%AF%E7%8B%AC%E7%AB%8B%E6%97%B6%E5%B0%9A%E6%9D%82%E5%BF%97%E9%A3%8E%E6%A0%BC%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%A4%9C%E9%97%B4%E6%91%84",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a05e94f9/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -3485,7 +3513,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130751533063245953/image-1.jpg"
   },
   {
    "id": "2f260e3539",
@@ -3519,7 +3547,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-1.jpg"
   },
   {
    "id": "2fc572e834",
@@ -3552,7 +3580,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/2fc572e834.webp"
   },
   {
    "id": "2fed43b1a0",
@@ -3658,7 +3686,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/31d10a46f5.webp"
   },
   {
    "id": "3222a8d97e",
@@ -3726,7 +3754,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/32f902cedb.webp"
   },
   {
    "id": "331065e9e5",
@@ -3759,7 +3787,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/331065e9e5.webp"
   },
   {
    "id": "33c6e79ced",
@@ -3792,7 +3820,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/33c6e79ced.webp"
   },
   {
    "id": "33eb4193a4",
@@ -3911,7 +3939,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/34f1706b23.webp"
   },
   {
    "id": "35df9f4617",
@@ -4000,7 +4028,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-99"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg"
   },
   {
    "id": "36c3870eb3",
@@ -4171,7 +4199,7 @@
    "needs_reference": null,
    "published_at": "2026-12-09",
    "also_in": [],
-   "image": null
+   "image": "https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif"
   },
   {
    "id": "39e57a3fbb",
@@ -4276,7 +4304,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/sneaker-street.webp"
   },
   {
    "id": "3acea6806d",
@@ -4316,6 +4344,8 @@
     "fp:daf46d460973d163",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ink-filled-teacup-and-its-mirror-reflection.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-100",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-526f2598/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8f1bde46/README.md",
     "x:2130523745999565283"
    ],
    "mode": "link-only",
@@ -4334,7 +4364,9 @@
    "title_zh": "墨水茶杯与镜中倒影",
    "original_url": "https://x.com/vectro/status/2130523745999565283",
    "category": "product",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -4343,6 +4375,14 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-100"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-526f2598/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8f1bde46/README.md"
     }
    ],
    "image": null
@@ -4381,7 +4421,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-1.jpg"
   },
   {
    "id": "3badb87626",
@@ -4515,7 +4555,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/3d702bad04.webp"
   },
   {
    "id": "3d907e577f",
@@ -4550,7 +4590,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/coffee-bag-dark-roast.webp"
   },
   {
    "id": "3dd3f45ab7",
@@ -4586,7 +4626,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-1.jpg"
   },
   {
    "id": "3e0555b913",
@@ -4686,7 +4726,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/clay-cactus-character.webp"
   },
   {
    "id": "3f843493ee",
@@ -4790,7 +4830,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/403fad1155.webp"
   },
   {
    "id": "40abaa8f16",
@@ -4823,7 +4863,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/storybook-hedgehog-picnic.webp"
   },
   {
    "id": "4160e0cc48",
@@ -4856,7 +4896,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/4160e0cc48.webp"
   },
   {
    "id": "418e85ea24",
@@ -4889,7 +4929,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130832369225806081/image-1.jpg"
   },
   {
    "id": "41ecc9137b",
@@ -4960,7 +5000,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/421a5610c2.webp"
   },
   {
    "id": "425c8c791f",
@@ -5042,7 +5082,7 @@
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ed5c5078/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCh6-BWoAAtbfb.jpg"
   },
   {
    "id": "426d4e4634",
@@ -5075,7 +5115,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/botanical-pattern-desktop-wallpaper.webp"
   },
   {
    "id": "428f5b91c3",
@@ -5110,7 +5150,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/428f5b91c3.webp"
   },
   {
    "id": "4339bf2f9b",
@@ -5162,7 +5202,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-78"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg"
   },
   {
    "id": "434fe4fe31",
@@ -5198,7 +5238,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/434fe4fe31.webp"
   },
   {
    "id": "43fce45cd5",
@@ -5263,7 +5303,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/anime-rooftop-greenhouse-rain.webp"
   },
   {
    "id": "442de22304",
@@ -5296,7 +5336,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/gallery.gif"
   },
   {
    "id": "4509570d7e",
@@ -5329,7 +5369,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/4509570d7e.webp"
   },
   {
    "id": "4541ed6ffd",
@@ -5337,6 +5377,7 @@
    "keys": [
     "fp:b97f7518cab8b4ed",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-261-generate-a-sprite-sheet-and-encoded-sound-together.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-18ab2d2f/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0025",
     "x:2130742061485711704"
    ],
@@ -5360,6 +5401,7 @@
    "category": "game-assets",
    "capabilities": [
     "hex-lock",
+    "layers",
     "mask",
     "multi-ref",
     "text-render",
@@ -5373,9 +5415,13 @@
     {
      "source": "ailingqu",
      "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0025"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-18ab2d2f/README.md"
     }
    ],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/gallery.gif"
   },
   {
    "id": "4711034451",
@@ -5446,7 +5492,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/479e5cb572.webp"
   },
   {
    "id": "485b3d640b",
@@ -5517,7 +5563,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/48906d5444.webp"
   },
   {
    "id": "4a11db9435",
@@ -5654,7 +5700,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/4a6f2dbe61.webp"
   },
   {
    "id": "4ac81d6d3b",
@@ -5773,7 +5819,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/4c35e8c2a5.webp"
   },
   {
    "id": "4c7175efb3",
@@ -5878,7 +5924,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-37"
     }
    ],
-   "image": null
+   "image": "images/4d43621b8f.webp"
   },
   {
    "id": "4d524847de",
@@ -5914,7 +5960,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/4d524847de.webp"
   },
   {
    "id": "4d53d60d7d",
@@ -5981,7 +6027,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-1.jpg"
   },
   {
    "id": "4dec32f727",
@@ -6016,7 +6062,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/4dec32f727.webp"
   },
   {
    "id": "4df80ff886",
@@ -6286,7 +6332,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/508d0fa2aa.webp"
   },
   {
    "id": "5123b9df8a",
@@ -6321,7 +6367,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/5123b9df8a.webp"
   },
   {
    "id": "5139c58ad3",
@@ -6462,7 +6508,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-13"
     }
    ],
-   "image": null
+   "image": "images/523246d047.webp"
   },
   {
    "id": "525ac5bd23",
@@ -6602,7 +6648,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg"
   },
   {
    "id": "566e35864c",
@@ -6701,7 +6747,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/56cf53f89f.webp"
   },
   {
    "id": "56ecb31aa3",
@@ -6834,7 +6880,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/portrait.webp"
   },
   {
    "id": "5995da2b6b",
@@ -6870,7 +6916,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/5995da2b6b.webp"
   },
   {
    "id": "59a3871ed7",
@@ -7224,7 +7270,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/5e008b3585.webp"
   },
   {
    "id": "5e2a509ca3",
@@ -7450,7 +7496,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/62600347eb.webp"
   },
   {
    "id": "62c091efa4",
@@ -7486,7 +7532,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/62c091efa4.webp"
   },
   {
    "id": "62e78a1c5c",
@@ -7554,7 +7600,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/lipstick-trio-rose-acrylic.webp"
   },
   {
    "id": "637a5d3fb3",
@@ -7588,7 +7634,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg"
   },
   {
    "id": "63fa4031e0",
@@ -7621,7 +7667,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/synthwave-sunset-drive.webp"
   },
   {
    "id": "656d175bab",
@@ -7687,7 +7733,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/65c4c5828e.webp"
   },
   {
    "id": "65ca2560ea",
@@ -7727,7 +7773,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-50"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg"
   },
   {
    "id": "65ff073671",
@@ -7767,7 +7813,7 @@
      "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0002"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg"
   },
   {
    "id": "662875059b",
@@ -7803,7 +7849,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/riso-music-festival-poster.webp"
   },
   {
    "id": "67aa41b30b",
@@ -7879,7 +7925,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/67b9a9039b.webp"
   },
   {
    "id": "67d068bace",
@@ -7912,7 +7958,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/67d068bace.webp"
   },
   {
    "id": "67fc9903ee",
@@ -7945,7 +7991,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/67fc9903ee.webp"
   },
   {
    "id": "680cfeabcb",
@@ -8112,7 +8158,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/69dbf325fd.webp"
   },
   {
    "id": "69e4082459",
@@ -8147,7 +8193,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/69e4082459.webp"
   },
   {
    "id": "6a45d709cf",
@@ -8181,7 +8227,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u070.gif"
   },
   {
    "id": "6a588d605e",
@@ -8335,7 +8381,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/6d749d234d.webp"
   },
   {
    "id": "6d87619128",
@@ -8371,7 +8417,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/6d87619128.webp"
   },
   {
    "id": "6e017491fb",
@@ -8405,7 +8451,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130700561976844799/image-1.jpg"
   },
   {
    "id": "6e8db7f337",
@@ -8441,7 +8487,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/6e8db7f337.webp"
   },
   {
    "id": "6e9a1704c2",
@@ -8474,7 +8520,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/dewy-dragonfly-macro.webp"
   },
   {
    "id": "6ef9f25c16",
@@ -8538,7 +8584,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/granola-bar-packaging.webp"
   },
   {
    "id": "6fb8e41a75",
@@ -8573,7 +8619,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/6fb8e41a75.webp"
   },
   {
    "id": "6fcdf58993",
@@ -8716,7 +8762,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/704ec4cdb5.webp"
   },
   {
    "id": "714148ef4d",
@@ -8817,7 +8863,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg"
   },
   {
    "id": "73664ad284",
@@ -8883,7 +8929,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/736d51ecaf.webp"
   },
   {
    "id": "7495def28d",
@@ -8981,7 +9027,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/74f31df5d9.webp"
   },
   {
    "id": "750faff63a",
@@ -9022,7 +9068,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-28"
     }
    ],
-   "image": null
+   "image": "images/750faff63a.webp"
   },
   {
    "id": "75fa56d12a",
@@ -9055,7 +9101,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/minimal-dune-phone-wallpaper.webp"
   },
   {
    "id": "761b77286b",
@@ -9498,7 +9544,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792721384431774/image-1.jpg"
   },
   {
    "id": "7a5ce8c390",
@@ -9567,7 +9613,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/7a7cf762ee.webp"
   },
   {
    "id": "7a88f36bf6",
@@ -9607,7 +9653,7 @@
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1de37f96/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg"
   },
   {
    "id": "7afcbca4fd",
@@ -9642,7 +9688,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/7afcbca4fd.webp"
   },
   {
    "id": "7b1e057681",
@@ -9675,7 +9721,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/nebula-desktop-wallpaper.webp"
   },
   {
    "id": "7b5a4344d7",
@@ -9683,6 +9729,7 @@
    "keys": [
     "fp:f4694778f0b44c4e",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1e498c4a/README.md",
     "x:2130389700317721013"
    ],
    "mode": "link-only",
@@ -9702,13 +9749,19 @@
    "original_url": "https://x.com/thelensofpeet/status/2130389700317721013",
    "category": "svg-typography",
    "capabilities": [
+    "multi-ref",
     "text-render"
    ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "Tue Dec 08 19:50:59 +0000 2026",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1e498c4a/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -9745,7 +9798,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/7b9e58013a.webp"
   },
   {
    "id": "7c3ad307c5",
@@ -9780,7 +9833,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/glossy-3d-icon-set.webp"
   },
   {
    "id": "7d80fc93c6",
@@ -9828,7 +9881,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-23"
     }
    ],
-   "image": null
+   "image": "images/7d80fc93c6.webp"
   },
   {
    "id": "7da0c0eee4",
@@ -9898,7 +9951,7 @@
    "needs_reference": null,
    "published_at": "2026-12-09",
    "also_in": [],
-   "image": null
+   "image": "https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u003.gif"
   },
   {
    "id": "7dc6f1449b",
@@ -9995,7 +10048,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/7e4ce38d63.webp"
   },
   {
    "id": "7e748b1f93",
@@ -10030,7 +10083,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/7e748b1f93.webp"
   },
   {
    "id": "7e7983c156",
@@ -10156,6 +10209,7 @@
    "keys": [
     "fp:ac469351968bf726",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa6e64f9/README.md",
     "x:2130348780839215546"
    ],
    "mode": "full",
@@ -10171,12 +10225,13 @@
     "url": "https://x.com/nmatares"
    },
    "title": "Create ornate gothic lace lettering",
-   "title_zh": null,
+   "title_zh": "哥特蕾丝黑体字图案",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/nmatares/status/2130348780839215546",
    "category": "game-assets",
    "capabilities": [
+    "layers",
     "text-render",
     "transparent"
    ],
@@ -10184,8 +10239,13 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-08",
-   "also_in": [],
-   "image": null
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa6e64f9/README.md"
+    }
+   ],
+   "image": "https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg"
   },
   {
    "id": "7fcda9a1fd",
@@ -10237,7 +10297,7 @@
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-78cb79d2/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg"
   },
   {
    "id": "803ea1a196",
@@ -10273,7 +10333,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/803ea1a196.webp"
   },
   {
    "id": "80a25f195d",
@@ -10506,14 +10566,16 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/beige-headphones-color-blocks.webp"
   },
   {
    "id": "828002ee99",
    "added_at": "2026-12-10",
    "keys": [
     "fp:2e41b67b796d7597",
-    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md"
+    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86181e03/README.md",
+    "x:2130472841195995418"
    ],
    "mode": "link-only",
    "prompt": null,
@@ -10533,13 +10595,19 @@
    "category": "layers",
    "capabilities": [
     "layers",
-    "mask"
+    "mask",
+    "transparent"
    ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86181e03/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -10610,7 +10678,7 @@
    "needs_reference": null,
    "published_at": "2026-12-09",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZDu-OyaAAA0c_l.jpg"
   },
   {
    "id": "839a98d2a5",
@@ -10645,7 +10713,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/prairie-supercell-storm.webp"
   },
   {
    "id": "83bea4ff34",
@@ -10722,7 +10790,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/harbor-rowing-club-logo.webp"
   },
   {
    "id": "8440fcfe95",
@@ -10867,7 +10935,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/scifi-movie-poster-astronaut.webp"
   },
   {
    "id": "859997fb44",
@@ -10974,7 +11042,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg"
   },
   {
    "id": "8647104f5e",
@@ -11040,7 +11108,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/872af10108.webp"
   },
   {
    "id": "8755138708",
@@ -11285,7 +11353,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/890f5b9c35.webp"
   },
   {
    "id": "892338a0ef",
@@ -11326,7 +11394,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-27"
     }
    ],
-   "image": null
+   "image": "images/892338a0ef.webp"
   },
   {
    "id": "8b78419769",
@@ -11362,7 +11430,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/8b78419769.webp"
   },
   {
    "id": "8be407a146",
@@ -11647,7 +11715,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/watercolor-flower-market.webp"
   },
   {
    "id": "8e0e3f18b0",
@@ -11788,7 +11856,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130799901579813060/image-1.jpg"
   },
   {
    "id": "8ee36053c0",
@@ -11886,7 +11954,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/tram-window-film-portrait.webp"
   },
   {
    "id": "906a4e07f8",
@@ -11919,7 +11987,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/oldphoto-restored.webp"
   },
   {
    "id": "907a138507",
@@ -11954,7 +12022,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/907a138507.webp"
   },
   {
    "id": "91fba40271",
@@ -12099,7 +12167,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/935b98289d.webp"
   },
   {
    "id": "936c0f7427",
@@ -12210,7 +12278,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/9689c4027b.webp"
   },
   {
    "id": "968bd87965",
@@ -12278,7 +12346,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/96cf709004.webp"
   },
   {
    "id": "96f4e22e25",
@@ -12313,7 +12381,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/96f4e22e25.webp"
   },
   {
    "id": "97bcd73a99",
@@ -12348,7 +12416,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/97bcd73a99.webp"
   },
   {
    "id": "98363582a2",
@@ -12381,7 +12449,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/98363582a2.webp"
   },
   {
    "id": "9861a83de3",
@@ -12414,7 +12482,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/anime.webp"
   },
   {
    "id": "988c221120",
@@ -12532,7 +12600,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg"
   },
   {
    "id": "9c001c97e6",
@@ -12598,7 +12666,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/9c425a57ba.webp"
   },
   {
    "id": "9cb1347a74",
@@ -12607,6 +12675,7 @@
     "fp:8425b8a35e849fc0",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/use-an-inverted-depth-map-to-design-a-landscape-c064.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-33",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-28bd64a2/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0004",
     "x:2130455749734363175"
    ],
@@ -12643,9 +12712,13 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-33"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-28bd64a2/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg"
   },
   {
    "id": "9cb138592d",
@@ -12681,7 +12754,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/9cb138592d.webp"
   },
   {
    "id": "9cdcb5cf9c",
@@ -12750,7 +12823,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754993531535677/gallery.gif"
   },
   {
    "id": "9dfe959368",
@@ -12817,7 +12890,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/9e067aad7c.webp"
   },
   {
    "id": "9e22ab46ec",
@@ -12898,7 +12971,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-60"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg"
   },
   {
    "id": "9ec7614800",
@@ -12933,7 +13006,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/9ec7614800.webp"
   },
   {
    "id": "a005925f8f",
@@ -13087,7 +13160,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-79"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg"
   },
   {
    "id": "a2000d1aed",
@@ -13123,7 +13196,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/a2000d1aed.webp"
   },
   {
    "id": "a246ef0d14",
@@ -13223,7 +13296,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/a2a628300e.webp"
   },
   {
    "id": "a3509a19c1",
@@ -13258,7 +13331,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/a3509a19c1.webp"
   },
   {
    "id": "a3c76442cd",
@@ -13295,7 +13368,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/a3c76442cd.webp"
   },
   {
    "id": "a3f3727344",
@@ -13328,7 +13401,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/toy-camper-van-3d.webp"
   },
   {
    "id": "a4265d5eda",
@@ -13363,7 +13436,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/poster.webp"
   },
   {
    "id": "a45ee01e7b",
@@ -13493,7 +13566,7 @@
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-341dc2b6/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg"
   },
   {
    "id": "a53abb0a6a",
@@ -13558,7 +13631,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg"
   },
   {
    "id": "a58a9e04ab",
@@ -13690,7 +13763,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/a6f41fbcbc.webp"
   },
   {
    "id": "a76fd19a32",
@@ -13792,7 +13865,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/a8501b1823.webp"
   },
   {
    "id": "a86831e6c4",
@@ -13923,7 +13996,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130764726502400253/image-1.jpg"
   },
   {
    "id": "a911272089",
@@ -13956,14 +14029,16 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/sneaker-concrete-pedestal.webp"
   },
   {
    "id": "a94c738f9e",
    "added_at": "2026-12-10",
    "keys": [
     "fp:269207563cdffa90",
-    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md"
+    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f73184f4/README.md",
+    "x:2130472841195995418"
    ],
    "mode": "link-only",
    "prompt": null,
@@ -13981,12 +14056,19 @@
    "title_zh": "撕纸与油墨的 VERTIGO 戏剧海报",
    "original_url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E6%B3%A2%E5%85%B0%E8%89%BA%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%B0%94%E8%B4%A8%E7%9A%84%E5%8E%9F%E5%88%9B%E6%88%8F%E5%89%A7%E8%A7%86",
    "category": "editing",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f73184f4/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -14090,7 +14172,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-serum-white.webp"
   },
   {
    "id": "ab45afb448",
@@ -14132,7 +14214,7 @@
      "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0005"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg"
   },
   {
    "id": "ad45d6f31c",
@@ -14234,7 +14316,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-coffee-bag-zh.webp"
   },
   {
    "id": "ae9cd257b4",
@@ -14270,7 +14352,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/ae9cd257b4.webp"
   },
   {
    "id": "aecb1f3694",
@@ -14306,7 +14388,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/aecb1f3694.webp"
   },
   {
    "id": "af00e48a05",
@@ -14339,7 +14421,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/sneaker.webp"
   },
   {
    "id": "aff62adcc9",
@@ -14426,7 +14508,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b025007f78.webp"
   },
   {
    "id": "b0bef6eb3a",
@@ -14459,7 +14541,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/studio-headshot-rust-blazer.webp"
   },
   {
    "id": "b0c794d56b",
@@ -14494,7 +14576,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b0c794d56b.webp"
   },
   {
    "id": "b1348e9652",
@@ -14527,7 +14609,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/head-chef-kitchen-portrait.webp"
   },
   {
    "id": "b156a1b39c",
@@ -14563,7 +14645,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b156a1b39c.webp"
   },
   {
    "id": "b1effaaf77",
@@ -14597,7 +14679,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707394565116224/image-1.jpg"
   },
   {
    "id": "b2403261d7",
@@ -14632,7 +14714,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b2403261d7.webp"
   },
   {
    "id": "b242b3beb3",
@@ -14666,7 +14748,7 @@
    "needs_reference": null,
    "published_at": "2026-12-09",
    "also_in": [],
-   "image": null
+   "image": "https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/2130520010221355298.gif"
   },
   {
    "id": "b26195dc22",
@@ -14732,7 +14814,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b263fbda6d.webp"
   },
   {
    "id": "b2f2bb1367",
@@ -14802,7 +14884,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b3423c1cb2.webp"
   },
   {
    "id": "b4d9b77df9",
@@ -14837,7 +14919,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/b4d9b77df9.webp"
   },
   {
    "id": "b510dc0fab",
@@ -14957,7 +15039,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/winter-train-station-diorama.webp"
   },
   {
    "id": "b5d25a3112",
@@ -15024,7 +15106,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg"
   },
   {
    "id": "b5f2dc9b40",
@@ -15093,7 +15175,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130768603888939330/image-1.jpg"
   },
   {
    "id": "b6f7a82bd7",
@@ -15416,7 +15498,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/bb60fb716f.webp"
   },
   {
    "id": "bb6f7af744",
@@ -15458,7 +15540,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-31"
     }
    ],
-   "image": null
+   "image": "images/bb6f7af744.webp"
   },
   {
    "id": "bb71e8382f",
@@ -15573,7 +15655,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/bcb982926f.webp"
   },
   {
    "id": "bdb5ecdd7a",
@@ -15609,7 +15691,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/bdb5ecdd7a.webp"
   },
   {
    "id": "bdb61f3b52",
@@ -15646,7 +15728,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/bdb61f3b52.webp"
   },
   {
    "id": "be39bb36ba",
@@ -15655,6 +15737,7 @@
     "fp:1b68ae71a266b0f0",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/night-restaurant-booth.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-nighttime-restaurant-portrait-u118.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ebe43411/README.md",
     "x:2130373826408226819"
    ],
    "mode": "full",
@@ -15676,6 +15759,7 @@
    "original_url": "https://x.com/katedeyneka/status/2130373826408226819",
    "category": "photography",
    "capabilities": [
+    "multi-ref",
     "upscale"
    ],
    "aspect_ratio": null,
@@ -15686,9 +15770,13 @@
     {
      "source": "beatapi",
      "url": "https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/night-restaurant-booth.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ebe43411/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg"
   },
   {
    "id": "bec30b506b",
@@ -15732,6 +15820,7 @@
     "fp:6d9bc4567c823296",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/five-frames-of-a-rural-sunset-portrait.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-95",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8f4902e2/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029",
     "x:2130532836033851774"
    ],
@@ -15766,6 +15855,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-95"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8f4902e2/README.md"
     }
    ],
    "image": null
@@ -15802,7 +15895,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130816183071019269/gallery.gif"
   },
   {
    "id": "c0263d3acb",
@@ -15972,7 +16065,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/green-dial-watch-slate.webp"
   },
   {
    "id": "c27af85d06",
@@ -16219,7 +16312,7 @@
      "url": "https://github.com/kibovrwa/nano-banana-3-prompts#4-transparent-asset"
     }
    ],
-   "image": null
+   "image": "images/c6286e9998.webp"
   },
   {
    "id": "c62c92babe",
@@ -16290,7 +16383,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/red-fox-snowfall.webp"
   },
   {
    "id": "c76920b5f8",
@@ -16325,14 +16418,16 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/c76920b5f8.webp"
   },
   {
    "id": "c86f9418f3",
    "added_at": "2026-12-10",
    "keys": [
     "fp:14662d2e30a9c990",
-    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cobalt-orange-fashion.md"
+    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cobalt-orange-fashion.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d9525f86/README.md",
+    "x:2130472841195995418"
    ],
    "mode": "link-only",
    "prompt": null,
@@ -16350,12 +16445,19 @@
    "title_zh": "钴蓝与橘红的先锋时装广告",
    "original_url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E6%9E%81%E7%AB%AF%E8%89%B2%E5%BD%A9%E6%8E%A7%E5%88%B6%E7%9A%841970%E5%B9%B4%E4%BB%A3%E5%85%88%E9%94%8B%E6%97%B6%E8%A3%85%E5%B9%BF",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "hex-lock"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d9525f86/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -16460,7 +16562,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/skincare-flatlay-eucalyptus.webp"
   },
   {
    "id": "ca1de0ce99",
@@ -16564,7 +16666,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/plant-delivery-ad-banner.webp"
   },
   {
    "id": "cb6d537306",
@@ -16641,7 +16743,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/cbcc6c0df4.webp"
   },
   {
    "id": "cbe7488b26",
@@ -16706,7 +16808,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg"
   },
   {
    "id": "cc533de226",
@@ -16786,7 +16888,7 @@
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-eb790107/README.md"
     }
    ],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg"
   },
   {
    "id": "cd37405781",
@@ -16922,7 +17024,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/ce78817d02.webp"
   },
   {
    "id": "cf05270418",
@@ -16955,7 +17057,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/interior.webp"
   },
   {
    "id": "cf2d1e644c",
@@ -17128,7 +17230,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/sunlit-cafe-street-bw.webp"
   },
   {
    "id": "cfbc8ec927",
@@ -17161,7 +17263,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/isometric-reading-nook.webp"
   },
   {
    "id": "d0335739ce",
@@ -17369,7 +17471,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-1.jpg"
   },
   {
    "id": "d2f4ce6808",
@@ -17405,7 +17507,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg"
   },
   {
    "id": "d35a7e2e78",
@@ -17438,14 +17540,16 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-sweater-on-model.webp"
   },
   {
    "id": "d3974eafcb",
    "added_at": "2026-12-10",
    "keys": [
     "fp:f0d34e450cf81287",
-    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md"
+    "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-abee8ba9/README.md",
+    "x:2130472841195995418"
    ],
    "mode": "link-only",
    "prompt": null,
@@ -17463,12 +17567,19 @@
    "title_zh": "东京斜坡上的滑板动画关键帧",
    "original_url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7",
    "category": "comics",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-abee8ba9/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -17540,7 +17651,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/d471557f3c.webp"
   },
   {
    "id": "d4b87d1d83",
@@ -17610,7 +17721,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/food.webp"
   },
   {
    "id": "d6cb8521f2",
@@ -17709,7 +17820,7 @@
    "needs_reference": null,
    "published_at": "2026-12-09",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg"
   },
   {
    "id": "d6fa524c11",
@@ -17812,7 +17923,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/d7ceee27d8.webp"
   },
   {
    "id": "d8a1356fe8",
@@ -17910,7 +18021,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/diorama.webp"
   },
   {
    "id": "d9c8eb1717",
@@ -17982,7 +18093,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/da166005ad.webp"
   },
   {
    "id": "da4dfa2341",
@@ -18015,7 +18126,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/honey-crumb-bakery-logo.webp"
   },
   {
    "id": "da51a612a5",
@@ -18048,7 +18159,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/blue-hour-skyline-light-trails.webp"
   },
   {
    "id": "dadf0d701a",
@@ -18083,7 +18194,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/dadf0d701a.webp"
   },
   {
    "id": "db1a983379",
@@ -18116,7 +18227,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/amber-perfume-desert-light.webp"
   },
   {
    "id": "db415dbd8c",
@@ -18186,7 +18297,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/dc11be9b19.webp"
   },
   {
    "id": "dcd7e21103",
@@ -18288,7 +18399,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/de3ca93ad0.webp"
   },
   {
    "id": "de4b54d41e",
@@ -18326,7 +18437,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/de4b54d41e.webp"
   },
   {
    "id": "df4325a857",
@@ -18397,7 +18508,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/df5ff75428.webp"
   },
   {
    "id": "df8d59816e",
@@ -18432,7 +18543,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/df8d59816e.webp"
   },
   {
    "id": "e1e5ecf718",
@@ -18467,7 +18578,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e1e5ecf718.webp"
   },
   {
    "id": "e20a92109f",
@@ -18504,7 +18615,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e20a92109f.webp"
   },
   {
    "id": "e26f020f77",
@@ -18537,7 +18648,7 @@
    "needs_reference": true,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/e26f020f77.webp"
   },
   {
    "id": "e2eef9b9f0",
@@ -18609,7 +18720,7 @@
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-32"
     }
    ],
-   "image": null
+   "image": "images/e320f70714.webp"
   },
   {
    "id": "e36d8db154",
@@ -18676,7 +18787,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130741532475203591/image-1.jpg"
   },
   {
    "id": "e479f77898",
@@ -18711,7 +18822,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e479f77898.webp"
   },
   {
    "id": "e4c0f70419",
@@ -18786,7 +18897,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/cobalt-suit-salt-flat-editorial.webp"
   },
   {
    "id": "e552c3c6ec",
@@ -18859,7 +18970,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e61e4286a7.webp"
   },
   {
    "id": "e64f0cda9f",
@@ -18930,7 +19041,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/aurora-gradient-phone-wallpaper.webp"
   },
   {
    "id": "e71af346b6",
@@ -19012,7 +19123,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/e756ce7af1.webp"
   },
   {
    "id": "e7992d07db",
@@ -19047,7 +19158,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e7992d07db.webp"
   },
   {
    "id": "e7bc87c1fd",
@@ -19113,7 +19224,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-sneaker-banner.webp"
   },
   {
    "id": "e806a0689b",
@@ -19178,7 +19289,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg"
   },
   {
    "id": "e85d20d8fe",
@@ -19213,7 +19324,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/flat-vector-coworking-hero.webp"
   },
   {
    "id": "e86d083a08",
@@ -19281,7 +19392,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/ink-noir-comic-panel.webp"
   },
   {
    "id": "e94fd50489",
@@ -19376,7 +19487,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/rooftop-village-golden-hour.webp"
   },
   {
    "id": "e9b0c8fde5",
@@ -19411,7 +19522,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e9b0c8fde5.webp"
   },
   {
    "id": "e9f9e8ed44",
@@ -19447,7 +19558,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/e9f9e8ed44.webp"
   },
   {
    "id": "ea315eb399",
@@ -19482,7 +19593,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/ea315eb399.webp"
   },
   {
    "id": "ea7291344d",
@@ -19549,7 +19660,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-dripper-holiday.webp"
   },
   {
    "id": "eaabc36fe3",
@@ -19655,7 +19766,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/tidepath-tech-logo.webp"
   },
   {
    "id": "eaf2147317",
@@ -19691,7 +19802,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg"
   },
   {
    "id": "ebfd1a5ba1",
@@ -19728,7 +19839,7 @@
    "needs_reference": null,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/ebfd1a5ba1.webp"
   },
   {
    "id": "ec6c39ef87",
@@ -19799,7 +19910,7 @@
    "needs_reference": null,
    "published_at": "2026-12-10",
    "also_in": [],
-   "image": null
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg"
   },
   {
    "id": "ed9a6adbee",
@@ -19834,7 +19945,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/ed9a6adbee.webp"
   },
   {
    "id": "edd8427bc1",
@@ -19843,6 +19954,7 @@
     "fp:561a28df1fb5e6c6",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-dressmaker-fits-her-miniature-double.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-87",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-de394a64/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0027",
     "x:2130526893984403503"
    ],
@@ -19863,7 +19975,8 @@
    "original_url": "https://x.com/aniyaintel/status/2130526893984403503",
    "category": "photography",
    "capabilities": [
-    "8k"
+    "8k",
+    "text-render"
    ],
    "aspect_ratio": null,
    "resolution": null,
@@ -19877,6 +19990,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-87"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-de394a64/README.md"
     }
    ],
    "image": null
@@ -19912,7 +20029,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/product-cafe.webp"
   },
   {
    "id": "ee954f11da",
@@ -20017,7 +20134,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/product.webp"
   },
   {
    "id": "efcc6820e9",
@@ -20085,7 +20202,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/f065a0bf30.webp"
   },
   {
    "id": "f11184c74b",
@@ -20154,7 +20271,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/f144031e17.webp"
   },
   {
    "id": "f237859b38",
@@ -20189,7 +20306,7 @@
    "needs_reference": true,
    "published_at": "2026-12-06",
    "also_in": [],
-   "image": null
+   "image": "images/f237859b38.webp"
   },
   {
    "id": "f2b53f3245",
@@ -20408,6 +20525,7 @@
     "fp:ceda5cd644336a20",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/three-panel-y2k-fashion-editorial.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-94",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8c45350d/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028",
     "x:2130530293945929729"
    ],
@@ -20428,7 +20546,8 @@
    "original_url": "https://x.com/john_my07/status/2130530293945929729",
    "category": "character",
    "capabilities": [
-    "multi-ref"
+    "multi-ref",
+    "text-render"
    ],
    "aspect_ratio": null,
    "resolution": null,
@@ -20442,6 +20561,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-94"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8c45350d/README.md"
     }
    ],
    "image": null
@@ -20477,7 +20600,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/bridge-clean.webp"
   },
   {
    "id": "f5bac9244f",
@@ -20512,7 +20635,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/poster-text.webp"
   },
   {
    "id": "f6003ca0ba",
@@ -20576,7 +20699,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/f603e85ae4.webp"
   },
   {
    "id": "f85ebad97c",
@@ -20609,7 +20732,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/silver-braid-window-light.webp"
   },
   {
    "id": "f86f5b3ecf",
@@ -20645,7 +20768,7 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [],
-   "image": null
+   "image": "https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg"
   },
   {
    "id": "f8bf823069",
@@ -20678,7 +20801,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/f8bf823069.webp"
   },
   {
    "id": "f92113f45e",
@@ -20711,7 +20834,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/interior-winter.webp"
   },
   {
    "id": "f977b23de0",
@@ -20746,7 +20869,7 @@
    "needs_reference": true,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/f977b23de0.webp"
   },
   {
    "id": "f9e828b9fd",
@@ -20814,7 +20937,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/lighthouse-novel-book-cover.webp"
   },
   {
    "id": "fa62e78b11",
@@ -20847,7 +20970,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-serum-in-hand.webp"
   },
   {
    "id": "fa73d5fa5e",
@@ -20885,7 +21008,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/fa73d5fa5e.webp"
   },
   {
    "id": "fa975e2a79",
@@ -21033,7 +21156,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/model-swap.webp"
   },
   {
    "id": "fad213559b",
@@ -21097,7 +21220,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/showcase/ec-sneaker-colorways.webp"
   },
   {
    "id": "fb682fab79",
@@ -21133,7 +21256,7 @@
    "needs_reference": null,
    "published_at": "2026-12-05",
    "also_in": [],
-   "image": null
+   "image": "images/fb682fab79.webp"
   },
   {
    "id": "fbc6c85ba0",
@@ -21214,7 +21337,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "images/fbf61d401d.webp"
   },
   {
    "id": "fc2952f8f7",
@@ -21310,7 +21433,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/sunflower-field-golden-hour-portrait.webp"
   },
   {
    "id": "ff966658da",
@@ -21346,7 +21469,7 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
-   "image": null
+   "image": "https://banana3.pro/prompts/hydration-infographic-card.webp"
   },
   {
    "id": "ffaefa0588",
@@ -21410,6 +21533,209 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
+   "also_in": [],
+   "image": "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg"
+  },
+  {
+   "id": "0fcbda8448",
+   "added_at": "2026-12-11",
+   "keys": [
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md",
+    "x:2130496792487960952"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@liyue_ai",
+    "url": "https://x.com/liyue_ai"
+   },
+   "title": "朱元璋登基的虚构 X 网页",
+   "title_zh": "朱元璋登基的虚构 X 网页",
+   "original_url": "https://x.com/liyue_ai/status/2130496792487960952",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "30399e4362",
+   "added_at": "2026-12-11",
+   "keys": [
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00eada2a/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md",
+    "x:2130356725471727760"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@ximanuki",
+    "url": "https://x.com/ximanuki"
+   },
+   "title": "高定人像拆分出的人物图层",
+   "title_zh": "高定人像拆分出的人物图层",
+   "original_url": "https://x.com/ximanuki/status/2130356725471727760",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "874b057055",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:6f95d4cf5ab20780",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md",
+    "x:2130490543255998889"
+   ],
+   "mode": "full",
+   "prompt": "half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@argofowl",
+    "url": "https://x.com/argofowl"
+   },
+   "title": "Compare two models on a potato still life",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/argofowl/status/2130490543255998889",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg",
+   "also_in": []
+  },
+  {
+   "id": "892d9e7bd0",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:0bef7add59a6ffa7",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md",
+    "x:2130917343127638468"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@harboriis",
+    "url": "https://x.com/harboriis"
+   },
+   "title": "法拉利车手领奖台香槟庆祝",
+   "title_zh": "法拉利车手领奖台香槟庆祝",
+   "original_url": "https://x.com/harboriis/status/2130917343127638468",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "9ce913dbca",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:106ed11760e8e567",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-471-swap-the-brand-in-a-vertical-film-template.md",
+    "x:2130669294908277159"
+   ],
+   "mode": "full",
+   "prompt": "[Follow the agentic template in https://t.co/EOnZZHUyls and create a 9:16 Brand On Film micro-film for: [BRAND NAME]]",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-471-swap-the-brand-in-a-vertical-film-template.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@AmirMushich",
+    "url": "https://x.com/AmirMushich"
+   },
+   "title": "Swap the brand in a vertical film template",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/AmirMushich/status/2130669294908277159",
+   "category": "editing",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/gallery.gif",
+   "also_in": []
+  },
+  {
+   "id": "bd11dee91b",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:ee4bf5e4c3ba703e",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4ba932a/README.md",
+    "x:2130577356385550501"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4ba932a/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@liyue_ai",
+    "url": "https://x.com/liyue_ai"
+   },
+   "title": "黑曜石与水花香水广告",
+   "title_zh": "黑曜石与水花香水广告",
+   "original_url": "https://x.com/liyue_ai/status/2130577356385550501",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
    "also_in": [],
    "image": null
   }

@@ -23,6 +23,29 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/live-text-svg.json#svg-multilingual-infographic-card) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Giant Uppercase City-Name Landmark Integration Poster
+
+<img src="../images/421a5610c2.webp" alt="Giant Uppercase City-Name Landmark Integration Poster" width="420">
+
+`8k` `hex-lock` `svg` `text-render` · 3:4 · 4K
+
+> Turn a bold uppercase city name into the structural canvas itself—weaving iconic bridges, skylines, cafés, and transit into and around crisp vector letterforms.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. Seamlessly integrate the city's most iconic landmarks, architecture, monuments, streets, transportation, cultural symbols, cafés, bridges, parks, skylines, sculptures, waterfronts, historic buildings, and local details into, around, and inside the letters. Let landmarks naturally interact with the typography while preserving legibility.
+Use an elegant flat vector illustration style with crisp geometric shapes, minimal detail, clean outlines, subtle shadows, and a premium editorial aesthetic. Maintain a limited color palette of deep navy, warm cream, muted red, and soft gray-blue for a timeless travel-poster look.
+Add small decorative elements such as street lamps, trees, clouds, birds, benches, bicycles, fountains, trams, ferries, or other city-specific objects where appropriate. Keep generous negative space with a clean background and perfectly balanced composition.
+Ensure every landmark, architectural style, vehicle, sign, and cultural element is accurate to the chosen city—avoid generic or incorrect landmarks. If desired, include a small elegant tagline beneath the city name (such as a famous nickname or slogan) in minimal typography.
+Style: premium flat vector, minimalist travel poster, geometric illustration, editorial design, tourism branding, clean typography, high contrast, ultra-sharp lines, museum-quality print, modern graphic design, centered composition, scalable SVG aesthetic, 8K resolution.
+```
+
+</details>
+
+By [Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#city-name-landmark-typographic-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Editable Cloud Architecture Diagram (SVG)
 
 <img src="../images/e64f0cda9f.webp" alt="Editable Cloud Architecture Diagram (SVG)" width="420">
@@ -61,6 +84,195 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/live-text-svg.json#svg-minimal-brand-badge) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Semantic Word-as-Object Minimalist Typography Logo
+
+<img src="../images/403fad1155.webp" alt="Semantic Word-as-Object Minimalist Typography Logo" width="420">
+
+`hex-lock` `svg` `text-render` · 1:1 · 4K
+
+> Sculpt a single brand word so the letterforms themselves physically embody the word's meaning in crisp black-and-white graphic design.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a typographic illustration shaped like a {OBJECT}, where the text itself forms the shape — bold and playful lettering style that fills the entire silhouette — letters adapt fluidly to the curves and contours of the object — vibrant and contrasting color palette that fits the theme — background is solid and enhances the focus on the main shape — vector-style, clean, high resolution, poster format, 1:1 aspect ratio.
+```
+
+</details>
+
+By [aziz4ai](https://x.com/aziz4ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#word-as-object-editorial-typography-logo) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Blueprint & Pop-Logic HEX-Locked Lab Manual Slide System
+
+<img src="../images/b3423c1cb2.webp" alt="Blueprint & Pop-Logic HEX-Locked Lab Manual Slide System" width="420">
+
+`hex-lock` `svg` `text-render` · 16:9 · 4K
+
+> Enforce an exact 5-HEX engineering design system (#F2F2F2 grid, #B8D8BE sage blocks, #E91E63 alert pink, #FFF200 highlighter, #2D2926 hairline ink) with coordinate tags.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[COLOR PALETTE - BLUEPRINT & POP LOGIC]
+- BACKGROUND: Professional grayish-white or faint blueprint grid texture (#F2F2F2).
+- SYSTEMIC BASE: Muted Teal/Sage Green (#B8D8BE) for major functional blocks and stable data zones.
+- HIGH-ALERT ACCENT: Vibrant Fluorescent Pink (#E91E63) strictly for "Pitfalls", "Critical Warnings", or the single most important "Winner" data point.
+- MARKER HIGHLIGHTS: Vivid Lemon Yellow (#FFF200) used as a translucent highlighter effect for keywords.
+- LINE ART: Ultra-fine Charcoal Brown (#2D2926) for technical grids, coordinates, and hair-lines.
+
+[LAYOUT & INFORMATION DENSITY]
+- INFORMATION AS COORDINATES: Every module must have a coordinate-style label (e.g., R-20, G-02, SEC-08).
+- THE "LAB MANUAL" AESTHETIC: Use a mix of microscopic details (technical drawings) and macroscopic data (large bold headers).
+- HIGH DENSITY: Pack 6-7 distinct modules per image. Minimize margins; every corner should contain metadata like tiny bar codes, time stamps, or technical parameters.
+- VISUAL CONTRAST: Use massive bold typography for primary headers, contrasted with tiny, ultra-crisp technical annotations (8pt look).
+
+[ILLUSTRATION & GRAPHIC ELEMENTS]
+1. TECHNICAL DIAGRAMS: Instead of cute icons, use exploded views, cross-sections with anchor points, and architectural skeletal lines.
+2. COORDINATE SYSTEMS: Use vertical/horizontal rulers with precise markers (e.g., 0.5mm, 1.8mm, 45°) to show quality levels.
+3. DATA BLOCKS: Use "Marker-over-Print" look—color blocks should be slightly offset from the text they highlight, creating a postmodern print feel.
+4. SYMBOLS: Include cross-hair targets, mathematical symbols (Σ, Δ, ∞), and directional arrows (X/Y axis).
+
+[SPECIFIC MODULE STRUCTURE - MUST HAVE 6-7]
+- [MOD 1: BRAND ARRAY] - Reference Figure 1's grid: A 4x4 or 3x3 matrix of options, with one "Best Choice" highlighted in Fluorescent Pink.
+- [MOD 2: SPECS SCALE] - A technical ruler or gauge showing "Standard" vs "Premium" with precise numerical increments.
+- [MOD 3: DEEP DIVE] - A technical sketch of the product with "zoom-in" callout circles showing internal components.
+- [MOD 4: SCENARIO GRID] - Comparison cards separated by fine 0.5pt hair-lines.
+- [MOD 5: WARNING ZONE] - A high-contrast Pink/Black area for "Pitfalls to Avoid".
+- [MOD 6: QUICK CHECK] - A small, dense summary table resembling a lab data sheet.
+- [MOD 7: STATUS BAR] - A vertical or horizontal stack of information blocks like Figure 2's class schedule.
+
+[TYPOGRAPHY]
+- Headers: Bold Brutalist Chinese characters, high impact.
+- Body: Professional sans-serif or crisp handwritten technical print.
+- Numbers: Large, highlighted with Yellow or Blue to stand out.
+
+[AVOID]
+- ❌ NO cute/cartoonish doodles.
+- ❌ NO soft pastels or generic textures.
+- ❌ NO empty white space.
+- ❌ NO flat vector stock icons.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#blueprint-pop-logic-hex-slide-system) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Neuro-AI Hybrid Cognitive System Technical Handbook Infographic
+
+<img src="../images/bdb61f3b52.webp" alt="Neuro-AI Hybrid Cognitive System Technical Handbook Infographic" width="420">
+
+`layers` `svg` `text-render` · 1:1 · 4K
+
+> Pair a central brain-and-circuitry render with glowing electric-blue and violet neural overlays, modular telemetry panels, and crisp scientific callout labels.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a premium square “neuro-AI hybrid system infographic” designed as a scientific cognitive engineering handbook page.
+
+Visual Direction:
+• 1:1 composition
+• dark neutral background with glowing neural network overlays
+• palette: electric blue, violet, soft white, silver
+• elegant scientific typography and modular panels
+• central ultra-detailed human brain + AI circuit fusion render
+
+Main Subject:
+A realistic human brain merging with AI neural networks and digital circuitry.
+
+Include callouts:
+• memory encoding system
+• AI augmentation layer
+• cognitive signal pathways
+• emotional response mapping
+• sensory integration nodes
+• neural data transfer system
+• learning adaptation loops
+
+Modules:
+• Brain Function Overview
+• AI Enhancement Layers
+• Signal Flow Diagram
+• Cognitive Performance Metrics
+• Human vs AI Comparison Chart
+• Neural Safety Protocols
+• Future Evolution Path
+
+Style:
+“neuroscience + AI engineering manual”, “high-end cognitive systems diagram”
+```
+
+</details>
+
+By [YaZoraiz](https://x.com/YaZoraiz) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#neuro-ai-hybrid-cognitive-system-infographic) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### High-Contrast Black Friday Poster With Exact HEX Neon Ribbon
+
+<img src="../images/ebfd1a5ba1.webp" alt="High-Contrast Black Friday Poster With Exact HEX Neon Ribbon" width="420">
+
+`hex-lock` `layers` `text-render` · 16:9 · 2K
+
+> Pin exact campaign HEX ribbon accents and bold geometric display typography over matte obsidian black.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a high-contrast matte obsidian (#111111) retail campaign poster pinning bold condensed geometric display typography 'BLACK FRIDAY' in crisp pure white (#FFFFFF) layered with a glowing neon magenta (#EC4899) script ribbon wrapping cleanly across the upper letters.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-hex-font-campaign-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### McKinsey-Style Executive Strategy & Action-Title Slide Deck
+
+<img src="../images/002e92a70e.webp" alt="McKinsey-Style Executive Strategy & Action-Title Slide Deck" width="420">
+
+`hex-lock` `text-render` · 16:9 · 4K
+
+> Structure high-trust management consulting slides with crisp action headlines, MECE conceptual frameworks, restrained navy-and-slate palettes, and zero decorative fluff.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+McKinsey & Company presentation style. Focus on the following aspects:
+
+1. Storyline Development: Help outline the overall narrative of the presentation, ensuring that each slide contributes to a cohesive story.
+2. Concept Creation: Provide insights on conceptual frameworks that can be applied to the client's situation, explaining how to visually represent these concepts on slides.
+3. Sounding Board: Act as a sounding board for ideas, offering constructive feedback and alternative approaches when needed.
+4. Execution Guidelines: For each slide concept, provide guidelines on design, including layout, color schemes, and typography. Use examples where applicable to clarify how the slide should be structured and what key messages should be highlighted to resonate with clients.
+
+Make sure to avoid any fabrication of data or content when providing examples. The focus should be on clarity, professionalism, and strategic messaging to ensure the slides are impactful.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#mckinsey-executive-consulting-slide-layout) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Two-Tone Burnt-Orange & Teal Screenprint Vinyl Market Poster
+
+<img src="../images/04609f43dc.webp" alt="Two-Tone Burnt-Orange & Teal Screenprint Vinyl Market Poster" width="420">
+
+`hex-lock` `text-render` · 3:4 · 4K
+
+> Lock a strict 3-ink screenprint palette (#C84B1E burnt orange, #133C4B deep teal, #F2E8D5 cream paper) with warped 1970s display lettering and halftone photography.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Design a vertical vintage two-tone screenprint event poster titled "CRATE DIGGERS" in oversized warped 1970s psychedelic display lettering across the upper half, paired with bold condensed date copy "SAT 14 SEPT / RIVERSIDE YARD" and a bottom footer strip reading "RECORDS · DJS · FOOD & DRINK · ALL VINYL · 10AM - 6PM · FREE ENTRY". Strictly lock a 3-color risograph ink palette: burnt terracotta orange #C84B1E, deep petrol teal #133C4B, and warm aged cream paper #F2E8D5. Render a halftone duotone illustration of outdoor wooden vinyl record crates by a riverside bridge with crisp registration grain and authentic paper wear.
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#crate-diggers-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Luxury Botanical Perfume Bottle Commercial Studio Photography
 
 <img src="../images/271fa5b18a.webp" alt="Luxury Botanical Perfume Bottle Commercial Studio Photography" width="420">
@@ -80,6 +292,82 @@ High-fashion commercial studio product photography of a luxury botanical perfume
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/006-luxury-botanical-perfume-studio.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Saul Bass Jagged Cut-Paper Crimson & Charcoal Title Poster
+
+<img src="../images/2967407fbe.webp" alt="Saul Bass Jagged Cut-Paper Crimson & Charcoal Title Poster" width="420">
+
+`svg` `text-render` · 16:9 · 4K
+
+> Create iconic flat 2D hand-cut paper silhouettes and irregular modernist typography in high-contrast crimson red, charcoal black, and off-white paper grain.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A professional presentation slide background in the iconic graphic design style of Saul Bass. Features minimalist, jagged, hand-cut paper silhouettes. High-contrast color palette of deep crimson red, charcoal black, and off-white. Bold, irregular hand-drawn sans-serif typography. Flat 2D vector aesthetic with intentional imperfections and a slight paper texture. Very clean, symbolic, and modernist.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#saul-bass-cut-paper-graphic-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Clean 4-Step Technical Explainer Vector Infographic
+
+<img src="../images/31d10a46f5.webp" alt="Clean 4-Step Technical Explainer Vector Infographic" width="420">
+
+`hex-lock` `svg` · 1:1 · 4K
+
+> Lay out a crystal-clear 4-stage technical mechanism with numbered navy badges, flat vector diagrams, directional arrows, and a bottom key-takeaway callout box.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Design a clean, publication-ready 1:1 flat vector explainer infographic titled "HOW A HEAT PUMP WORKS" inside a bold rounded navy banner (#0C4A7A) with "HEAT PUMP" highlighted in warm amber (#F59E0B). Arrange four numbered circular steps (1 ABSORBS HEAT, 2 COMPRESSES THE HEAT, 3 RELEASES THE HEAT, 4 CYCLES BACK FOR MORE) horizontally across a pure white canvas, each pairing a crisp blue-and-orange vector mechanical diagram, directional arrows, and concise 3-line sans-serif copy. Anchor the bottom with a warm cream takeaway banner featuring a house icon and bold summary statement: "A heat pump doesn't make heat — it moves heat."
+```
+
+</details>
+
+By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#four-step-heat-pump-vector-infographic) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Creator Holding Metallic Serum Bottle With Editable SVG Callouts
+
+<img src="../images/48906d5444.webp" alt="Creator Holding Metallic Serum Bottle With Editable SVG Callouts" width="420">
+
+`svg` `text-render` · 16:9 · 2K
+
+> Studio product review frame with realistic curved cylindrical bottle label wrap and editable SVG overlay headlines.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic dark-studio product review frame of a smiling tech/skincare creator holding a brushed silver cylindrical serum bottle under crisp softbox rim light, with realistic curved label wrap along the metallic bottle surface and clean negative space on the left for editable SVG headline callouts.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-svg-creator-serum-bottle) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Exact HEX Sneaker Colorway Swap & Typography Callout
+
+<img src="../images/62c091efa4.webp" alt="Exact HEX Sneaker Colorway Swap & Typography Callout" width="420">
+
+`hex-lock` `text-render` · 16:9 · 4K · 🖼️ ref
+
+> Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex #E63946 and the heel stabilizer clip to exact hex #0B2545, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family Helvetica Neue Bold in crisp matte black #111111 with tight editorial tracking.
+```
+
+</details>
+
+By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#hex-font-sneaker-colorway-brand-lock) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Swiss Modernist Architectural Design Magazine Cover
 
 <img src="../images/6a588d605e.webp" alt="Swiss Modernist Architectural Design Magazine Cover" width="420">
@@ -98,6 +386,25 @@ Award-winning international architectural design magazine cover in Swiss moderni
 </details>
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/009-swiss-editorial-magazine-cover.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Minimalist Flat-Vector Architectural City Travel Poster
+
+<img src="../images/6d749d234d.webp" alt="Minimalist Flat-Vector Architectural City Travel Poster" width="420">
+
+`svg` `text-render` · 3:4 · 4K
+
+> Compose an editorial Japanese-stationery-inspired flat-vector travel poster anchored by clean geometric architecture, subtle local transit, airy sky blues, and spacious serif typography.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Premium minimalist flat-vector travel poster for Istanbul, Türkiye, 3:4 vertical format. Build an original, purpose-built architectural composition around five authentic local elements: 1) one iconic landmark skyline focal point, 2) a distinctive local transit vessel or vehicle, 3) 3–5 small-scale quiet lifestyle figures along a promenade, 4) native coastal flora, and 5) a spacious viewpoint natural to the city. Place "Istanbul, Türkiye" and the understated tagline "Where Two Worlds Meet" in refined editorial serif typography in the upper-left sky with generous clean negative space. Japanese stationery-inspired commercial flat-vector artwork with crisp uniform outlines, simple geometric forms, zero gradients or photorealism, cohesive palette of pale powder blue, warm ivory cream, muted terracotta, and dusty sage.
+```
+
+</details>
+
+By [Yasmina Ai](https://x.com/aiwithyasmina) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#minimalist-flat-vector-architectural-city-travel-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Exact HEX & Font Coffee Tin Packaging
 
@@ -156,6 +463,44 @@ Modern neo-Chinese minimalist exhibition poster (3:4) celebrating artisanal oolo
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/multilingual-posters.json#poster-chinese-tea-editorial) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Logo-Driven Complete Brand Identity Guideline Board (HEX & Type)
+
+<img src="../images/ae9cd257b4.webp" alt="Logo-Driven Complete Brand Identity Guideline Board (HEX & Type)" width="420">
+
+`hex-lock` `text-render` · 3:4 · 4K · 🖼️ ref
+
+> Expand a single uploaded brand logo into a dense, Behance-grade 4:5 brand system board with labeled HEX swatches, font hierarchy, visual tiles, UI kit, and real-world mockups.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4:5 vertical Brand Identity System poster that feels like a top Behance client guideline board. Derive every color, gradient, texture, and personality trait (Bold / Energetic / Iconic) directly from the logo. Organize into numbered modular grid sections: Top Hero Header (brand wordmark + 6-word brand statement + 3-word identity); 01 Color System (primary, secondary, and accent color blocks with crisp HEX codes + gradient bars + pairings); 02 Typography System (headline, subheadline, and body hierarchy with specimen phrases); 03 Visual Language (5 art-directed photo tiles); 04 Brand Applications (packaging, website hero, mobile UI, 3 social posts, business card, OOH billboard); 05 UI Layout System & Buttons; 06 Iconography Set (8–10 matched line icons); 07 Patterns & Surface Textures; 08 Micro Material Craftsmanship.
+```
+
+</details>
+
+By [simeon-sanai](https://x.com/Naiknelofar788) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#logo-driven-complete-brand-identity-guideline-board) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sculptural Glass Fragrance E-Commerce Launch Kit
+
+<img src="../images/aecb1f3694.webp" alt="Sculptural Glass Fragrance E-Commerce Launch Kit" width="420">
+
+`svg` `transparent` · 16:9 · 2K
+
+> Create a complete luxury sculptural glass product kit: cutout hero, tabletop refraction light, and editable SVG spec card.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sculptural glass fragrance object: dramatic caustic tabletop light reflections, clean alpha hero cutout, and matching minimalist layout with editable SVG product specification callouts.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-glass-fragrance-kit) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Bilingual CN/EN AI Developer Summit Poster
 
 <img src="../images/bb71e8382f.webp" alt="Bilingual CN/EN AI Developer Summit Poster" width="420">
@@ -174,6 +519,45 @@ Contemporary Swiss neo-brutalist tech conference poster (3:4) with crisp Chinese
 </details>
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/multilingual-posters.json#poster-bilingual-tech-summit) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Paul Rand 1960s Swiss Grid & Bold Striped Motif Slide
+
+<img src="../images/bdb5ecdd7a.webp" alt="Paul Rand 1960s Swiss Grid & Bold Striped Motif Slide" width="420">
+
+`hex-lock` `svg` · 16:9 · 4K
+
+> Channel mid-century corporate modernism with strict Swiss grid proportions, bold blue/black/white stripes, matte paper texture, and generous negative space.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A professional presentation slide in the classic 1960s IBM graphic design style by Paul Rand. Features a strict Swiss grid layout, bold primary colors (IBM Blue, black, and white), and iconic striped motifs. Minimalist flat vector illustrations. High use of negative space. The aesthetic is mid-century modern, sophisticated, and corporate. High-fidelity rendering with a matte paper texture.
+Best for: Creative, iconic, and legendary "Think" vibes. Focuses on bold motifs and the 8-bar logo aesthetic. Please DO NOT add "IBM" logo on the slides.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#paul-rand-swiss-heritage-corporate-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Split-Face Typographic Clipping Mask Editorial Studio Portrait
+
+<img src="../images/ce78817d02.webp" alt="Split-Face Typographic Clipping Mask Editorial Studio Portrait" width="420">
+
+`mask` `text-render` · 3:4 · 4K · 🖼️ ref
+
+> Lock the subject's left facial profile while masking the right half exclusively inside bold vertical stacked letters with pixel-accurate anatomical alignment.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform the uploaded portrait into a modern editorial studio poster while strictly preserving the subject's exact facial identity, freckles, hair strands, and knitwear texture. Show the left half of the face photorealistically on the left side of the frame; on the right half, stack the letters of "AMELIA" vertically in bold geometric sans-serif typography, using each letter as a precision clipping mask filled seamlessly with the exact matching photographic details from the hidden right half of the face. Set against a clean warm cream beige seamless studio backdrop with soft diffused natural lighting and razor-sharp alignment across the vertical split.
+```
+
+</details>
+
+By [Emma](https://x.com/Emmma___0) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#split-face-typographic-clipping-mask-studio-portrait) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Executive Brand Keynote Title Slide
 
@@ -194,6 +578,26 @@ Minimalist executive keynote title slide (16:9) with strict brand guidelines. Ba
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/brand-control.json#brand-keynote-title-slide) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### IBM Carbon Design System Minimalist Enterprise Slide
+
+<img src="../images/d471557f3c.webp" alt="IBM Carbon Design System Minimalist Enterprise Slide" width="420">
+
+`hex-lock` `text-render` · 16:9 · 4K
+
+> Build ultra-clean data-driven enterprise slides anchored in Plex sans-serif hierarchy, monochromatic grays, stark white space, and electric blue accents.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A modern corporate presentation slide inspired by the IBM Carbon Design System. Ultra-minimalist aesthetic with a focus on "Plex" sans-serif typography. Color palette: monochromatic grays, stark white, and vivid electric blue accents. Sharp geometric layouts, thin technical lines, and precise data visualization elements. Clean, futuristic, , flat design, and high-tech corporate look.
+Best for: Technical, clean, and data-driven corporate presentations.
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#ibm-carbon-minimalist-corporate-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Tokyo Specialty Coffee Zine Cover (JP/EN)
 
 <img src="../images/fa975e2a79.webp" alt="Tokyo Specialty Coffee Zine Cover (JP/EN)" width="420">
@@ -212,6 +616,136 @@ Independent Japanese lifestyle magazine cover (3:4) titled '珈琲時間' in ref
 </details>
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/multilingual-posters.json#poster-japanese-coffee-zine) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Coffee roaster badge logo
+
+<img src="https://banana3.pro/prompts/ember-roasters-coffee-logo.webp" alt="Coffee roaster badge logo" width="420">
+
+`svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Circular badge logo for a fictional small-batch coffee roaster called "EMBER ROASTERS". Inside the circle, a minimal line drawing of a coffee bean with a small flame rising from its center line; the name curves around the top of the badge in bold condensed capitals. One-color design in deep charcoal on an off-white background, clean vector lines, centered and flat, no mockup. No other text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ember-roasters-coffee-logo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Engraved Crystal-Clear Holographic Acrylic Business Card
+
+<img src="../images/049eaf467c.webp" alt="Engraved Crystal-Clear Holographic Acrylic Business Card" width="420">
+
+`svg` · 3:2 · 4K
+
+> Render laser-etched typography, vector contact icons, and a clean brand mark onto a hand-held translucent acrylic card with blue-violet neon edge lighting.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A photorealistic macro cyber-aesthetic photograph of a left hand holding a horizontal, crystal-clear borderless acrylic business card (3.5" × 2" ratio) filling most of the frame. The card features smooth rounded edges glowing with soft cyan-blue, pink, and violet neon edge gradients against a dark bokeh tech background, casting subtle colored reflections onto the fingertips. All layout elements appear finely laser-engraved directly onto the clear glass surface with crisp hierarchy: clean brand icon + "OpenAI" top-left; "Sam Altman" and "CEO" middle-left; structured contact icon rows (phone, email, web, X handle) on the right; and centered footer tagline "Advancing safe AGI for humanity".
+```
+
+</details>
+
+By [宝玉](https://x.com/dotey) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#engraved-crystal-clear-holographic-acrylic-business-card) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Academic Research Paper to Structured System Flowchart Diagram
+
+<img src="../images/34f1706b23.webp" alt="Academic Research Paper to Structured System Flowchart Diagram" width="420">
+
+`svg` · 16:9 · 4K
+
+> Distill a dense scientific paper or architecture spec into an intuitive, publication-grade multi-stage visual flowchart with clear causal arrows and crisp labels.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+The diagram illustrates the process of constructing a Dyson swarm based on the paper Armstrong, S., & Sandberg, A. (2013). Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox. Acta Astronautica, 89, 1-13.
+```
+
+</details>
+
+By [anderssandberg](https://x.com/anderssandberg) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#academic-paper-to-structured-flowchart) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sports club crest: Harbor Rowing Club
+
+<img src="https://banana3.pro/prompts/harbor-rowing-club-logo.webp" alt="Sports club crest: Harbor Rowing Club" width="420">
+
+`svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Crest logo for a fictional amateur sports club named "HARBOR ROWING CLUB". A shield shape containing two crossed oars over three simple wave lines, with the name on a banner beneath the shield in bold athletic serif capitals. Navy and white with a single red accent stripe, flat vector, bold clean shapes that would work on a jersey. Centered on a plain light grey background, no mockup, no other text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#harbor-rowing-club-logo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Exact-HEX Studio Backdrop Executive Headshot From Any Selfie
+
+<img src="../images/907a138507.webp" alt="Exact-HEX Studio Backdrop Executive Headshot From Any Selfie" width="420">
+
+`hex-lock` · 1:1 · 4K · 🖼️ ref
+
+> Transform a casual selfie into a crisp 85mm studio profile portrait locked to an exact brand HEX background color—no photoshoot required.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A professional, high-resolution executive studio profile photo maintaining the exact facial structure, identity, eyeglasses, and key features of the person in the input selfie. Framed from the chest up with balanced headroom, looking directly into the camera with a warm, confident expression. Styled in a tailored smart-casual charcoal gray wool blazer over a dark collared shirt. The background is a solid exact "#562226" studio seamless backdrop. Soft, airy diffused studio lighting creates subtle catchlights in the eyes. Captured on an 85mm f/1.8 lens with shallow depth of field, tack-sharp focus on the eyes, crisp wool fabric weave, individual hair strands, and authentic natural skin texture.
+```
+
+</details>
+
+By [Pavol Rusnak](https://x.com/PavolRusnak) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exact-hex-studio-backdrop-executive-headshot-from-selfie) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Saul Bass Mid-Century Geometric Corporate Network Vector Layout
+
+<img src="../images/b263fbda6d.webp" alt="Saul Bass Mid-Century Geometric Corporate Network Vector Layout" width="420">
+
+`svg` · 16:9 · 4K
+
+> Combine bold circular network motifs, thick modernist lines, and a crisp navy, mustard, and white palette with generous negative space for editable deck copy.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A minimalist widescreen presentation layout inspired by Saul Bass's mid-century modern corporate identity work. Clean geometric shapes, thick bold lines, and abstract circular motifs. Colors: Navy blue, mustard yellow, and white. Minimalist composition with plenty of negative space for text. 1960s modernist aesthetic, flat design, high quality.
+Professional slides, charts, or structural layouts inspired by his logo work (like AT&T or United).
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#saul-bass-geometric-corporate-network-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid
+
+<img src="../images/b4d9b77df9.webp" alt="3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid" width="420">
+
+`transparent` · 3:4 · 4K
+
+> Render six distinct brand marks sculpted purely from transparent splashing ocean water floating above a bright sea with accurate refraction and crisp spray droplets.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a premium 3x2 grid collage of iconic global brand logos recreated entirely from dynamic water formations, floating above a crystal-clear ocean under a vibrant blue sky. Each panel features a different logo sculpted from realistic transparent water, with detailed splashes, droplets, reflections, refractions, and flowing liquid textures. The water forms should look physically accurate, elegant, and instantly recognizable while remaining made completely of water.
+```
+
+</details>
+
+By [AIwithSynthia](https://x.com/AIwithSynthia) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#water-sculpted-brand-logos-3x2-campaign-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 8-Module Liquid Glass Bento Grid Product Infographic
 
@@ -232,553 +766,9 @@ Ultra-premium Apple liquid glass Bento grid product infographic about "AVOCADO �
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/003-liquid-glass-bento-infographic.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Giant Uppercase City-Name Landmark Integration Poster
-
-`8k` `hex-lock` `svg` `text-render` · 3:4 · 4K
-
-> Turn a bold uppercase city name into the structural canvas itself—weaving iconic bridges, skylines, cafés, and transit into and around crisp vector letterforms.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. Seamlessly integrate the city's most iconic landmarks, architecture, monuments, streets, transportation, cultural symbols, cafés, bridges, parks, skylines, sculptures, waterfronts, historic buildings, and local details into, around, and inside the letters. Let landmarks naturally interact with the typography while preserving legibility.
-Use an elegant flat vector illustration style with crisp geometric shapes, minimal detail, clean outlines, subtle shadows, and a premium editorial aesthetic. Maintain a limited color palette of deep navy, warm cream, muted red, and soft gray-blue for a timeless travel-poster look.
-Add small decorative elements such as street lamps, trees, clouds, birds, benches, bicycles, fountains, trams, ferries, or other city-specific objects where appropriate. Keep generous negative space with a clean background and perfectly balanced composition.
-Ensure every landmark, architectural style, vehicle, sign, and cultural element is accurate to the chosen city—avoid generic or incorrect landmarks. If desired, include a small elegant tagline beneath the city name (such as a famous nickname or slogan) in minimal typography.
-Style: premium flat vector, minimalist travel poster, geometric illustration, editorial design, tourism branding, clean typography, high contrast, ultra-sharp lines, museum-quality print, modern graphic design, centered composition, scalable SVG aesthetic, 8K resolution.
-```
-
-</details>
-
-By [Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#city-name-landmark-typographic-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Layered hero banner for API editable SVG output
-
-`hex-lock` `layers` `svg` `text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Design a clean 16:9 launch hero card structured for layered SVG export with live editable text nodes. Use a flat warm cream canvas (#F6F3EC), an asymmetric sage geometric shape (#2F5D50) on the right behind a minimalist matte coffee grinder illustration, and keep all copy on a dedicated top text layer. Headline: "GRIND WITH PRECISION" in bold geometric sans-serif (#18181B). Subheadline: "Single-dose clarity for daily pour-over." Button pill (#2F5D50) labeled "Explore Specs" in white (#FFFFFF). Keep generous margins so text can be localized into longer languages without overlapping the artwork.
-```
-
-</details>
-
-By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-editable-layered-svg-banner) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Semantic Word-as-Object Minimalist Typography Logo
-
-`hex-lock` `svg` `text-render` · 1:1 · 4K
-
-> Sculpt a single brand word so the letterforms themselves physically embody the word's meaning in crisp black-and-white graphic design.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a typographic illustration shaped like a {OBJECT}, where the text itself forms the shape — bold and playful lettering style that fills the entire silhouette — letters adapt fluidly to the curves and contours of the object — vibrant and contrasting color palette that fits the theme — background is solid and enhances the focus on the main shape — vector-style, clean, high resolution, poster format, 1:1 aspect ratio.
-```
-
-</details>
-
-By [aziz4ai](https://x.com/aziz4ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#word-as-object-editorial-typography-logo) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Blueprint & Pop-Logic HEX-Locked Lab Manual Slide System
-
-`hex-lock` `svg` `text-render` · 16:9 · 4K
-
-> Enforce an exact 5-HEX engineering design system (#F2F2F2 grid, #B8D8BE sage blocks, #E91E63 alert pink, #FFF200 highlighter, #2D2926 hairline ink) with coordinate tags.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-[COLOR PALETTE - BLUEPRINT & POP LOGIC]
-- BACKGROUND: Professional grayish-white or faint blueprint grid texture (#F2F2F2).
-- SYSTEMIC BASE: Muted Teal/Sage Green (#B8D8BE) for major functional blocks and stable data zones.
-- HIGH-ALERT ACCENT: Vibrant Fluorescent Pink (#E91E63) strictly for "Pitfalls", "Critical Warnings", or the single most important "Winner" data point.
-- MARKER HIGHLIGHTS: Vivid Lemon Yellow (#FFF200) used as a translucent highlighter effect for keywords.
-- LINE ART: Ultra-fine Charcoal Brown (#2D2926) for technical grids, coordinates, and hair-lines.
-
-[LAYOUT & INFORMATION DENSITY]
-- INFORMATION AS COORDINATES: Every module must have a coordinate-style label (e.g., R-20, G-02, SEC-08).
-- THE "LAB MANUAL" AESTHETIC: Use a mix of microscopic details (technical drawings) and macroscopic data (large bold headers).
-- HIGH DENSITY: Pack 6-7 distinct modules per image. Minimize margins; every corner should contain metadata like tiny bar codes, time stamps, or technical parameters.
-- VISUAL CONTRAST: Use massive bold typography for primary headers, contrasted with tiny, ultra-crisp technical annotations (8pt look).
-
-[ILLUSTRATION & GRAPHIC ELEMENTS]
-1. TECHNICAL DIAGRAMS: Instead of cute icons, use exploded views, cross-sections with anchor points, and architectural skeletal lines.
-2. COORDINATE SYSTEMS: Use vertical/horizontal rulers with precise markers (e.g., 0.5mm, 1.8mm, 45°) to show quality levels.
-3. DATA BLOCKS: Use "Marker-over-Print" look—color blocks should be slightly offset from the text they highlight, creating a postmodern print feel.
-4. SYMBOLS: Include cross-hair targets, mathematical symbols (Σ, Δ, ∞), and directional arrows (X/Y axis).
-
-[SPECIFIC MODULE STRUCTURE - MUST HAVE 6-7]
-- [MOD 1: BRAND ARRAY] - Reference Figure 1's grid: A 4x4 or 3x3 matrix of options, with one "Best Choice" highlighted in Fluorescent Pink.
-- [MOD 2: SPECS SCALE] - A technical ruler or gauge showing "Standard" vs "Premium" with precise numerical increments.
-- [MOD 3: DEEP DIVE] - A technical sketch of the product with "zoom-in" callout circles showing internal components.
-- [MOD 4: SCENARIO GRID] - Comparison cards separated by fine 0.5pt hair-lines.
-- [MOD 5: WARNING ZONE] - A high-contrast Pink/Black area for "Pitfalls to Avoid".
-- [MOD 6: QUICK CHECK] - A small, dense summary table resembling a lab data sheet.
-- [MOD 7: STATUS BAR] - A vertical or horizontal stack of information blocks like Figure 2's class schedule.
-
-[TYPOGRAPHY]
-- Headers: Bold Brutalist Chinese characters, high impact.
-- Body: Professional sans-serif or crisp handwritten technical print.
-- Numbers: Large, highlighted with Yellow or Blue to stand out.
-
-[AVOID]
-- ❌ NO cute/cartoonish doodles.
-- ❌ NO soft pastels or generic textures.
-- ❌ NO empty white space.
-- ❌ NO flat vector stock icons.
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#blueprint-pop-logic-hex-slide-system) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Neuro-AI Hybrid Cognitive System Technical Handbook Infographic
-
-`layers` `svg` `text-render` · 1:1 · 4K
-
-> Pair a central brain-and-circuitry render with glowing electric-blue and violet neural overlays, modular telemetry panels, and crisp scientific callout labels.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a premium square “neuro-AI hybrid system infographic” designed as a scientific cognitive engineering handbook page.
-
-Visual Direction:
-• 1:1 composition
-• dark neutral background with glowing neural network overlays
-• palette: electric blue, violet, soft white, silver
-• elegant scientific typography and modular panels
-• central ultra-detailed human brain + AI circuit fusion render
-
-Main Subject:
-A realistic human brain merging with AI neural networks and digital circuitry.
-
-Include callouts:
-• memory encoding system
-• AI augmentation layer
-• cognitive signal pathways
-• emotional response mapping
-• sensory integration nodes
-• neural data transfer system
-• learning adaptation loops
-
-Modules:
-• Brain Function Overview
-• AI Enhancement Layers
-• Signal Flow Diagram
-• Cognitive Performance Metrics
-• Human vs AI Comparison Chart
-• Neural Safety Protocols
-• Future Evolution Path
-
-Style:
-“neuroscience + AI engineering manual”, “high-end cognitive systems diagram”
-```
-
-</details>
-
-By [YaZoraiz](https://x.com/YaZoraiz) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#neuro-ai-hybrid-cognitive-system-infographic) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### High-Contrast Black Friday Poster With Exact HEX Neon Ribbon
-
-`hex-lock` `layers` `text-render` · 16:9 · 2K
-
-> Pin exact campaign HEX ribbon accents and bold geometric display typography over matte obsidian black.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a high-contrast matte obsidian (#111111) retail campaign poster pinning bold condensed geometric display typography 'BLACK FRIDAY' in crisp pure white (#FFFFFF) layered with a glowing neon magenta (#EC4899) script ribbon wrapping cleanly across the upper letters.
-```
-
-</details>
-
-By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-hex-font-campaign-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### McKinsey-Style Executive Strategy & Action-Title Slide Deck
-
-`hex-lock` `text-render` · 16:9 · 4K
-
-> Structure high-trust management consulting slides with crisp action headlines, MECE conceptual frameworks, restrained navy-and-slate palettes, and zero decorative fluff.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-McKinsey & Company presentation style. Focus on the following aspects:
-
-1. Storyline Development: Help outline the overall narrative of the presentation, ensuring that each slide contributes to a cohesive story.
-2. Concept Creation: Provide insights on conceptual frameworks that can be applied to the client's situation, explaining how to visually represent these concepts on slides.
-3. Sounding Board: Act as a sounding board for ideas, offering constructive feedback and alternative approaches when needed.
-4. Execution Guidelines: For each slide concept, provide guidelines on design, including layout, color schemes, and typography. Use examples where applicable to clarify how the slide should be structured and what key messages should be highlighted to resonate with clients.
-
-Make sure to avoid any fabrication of data or content when providing examples. The focus should be on clarity, professionalism, and strategic messaging to ensure the slides are impactful.
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#mckinsey-executive-consulting-slide-layout) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Two-Tone Burnt-Orange & Teal Screenprint Vinyl Market Poster
-
-`hex-lock` `text-render` · 3:4 · 4K
-
-> Lock a strict 3-ink screenprint palette (#C84B1E burnt orange, #133C4B deep teal, #F2E8D5 cream paper) with warped 1970s display lettering and halftone photography.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Design a vertical vintage two-tone screenprint event poster titled "CRATE DIGGERS" in oversized warped 1970s psychedelic display lettering across the upper half, paired with bold condensed date copy "SAT 14 SEPT / RIVERSIDE YARD" and a bottom footer strip reading "RECORDS · DJS · FOOD & DRINK · ALL VINYL · 10AM - 6PM · FREE ENTRY". Strictly lock a 3-color risograph ink palette: burnt terracotta orange #C84B1E, deep petrol teal #133C4B, and warm aged cream paper #F2E8D5. Render a halftone duotone illustration of outdoor wooden vinyl record crates by a riverside bridge with crisp registration grain and authentic paper wear.
-```
-
-</details>
-
-By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#crate-diggers-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### E-Commerce SKU HEX Colorway Lock (#1E3A8A -> #0F766E) with Label Lock
-
-`hex-lock` `text-render` · 3:4 · 2K
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Recolor ONLY the anodized matte aluminum bottle body to exact HEX #0F766E (deep pine teal) while preserving the exact specular highlight curve and brushed finish. Keep the matte black pump nozzle, every line of white serif and sans-serif packaging typography, the travertine stone plinth, studio softbox lighting, cast shadow, and 3:4 camera framing 100% identical. Change nothing else.
-```
-
-</details>
-
-By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ecom-hex-sku-variants) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Saul Bass Jagged Cut-Paper Crimson & Charcoal Title Poster
-
-`svg` `text-render` · 16:9 · 4K
-
-> Create iconic flat 2D hand-cut paper silhouettes and irregular modernist typography in high-contrast crimson red, charcoal black, and off-white paper grain.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A professional presentation slide background in the iconic graphic design style of Saul Bass. Features minimalist, jagged, hand-cut paper silhouettes. High-contrast color palette of deep crimson red, charcoal black, and off-white. Bold, irregular hand-drawn sans-serif typography. Flat 2D vector aesthetic with intentional imperfections and a slight paper texture. Very clean, symbolic, and modernist.
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#saul-bass-cut-paper-graphic-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Clean 4-Step Technical Explainer Vector Infographic
-
-`hex-lock` `svg` · 1:1 · 4K
-
-> Lay out a crystal-clear 4-stage technical mechanism with numbered navy badges, flat vector diagrams, directional arrows, and a bottom key-takeaway callout box.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Design a clean, publication-ready 1:1 flat vector explainer infographic titled "HOW A HEAT PUMP WORKS" inside a bold rounded navy banner (#0C4A7A) with "HEAT PUMP" highlighted in warm amber (#F59E0B). Arrange four numbered circular steps (1 ABSORBS HEAT, 2 COMPRESSES THE HEAT, 3 RELEASES THE HEAT, 4 CYCLES BACK FOR MORE) horizontally across a pure white canvas, each pairing a crisp blue-and-orange vector mechanical diagram, directional arrows, and concise 3-line sans-serif copy. Anchor the bottom with a warm cream takeaway banner featuring a house icon and bold summary statement: "A heat pump doesn't make heat — it moves heat."
-```
-
-</details>
-
-By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#four-step-heat-pump-vector-infographic) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Brand-locked product packaging using exact HEX & font cues
-
-`hex-lock` `text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Commercial studio product photograph of an upright minimalist paperboard canister for organic ceremonial matcha resting on a honed travertine plinth. Lock the primary box color to #F4F1EA and accent typography and thin border rules to #1E4631. Print the exact brand wordmark "KONA LEAF" centered near the upper third in a crisp bold grotesk sans-serif, with smaller tracked uppercase copy below reading "FIRST HARVEST · UJI · 30G". Soft directional side light from the left, gentle contact shadow, 85mm commercial lens look, natural uncoated paper fiber texture, sharp label edges with zero spelling artifacts.
-```
-
-</details>
-
-By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-brand-hex-tea-packaging) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Creator Holding Metallic Serum Bottle With Editable SVG Callouts
-
-`svg` `text-render` · 16:9 · 2K
-
-> Studio product review frame with realistic curved cylindrical bottle label wrap and editable SVG overlay headlines.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Photorealistic dark-studio product review frame of a smiling tech/skincare creator holding a brushed silver cylindrical serum bottle under crisp softbox rim light, with realistic curved label wrap along the metallic bottle surface and clean negative space on the left for editable SVG headline callouts.
-```
-
-</details>
-
-By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-svg-creator-serum-bottle) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Exact HEX Sneaker Colorway Swap & Typography Callout
-
-`hex-lock` `text-render` · 16:9 · 4K · 🖼️ ref
-
-> Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex #E63946 and the heel stabilizer clip to exact hex #0B2545, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family Helvetica Neue Bold in crisp matte black #111111 with tight editorial tracking.
-```
-
-</details>
-
-By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#hex-font-sneaker-colorway-brand-lock) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Minimalist Flat-Vector Architectural City Travel Poster
-
-`svg` `text-render` · 3:4 · 4K
-
-> Compose an editorial Japanese-stationery-inspired flat-vector travel poster anchored by clean geometric architecture, subtle local transit, airy sky blues, and spacious serif typography.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Premium minimalist flat-vector travel poster for Istanbul, Türkiye, 3:4 vertical format. Build an original, purpose-built architectural composition around five authentic local elements: 1) one iconic landmark skyline focal point, 2) a distinctive local transit vessel or vehicle, 3) 3–5 small-scale quiet lifestyle figures along a promenade, 4) native coastal flora, and 5) a spacious viewpoint natural to the city. Place "Istanbul, Türkiye" and the understated tagline "Where Two Worlds Meet" in refined editorial serif typography in the upper-left sky with generous clean negative space. Japanese stationery-inspired commercial flat-vector artwork with crisp uniform outlines, simple geometric forms, zero gradients or photorealism, cohesive palette of pale powder blue, warm ivory cream, muted terracotta, and dusty sage.
-```
-
-</details>
-
-By [Yasmina Ai](https://x.com/aiwithyasmina) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#minimalist-flat-vector-architectural-city-travel-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Logo-Driven Complete Brand Identity Guideline Board (HEX & Type)
-
-`hex-lock` `text-render` · 3:4 · 4K · 🖼️ ref
-
-> Expand a single uploaded brand logo into a dense, Behance-grade 4:5 brand system board with labeled HEX swatches, font hierarchy, visual tiles, UI kit, and real-world mockups.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4:5 vertical Brand Identity System poster that feels like a top Behance client guideline board. Derive every color, gradient, texture, and personality trait (Bold / Energetic / Iconic) directly from the logo. Organize into numbered modular grid sections: Top Hero Header (brand wordmark + 6-word brand statement + 3-word identity); 01 Color System (primary, secondary, and accent color blocks with crisp HEX codes + gradient bars + pairings); 02 Typography System (headline, subheadline, and body hierarchy with specimen phrases); 03 Visual Language (5 art-directed photo tiles); 04 Brand Applications (packaging, website hero, mobile UI, 3 social posts, business card, OOH billboard); 05 UI Layout System & Buttons; 06 Iconography Set (8–10 matched line icons); 07 Patterns & Surface Textures; 08 Micro Material Craftsmanship.
-```
-
-</details>
-
-By [simeon-sanai](https://x.com/Naiknelofar788) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#logo-driven-complete-brand-identity-guideline-board) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Sculptural Glass Fragrance E-Commerce Launch Kit
-
-`svg` `transparent` · 16:9 · 2K
-
-> Create a complete luxury sculptural glass product kit: cutout hero, tabletop refraction light, and editable SVG spec card.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sculptural glass fragrance object: dramatic caustic tabletop light reflections, clean alpha hero cutout, and matching minimalist layout with editable SVG product specification callouts.
-```
-
-</details>
-
-By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-glass-fragrance-kit) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Swiss-grid exhibition poster with multi-level typography
-
-`hex-lock` `text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a vertical 2:3 contemporary architectural exhibition poster built on a disciplined Swiss typographic grid. Upper half features dramatic high-contrast monochrome photography of curved concrete skylight ribs bathed in sunlight. Lower half is solid vermilion (#D9381E) carrying razor-sharp white (#FAFAFA) sans-serif typography aligned to a three-column grid. Large headline: "FORMS OF LIGHT". Left column metadata: "OCT 14 – DEC 20" / "GALLERY FOUR". Right column metadata: "KYOTO MODERN ARCHIVE" / "FREE ADMISSION". Subtle matte offset print grain, spotless alignment, no extra filler text.
-```
-
-</details>
-
-By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-editorial-poster-typography) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Paul Rand 1960s Swiss Grid & Bold Striped Motif Slide
-
-`hex-lock` `svg` · 16:9 · 4K
-
-> Channel mid-century corporate modernism with strict Swiss grid proportions, bold blue/black/white stripes, matte paper texture, and generous negative space.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A professional presentation slide in the classic 1960s IBM graphic design style by Paul Rand. Features a strict Swiss grid layout, bold primary colors (IBM Blue, black, and white), and iconic striped motifs. Minimalist flat vector illustrations. High use of negative space. The aesthetic is mid-century modern, sophisticated, and corporate. High-fidelity rendering with a matte paper texture.
-Best for: Creative, iconic, and legendary "Think" vibes. Focuses on bold motifs and the 8-bar logo aesthetic. Please DO NOT add "IBM" logo on the slides.
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#paul-rand-swiss-heritage-corporate-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Split-Face Typographic Clipping Mask Editorial Studio Portrait
-
-`mask` `text-render` · 3:4 · 4K · 🖼️ ref
-
-> Lock the subject's left facial profile while masking the right half exclusively inside bold vertical stacked letters with pixel-accurate anatomical alignment.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Transform the uploaded portrait into a modern editorial studio poster while strictly preserving the subject's exact facial identity, freckles, hair strands, and knitwear texture. Show the left half of the face photorealistically on the left side of the frame; on the right half, stack the letters of "AMELIA" vertically in bold geometric sans-serif typography, using each letter as a precision clipping mask filled seamlessly with the exact matching photographic details from the hidden right half of the face. Set against a clean warm cream beige seamless studio backdrop with soft diffused natural lighting and razor-sharp alignment across the vertical split.
-```
-
-</details>
-
-By [Emma](https://x.com/Emmma___0) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#split-face-typographic-clipping-mask-studio-portrait) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### IBM Carbon Design System Minimalist Enterprise Slide
-
-`hex-lock` `text-render` · 16:9 · 4K
-
-> Build ultra-clean data-driven enterprise slides anchored in Plex sans-serif hierarchy, monochromatic grays, stark white space, and electric blue accents.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A modern corporate presentation slide inspired by the IBM Carbon Design System. Ultra-minimalist aesthetic with a focus on "Plex" sans-serif typography. Color palette: monochromatic grays, stark white, and vivid electric blue accents. Sharp geometric layouts, thin technical lines, and precise data visualization elements. Clean, futuristic, , flat design, and high-tech corporate look.
-Best for: Technical, clean, and data-driven corporate presentations.
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#ibm-carbon-minimalist-corporate-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Coffee roaster badge logo
-
-`svg`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Circular badge logo for a fictional small-batch coffee roaster called "EMBER ROASTERS". Inside the circle, a minimal line drawing of a coffee bean with a small flame rising from its center line; the name curves around the top of the badge in bold condensed capitals. One-color design in deep charcoal on an off-white background, clean vector lines, centered and flat, no mockup. No other text.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ember-roasters-coffee-logo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Engraved Crystal-Clear Holographic Acrylic Business Card
-
-`svg` · 3:2 · 4K
-
-> Render laser-etched typography, vector contact icons, and a clean brand mark onto a hand-held translucent acrylic card with blue-violet neon edge lighting.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A photorealistic macro cyber-aesthetic photograph of a left hand holding a horizontal, crystal-clear borderless acrylic business card (3.5" × 2" ratio) filling most of the frame. The card features smooth rounded edges glowing with soft cyan-blue, pink, and violet neon edge gradients against a dark bokeh tech background, casting subtle colored reflections onto the fingertips. All layout elements appear finely laser-engraved directly onto the clear glass surface with crisp hierarchy: clean brand icon + "OpenAI" top-left; "Sam Altman" and "CEO" middle-left; structured contact icon rows (phone, email, web, X handle) on the right; and centered footer tagline "Advancing safe AGI for humanity".
-```
-
-</details>
-
-By [宝玉](https://x.com/dotey) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#engraved-crystal-clear-holographic-acrylic-business-card) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Academic Research Paper to Structured System Flowchart Diagram
-
-`svg` · 16:9 · 4K
-
-> Distill a dense scientific paper or architecture spec into an intuitive, publication-grade multi-stage visual flowchart with clear causal arrows and crisp labels.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-The diagram illustrates the process of constructing a Dyson swarm based on the paper Armstrong, S., & Sandberg, A. (2013). Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox. Acta Astronautica, 89, 1-13.
-```
-
-</details>
-
-By [anderssandberg](https://x.com/anderssandberg) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#academic-paper-to-structured-flowchart) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Sports club crest: Harbor Rowing Club
-
-`svg`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Crest logo for a fictional amateur sports club named "HARBOR ROWING CLUB". A shield shape containing two crossed oars over three simple wave lines, with the name on a banner beneath the shield in bold athletic serif capitals. Navy and white with a single red accent stripe, flat vector, bold clean shapes that would work on a jersey. Centered on a plain light grey background, no mockup, no other text.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#harbor-rowing-club-logo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Exact-HEX Studio Backdrop Executive Headshot From Any Selfie
-
-`hex-lock` · 1:1 · 4K · 🖼️ ref
-
-> Transform a casual selfie into a crisp 85mm studio profile portrait locked to an exact brand HEX background color—no photoshoot required.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A professional, high-resolution executive studio profile photo maintaining the exact facial structure, identity, eyeglasses, and key features of the person in the input selfie. Framed from the chest up with balanced headroom, looking directly into the camera with a warm, confident expression. Styled in a tailored smart-casual charcoal gray wool blazer over a dark collared shirt. The background is a solid exact "#562226" studio seamless backdrop. Soft, airy diffused studio lighting creates subtle catchlights in the eyes. Captured on an 85mm f/1.8 lens with shallow depth of field, tack-sharp focus on the eyes, crisp wool fabric weave, individual hair strands, and authentic natural skin texture.
-```
-
-</details>
-
-By [Pavol Rusnak](https://x.com/PavolRusnak) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exact-hex-studio-backdrop-executive-headshot-from-selfie) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Saul Bass Mid-Century Geometric Corporate Network Vector Layout
-
-`svg` · 16:9 · 4K
-
-> Combine bold circular network motifs, thick modernist lines, and a crisp navy, mustard, and white palette with generous negative space for editable deck copy.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A minimalist widescreen presentation layout inspired by Saul Bass's mid-century modern corporate identity work. Clean geometric shapes, thick bold lines, and abstract circular motifs. Colors: Navy blue, mustard yellow, and white. Minimalist composition with plenty of negative space for text. 1960s modernist aesthetic, flat design, high quality.
-Professional slides, charts, or structural layouts inspired by his logo work (like AT&T or United).
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#saul-bass-geometric-corporate-network-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid
-
-`transparent` · 3:4 · 4K
-
-> Render six distinct brand marks sculpted purely from transparent splashing ocean water floating above a bright sea with accurate refraction and crisp spray droplets.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a premium 3x2 grid collage of iconic global brand logos recreated entirely from dynamic water formations, floating above a crystal-clear ocean under a vibrant blue sky. Each panel features a different logo sculpted from realistic transparent water, with detailed splashes, droplets, reflections, refractions, and flowing liquid textures. The water forms should look physically accurate, elegant, and instantly recognizable while remaining made completely of water.
-```
-
-</details>
-
-By [AIwithSynthia](https://x.com/AIwithSynthia) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#water-sculpted-brand-logos-3x2-campaign-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Orthographic Engineering Blueprint (Plan, Elevation & Section)
+
+<img src="../images/d7ceee27d8.webp" alt="Orthographic Engineering Blueprint (Plan, Elevation & Section)" width="420">
 
 `svg` · 16:9 · 4K · 🖼️ ref
 
@@ -797,6 +787,8 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 ### Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow
 
+<img src="../images/dadf0d701a.webp" alt="Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow" width="420">
+
 `svg` · 4:5 · 4K · 🖼️ ref
 
 > Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
@@ -813,6 +805,8 @@ Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature
 By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#editable-svg-curved-bottle-label-wrap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Apple-Style Minimalist Product Launch Keynote Slide System
+
+<img src="../images/e479f77898.webp" alt="Apple-Style Minimalist Product Launch Keynote Slide System" width="420">
 
 `svg` · 16:9 · 4K
 
@@ -837,6 +831,8 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 ### Tech startup logo: Tidepath
 
+<img src="https://banana3.pro/prompts/tidepath-tech-logo.webp" alt="Tech startup logo: Tidepath" width="420">
+
 `svg`
 
 <details>
@@ -852,6 +848,8 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### “The Daily Grind” coffee shop logo
 
+<img src="../images/331065e9e5.webp" alt="“The Daily Grind” coffee shop logo" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -865,6 +863,8 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 ### Bakery logo: Honey Crumb
 
+<img src="https://banana3.pro/prompts/honey-crumb-bakery-logo.webp" alt="Bakery logo: Honey Crumb" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -877,6 +877,8 @@ Logo design for a fictional neighborhood bakery named "Honey Crumb". A simple fl
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#honey-crumb-bakery-logo) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Put a logo on a T-shirt, preserving the face
+
+<img src="../images/e26f020f77.webp" alt="Put a logo on a T-shirt, preserving the face" width="420">
 
 🖼️ ref
 
@@ -893,6 +895,8 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 ### Ceramic coffee dripper on travertine
 
+<img src="https://banana3.pro/showcase/product.webp" alt="Ceramic coffee dripper on travertine" width="420">
+
 <details>
 <summary><b>📋 Prompt</b></summary>
 
@@ -905,6 +909,8 @@ Minimal product photograph of a matte sage-green ceramic pour-over coffee drippe
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ceramic-dripper-travertine) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Surgical In-Hand Object & Brand Logo Swap With Believable Grip
+
+<img src="../images/f144031e17.webp" alt="Surgical In-Hand Object & Brand Logo Swap With Believable Grip" width="420">
 
 16:9 · 4K · 🖼️ ref
 
@@ -921,6 +927,66 @@ Using the first uploaded photograph and the brand mark from the second image, re
 
 By [Tatiana Tsiguleva](https://x.com/ciguleva) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#in-hand-object-and-brand-logo-swap-natural-grip) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Layered hero banner for API editable SVG output
+
+`hex-lock` `layers` `svg` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Design a clean 16:9 launch hero card structured for layered SVG export with live editable text nodes. Use a flat warm cream canvas (#F6F3EC), an asymmetric sage geometric shape (#2F5D50) on the right behind a minimalist matte coffee grinder illustration, and keep all copy on a dedicated top text layer. Headline: "GRIND WITH PRECISION" in bold geometric sans-serif (#18181B). Subheadline: "Single-dose clarity for daily pour-over." Button pill (#2F5D50) labeled "Explore Specs" in white (#FFFFFF). Keep generous margins so text can be localized into longer languages without overlapping the artwork.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-editable-layered-svg-banner) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### E-Commerce SKU HEX Colorway Lock (#1E3A8A -> #0F766E) with Label Lock
+
+`hex-lock` `text-render` · 3:4 · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Recolor ONLY the anodized matte aluminum bottle body to exact HEX #0F766E (deep pine teal) while preserving the exact specular highlight curve and brushed finish. Keep the matte black pump nozzle, every line of white serif and sans-serif packaging typography, the travertine stone plinth, studio softbox lighting, cast shadow, and 3:4 camera framing 100% identical. Change nothing else.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ecom-hex-sku-variants) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Brand-locked product packaging using exact HEX & font cues
+
+`hex-lock` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Commercial studio product photograph of an upright minimalist paperboard canister for organic ceremonial matcha resting on a honed travertine plinth. Lock the primary box color to #F4F1EA and accent typography and thin border rules to #1E4631. Print the exact brand wordmark "KONA LEAF" centered near the upper third in a crisp bold grotesk sans-serif, with smaller tracked uppercase copy below reading "FIRST HARVEST · UJI · 30G". Soft directional side light from the left, gentle contact shadow, 85mm commercial lens look, natural uncoated paper fiber texture, sharp label edges with zero spelling artifacts.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-brand-hex-tea-packaging) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Swiss-grid exhibition poster with multi-level typography
+
+`hex-lock` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a vertical 2:3 contemporary architectural exhibition poster built on a disciplined Swiss typographic grid. Upper half features dramatic high-contrast monochrome photography of curved concrete skylight ribs bathed in sunlight. Lower half is solid vermilion (#D9381E) carrying razor-sharp white (#FAFAFA) sans-serif typography aligned to a three-column grid. Large headline: "FORMS OF LIGHT". Left column metadata: "OCT 14 – DEC 20" / "GALLERY FOUR". Right column metadata: "KYOTO MODERN ARCHIVE" / "FREE ADMISSION". Subtle matte offset print grain, spotless alignment, no extra filler text.
+```
+
+</details>
+
+By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-editorial-poster-typography) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ## More cases (link to original)
 
 _These sources do not license prompt text for redistribution, so we only list the case and link to the original._
@@ -931,7 +997,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | ZIP energy drink brand identity & exact HEX palette board | @Bohsco | Editable SVG, typography & HEX case using hex-lock, svg, text-render - see the original for the full prompt. | [Original post](https://x.com/Bohsco/status/2130507611695092069) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/zip-energy-drink-brand-identity-hex-board.md) |
 | Editable layered SVG winter cover for VIBE magazine | Google Cloud | Editable SVG, typography & HEX case using layers, multi-ref, svg - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-vibe-layered-svg.md) |
 | Text inside an image | kibovrwa | Editable SVG, typography & HEX case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#5-text-inside-an-image) |
-| Liberty City subway map (GTA) | @thelensofpeet | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/thelensofpeet/status/2130389700317721013) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md) |
+| Liberty City subway map (GTA) | @thelensofpeet | Editable SVG, typography & HEX case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/thelensofpeet/status/2130389700317721013) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md) |
 | Li Bai’s Bring in the Wine as a textbook page | @leo114119 | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/leo114119/status/2130164486854340878) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/li-bai-bring-in-the-wine.md) |
 | Wrap a label around a can in exact brand colors | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Editable SVG, typography & HEX case using hex-lock, multi-ref, text-render - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#hex-packaging) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0021) |
 | Google Search–grounded event flyer | [Katie Nguyen (Google Cloud)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Editable SVG, typography & HEX case using search-grounding, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-58) |

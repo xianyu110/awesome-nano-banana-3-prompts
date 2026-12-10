@@ -4,79 +4,9 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
-### 5-Layer Luxury Skincare Campaign Scene
-
-<img src="../images/8440fcfe95.webp" alt="5-Layer Luxury Skincare Campaign Scene" width="420">
-
-`hex-lock` `layers` `text-render` · 3:4 · 4K
-
-> Separates travertine pedestal, frosted glass serum bottle, botanical shadows, water droplets, and brand copy into independent layers.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Design a luxury botanical skincare campaign key visual optimized for 5-layer decomposition. Layer 1 (Background): warm sunlit travertine stone wall (#EFEAE1) with soft natural studio light. Layer 2 (Pedestal): minimalist fluted travertine plinth centered in the lower third. Layer 3 (Hero Product): a frosted amber glass dropper serum bottle with brushed gold collar standing upright on the plinth, crisp specular highlights. Layer 4 (Atmospheric Overlay): delicate eucalyptus leaf shadow cast across the top-right corner and subtle translucent water mist. Layer 5 (Typography): refined serif headline 'BOTANICA SERUM' in #1F2421 at top center with generous negative space. Ensure clean edges on the bottle and pedestal for lossless layer repositioning.
-```
-
-</details>
-
-By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Layered SaaS Product Launch Isometric Scene
-
-<img src="../images/b7411e4a58.webp" alt="Layered SaaS Product Launch Isometric Scene" width="420">
-
-`hex-lock` `layers` `svg` · 16:9 · 2K
-
-> Splits a dark-mode SaaS hero visual into backdrop mesh, floating UI cards, 3D glass badge, and callout annotations for web parallax.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Generate a modern dark-mode SaaS hero illustration structured into 4 distinct layers for web parallax animation. Layer 1 (Background): deep obsidian canvas (#0B0F19) with a soft radial indigo-cyan glow (#3B82F6 to #06B6D4) centered behind the scene. Layer 2 (Main UI Panel): sleek frosted-glass analytics dashboard card tilted slightly in isometric perspective showing clean revenue line chart and metric pills. Layer 3 (Floating Widgets): two smaller detached notification cards ('+42% Conversion', 'Live Sync Active') hovering in the foreground left and right. Layer 4 (Icon Accent): a luminous 3D glass lightning emblem in the upper right. Crisp vector-like edges, zero overlap clutter between layers.
-```
-
-</details>
-
-By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-saas-bento-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 4-Layer Sneaker Launch Hero Poster
-
-<img src="../images/ec6c39ef87.webp" alt="4-Layer Sneaker Launch Hero Poster" width="420">
-
-`hex-lock` `layers` `text-render` · 4:5 · 2K
-
-> Decomposes a dynamic sneaker drop visual into clean background, floating shoe, motion graphics, and headline layers for instant Figma/PSD handoff.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a commercial sneaker launch poster structured for 4-layer decomposition (background, hero product, graphic accents, typography). Background layer: minimalist brutalist concrete studio backdrop with soft diagonal sunlight gradient (#F4F1EA to #E2DDD3). Foreground subject layer: a futuristic matte-chalk and cobalt-blue running sneaker floating at a 25-degree tilt with crisp natural contact shadow separated cleanly. Graphic accent layer: thin technical gridlines and a subtle speed-arc ring in #1D4ED8. Typography layer: bold condensed uppercase headline 'AERO PULSE 03' at top-left in #111111 and small spec metadata '218G / CARBON PLATE' at bottom-right. Keep clear spatial separation between subject and text for clean background infilling.
-```
-
-</details>
-
-By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-sneaker-launch-poster) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)
-
-`hex-lock` `layers` `svg` `text-render` · 4:5 · 2K
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Generate a 4:5 social performance ad as a self-contained layered SVG with live editable <text> elements and separate named <g> groups using the attached product photo as the centered hero object on a clean #FAF8F5 studio backdrop. Top third centered headline in Inter Bold #111827: "MORNING RITUAL, REFINED". Upper-right price pill in #E04A26 with #FFFFFF text: "SAVE 20%". Bottom centered pill button in #111827 with #FFFFFF text: "Shop Starter Kit". Keep the product pixels untouched inside their own group and include natural soft tabletop contact shadows beneath the product. No other text.
-```
-
-</details>
-
-By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 1970s Retro Pop-Art Swiss Grid High-Density Info Poster
+
+<img src="../images/de4b54d41e.webp" alt="1970s Retro Pop-Art Swiss Grid High-Density Info Poster" width="420">
 
 `hex-lock` `layers` `svg` `text-render` · 16:9 · 4K
 
@@ -159,22 +89,9 @@ Draw CUSTOM flat pop-art illustrations for each concept:
 
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#retro-pop-swiss-grid-infographic-poster) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Amazon KDP Full-Wrap Cover (Front + Spine + Back Barcode Box) Layered SVG
-
-`hex-lock` `layers` `svg` · 3:2 · 2K
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): "BOTANICAL COLORING STUDIO" and clean sans-serif subtitle in cream (#FAF5EE): "40 Mindful Greenhouse & Herb Illustrations". On the center vertical Spine, set rotated gold text: "BOTANICAL COLORING STUDIO". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text.
-```
-
-</details>
-
-By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### KYOTO poster decomposed into 4 registered layers
+
+<img src="../images/523246d047.webp" alt="KYOTO poster decomposed into 4 registered layers" width="420">
 
 `layers` `text-render` `transparent` · 🖼️ ref
 
@@ -191,6 +108,8 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 ### “PARIS JAZZ 2026” layered SVG poster
 
+<img src="../images/7d80fc93c6.webp" alt="“PARIS JAZZ 2026” layered SVG poster" width="420">
+
 `layers` `svg` `text-render`
 
 <details>
@@ -204,22 +123,47 @@ A minimalist mid-century modern poster for a jazz festival in Paris, bold geomet
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#svg-layering) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-44) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Finished Ad 4-Layer Decomposition for Safe-Zone Reframing (4:5 -> 9:16)
+### 5-Layer Luxury Skincare Campaign Scene
 
-`layers` `text-render` `transparent` · 2K
+<img src="../images/8440fcfe95.webp" alt="5-Layer Luxury Skincare Campaign Scene" width="420">
+
+`hex-lock` `layers` `text-render` · 3:4 · 4K
+
+> Separates travertine pedestal, frosted glass serum bottle, botanical shadows, water droplets, and brand copy into independent layers.
 
 <details>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
-Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored.
+Design a luxury botanical skincare campaign key visual optimized for 5-layer decomposition. Layer 1 (Background): warm sunlit travertine stone wall (#EFEAE1) with soft natural studio light. Layer 2 (Pedestal): minimalist fluted travertine plinth centered in the lower third. Layer 3 (Hero Product): a frosted amber glass dropper serum bottle with brushed gold collar standing upright on the plinth, crisp specular highlights. Layer 4 (Atmospheric Overlay): delicate eucalyptus leaf shadow cast across the top-right corner and subtle translucent water mist. Layer 5 (Typography): refined serif headline 'BOTANICA SERUM' in #1F2421 at top center with generous negative space. Ensure clean edges on the bottle and pedestal for lossless layer repositioning.
 ```
 
 </details>
 
-By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Layered SaaS Product Launch Isometric Scene
+
+<img src="../images/b7411e4a58.webp" alt="Layered SaaS Product Launch Isometric Scene" width="420">
+
+`hex-lock` `layers` `svg` · 16:9 · 2K
+
+> Splits a dark-mode SaaS hero visual into backdrop mesh, floating UI cards, 3D glass badge, and callout annotations for web parallax.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a modern dark-mode SaaS hero illustration structured into 4 distinct layers for web parallax animation. Layer 1 (Background): deep obsidian canvas (#0B0F19) with a soft radial indigo-cyan glow (#3B82F6 to #06B6D4) centered behind the scene. Layer 2 (Main UI Panel): sleek frosted-glass analytics dashboard card tilted slightly in isometric perspective showing clean revenue line chart and metric pills. Layer 3 (Floating Widgets): two smaller detached notification cards ('+42% Conversion', 'Live Sync Active') hovering in the foreground left and right. Layer 4 (Icon Accent): a luminous 3D glass lightning emblem in the upper right. Crisp vector-like edges, zero overlap clutter between layers.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-saas-bento-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Campaign Poster 4-Layer Decomposition With Background Inpainting
+
+<img src="../images/cbcc6c0df4.webp" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="420">
 
 `layers` `text-render` `transparent` · 4:5 · 4K · 🖼️ ref
 
@@ -236,7 +180,28 @@ Perform smart layer decomposition on the uploaded flattened campaign poster, sep
 
 By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#layer-decomp-campaign-poster-psd-split) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 4-Layer Sneaker Launch Hero Poster
+
+<img src="../images/ec6c39ef87.webp" alt="4-Layer Sneaker Launch Hero Poster" width="420">
+
+`hex-lock` `layers` `text-render` · 4:5 · 2K
+
+> Decomposes a dynamic sneaker drop visual into clean background, floating shoe, motion graphics, and headline layers for instant Figma/PSD handoff.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a commercial sneaker launch poster structured for 4-layer decomposition (background, hero product, graphic accents, typography). Background layer: minimalist brutalist concrete studio backdrop with soft diagonal sunlight gradient (#F4F1EA to #E2DDD3). Foreground subject layer: a futuristic matte-chalk and cobalt-blue running sneaker floating at a 25-degree tilt with crisp natural contact shadow separated cleanly. Graphic accent layer: thin technical gridlines and a subtle speed-arc ring in #1D4ED8. Typography layer: bold condensed uppercase headline 'AERO PULSE 03' at top-left in #111111 and small spec metadata '218G / CARBON PLATE' at bottom-right. Keep clear spatial separation between subject and text for clean background infilling.
+```
+
+</details>
+
+By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-sneaker-launch-poster) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 3D Impasto Micro-Landscape Ink Stroke Poster on Textured Xuan Paper
+
+<img src="../images/214c14f974.webp" alt="3D Impasto Micro-Landscape Ink Stroke Poster on Textured Xuan Paper" width="420">
 
 `layers` `text-render` · 16:9 · 4K
 
@@ -257,6 +222,8 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 ### Half-Shell Transparent Collectible Toy Anatomy Display
 
+<img src="../images/2899b4c7aa.webp" alt="Half-Shell Transparent Collectible Toy Anatomy Display" width="420">
+
 `layers` `transparent` · 16:9 · 4K
 
 > Render a collectible desk figurine split vertically—solid painted exterior on the left and transparent cutaway mechanics with crisp white leader callouts on the right.
@@ -272,22 +239,9 @@ There is only one [Astro Boy] toy on the table. The toy is displayed split in ha
 
 By [ZeroZ_JQ](https://x.com/ZeroZ_JQ) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#half-transparent-collectible-toy-disassembly) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Studio scene (mug + eucalyptus) decomposed into 3 layers
-
-`layers` `transparent`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Decompose this studio photo into 3 separate full-canvas registered layers, keeping every element at its exact original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted studio tabletop and backdrop with the mug and eucalyptus removed, (2) the ceramic coffee mug with its soft contact shadow isolated on a transparent background, and (3) the foreground eucalyptus sprig prop isolated on a transparent background.
-```
-
-</details>
-
-By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-scene-layers) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-36) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide
+
+<img src="../images/4d524847de.webp" alt="Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide" width="420">
 
 `layers` `mask` · 16:9 · 4K
 
@@ -305,6 +259,8 @@ Travel journal collage, mixed media design, polaroid photo frames, handwritten m
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#mixed-media-travel-journal-collage-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Hyper-Realistic Vertical Exploded Food Layer Infographic
+
+<img src="../images/67b9a9039b.webp" alt="Hyper-Realistic Vertical Exploded Food Layer Infographic" width="420">
 
 `8k` `layers` · 1:1 · 4K
 
@@ -339,6 +295,8 @@ By [Strength04_X](https://x.com/Strength04_X) · Source [nexu-io/awesome-nano-ba
 
 ### Vertical Exploded Espresso Coffee Layer Commercial Infographic
 
+<img src="../images/704ec4cdb5.webp" alt="Vertical Exploded Espresso Coffee Layer Commercial Infographic" width="420">
+
 `8k` `layers` · 2:3 · 8K
 
 > Separate a beverage vertically into five floating photorealistic ingredient layers—frozen crema splash, dark espresso, roasted beans, sugar crystals, and ceramic cup—with minimal pointer labels.
@@ -353,6 +311,193 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 </details>
 
 By [M-studioAi](https://x.com/Strength04_X) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#vertical-exploded-espresso-coffee-layer-infographic) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Boucle Armchair Layer Decomposition & Living Room Inpaint
+
+<img src="../images/e756ce7af1.webp" alt="Boucle Armchair Layer Decomposition & Living Room Inpaint" width="420">
+
+`layers` `transparent` · 4:3 · 2K · 🖼️ ref
+
+> Split the armchair into an editable foreground layer and auto-inpaint a warm wood-floor living room backdrop.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.
+```
+
+</details>
+
+By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-layer-split-boucle-armchair) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Industrial Product Exploded-View Internal Component Disassembly
+
+<img src="../images/e9f9e8ed44.webp" alt="Industrial Product Exploded-View Internal Component Disassembly" width="420">
+
+`layers` `multi-ref` · 16:9 · 4K
+
+> Decompose any flagship hardware product or vehicle into cleanly separated 3D assemblies with accurate perspective, studio lighting, and crisp engineering leader lines.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Industrial product design exploded-view technical diagram of an aero-EV carbon-fiber sports coupe with matte orange trim accents, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.
+```
+
+</details>
+
+By [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Low-poly lake and cabin scene
+
+<img src="https://banana3.pro/prompts/low-poly-lake-cabin.webp" alt="Low-poly lake and cabin scene" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Low-poly 3D landscape with flat-shaded triangular facets: layered mountains around a calm lake, pine trees along the shore, a small wooden cabin with a lit window and a tiny dock with a rowboat. Sunset sky in a soft gradient from peach to violet, faceted reflections in the water. Clean geometric style, soft ambient light, wide cinematic composition, no text.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Split a character and create replacement outfits
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
+```
+
+</details>
+
+By [@notoro_ai](https://x.com/notoro_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [Original post](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### DSLR Camera Hardware Exploded Assembly Technical Breakdown
+
+<img src="../images/69e4082459.webp" alt="DSLR Camera Hardware Exploded Assembly Technical Breakdown" width="420">
+
+`layers` · 16:9 · 4K
+
+> Disassemble a professional DSLR camera along a crisp optical axis—exposing glass lens elements, CMOS sensor, PCB, viewfinder prism, screws, and red ring accents.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR
+```
+
+</details>
+
+By [AIimagined](https://x.com/AIimagined) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#dslr-camera-hardware-exploded-view) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Supercell storm over a wheat prairie
+
+<img src="https://banana3.pro/prompts/prairie-supercell-storm.webp" alt="Supercell storm over a wheat prairie" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Dramatic weather photograph of a rotating supercell thunderstorm over open prairie at sunset. The layered, shelf-like storm cloud fills the upper two thirds of the frame, a single lightning bolt strikes the horizon, and golden light breaks through beneath the storm onto wheat fields and a lone wooden windmill. Shot at 16mm from ground level, sharp foreground, moody natural contrast, the scale of the sky dominating everything.
+```
+
+</details>
+
+By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#prairie-supercell-storm) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Clean Studio 3D Exploded Product Internal Components Slide
+
+<img src="../images/df8d59816e.webp" alt="Clean Studio 3D Exploded Product Internal Components Slide" width="420">
+
+`layers` · 16:9 · 4K
+
+> Deconstruct an industrial product or vehicle into floating 3D internal layers on pure white seamless studio paper with crisp material accents.
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality
+```
+
+</details>
+
+By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)
+
+`hex-lock` `layers` `svg` `text-render` · 4:5 · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a 4:5 social performance ad as a self-contained layered SVG with live editable <text> elements and separate named <g> groups using the attached product photo as the centered hero object on a clean #FAF8F5 studio backdrop. Top third centered headline in Inter Bold #111827: "MORNING RITUAL, REFINED". Upper-right price pill in #E04A26 with #FFFFFF text: "SAVE 20%". Bottom centered pill button in #111827 with #FFFFFF text: "Shop Starter Kit". Keep the product pixels untouched inside their own group and include natural soft tabletop contact shadows beneath the product. No other text.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Amazon KDP Full-Wrap Cover (Front + Spine + Back Barcode Box) Layered SVG
+
+`hex-lock` `layers` `svg` · 3:2 · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): "BOTANICAL COLORING STUDIO" and clean sans-serif subtitle in cream (#FAF5EE): "40 Mindful Greenhouse & Herb Illustrations". On the center vertical Spine, set rotated gold text: "BOTANICAL COLORING STUDIO". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Finished Ad 4-Layer Decomposition for Safe-Zone Reframing (4:5 -> 9:16)
+
+`layers` `text-render` `transparent` · 2K
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored.
+```
+
+</details>
+
+By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose) (MIT (own blueprints only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Studio scene (mug + eucalyptus) decomposed into 3 layers
+
+`layers` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Decompose this studio photo into 3 separate full-canvas registered layers, keeping every element at its exact original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted studio tabletop and backdrop with the mug and eucalyptus removed, (2) the ceramic coffee mug with its soft contact shadow isolated on a transparent background, and (3) the foreground eucalyptus sprig prop isolated on a transparent background.
+```
+
+</details>
+
+By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-scene-layers) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-36) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### KYOTO travel poster (source image for decomposition)
 
@@ -384,40 +529,6 @@ Generate a stylized 16:9 2D side-scroller forest scene directly as 3 separate fu
 
 By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-65) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Boucle Armchair Layer Decomposition & Living Room Inpaint
-
-`layers` `transparent` · 4:3 · 2K · 🖼️ ref
-
-> Split the armchair into an editable foreground layer and auto-inpaint a warm wood-floor living room backdrop.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.
-```
-
-</details>
-
-By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-layer-split-boucle-armchair) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Industrial Product Exploded-View Internal Component Disassembly
-
-`layers` `multi-ref` · 16:9 · 4K
-
-> Decompose any flagship hardware product or vehicle into cleanly separated 3D assemblies with accurate perspective, studio lighting, and crisp engineering leader lines.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Industrial product design exploded-view technical diagram of an aero-EV carbon-fiber sports coupe with matte orange trim accents, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.
-```
-
-</details>
-
-By [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Die-cut sticker on transparent RGBA background with split layers
 
 `layers` `transparent`
@@ -432,36 +543,6 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 </details>
 
 By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts#tpl-transparent-sticker-layers) (MIT (own templates only)) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Low-poly lake and cabin scene
-
-`layers`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Low-poly 3D landscape with flat-shaded triangular facets: layered mountains around a calm lake, pine trees along the shore, a small wooden cabin with a lit window and a tiny dock with a rowboat. Sunset sky in a soft gradient from peach to violet, faceted reflections in the water. Clean geometric style, soft ambient light, wide cinematic composition, no text.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Split a character and create replacement outfits
-
-`layers`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
-```
-
-</details>
-
-By [@notoro_ai](https://x.com/notoro_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [Original post](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Broadway theater program
 
@@ -479,38 +560,6 @@ professional and glossy, showing the cover and a page with the stage.
 
 By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-93) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### DSLR Camera Hardware Exploded Assembly Technical Breakdown
-
-`layers` · 16:9 · 4K
-
-> Disassemble a professional DSLR camera along a crisp optical axis—exposing glass lens elements, CMOS sensor, PCB, viewfinder prism, screws, and red ring accents.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR
-```
-
-</details>
-
-By [AIimagined](https://x.com/AIimagined) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#dslr-camera-hardware-exploded-view) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Supercell storm over a wheat prairie
-
-`layers`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Dramatic weather photograph of a rotating supercell thunderstorm over open prairie at sunset. The layered, shelf-like storm cloud fills the upper two thirds of the frame, a single lightning bolt strikes the horizon, and golden light breaks through beneath the storm onto wheat fields and a lone wooden windmill. Shot at 16mm from ground level, sharp foreground, moody natural contrast, the scale of the sky dominating everything.
-```
-
-</details>
-
-By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#prairie-supercell-storm) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Re-composite: swap the studio background layer
 
 `layers`
@@ -525,23 +574,6 @@ Replace the studio tabletop and backdrop with a warm sunlit travertine marble co
 </details>
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#recomposite-layers) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-37) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Clean Studio 3D Exploded Product Internal Components Slide
-
-`layers` · 16:9 · 4K
-
-> Deconstruct an industrial product or vehicle into floating 3D internal layers on pure white seamless studio paper with crisp material accents.
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality
-```
-
-</details>
-
-By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## More cases (link to original)
 
@@ -559,6 +591,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Empty Room → Warm Japandi Living Room | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/29-staging-japandi-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-29-staging-japandi.md) |
 | 白色旗袍回眸自拍 | [@dannywayli](https://x.com/dannywayli) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/dannywayli/status/2130569483689603574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5172a23/README.md) |
 | Surgical Hardware Color & OLED Text Edit | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/26-edit-synth-hardware-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-26-edit-synth-hardware.md) |
+| 高定人像拆分出的人物图层 | [@ximanuki](https://x.com/ximanuki) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/ximanuki/status/2130356725471727760) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md) |
 | A sectional sofa recolored Klein blue | 数字生命卡兹克 | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%8D%A2%E6%88%90%E5%85%8B%E8%8E%B1%E5%9B%A0%E8%93%9D%23002FA7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/klein-blue-sofa.md) |
 | Conference title card as a layered SVG with live text | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Layer decomposition case using hex-lock, layers, svg - see the original for the full prompt. | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-24) |
 | Finished illustration → stackable layer assets (JP prompt) | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | Layer decomposition case using layers - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
@@ -573,7 +606,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nick Knight–style editorial portrait, then split into layers | [@ximanuki](https://x.com/ximanuki) | Layer decomposition case using layers - see the original for the full prompt. | [Original post](https://x.com/ximanuki/status/2130356721843573015) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-14) |
 | Identity-Locked Wardrobe & Eyeglasses Edit | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/27-edit-portrait-wardrobe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-27-edit-portrait-wardrobe.md) |
 | A lavender record sleeve with Instrument Serif lettering | Google DeepMind | Layer decomposition case using layers, mask, text-render - see the original for the full prompt. | [Original post](https://deepmind.google/models/nano-banana/nano-banana-3/#color-and-font-control) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lavender-record-sleeve.md) |
-| A cold brew poster in four aligned layers | 数字生命卡兹克 | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
+| A cold brew poster in four aligned layers | 数字生命卡兹克 | Layer decomposition case using layers, mask, transparent - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
 | Composition-Locked Photo → Ukiyo-e Woodblock Print | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-42-style-transfer-ukiyoe.md) |
 | 1980s House → Pacific Northwest Modern Remodel | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/31-staging-house-exterior-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-31-staging-house-exterior.md) |
 | Runway ships Nano Banana 3 with 8K, layers, and SVG | [@runwayml](https://x.com/runwayml) | Layer decomposition case using 8k, layers, svg - see the original for the full prompt. | [Original post](https://x.com/runwayml/status/2130350896899035367) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/runwayml-nano-banana-3-2130350896899035367.md) |
@@ -586,6 +619,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Whiteboard explainer: one transformer layer processing a token | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Layer decomposition case using layers - see the original for the full prompt. | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-73) |
 | 1920s Damaged Photo Restoration & Colorization | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/41-photo-restoration-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-41-photo-restoration.md) |
 | Photo-face gingerbread ornaments on a tree | @nonieengel | Layer decomposition case using layers, mask, transparent - see the original for the full prompt. | [Original post](https://x.com/nonieengel/status/2130489684308680806) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/photo-face-gingerbread-ornaments-on-a-tree.md) |
+| 黑曜石与水花香水广告 | [@liyue_ai](https://x.com/liyue_ai) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/liyue_ai/status/2130577356385550501) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4ba932a/README.md) |
 | 甩发人像背景移除 | [@patrickassale](https://x.com/patrickassale) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/patrickassale/status/2130371677091750151) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89943a27/README.md) |
 | Nano Banana 3 launch: isolate, layers, transparent backgrounds | [@GoogleDeepMind](https://x.com/GoogleDeepMind) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/GoogleDeepMind/status/2130347348953845824) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md) |
 | Moving the manga camera behind the characters | @amjustadam | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504083727397297) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/moving-the-manga-camera-behind-the-characters.md) |

@@ -118,6 +118,27 @@ def item(src, **kw):
     return it
 
 
+def _existing(path):
+    """Path if it points at a real file, else None (parsers pass repo-relative guesses)."""
+    return path if path and os.path.isfile(path) else None
+
+
+def raw_url(src, rel):
+    """Absolute raw.githubusercontent.com URL for a repo-relative path (images that are linked, not copied)."""
+    return "https://raw.githubusercontent.com/%s/%s/%s" % (src["repo"], src.get("_branch", "main"), rel.lstrip("/"))
+
+
+def abs_image(src, value, base=""):
+    """Preview values are either absolute https URLs or repo-relative paths (e.g. assets/previews/c013.gif)."""
+    if not value or not isinstance(value, str):
+        return None
+    if value.startswith("https://"):
+        return value
+    if value.startswith("http://"):
+        return "https://" + value[len("http://"):]
+    return raw_url(src, (base + "/" if base else "") + value)
+
+
 def jload(path):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
@@ -180,6 +201,7 @@ def p_nexu(src, d):
                    resolution=p.get("resolution"), author=au.get("name"), author_url=au.get("url"),
                    original_url=au.get("url") if status_id(au.get("url")) else None,
                    source_url="https://github.com/%s#%s" % (src["repo"], p.get("slug", "")),
+                   image_file=_existing(os.path.join(d, "public", (p.get("image") or "").lstrip("/"))),
                    published_at=p.get("createdAt"), needs_reference=p.get("requiresReferenceImage"))
 
 
@@ -200,7 +222,7 @@ def p_evolink(src, d):
                    category_hint=c.get("category", ""), author="@" + c["handle"] if c.get("handle") else None,
                    author_url=c.get("author"), original_url=c.get("source"),
                    source_url=gh_blob(src, "nano-banana-3/usecases/%s.md" % c["slug"]), published_at=c.get("date"),
-                   image_url=c.get("preview"))
+                   image_url=abs_image(src, c.get("preview"), "nano-banana-3"))
 
 
 def p_raphael(src, d):
@@ -242,6 +264,8 @@ def p_borealbit(src, d):
                    category_hint=p.get("feature") or "", tags=[p.get("feature") or ""],
                    author="Google (%s)" % (p.get("source_name") or "official"), author_url=url, original_url=url,
                    source_url="https://github.com/%s#%s" % (src["repo"], (p.get("id") or "").lower()),
+                   image_file=next((_existing(os.path.join(d, o)) for o in (p.get("output_images") or [])
+                                    if _existing(os.path.join(d, o))), None),
                    needs_reference=bool(p.get("input_images")))
 
 
@@ -552,7 +576,7 @@ def main():
             continue
         existing = next((key_to_case[k] for k in keys if k in key_to_case), None)
         # best primary: full with image > full > anything with most metadata
-        members.sort(key=lambda m: (not m["full"], not m["image_file"], -(len(m["prompt"] or "")), m["source"]))
+        members.sort(key=lambda m: (not m["full"], not (m["image_file"] or m["image_url"]), -(len(m["prompt"] or "")), m["source"]))
         p = members[0]
         if existing is None:
             cid = hashlib.sha1(keys[0].encode()).hexdigest()[:10] if keys else hashlib.sha1(
@@ -598,6 +622,9 @@ def main():
             img = next((m["image_file"] for m in members if m["full"] and m["image_file"] and os.path.exists(m["image_file"])), None)
             if img:
                 c["image"] = save_image(img, c["id"])
+            if not c.get("image"):
+                # Linked (not copied) preview: the source note says the image is hosted outside the repo.
+                c["image"] = next((m["image_url"] for m in members if m["full"] and m["image_url"]), None)
         also = {(a["source"], a["url"]) for a in c.get("also_in", [])}
         for m in members:
             if m["source"] != c["source"]["id"] and m["source_url"]:
