@@ -270,6 +270,23 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/add-a-qr-code-to-an-underground-advertisement-c076.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130366047903740068) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 三根彩色香蕉上的圆珠笔字
+
+<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="三根彩色香蕉上的圆珠笔字" width="420">
+
+`多图参考` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 破损历史老照片高保真修复与原生 4K/8K 全彩超分
 
 <img src="../images/b025007f78.webp" alt="破损历史老照片高保真修复与原生 4K/8K 全彩超分" width="420">
@@ -588,23 +605,6 @@ Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated
 </details>
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#moody-misty-forest-hiker-atmospheric-lighting) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 三根彩色香蕉上的圆珠笔字
-
-<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="三根彩色香蕉上的圆珠笔字" width="420">
-
-`文字渲染`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
-```
-
-</details>
-
-作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）
 

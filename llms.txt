@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3 Prompts
 
-> Curated, auto-updated collection of 601 Nano Banana 3 (Google gemini-nano-banana-3, released 2026-12-08) prompts and cases (366 with full prompt text), merged and deduplicated from public GitHub prompt libraries, with attribution. Try the prompts on Nor Canvas: https://norcanvas.com/image
+> Curated, auto-updated collection of 626 Nano Banana 3 (Google gemini-nano-banana-3, released 2026-12-08) prompts and cases (373 with full prompt text), merged and deduplicated from public GitHub prompt libraries, with attribution. Try the prompts on Nor Canvas: https://norcanvas.com/image
 
 ## Key facts
 
@@ -15,17 +15,17 @@
 
 ## Categories
 
-- [Layer decomposition](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/layers.md): 74 cases
+- [Layer decomposition](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/layers.md): 77 cases
 - [Transparent PNG & stickers](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/transparent.md): 46 cases
-- [Editable SVG, typography & HEX](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/svg-typography.md): 65 cases
+- [Editable SVG, typography & HEX](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/svg-typography.md): 71 cases
 - [Precision editing & masks](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/editing.md): 96 cases
-- [Characters & multi-reference consistency](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/character.md): 30 cases
-- [Posters & editorial](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/posters.md): 30 cases
-- [Product & e-commerce](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/product.md): 31 cases
-- [Infographics, UI & diagrams](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/infographics-ui.md): 41 cases
-- [Photography & portraits](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/photography.md): 81 cases
-- [3D, isometric & illustration](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/illustration-3d.md): 25 cases
-- [Game assets & Live2D](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/game-assets.md): 12 cases
+- [Characters & multi-reference consistency](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/character.md): 31 cases
+- [Posters & editorial](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/posters.md): 31 cases
+- [Product & e-commerce](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/product.md): 32 cases
+- [Infographics, UI & diagrams](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/infographics-ui.md): 46 cases
+- [Photography & portraits](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/photography.md): 84 cases
+- [3D, isometric & illustration](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/illustration-3d.md): 27 cases
+- [Game assets & Live2D](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/game-assets.md): 15 cases
 - [Comics & storyboards](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/comics.md): 34 cases
 - [8K & upscaling](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/upscale-8k.md): 8 cases
 - [More cases](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/other.md): 28 cases

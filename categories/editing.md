@@ -270,6 +270,23 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/add-a-qr-code-to-an-underground-advertisement-c076.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130366047903740068) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Place handwriting on one of three coloured bananas
+
+<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="Place handwriting on one of three coloured bananas" width="420">
+
+`multi-ref` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
+```
+
+</details>
+
+By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### High-Fidelity Archival Photo Restoration & Native 4K Color Upscale
 
 <img src="../images/b025007f78.webp" alt="High-Fidelity Archival Photo Restoration & Native 4K Color Upscale" width="420">
@@ -588,23 +605,6 @@ Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated
 </details>
 
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#moody-misty-forest-hiker-atmospheric-lighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Place handwriting on one of three coloured bananas
-
-<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="Place handwriting on one of three coloured bananas" width="420">
-
-`text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the words "Nano Banana 3" in biro
-```
-
-</details>
-
-By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md) (CC-BY-4.0) · [Original post](https://x.com/fofrAI/status/2130349299880153094) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Luxury Watch Dial & Bezel Swap Inside Binary Mask
 

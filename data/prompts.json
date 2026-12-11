@@ -2,7 +2,7 @@
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
  "updated_at": "2026-12-11",
- "count": 601,
+ "count": 626,
  "sources": [
   {
    "id": "magiccodelab",
@@ -156,7 +156,7 @@
   },
   "evalcases": {
    "full": 0,
-   "link-only": 18
+   "link-only": 21
   },
   "xianzhi2023": {
    "full": 75,
@@ -176,7 +176,7 @@
   },
   "ailingqu": {
    "full": 0,
-   "link-only": 24
+   "link-only": 35
   },
   "gptproto": {
    "full": 0,
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 63,
+   "full": 70,
    "link-only": 0
   },
   "magiccodelab": {
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 6
+   "link-only": 10
   },
   "neshath": {
    "full": 0,
@@ -3314,6 +3314,7 @@
    "keys": [
     "fp:b42fb7dcd85a5008",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-quiet-drink-beside-a-busy-dance-floor.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-13ac308d/README.md",
     "x:2130531539117298159"
    ],
    "mode": "link-only",
@@ -3332,12 +3333,19 @@
    "title_zh": "舞池旁独饮的女人",
    "original_url": "https://x.com/Kinzhixun/status/2130531539117298159",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-13ac308d/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -6459,7 +6467,9 @@
    "title_zh": null,
    "original_url": "https://x.com/devops_nk/status/2130357098307571919",
    "category": "illustration-3d",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -6622,6 +6632,25 @@
    "keys": [
     "fp:bbe4db8ada333959",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-390-generate-vertical-book-spines-from-anime-posters.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-13a7d7de/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-18a899d0/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1da72210/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-20e8a9e1/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3f453a9e/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-402cb4f8/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-669ed790/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-710ada60/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7f93ebbd/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9109c150/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-973a91e8/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9fc84aab/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a5001441/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b02a772c/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-bdb0b663/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d4ea25d8/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e4d45697/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f2b1563f/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f9c6eb20/README.md",
     "x:2130802788535845104"
    ],
    "mode": "full",
@@ -6637,17 +6666,97 @@
     "url": "https://x.com/aimikoda"
    },
    "title": "Generate vertical book spines from anime posters",
-   "title_zh": null,
+   "title_zh": "浅蓝校舍群像漫画书脊",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/aimikoda/status/2130802788535845104",
    "category": "posters",
-   "capabilities": [],
+   "capabilities": [
+    "hex-lock",
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-10",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-13a7d7de/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-18a899d0/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1da72210/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-20e8a9e1/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3f453a9e/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-402cb4f8/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-669ed790/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-710ada60/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7f93ebbd/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9109c150/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-973a91e8/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9fc84aab/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a5001441/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b02a772c/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-bdb0b663/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d4ea25d8/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e4d45697/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f2b1563f/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f9c6eb20/README.md"
+    }
+   ],
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg"
   },
   {
@@ -7347,7 +7456,9 @@
    "title_zh": null,
    "original_url": "https://x.com/fofrAI/status/2130348639533092909",
    "category": "infographics-ui",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -7361,6 +7472,7 @@
    "keys": [
     "fp:86ca09fdf8cd894c",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-97",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-81e96853/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0013",
     "x:2130364982282043650"
    ],
@@ -7381,6 +7493,7 @@
    "original_url": "https://x.com/DavidLi36143625/status/2130364982282043650",
    "category": "product",
    "capabilities": [
+    "multi-ref",
     "transparent"
    ],
    "aspect_ratio": null,
@@ -7391,6 +7504,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-97"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-81e96853/README.md"
     }
    ],
    "image": null
@@ -8822,6 +8939,7 @@
    "capabilities": [
     "layers",
     "svg",
+    "text-render",
     "transparent"
    ],
    "aspect_ratio": null,
@@ -9476,6 +9594,7 @@
     "fp:128bdfd99ad4b2db",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-song-style-painting-of-cheng-chou-yus-poem.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-68",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-71191565/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034",
     "x:2130520650330878218"
    ],
@@ -9495,7 +9614,9 @@
    "title_zh": "宋代工笔画表现郑愁予《错误》意境",
    "original_url": "https://x.com/jiangding01/status/2130520650330878218",
    "category": "illustration-3d",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -9508,6 +9629,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-68"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-71191565/README.md"
     }
    ],
    "image": null
@@ -10210,6 +10335,7 @@
     "fp:ac469351968bf726",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa6e64f9/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0041",
     "x:2130348780839215546"
    ],
    "mode": "full",
@@ -10240,6 +10366,10 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0041"
+    },
     {
      "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa6e64f9/README.md"
@@ -12209,6 +12339,7 @@
     "fp:8d72bcf9db4696d9",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/the-tower-of-babel-as-an-ancient-computer.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-69",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1760af9a/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032",
     "x:2130522760942391452"
    ],
@@ -12228,7 +12359,9 @@
    "title_zh": "把巴别塔重想成古代人工智能",
    "original_url": "https://x.com/hanaponodata/status/2130522760942391452",
    "category": "illustration-3d",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -12241,6 +12374,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-69"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1760af9a/README.md"
     }
    ],
    "image": null
@@ -14180,6 +14317,7 @@
    "keys": [
     "fp:a5c1ead7cfaa2e95",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/place-handwriting-on-one-of-three-coloured-bananas-c082.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b2227085/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0005",
     "x:2130349299880153094"
    ],
@@ -14202,6 +14340,7 @@
    "original_url": "https://x.com/fofrAI/status/2130349299880153094",
    "category": "editing",
    "capabilities": [
+    "multi-ref",
     "text-render"
    ],
    "aspect_ratio": null,
@@ -14212,6 +14351,10 @@
     {
      "source": "ailingqu",
      "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0005"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b2227085/README.md"
     }
    ],
    "image": "https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg"
@@ -15078,8 +15221,10 @@
    "id": "b5de525211",
    "added_at": "2026-12-10",
    "keys": [
+    "fp:70d137ef90bd719d",
     "fp:7d39f4ad8449153e",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b1a06490/README.md",
     "x:2130381504899666001"
    ],
    "mode": "full",
@@ -15095,17 +15240,24 @@
     "url": "https://x.com/ZondarkAI"
    },
    "title": "Compare two models across nine visual scenarios",
-   "title_zh": null,
+   "title_zh": "夕阳下的火山黑沙滩巨浪（模型对照）",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/ZondarkAI/status/2130381504899666001",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "8k"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-08",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b1a06490/README.md"
+    }
+   ],
    "image": "https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg"
   },
   {
@@ -15432,8 +15584,13 @@
    "id": "bb4480562b",
    "added_at": "2026-12-10",
    "keys": [
+    "fp:47308583faf96b10",
     "fp:913d86c7d647ff29",
+    "fp:d7e6831455b7aeef",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/photo-face-gingerbread-ornaments-on-a-tree.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5ad43622/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-644f2ad0/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a40cc95d/README.md",
     "x:2130489684308680806"
    ],
    "mode": "link-only",
@@ -15461,7 +15618,20 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5ad43622/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-644f2ad0/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a40cc95d/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -17479,7 +17649,10 @@
    "keys": [
     "fp:726001d1809a0f94",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-brand-specific-authenticity-card-c062.md",
-    "x:2130392121224081425"
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86539862/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ad38ea4e/README.md",
+    "x:2130392121224081425",
+    "x:2130392126273867793"
    ],
    "mode": "full",
    "prompt": "Front view\n\nBrand: [BRAND NAME]\n\nUltra-luxury macro studio photograph of an exclusive vertical collector's authenticity card for the specified brand, presented flat-lay dead-center against a pure pitch-black void background with generous dark negative space around the edges.\n\nMaterial & Color Adaptation: The card is crafted from ultra-heavyweight, tactile, matte cotton-rag archival paper with visible organic micro-fibers and fine mineral grain. The paper stock is dyed in a deep, moody, dark-luxury interpretation of the brand's iconic signature color palette—rich, velvety, and refined enough to feel like a bespoke collector's dark edition while unmistakably honoring the brand's colors. Sweeping across the lower two-thirds of the surface, intricate blind-debossed guilloché contour waves are deeply pressed into the paper fibers, forming sculptural ridges that catch grazing light.\n\nCenterpiece Seal: Positioned in the exact center is a richly detailed, three-dimensional hot-stamped metallic foil authenticity medallion with an octagonal scalloped border and fine radiating fluted security ridges. At the recessed center of the medallion sits the brand's unmistakable iconic emblem/logo embossed in crisp high relief, encircled by micro-engraved rim text reading \"AUTHENTIC • CERTIFIED\". The metallic finish of the seal and foil accents (such as brushed champagne gold, liquid platinum, burnished copper, or dark chrome) automatically harmonizes with the brand's visual identity, showing realistic beveled edges, subtle micro-grain, and luminous specular reflections.\n\nTypography & Footer: Near the upper section, the brand's official wordmark is deeply debossed in matching metallic foil, partially veiled in shadow so only the razor-sharp metallic edges glint subtly in the dark. Along the bottom edge, balanced minimalist print details are stamped in crisp micro-foil: a tiny, refined two-line authenticity statement on the lower left and a delicate handwritten-style metallic signature flourish paired with a subtle edition mark on the lower right.\n\nLighting & Physics: Dramatic low-key chiaroscuro studio lighting. A soft, directional raking light enters from the lower right, skimming diagonally across the card to expose the raw paper fibers, cast delicate micro-shadows inside the debossed wave grooves, and ignite iridescent metallic glints across the 3D seal. The illumination falls off smoothly into deep, velvety darkness toward the top of the card, blending naturally into the black background.\n\nCamera & Composition: Shot straight overhead on a medium-format camera with a 100mm macro lens, razor-sharp focus across paper grain and metallic embossing, authentic optical light falloff, high micro-contrast, zero artificial plastic gloss, pure luxury print editorial aesthetic. Vertical 3:4 aspect ratio.",
@@ -17494,19 +17667,29 @@
     "url": "https://x.com/AmirMushich"
    },
    "title": "Generate a brand-specific authenticity card",
-   "title_zh": null,
+   "title_zh": "Lacoste 烫金收藏认证卡",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/AmirMushich/status/2130392121224081425",
    "category": "product",
    "capabilities": [
+    "svg",
     "text-render"
    ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-08",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86539862/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ad38ea4e/README.md"
+    }
+   ],
    "image": "https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg"
   },
   {
@@ -17794,6 +17977,7 @@
    "keys": [
     "fp:8e6a20da32ecd470",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-six-models-with-one-portrait-prompt-c085.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-358b32f5/README.md",
     "x:2130468549370187948"
    ],
    "mode": "full",
@@ -17809,17 +17993,25 @@
     "url": "https://x.com/xulijian1994"
    },
    "title": "Compare six models with one portrait prompt",
-   "title_zh": null,
+   "title_zh": "暖光法式书房人像",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/xulijian1994/status/2130468549370187948",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-358b32f5/README.md"
+    }
+   ],
    "image": "https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg"
   },
   {
@@ -18831,6 +19023,10 @@
     "fp:9ce545de85768de3",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-bund-4-layer-parallax-decomposition.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-20",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-51a7afb7/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-72f135a6/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7a0a8382/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fc35b2bf/README.md",
     "x:2130509825062871158"
    ],
    "mode": "link-only",
@@ -18862,6 +19058,22 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-20"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-51a7afb7/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-72f135a6/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7a0a8382/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fc35b2bf/README.md"
     }
    ],
    "image": null
@@ -21091,6 +21303,7 @@
     "fp:ea1202fe87208fbd",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-expressions-in-a-korean-beauty-editorial.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-96",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b3885f41/README.md",
     "x:2130516889487200373"
    ],
    "mode": "link-only",
@@ -21111,7 +21324,8 @@
    "category": "photography",
    "capabilities": [
     "layers",
-    "multi-ref"
+    "multi-ref",
+    "transparent"
    ],
    "aspect_ratio": null,
    "resolution": null,
@@ -21121,6 +21335,10 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-96"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b3885f41/README.md"
     }
    ],
    "image": null
@@ -21537,6 +21755,38 @@
    "image": "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg"
   },
   {
+   "id": "0e28cf05dc",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:c2e33d6250300381",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040",
+    "x:2130686860368150661"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@egeberkina",
+    "url": "https://x.com/egeberkina"
+   },
+   "title": "Step-by-step mushroom pasta recipe infographic",
+   "title_zh": "奶油蒜香蘑菇意面分步食谱信息图",
+   "original_url": "https://x.com/egeberkina/status/2130686860368150661",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
    "id": "0fcbda8448",
    "added_at": "2026-12-11",
    "keys": [
@@ -21566,6 +21816,140 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "1678ca411c",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:ad18c2fd1867b286",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038",
+    "x:2131010870956404897"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Alin_Reaper05",
+    "url": "https://x.com/Alin_Reaper05"
+   },
+   "title": "Extraterrestrial imperial capital in the desert",
+   "title_zh": "金色沙漠中的外星帝国都城",
+   "original_url": "https://x.com/Alin_Reaper05/status/2131010870956404897",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "1927df7fec",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:83a00b18c5716ce4",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md",
+    "x:2131085963816251727"
+   ],
+   "mode": "full",
+   "prompt": "make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"X\". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@nateherk",
+    "url": "https://x.com/nateherk"
+   },
+   "title": "Hide Readable Words Inside Photos",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/nateherk/status/2131085963816251727",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg",
+   "also_in": []
+  },
+  {
+   "id": "20b00462bf",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:6b676c6d4a7c50b0",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045",
+    "x:2131103404835451378"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@RockGrokAI",
+    "url": "https://x.com/RockGrokAI"
+   },
+   "title": "Miniature suburban neighborhood at golden hour",
+   "title_zh": "黄金时刻的微缩郊区街区",
+   "original_url": "https://x.com/RockGrokAI/status/2131103404835451378",
+   "category": "illustration-3d",
+   "capabilities": [
+    "8k"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "2bf9e35138",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:4eea6396ba95d2d8",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0044",
+    "x:2130567933705203976"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0044",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@tisch_eins",
+    "url": "https://x.com/tisch_eins"
+   },
+   "title": "Swap a rotary phone for a banana phone, then extend to 16:9",
+   "title_zh": "把转盘电话换成香蕉电话再扩成 16:9",
+   "original_url": "https://x.com/tisch_eins/status/2130567933705203976",
+   "category": "layers",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
    "also_in": [],
    "image": null
   },
@@ -21605,6 +21989,180 @@
    "image": null
   },
   {
+   "id": "3373ed0258",
+   "added_at": "2026-12-11",
+   "keys": [
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rpnickson-nano-banana-3-testing-2130356596458860683.md",
+    "x:2130356596458860683"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rpnickson-nano-banana-3-testing-2130356596458860683.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@rpnickson",
+    "url": "https://x.com/rpnickson"
+   },
+   "title": "Creator test: Nano Banana 3 layers, masks, SVG, 8K",
+   "title_zh": null,
+   "original_url": "https://x.com/rpnickson/status/2130356596458860683",
+   "category": "svg-typography",
+   "capabilities": [
+    "8k",
+    "layers",
+    "mask",
+    "svg",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "40ad4d3ca3",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:78b8d5516a173631",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md",
+    "x:2130392134268203493"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@AmirMushich",
+    "url": "https://x.com/AmirMushich"
+   },
+   "title": "烫金认证徽章的超微距",
+   "title_zh": "烫金认证徽章的超微距",
+   "original_url": "https://x.com/AmirMushich/status/2130392134268203493",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "422a4cec7d",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:7acfc020563a866f",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9b7906de/README.md",
+    "x:2130357064581226925"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9b7906de/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@WoohooAndy",
+    "url": "https://x.com/WoohooAndy"
+   },
+   "title": "云海中的超现实花园",
+   "title_zh": "云海中的超现实花园",
+   "original_url": "https://x.com/WoohooAndy/status/2130357064581226925",
+   "category": "svg-typography",
+   "capabilities": [
+    "8k",
+    "hex-lock"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "5091592f59",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:1bc9970aa65958a6",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ea8448f7/README.md",
+    "x:2130369406140391540"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@MrDasCreates",
+    "url": "https://x.com/MrDasCreates"
+   },
+   "title": "森林巨型手机上的微缩人物（短发）",
+   "title_zh": "森林巨型手机上的微缩人物（短发）",
+   "original_url": "https://x.com/MrDasCreates/status/2130369406140391540",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "68e4254ea7",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:68ecbcc3836aad3a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-538-synchronize-16-sprite-frames-with-audio.md",
+    "x:2131073812942684484"
+   ],
+   "mode": "full",
+   "prompt": "Read the attached 16-frame audio spectrogram & waveform (F1–F16).Infer the sound's rhythm, pitch movement, texture, and energy purely from the image, and invent an animation in [STYLE] as a square 1:1 4x4 sprite sheet (16 equal cells, left-to-right, top-to-bottom = F1 to F16) synced frame-by-frame to every hit, sweep, swell, and silence.\n\nUniform solid pitch-black #000000 background, consistent centered framing across all 16 cells, no gridlines, no borders, no text or numbers.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-538-synchronize-16-sprite-frames-with-audio.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@rikard_io",
+    "url": "https://x.com/rikard_io"
+   },
+   "title": "Synchronize 16 Sprite Frames with Audio",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/rikard_io/status/2131073812942684484",
+   "category": "game-assets",
+   "capabilities": [
+    "hex-lock",
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/538-27d7601a.gif",
+   "also_in": []
+  },
+  {
    "id": "874b057055",
    "added_at": "2026-12-11",
    "keys": [
@@ -21639,6 +22197,72 @@
    "also_in": []
   },
   {
+   "id": "879623e8b3",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:7dcd069d56a580ca",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0043",
+    "x:2131020609782235646"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0043",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "title": "Invented hybrid products in a 2×2 grid",
+   "title_zh": "2×2 宫格的跨界混合产品发明",
+   "original_url": "https://x.com/Gdgtify/status/2131020609782235646",
+   "category": "product",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "884020b374",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:af47e6466d4df1fd",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md",
+    "x:2131181395120972225"
+   ],
+   "mode": "full",
+   "prompt": "これは迷路を色のマスで表した地図です。マスの色の意味は右の凡例のとおりです。この迷路を解いて、スタートからゴールまでの正解の道を黄色で塗って。壁（岩）のマスは変えず、マス目の位置と大きさもそのままにしてください。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@KanaWorks_AI",
+    "url": "https://x.com/KanaWorks_AI"
+   },
+   "title": "Paint a Maze Solution into the Game Map",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/KanaWorks_AI/status/2131181395120972225",
+   "category": "game-assets",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/535-f31defde.gif",
+   "also_in": []
+  },
+  {
    "id": "892d9e7bd0",
    "added_at": "2026-12-11",
    "keys": [
@@ -21663,6 +22287,73 @@
    "original_url": "https://x.com/harboriis/status/2130917343127638468",
    "category": "infographics-ui",
    "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "8fccf6d90c",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:6ba757f4eef9fe3d",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0039",
+    "x:2130639669029413253"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0039",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "title": "Rainy-night portrait under an oil-paper umbrella",
+   "title_zh": "雨夜油纸伞下的古装人像",
+   "original_url": "https://x.com/Goodmanprotocol/status/2130639669029413253",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "967bb58cd6",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:0711fa2f986c5607",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-25a8ef29/README.md",
+    "x:2130392130115850413"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-25a8ef29/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@AmirMushich",
+    "url": "https://x.com/AmirMushich"
+   },
+   "title": "收藏认证卡的低角度微距",
+   "title_zh": "收藏认证卡的低角度微距",
+   "original_url": "https://x.com/AmirMushich/status/2130392130115850413",
+   "category": "svg-typography",
+   "capabilities": [
+    "svg",
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -21705,6 +22396,110 @@
    "also_in": []
   },
   {
+   "id": "9ed5e540e5",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:5175bf5dd1c91533",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-511-place-a-landing-page-headline-between-depth-layers.md",
+    "x:2131329605688594707"
+   ],
+   "mode": "full",
+   "prompt": "この絵を同じ大きさの層に分けて。空・山・森と湖・桟橋・人物・手前の枝の順に、隠れた所も描き足して",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-511-place-a-landing-page-headline-between-depth-layers.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@ClaudeCode_UT",
+    "url": "https://x.com/ClaudeCode_UT"
+   },
+   "title": "Place a Landing Page Headline Between Depth Layers",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/ClaudeCode_UT/status/2131329605688594707",
+   "category": "infographics-ui",
+   "capabilities": [
+    "layers",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/511-76f16d7e.gif",
+   "also_in": []
+  },
+  {
+   "id": "b16522fe79",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:ba49eda207ce3a58",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md",
+    "x:2131314503178735800"
+   ],
+   "mode": "full",
+   "prompt": "この絵を同じ大きさの層に分けて。位置と画風はそのままで、重ねると元の絵に戻るように\n・白目だけ\n・黒目だけ（まぶたに隠れた所も描き足して丸く）\n・上まつ毛だけ\n・下まつ毛だけ\n・眉だけ",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@videoai_otaku",
+    "url": "https://x.com/videoai_otaku"
+   },
+   "title": "Split a Live2D Character into 34 Parts by Region",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/videoai_otaku/status/2131314503178735800",
+   "category": "game-assets",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/509-5736853d.gif",
+   "also_in": []
+  },
+  {
+   "id": "b8e3594e9f",
+   "added_at": "2026-12-11",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0036",
+    "x:2130382276039213359"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0036",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@notoro_ai",
+    "url": "https://x.com/notoro_ai"
+   },
+   "title": "Split an illustration into part layers",
+   "title_zh": "把插画按部件拆成图层",
+   "original_url": "https://x.com/notoro_ai/status/2130382276039213359",
+   "category": "layers",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-08",
+   "also_in": [],
+   "image": null
+  },
+  {
    "id": "bd11dee91b",
    "added_at": "2026-12-11",
    "keys": [
@@ -21737,6 +22532,301 @@
    "needs_reference": null,
    "published_at": null,
    "also_in": [],
+   "image": null
+  },
+  {
+   "id": "d499b6d739",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:f3a1238f1cab37e8",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0035",
+    "x:2131027783585239199"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0035",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@fofrAI",
+    "url": "https://x.com/fofrAI"
+   },
+   "title": "Hidden word embedded in architecture",
+   "title_zh": "把单词藏进建筑照片里",
+   "original_url": "https://x.com/fofrAI/status/2131027783585239199",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "de972c1aeb",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:38b1b246a33ede0e",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037",
+    "x:2130711561324945765"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@azed_ai",
+    "url": "https://x.com/azed_ai"
+   },
+   "title": "3×3 brand identity grid in 8K",
+   "title_zh": "8K 九宫格品牌识别系统",
+   "original_url": "https://x.com/azed_ai/status/2130711561324945765",
+   "category": "character",
+   "capabilities": [
+    "8k",
+    "multi-ref",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "df76637edf",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:a854c86c0726cb4d",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-505-create-seamless-parallax-loops-from-transparent-layers.md",
+    "x:2131104177816469835"
+   ],
+   "mode": "full",
+   "prompt": "添付した1枚のイラスト画像を、奥行きのある「15秒・60fps のシームレスループ 2.5D パララックス動画（MP4）」に仕上げてください。\n※ Antigravity（または T3 Code 上の Antigravity）で外部リポジトリを使わず完結させてください。\n\n【カスタマイズ（空欄・おまかせ可）】\n- 動画の尺・FPS：15秒 / 60fps（シームレスループ）\n- 動かしたいエフェクト：おまかせ（絵柄に合うものを選定。例：舞い散る紅葉／金の光の粒／螺旋に昇る水泡／舞う雪の結晶など）\n- カメラの動き：ややキビキビと立体感が出るテンポ（酔わない範囲でしっかり視差を出す）\n- 手・指の修正：あり（キャラの手に指の本数ミスや崩れがあれば自然に5本指へ修復）\n\n【実行手順と品質ルール】\n\n1. 作業フォルダとレンダラーの準備（外部リポジトリ不要）\n- 作業用ディレクトリ（layers/, qa/, output/）を作成する。\n- Python（NumPy / Pillow / OpenCV、PyTorch CUDA が使えれば自動利用し無ければ省メモリCPUへフォールバック）＋ ffmpeg（libx264）で 2.5D パララックス動画を描画するレンダラースクリプトを自作して使用する。\n- レンダラーの必須仕様：\n  - 各レイヤーを 3D 平面（奥行き z、焦点距離 f=1400 相当、基準ズーム base_zoom=1.15〜1.16）に配置し、カメラの平行移動 (cam_x, cam_y, cam_z) と回転 (yaw, pitch) から 3×3 透視投影ホモグラフィ行列を計算して奥から手前へ合成する（単なる2D平行移動ではなく真の3Dパース変化にする）。\n  - レイヤーは縮小せず元の解像度のままサンプリングする。\n  - 各レイヤーごとに以下を指定できる JSON 設定駆動にする：z、微振動（bob_x/y, rot_deg, rot_pivot, alpha_pulse）、循環スクロール（wrap: true＋外周3px循環パディングによるシームレス折り返し、scroll_cycles_x/y）、楕円軌道（orbit_rx/ry/freq）、反転（flip_x/y）、倍率（scale）、不透明度（opacity）、合成モード（alpha / screen / add）、軽いビネット。\n\n2. 画像分析と深度レイヤー設計（4〜5層）\n- 添付画像を観察し、奥から手前へ以下の層に分解設計する（Zの目安）：\n  - L1（z≈2400〜2600）：遠景（空・遠山・背景空間。手前要素をすべて消してインペイント補完した完全不透明画像、背景のみ軽くガウスぼかし可）\n  - L2（z≈1600〜1800）：中景（建築・鳥居・遺跡・背景小物）\n  - L3（z≈950〜1050）：メインキャラクター（必要なら背後装飾を別層に分離）\n  - L4（z≈580〜640）：最前景（額縁的な草花・装飾・ボケ小物）\n- 反射・光源・地面の接地・キャラの輪郭破綻が起きやすい箇所を事前に把握して層を切る。\n\n3. レイヤー分離とエフェクト素材の生成（Nano Banana 3 / image-generator）\n- 503エラーやレート制限を避けるため、画像生成は「1枚ずつ順次・1発生成（不要な2回目のリファイン連打をしない）」で安定実行する。\n- L2以降の分離レイヤーおよびエフェクト（FX）レイヤーは、グリーンスクリーン等の単色背景フォールバックを使わず、100%純粋な透明アルファ背景（ネイティブ4ch RGBA PNG）を厳密に要求する。\n- 生成ごとに mode == \"RGBA\" と透明率、背景残りやキャラ混入がないかを数値＋目視で確認し、全レイヤーを元画像に重ねた整合確認シートで位置ズレがないかチェックする。\n\n4. キャラクターの手・指のチェックと部分修復（必要な場合）\n- キャラレイヤーの手周辺を拡大して指の本数・形を点検する。\n- 6本指・4本指・癒着などの破綻がある手だけ、手首〜持ち物を含む正方形クロップを切り出して修復する。\n- 重要：キャラ全体を再生成すると背景との位置がズレるため、修復パッチを位相相関でサブピクセル位置合わせし、手・指領域だけをソフトフェザーマスクで元のキャラレイヤーへ部分合成する（透過境界に接する手はRGBとアルファの両方、服の内側の手はRGBのみ合成して穴あきを防ぐ）。\n- 修復前後の拡大比較シートを作り、全手が自然な5本指かつ継ぎ目ゼロであることを目視確認する。\n\n5. エフェクト（FX）の密度・シームレス調整\n- テーマに合う透過RGBAのFXレイヤー（中景用・近景アクセント用）を生成し、キャラの背後（z≈1400〜1500）と手前（z≈460〜820）に立体配置する。\n- 見栄えを損ねるNGを徹底回避する：\n  - 画面を覆い尽くす大きな丸ボケ玉や、キャラの顔・胸元を塞ぐ巨大要素は使わない（邪魔な巨大要素や端で切れた葉・泡は連結成分処理で除外する）。\n  - 要素が多すぎてうるさい場合は、連結成分の間引き・レイヤー数削減（2層〜軽めの3層）・不透明度調整で「主役がはっきり映える上品な密度」に抑える。\n  - 無限スクロールさせるFX層は、外周10px程度に柔らかいコサインフェザーをかけて画面端の継ぎ目を完全に消す。\n\n6. 15秒・60fps 動画のレンダリング\n- 出力仕様：元画像比率に合わせた高画質（9:16なら 1080×1920）、60fps、15.0秒（900フレーム）、H.264 (yuv420p, crf 16, +faststart)。\n- カメラ移動とFX移動はすべて整数周期（例：カメラ freq_x=3, freq_y=4, freq_z=2、FXの scroll_cycles_x/y や orbit_freq も整数）で実装し、15秒の終わりから最初へ継ぎ目なく無限ループさせる。\n- 合成モードは光・泡・雪などの発光・半透明系は screen、紅葉や花びらなど実体物は alpha を使う。\n\n7. 最終QAと納品\n- 動画から等間隔の6フレーム比較シート（0.0s〜12.5s）を書き出して目視確認し、エフェクト過多・視認性低下・端シーム・透過フリンジがあれば調整して再出力する。\n- ffprobe でコーデック・解像度・60fps・900フレーム・15.0秒を検証し、最終MP4のパスと簡易レポート（採用したレイヤー構成・修正箇所・検証結果）を報告してください。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-505-create-seamless-parallax-loops-from-transparent-layers.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@studio_yebisu",
+    "url": "https://x.com/studio_yebisu"
+   },
+   "title": "Create seamless parallax loops from transparent layers",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/studio_yebisu/status/2131104177816469835",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/505-84f93982.gif",
+   "also_in": []
+  },
+  {
+   "id": "e2607afa27",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:167bbfebc3c68d10",
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nicdunz-nano-banana-3-vacation-roll-2130399516712903018.md",
+    "x:2130399516712903018"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nicdunz-nano-banana-3-vacation-roll-2130399516712903018.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@nicdunz",
+    "url": "https://x.com/nicdunz"
+   },
+   "title": "Vacation photo roll that never happened",
+   "title_zh": null,
+   "original_url": "https://x.com/nicdunz/status/2130399516712903018",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "e7cc2b49a0",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:cf5ee50d589ba2e2",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046",
+    "x:2131140398840234369"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Gdgtify",
+    "url": "https://x.com/Gdgtify"
+   },
+   "title": "Radial editorial atlas with routed callouts",
+   "title_zh": "带引线标注的放射式世界地图信息图",
+   "original_url": "https://x.com/Gdgtify/status/2131140398840234369",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "edd73ec0ce",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:42f1ef7998f2b58e",
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/icreatelife-nano-banana-3-public-ai-2130439650581868843.md",
+    "x:2130439650581868843"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/icreatelife-nano-banana-3-public-ai-2130439650581868843.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@icreatelife",
+    "url": "https://x.com/icreatelife"
+   },
+   "title": "If you see me in public, it's AI",
+   "title_zh": null,
+   "original_url": "https://x.com/icreatelife/status/2130439650581868843",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "f0bcd1178f",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:37e3f7588c5de6c0",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-550-typeset-a-hamlet-scene-as-a-poster.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-eea23fc0/README.md",
+    "x:2131131371724959961"
+   ],
+   "mode": "full",
+   "prompt": "a stunning poster for hamlet, made completely out of the text in act 3 scene 1",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-550-typeset-a-hamlet-scene-as-a-poster.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@emollick",
+    "url": "https://x.com/emollick"
+   },
+   "title": "Typeset a Hamlet Scene as a Poster",
+   "title_zh": "《哈姆雷特》第三幕文字肖像海报",
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/emollick/status/2131131371724959961",
+   "category": "posters",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/550-fa80abbc.jpg",
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-eea23fc0/README.md"
+    }
+   ]
+  },
+  {
+   "id": "fcc097f13f",
+   "added_at": "2026-12-11",
+   "keys": [
+    "fp:4697d76c6ecb4df7",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9eca9368/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c9bd2b23/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0042",
+    "x:2130931625492156466"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0042",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+   },
+   "title": "Vintage editorial travel poster from a city name",
+   "title_zh": "只填城市名的复古杂志风旅行海报",
+   "original_url": "https://x.com/Goodmanprotocol/status/2130931625492156466",
+   "category": "svg-typography",
+   "capabilities": [
+    "layers",
+    "mask",
+    "svg",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-10",
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9eca9368/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c9bd2b23/README.md"
+    }
+   ],
    "image": null
   }
  ]

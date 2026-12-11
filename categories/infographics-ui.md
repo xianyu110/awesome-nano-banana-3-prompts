@@ -48,6 +48,23 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Place a Landing Page Headline Between Depth Layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/511-76f16d7e.gif" alt="Place a Landing Page Headline Between Depth Layers" width="420">
+
+`layers` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+この絵を同じ大きさの層に分けて。空・山・森と湖・桟橋・人物・手前の枝の順に、隠れた所も描き足して
+```
+
+</details>
+
+By [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-511-place-a-landing-page-headline-between-depth-layers.md) (CC-BY-4.0) · [Original post](https://x.com/ClaudeCode_UT/status/2131329605688594707) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Monocular metric depth map (rainbow gradient)
 
 <img src="../images/bb6f7af744.webp" alt="Monocular metric depth map (rainbow gradient)" width="420">
@@ -468,12 +485,15 @@ _These sources do not license prompt text for redistribution, so we only list th
 
 | Case | Author | About | Links |
 |---|---|---|---|
+| Step-by-step mushroom pasta recipe infographic | [@egeberkina](https://x.com/egeberkina) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
 | How an LLM Predicts the Next Word | @halshin (hal-shin) | Infographics, UI & diagrams case using svg, text-render - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |
 | Web-grounded "Bean to Bar" process slide | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using 8k, search-grounding, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0024) |
 | Localize every label on a slide into Spanish | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using text-render - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#localization) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0023) |
 | 19th-Century Natural History Plate | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
 | Exact Counting & Color-Binding Tabletop | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
-| Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
+| 烫金认证徽章的超微距 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2130392134268203493) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md) |
+| 森林巨型手机上的微缩人物（短发） | [@MrDasCreates](https://x.com/MrDasCreates) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/MrDasCreates/status/2130369406140391540) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md) |
+| Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | Infographics, UI & diagrams case using text-render - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
 | Espresso Machine Cutaway Blueprint | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
 | Individual seeds isolated in flat colors | @pratishhhhh | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
@@ -483,4 +503,5 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |
 | Jet engine cutaway (3D + engineering knowledge) | neshath | Infographics, UI & diagrams case using hex-lock, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
 | 3-Turn Interior Staging Sequence + Final 4K Upscale Discipline | @roosnewsletter | Infographics, UI & diagrams case using upscale - see the original for the full prompt. | [Original post](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
+| Radial editorial atlas with routed callouts | [@Gdgtify](https://x.com/Gdgtify) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131140398840234369) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046) |
 | Chinese textbook page for the poem "Shu Dao Nan" | [@Miku_010603](https://x.com/Miku_010603) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Miku_010603/status/2130301582290161976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0033) |

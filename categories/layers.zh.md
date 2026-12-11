@@ -312,6 +312,75 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 
 作者 [M-studioAi](https://x.com/Strength04_X) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#vertical-exploded-espresso-coffee-layer-infographic) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Create seamless parallax loops from transparent layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/505-84f93982.gif" alt="Create seamless parallax loops from transparent layers" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付した1枚のイラスト画像を、奥行きのある「15秒・60fps のシームレスループ 2.5D パララックス動画（MP4）」に仕上げてください。
+※ Antigravity（または T3 Code 上の Antigravity）で外部リポジトリを使わず完結させてください。
+
+【カスタマイズ（空欄・おまかせ可）】
+- 動画の尺・FPS：15秒 / 60fps（シームレスループ）
+- 動かしたいエフェクト：おまかせ（絵柄に合うものを選定。例：舞い散る紅葉／金の光の粒／螺旋に昇る水泡／舞う雪の結晶など）
+- カメラの動き：ややキビキビと立体感が出るテンポ（酔わない範囲でしっかり視差を出す）
+- 手・指の修正：あり（キャラの手に指の本数ミスや崩れがあれば自然に5本指へ修復）
+
+【実行手順と品質ルール】
+
+1. 作業フォルダとレンダラーの準備（外部リポジトリ不要）
+- 作業用ディレクトリ（layers/, qa/, output/）を作成する。
+- Python（NumPy / Pillow / OpenCV、PyTorch CUDA が使えれば自動利用し無ければ省メモリCPUへフォールバック）＋ ffmpeg（libx264）で 2.5D パララックス動画を描画するレンダラースクリプトを自作して使用する。
+- レンダラーの必須仕様：
+  - 各レイヤーを 3D 平面（奥行き z、焦点距離 f=1400 相当、基準ズーム base_zoom=1.15〜1.16）に配置し、カメラの平行移動 (cam_x, cam_y, cam_z) と回転 (yaw, pitch) から 3×3 透視投影ホモグラフィ行列を計算して奥から手前へ合成する（単なる2D平行移動ではなく真の3Dパース変化にする）。
+  - レイヤーは縮小せず元の解像度のままサンプリングする。
+  - 各レイヤーごとに以下を指定できる JSON 設定駆動にする：z、微振動（bob_x/y, rot_deg, rot_pivot, alpha_pulse）、循環スクロール（wrap: true＋外周3px循環パディングによるシームレス折り返し、scroll_cycles_x/y）、楕円軌道（orbit_rx/ry/freq）、反転（flip_x/y）、倍率（scale）、不透明度（opacity）、合成モード（alpha / screen / add）、軽いビネット。
+
+2. 画像分析と深度レイヤー設計（4〜5層）
+- 添付画像を観察し、奥から手前へ以下の層に分解設計する（Zの目安）：
+  - L1（z≈2400〜2600）：遠景（空・遠山・背景空間。手前要素をすべて消してインペイント補完した完全不透明画像、背景のみ軽くガウスぼかし可）
+  - L2（z≈1600〜1800）：中景（建築・鳥居・遺跡・背景小物）
+  - L3（z≈950〜1050）：メインキャラクター（必要なら背後装飾を別層に分離）
+  - L4（z≈580〜640）：最前景（額縁的な草花・装飾・ボケ小物）
+- 反射・光源・地面の接地・キャラの輪郭破綻が起きやすい箇所を事前に把握して層を切る。
+
+3. レイヤー分離とエフェクト素材の生成（Nano Banana 3 / image-generator）
+- 503エラーやレート制限を避けるため、画像生成は「1枚ずつ順次・1発生成（不要な2回目のリファイン連打をしない）」で安定実行する。
+- L2以降の分離レイヤーおよびエフェクト（FX）レイヤーは、グリーンスクリーン等の単色背景フォールバックを使わず、100%純粋な透明アルファ背景（ネイティブ4ch RGBA PNG）を厳密に要求する。
+- 生成ごとに mode == "RGBA" と透明率、背景残りやキャラ混入がないかを数値＋目視で確認し、全レイヤーを元画像に重ねた整合確認シートで位置ズレがないかチェックする。
+
+4. キャラクターの手・指のチェックと部分修復（必要な場合）
+- キャラレイヤーの手周辺を拡大して指の本数・形を点検する。
+- 6本指・4本指・癒着などの破綻がある手だけ、手首〜持ち物を含む正方形クロップを切り出して修復する。
+- 重要：キャラ全体を再生成すると背景との位置がズレるため、修復パッチを位相相関でサブピクセル位置合わせし、手・指領域だけをソフトフェザーマスクで元のキャラレイヤーへ部分合成する（透過境界に接する手はRGBとアルファの両方、服の内側の手はRGBのみ合成して穴あきを防ぐ）。
+- 修復前後の拡大比較シートを作り、全手が自然な5本指かつ継ぎ目ゼロであることを目視確認する。
+
+5. エフェクト（FX）の密度・シームレス調整
+- テーマに合う透過RGBAのFXレイヤー（中景用・近景アクセント用）を生成し、キャラの背後（z≈1400〜1500）と手前（z≈460〜820）に立体配置する。
+- 見栄えを損ねるNGを徹底回避する：
+  - 画面を覆い尽くす大きな丸ボケ玉や、キャラの顔・胸元を塞ぐ巨大要素は使わない（邪魔な巨大要素や端で切れた葉・泡は連結成分処理で除外する）。
+  - 要素が多すぎてうるさい場合は、連結成分の間引き・レイヤー数削減（2層〜軽めの3層）・不透明度調整で「主役がはっきり映える上品な密度」に抑える。
+  - 無限スクロールさせるFX層は、外周10px程度に柔らかいコサインフェザーをかけて画面端の継ぎ目を完全に消す。
+
+6. 15秒・60fps 動画のレンダリング
+- 出力仕様：元画像比率に合わせた高画質（9:16なら 1080×1920）、60fps、15.0秒（900フレーム）、H.264 (yuv420p, crf 16, +faststart)。
+- カメラ移動とFX移動はすべて整数周期（例：カメラ freq_x=3, freq_y=4, freq_z=2、FXの scroll_cycles_x/y や orbit_freq も整数）で実装し、15秒の終わりから最初へ継ぎ目なく無限ループさせる。
+- 合成モードは光・泡・雪などの発光・半透明系は screen、紅葉や花びらなど実体物は alpha を使う。
+
+7. 最終QAと納品
+- 動画から等間隔の6フレーム比較シート（0.0s〜12.5s）を書き出して目視確認し、エフェクト過多・視認性低下・端シーム・透過フリンジがあれば調整して再出力する。
+- ffprobe でコーデック・解像度・60fps・900フレーム・15.0秒を検証し、最終MP4のパスと簡易レポート（採用したレイヤー構成・修正箇所・検証結果）を報告してください。
+```
+
+</details>
+
+作者 [@studio_yebisu](https://x.com/studio_yebisu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-505-create-seamless-parallax-loops-from-transparent-layers.md) (CC-BY-4.0) · [原帖](https://x.com/studio_yebisu/status/2131104177816469835) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景
 
 <img src="../images/e756ce7af1.webp" alt="羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景" width="420">
@@ -591,6 +660,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 把空房间布置成温暖的日式北欧客厅 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/29-staging-japandi-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-29-staging-japandi.md) |
 | 白色旗袍回眸自拍 | [@dannywayli](https://x.com/dannywayli) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/dannywayli/status/2130569483689603574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5172a23/README.md) |
 | 只改合成器旋钮颜色和 OLED 屏幕文字 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/26-edit-synth-hardware-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-26-edit-synth-hardware.md) |
+| 把转盘电话换成香蕉电话再扩成 16:9 | [@tisch_eins](https://x.com/tisch_eins) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://x.com/tisch_eins/status/2130567933705203976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0044) |
 | 高定人像拆分出的人物图层 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356725471727760) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md) |
 | 精准改成克莱因蓝的沙发 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%8D%A2%E6%88%90%E5%85%8B%E8%8E%B1%E5%9B%A0%E8%93%9D%23002FA7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/klein-blue-sofa.md) |
 | Conference title card as a layered SVG with live text | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 HEX 锁色, 图层, SVG，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-24) |
@@ -601,7 +671,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Convert an existing slide into a layered SVG | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 图层拆分案例，涉及 图层, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-16) |
 | "AURA" perfume poster → 4 aligned layers (background, big type, bottle, small text) | [@maobao_ai](https://x.com/maobao_ai) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/maobao_ai/status/2130510136045420564) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-17) |
 | 同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑 | @KhanWasdn | 图层拆分案例，涉及 图层, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/KhanWasdn/status/2130537541254390147#look-2) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/south-asian-yellow-cafe-identity-consistent-portrait.md) |
-| NanoBanana 3 Studio: native transparent PNG + layered SVG | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | 图层拆分案例，涉及 图层, SVG, 透明，完整提示词见原文。 | [原帖](https://x.com/DynamicWebPaige/status/2130348573632147775) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/dynamicwebpaige-nano-banana-3-studio-2130348573632147775.md) |
+| NanoBanana 3 Studio: native transparent PNG + layered SVG | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | 图层拆分案例，涉及 图层, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/DynamicWebPaige/status/2130348573632147775) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/dynamicwebpaige-nano-banana-3-studio-2130348573632147775.md) |
 | 用两张参考图合成拉面店里的玩具 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/28-multi-ref-composite-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-28-multi-ref-composite.md) |
 | 液态铬与玻璃花瓣高定人像 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356721843573015) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-14) |
 | 保留面部特征，替人像换装配眼镜 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/27-edit-portrait-wardrobe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-27-edit-portrait-wardrobe.md) |
@@ -618,6 +688,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 把日出时的图书馆改成暴雪冬夜 | @halshin (hal-shin) | 图层拆分案例，涉及 深度/重打光, 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/25-edit-winter-blizzard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-25-edit-winter-blizzard.md) |
 | Whiteboard explainer: one transformer layer processing a token | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-73) |
 | 修复并上色一张 1920 年代的受损照片 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/41-photo-restoration-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-41-photo-restoration.md) |
+| 把插画按部件拆成图层 | [@notoro_ai](https://x.com/notoro_ai) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/notoro_ai/status/2130382276039213359) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0036) |
 | 挂在圣诞树上的照片脸姜饼人 | @nonieengel | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文。 | [原帖](https://x.com/nonieengel/status/2130489684308680806) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/photo-face-gingerbread-ornaments-on-a-tree.md) |
 | 黑曜石与水花香水广告 | [@liyue_ai](https://x.com/liyue_ai) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130577356385550501) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4ba932a/README.md) |
 | 甩发人像背景移除 | [@patrickassale](https://x.com/patrickassale) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89943a27/README.md) |

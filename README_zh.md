@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/cases-601-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-626-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-_共 601 个案例 · 366 个含完整提示词 · 16 个来源 · 更新于 2026-12-11_
+_共 626 个案例 · 373 个含完整提示词 · 16 个来源 · 更新于 2026-12-11_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -25,17 +25,17 @@ _共 601 个案例 · 366 个含完整提示词 · 16 个来源 · 更新于 202
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 74 |
+| [🧩 图层拆分](categories/layers.zh.md) | 77 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 46 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 65 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 71 |
 | [🎯 精准编辑与蒙版](categories/editing.zh.md) | 96 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 30 |
-| [🖼️ 海报与版式](categories/posters.zh.md) | 30 |
-| [🛍️ 产品与电商](categories/product.zh.md) | 31 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 41 |
-| [📷 摄影与人像](categories/photography.zh.md) | 81 |
-| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 25 |
-| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 12 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 31 |
+| [🖼️ 海报与版式](categories/posters.zh.md) | 31 |
+| [🛍️ 产品与电商](categories/product.zh.md) | 32 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 46 |
+| [📷 摄影与人像](categories/photography.zh.md) | 84 |
+| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 27 |
+| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 15 |
 | [💬 漫画与分镜](categories/comics.zh.md) | 34 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 8 |
 | [✨ 更多案例](categories/other.zh.md) | 28 |
@@ -746,6 +746,129 @@ Aspect ratio 1:1.
 
 ## 最新收录
 
+### 《哈姆雷特》第三幕文字肖像海报
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/550-fa80abbc.jpg" alt="《哈姆雷特》第三幕文字肖像海报" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+a stunning poster for hamlet, made completely out of the text in act 3 scene 1
+```
+
+</details>
+
+作者 [@emollick](https://x.com/emollick) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-550-typeset-a-hamlet-scene-as-a-poster.md) (CC-BY-4.0) · [原帖](https://x.com/emollick/status/2131131371724959961) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Create seamless parallax loops from transparent layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/505-84f93982.gif" alt="Create seamless parallax loops from transparent layers" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付した1枚のイラスト画像を、奥行きのある「15秒・60fps のシームレスループ 2.5D パララックス動画（MP4）」に仕上げてください。
+※ Antigravity（または T3 Code 上の Antigravity）で外部リポジトリを使わず完結させてください。
+
+【カスタマイズ（空欄・おまかせ可）】
+- 動画の尺・FPS：15秒 / 60fps（シームレスループ）
+- 動かしたいエフェクト：おまかせ（絵柄に合うものを選定。例：舞い散る紅葉／金の光の粒／螺旋に昇る水泡／舞う雪の結晶など）
+- カメラの動き：ややキビキビと立体感が出るテンポ（酔わない範囲でしっかり視差を出す）
+- 手・指の修正：あり（キャラの手に指の本数ミスや崩れがあれば自然に5本指へ修復）
+
+【実行手順と品質ルール】
+
+1. 作業フォルダとレンダラーの準備（外部リポジトリ不要）
+- 作業用ディレクトリ（layers/, qa/, output/）を作成する。
+- Python（NumPy / Pillow / OpenCV、PyTorch CUDA が使えれば自動利用し無ければ省メモリCPUへフォールバック）＋ ffmpeg（libx264）で 2.5D パララックス動画を描画するレンダラースクリプトを自作して使用する。
+- レンダラーの必須仕様：
+  - 各レイヤーを 3D 平面（奥行き z、焦点距離 f=1400 相当、基準ズーム base_zoom=1.15〜1.16）に配置し、カメラの平行移動 (cam_x, cam_y, cam_z) と回転 (yaw, pitch) から 3×3 透視投影ホモグラフィ行列を計算して奥から手前へ合成する（単なる2D平行移動ではなく真の3Dパース変化にする）。
+  - レイヤーは縮小せず元の解像度のままサンプリングする。
+  - 各レイヤーごとに以下を指定できる JSON 設定駆動にする：z、微振動（bob_x/y, rot_deg, rot_pivot, alpha_pulse）、循環スクロール（wrap: true＋外周3px循環パディングによるシームレス折り返し、scroll_cycles_x/y）、楕円軌道（orbit_rx/ry/freq）、反転（flip_x/y）、倍率（scale）、不透明度（opacity）、合成モード（alpha / screen / add）、軽いビネット。
+
+2. 画像分析と深度レイヤー設計（4〜5層）
+- 添付画像を観察し、奥から手前へ以下の層に分解設計する（Zの目安）：
+  - L1（z≈2400〜2600）：遠景（空・遠山・背景空間。手前要素をすべて消してインペイント補完した完全不透明画像、背景のみ軽くガウスぼかし可）
+  - L2（z≈1600〜1800）：中景（建築・鳥居・遺跡・背景小物）
+  - L3（z≈950〜1050）：メインキャラクター（必要なら背後装飾を別層に分離）
+  - L4（z≈580〜640）：最前景（額縁的な草花・装飾・ボケ小物）
+- 反射・光源・地面の接地・キャラの輪郭破綻が起きやすい箇所を事前に把握して層を切る。
+
+3. レイヤー分離とエフェクト素材の生成（Nano Banana 3 / image-generator）
+- 503エラーやレート制限を避けるため、画像生成は「1枚ずつ順次・1発生成（不要な2回目のリファイン連打をしない）」で安定実行する。
+- L2以降の分離レイヤーおよびエフェクト（FX）レイヤーは、グリーンスクリーン等の単色背景フォールバックを使わず、100%純粋な透明アルファ背景（ネイティブ4ch RGBA PNG）を厳密に要求する。
+- 生成ごとに mode == "RGBA" と透明率、背景残りやキャラ混入がないかを数値＋目視で確認し、全レイヤーを元画像に重ねた整合確認シートで位置ズレがないかチェックする。
+
+4. キャラクターの手・指のチェックと部分修復（必要な場合）
+- キャラレイヤーの手周辺を拡大して指の本数・形を点検する。
+- 6本指・4本指・癒着などの破綻がある手だけ、手首〜持ち物を含む正方形クロップを切り出して修復する。
+- 重要：キャラ全体を再生成すると背景との位置がズレるため、修復パッチを位相相関でサブピクセル位置合わせし、手・指領域だけをソフトフェザーマスクで元のキャラレイヤーへ部分合成する（透過境界に接する手はRGBとアルファの両方、服の内側の手はRGBのみ合成して穴あきを防ぐ）。
+- 修復前後の拡大比較シートを作り、全手が自然な5本指かつ継ぎ目ゼロであることを目視確認する。
+
+5. エフェクト（FX）の密度・シームレス調整
+- テーマに合う透過RGBAのFXレイヤー（中景用・近景アクセント用）を生成し、キャラの背後（z≈1400〜1500）と手前（z≈460〜820）に立体配置する。
+- 見栄えを損ねるNGを徹底回避する：
+  - 画面を覆い尽くす大きな丸ボケ玉や、キャラの顔・胸元を塞ぐ巨大要素は使わない（邪魔な巨大要素や端で切れた葉・泡は連結成分処理で除外する）。
+  - 要素が多すぎてうるさい場合は、連結成分の間引き・レイヤー数削減（2層〜軽めの3層）・不透明度調整で「主役がはっきり映える上品な密度」に抑える。
+  - 無限スクロールさせるFX層は、外周10px程度に柔らかいコサインフェザーをかけて画面端の継ぎ目を完全に消す。
+
+6. 15秒・60fps 動画のレンダリング
+- 出力仕様：元画像比率に合わせた高画質（9:16なら 1080×1920）、60fps、15.0秒（900フレーム）、H.264 (yuv420p, crf 16, +faststart)。
+- カメラ移動とFX移動はすべて整数周期（例：カメラ freq_x=3, freq_y=4, freq_z=2、FXの scroll_cycles_x/y や orbit_freq も整数）で実装し、15秒の終わりから最初へ継ぎ目なく無限ループさせる。
+- 合成モードは光・泡・雪などの発光・半透明系は screen、紅葉や花びらなど実体物は alpha を使う。
+
+7. 最終QAと納品
+- 動画から等間隔の6フレーム比較シート（0.0s〜12.5s）を書き出して目視確認し、エフェクト過多・視認性低下・端シーム・透過フリンジがあれば調整して再出力する。
+- ffprobe でコーデック・解像度・60fps・900フレーム・15.0秒を検証し、最終MP4のパスと簡易レポート（採用したレイヤー構成・修正箇所・検証結果）を報告してください。
+```
+
+</details>
+
+作者 [@studio_yebisu](https://x.com/studio_yebisu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-505-create-seamless-parallax-loops-from-transparent-layers.md) (CC-BY-4.0) · [原帖](https://x.com/studio_yebisu/status/2131104177816469835) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Split a Live2D Character into 34 Parts by Region
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/509-5736853d.gif" alt="Split a Live2D Character into 34 Parts by Region" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この絵を同じ大きさの層に分けて。位置と画風はそのままで、重ねると元の絵に戻るように
+・白目だけ
+・黒目だけ（まぶたに隠れた所も描き足して丸く）
+・上まつ毛だけ
+・下まつ毛だけ
+・眉だけ
+```
+
+</details>
+
+作者 [@videoai_otaku](https://x.com/videoai_otaku) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md) (CC-BY-4.0) · [原帖](https://x.com/videoai_otaku/status/2131314503178735800) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Place a Landing Page Headline Between Depth Layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/511-76f16d7e.gif" alt="Place a Landing Page Headline Between Depth Layers" width="420">
+
+`图层` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この絵を同じ大きさの層に分けて。空・山・森と湖・桟橋・人物・手前の枝の順に、隠れた所も描き足して
+```
+
+</details>
+
+作者 [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-511-place-a-landing-page-headline-between-depth-layers.md) (CC-BY-4.0) · [原帖](https://x.com/ClaudeCode_UT/status/2131329605688594707) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Swap the brand in a vertical film template
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/gallery.gif" alt="Swap the brand in a vertical film template" width="420">
@@ -760,6 +883,21 @@ Aspect ratio 1:1.
 </details>
 
 作者 [@AmirMushich](https://x.com/AmirMushich) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-471-swap-the-brand-in-a-vertical-film-template.md) (CC-BY-4.0) · [原帖](https://x.com/AmirMushich/status/2130669294908277159) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Paint a Maze Solution into the Game Map
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/535-f31defde.gif" alt="Paint a Maze Solution into the Game Map" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+これは迷路を色のマスで表した地図です。マスの色の意味は右の凡例のとおりです。この迷路を解いて、スタートからゴールまでの正解の道を黄色で塗って。壁（岩）のマスは変えず、マス目の位置と大きさもそのままにしてください。
+```
+
+</details>
+
+作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md) (CC-BY-4.0) · [原帖](https://x.com/KanaWorks_AI/status/2131181395120972225) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare two models on a potato still life
 
@@ -776,6 +914,40 @@ half a potato in a glass beaker of water on pitch black, harsh left light, an up
 
 作者 [@argofowl](https://x.com/argofowl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [原帖](https://x.com/argofowl/status/2130490543255998889) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Synchronize 16 Sprite Frames with Audio
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/538-27d7601a.gif" alt="Synchronize 16 Sprite Frames with Audio" width="420">
+
+`HEX 锁色` `多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Read the attached 16-frame audio spectrogram & waveform (F1–F16).Infer the sound's rhythm, pitch movement, texture, and energy purely from the image, and invent an animation in [STYLE] as a square 1:1 4x4 sprite sheet (16 equal cells, left-to-right, top-to-bottom = F1 to F16) synced frame-by-frame to every hit, sweep, swell, and silence.
+
+Uniform solid pitch-black #000000 background, consistent centered framing across all 16 cells, no gridlines, no borders, no text or numbers.
+```
+
+</details>
+
+作者 [@rikard_io](https://x.com/rikard_io) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-538-synchronize-16-sprite-frames-with-audio.md) (CC-BY-4.0) · [原帖](https://x.com/rikard_io/status/2131073812942684484) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hide Readable Words Inside Photos
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="Hide Readable Words Inside Photos" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
+```
+
+</details>
+
+作者 [@nateherk](https://x.com/nateherk) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md) (CC-BY-4.0) · [原帖](https://x.com/nateherk/status/2131085963816251727) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Convert a map pin into an isometric landmark
 
 <img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
@@ -791,135 +963,19 @@ half a potato in a glass beaker of water on pitch black, harsh left light, an up
 
 作者 [@tetumemo](https://x.com/tetumemo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/convert-a-map-pin-into-an-isometric-landmark-c063.md) (CC-BY-4.0) · [原帖](https://x.com/tetumemo/status/2130457122223837379) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Infographic card: stay hydrated
-
-<img src="https://banana3.pro/prompts/hydration-infographic-card.webp" alt="Infographic card: stay hydrated" width="420">
-
-`SVG` `文字渲染`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Clean infographic-style card for social media about drinking water. A title at the top reads "STAY HYDRATED". Below it, three evenly spaced rows, each with a simple flat icon on the left and a short label on the right: a water glass with "8 GLASSES A DAY", a sun with "MORE WHEN IT'S HOT", and a lemon slice with "ADD SOME FRUIT". Soft aqua and white palette, rounded sans-serif type, plenty of white space, flat vector style. No other text.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#hydration-infographic-card) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Golden hour portrait in a sunflower field
-
-<img src="https://banana3.pro/prompts/sunflower-field-golden-hour-portrait.webp" alt="Golden hour portrait in a sunflower field" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Outdoor portrait of a man in his thirties with vitiligo patches on his face and hands, laughing naturally as he stands among tall sunflowers at golden hour. He wears a faded olive work shirt and a straw hat pushed back. Low warm backlight creates a glowing rim around him, the sunflowers fade into soft bokeh behind. 85mm lens, natural skin texture, true-to-life color, an honest joyful mood.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sunflower-field-golden-hour-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Sprite sheet: 3x3 jumping animation grid
-
-<img src="images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Sprite sheet of a jumping illustration, 3x3 grid, white background, sequence,
-frame-by-frame animation, square aspect ratio.
-```
-
-</details>
-
-作者 [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-81) (Apache-2.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）
-
-<img src="images/fb682fab79.webp" alt="凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）" width="420">
-
-`多图参考` `文字渲染` · 16:9 · 4K
-
-> 3×2 宽屏分镜排布附带镜头景别与构图批注，从冷蓝月光空景递进至暖橙出炉面包，全程锁死面包师形象与厨房动线。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper with numbered shot captions and brief camera-composition notes beneath each 16:9 frame, telling the quiet morning story of a female artisan baker starting work at 3:00 AM. Panel 1: "EMPTY BAKERY KITCHEN — 3:00 AM" (static wide shot, cool blue moonlight through tall windows). Panel 2: "SHAPING DOUGH" (side medium shot, warm overhead lamp on hands and flour). Panel 3: "SLIDING TRAYS INTO THE OVEN" (over-shoulder medium shot, golden oven glow). Panel 4: "WAITING BY THE WINDOW" (calm profile holding a mug looking at rainy streetlamps). Panel 5: "FIRST CUSTOMER AT THE DOOR" (over-shoulder backlit silhouette at glass entry). Panel 6: "WARM BREAD & SHUTTERS RISE" (low close-up on steaming sourdough loaves beside a chalkboard reading "Fresh Bread 3AM"). Maintain strict character, apron, kitchen layout, and blue-amber color continuity across all six panels.
-```
-
-</details>
-
-作者 [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#six-panel-3am-bakery-cinematic-storyboard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: one product in four colorways
-
-<img src="https://banana3.pro/showcase/ec-sneaker-colorways.webp" alt="Edit: one product in four colorways" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sage green, navy blue and sand beige. Same shoe shape, materials, angle, lighting and light grey background in every cell. No text, no logos.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-product-colorways-grid) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Edit: swap the model, keep the outfit
-
-<img src="https://banana3.pro/showcase/model-swap.webp" alt="Edit: swap the model, keep the outfit" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Replace the woman with a man in his thirties with short curly brown hair and a neatly trimmed beard. Keep the exact same camel wool coat, cream turtleneck, blue jeans, white sneakers, pose, framing, studio backdrop and lighting unchanged.
-```
-
-</details>
-
-作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-swap-model-keep-outfit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 东京独立咖啡杂志日英混排封面
-
-<img src="images/fa975e2a79.webp" alt="东京独立咖啡杂志日英混排封面" width="420">
-
-`HEX 锁色` `文字渲染` · 3:4 · 2K
-
-> 将精致日文标题与暖调手冲咖啡纪实摄影结合，呈现日系独立出版物封面质感。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Independent Japanese lifestyle magazine cover (3:4) titled '珈琲時間' in refined bold Mincho typeface (#1E1B18) centered across the top in crisp white margin, paired with English sub-masthead 'TOKYO COFFEE JOURNAL • ISSUE 14' in subtle tracked sans-serif. Main cover photo: candid warm morning sunlight hitting a glass pour-over carafe and ceramic mug on a weathered cedar counter inside a quiet Shibuya kissaten. Bottom-left Japanese feature callout in clean Gothic font: '浅煎りの美学 / 渋谷・代官山 12選'. Authentic matte paper print look, accurate Japanese characters.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/multilingual-posters.json#poster-japanese-coffee-zine) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 74 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 77 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 46 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 65 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 71 个案例 →
 - [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 96 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 30 个案例 →
-- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 30 个案例 →
-- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 31 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 41 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 81 个案例 →
-- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 25 个案例 →
-- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 12 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 31 个案例 →
+- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 31 个案例 →
+- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 32 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 46 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 84 个案例 →
+- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 27 个案例 →
+- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 15 个案例 →
 - [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 34 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 8 个案例 →
 - [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 28 个案例 →
@@ -932,15 +988,15 @@ Independent Japanese lifestyle magazine cover (3:4) titled '珈琲時間' in ref
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 63 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 6 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 70 / 0 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 10 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 24 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 35 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 18 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 21 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | 仅链接 | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | 仅链接 | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | 全文 | 0 |

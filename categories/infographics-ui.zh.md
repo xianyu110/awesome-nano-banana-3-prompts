@@ -48,6 +48,23 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Place a Landing Page Headline Between Depth Layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/511-76f16d7e.gif" alt="Place a Landing Page Headline Between Depth Layers" width="420">
+
+`图层` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この絵を同じ大きさの層に分けて。空・山・森と湖・桟橋・人物・手前の枝の順に、隠れた所も描き足して
+```
+
+</details>
+
+作者 [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-511-place-a-landing-page-headline-between-depth-layers.md) (CC-BY-4.0) · [原帖](https://x.com/ClaudeCode_UT/status/2131329605688594707) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Monocular metric depth map (rainbow gradient)
 
 <img src="../images/bb6f7af744.webp" alt="Monocular metric depth map (rainbow gradient)" width="420">
@@ -468,12 +485,15 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
+| 奶油蒜香蘑菇意面分步食谱信息图 | [@egeberkina](https://x.com/egeberkina) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
 | 大语言模型如何预测下一个词元 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |
 | 联网查资料做“可可豆到巧克力”流程图 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 信息图、UI 与图解案例，涉及 8K, 搜索增强, 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0024) |
 | 把幻灯片上所有文字翻成西班牙语 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 信息图、UI 与图解案例，涉及 文字渲染，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#localization) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0023) |
 | 19 世纪博物学风格的水母石版画 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
 | 桌面静物的精确计数与颜色匹配 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
-| Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
+| 烫金认证徽章的超微距 | [@AmirMushich](https://x.com/AmirMushich) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2130392134268203493) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md) |
+| 森林巨型手机上的微缩人物（短发） | [@MrDasCreates](https://x.com/MrDasCreates) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md) |
+| Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | 信息图、UI 与图解案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
 | 意式咖啡机的等距剖面图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
 | 用不同纯色分离每一粒种子 | @pratishhhhh | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
@@ -483,4 +503,5 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |
 | Jet engine cutaway (3D + engineering knowledge) | neshath | 信息图、UI 与图解案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
 | 低成本多轮家装搭建（1K 连续加软装后终版升 4K） | @roosnewsletter | 信息图、UI 与图解案例，涉及 超分，完整提示词见原文。 | [原帖](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
+| 带引线标注的放射式世界地图信息图 | [@Gdgtify](https://x.com/Gdgtify) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131140398840234369) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046) |
 | 《蜀道难》古诗教材页 | [@Miku_010603](https://x.com/Miku_010603) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Miku_010603/status/2130301582290161976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0033) |

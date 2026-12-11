@@ -67,6 +67,25 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 
 作者 [@nmatares](https://x.com/nmatares) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [原帖](https://x.com/nmatares/status/2130348780839215546) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Synchronize 16 Sprite Frames with Audio
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/538-27d7601a.gif" alt="Synchronize 16 Sprite Frames with Audio" width="420">
+
+`HEX 锁色` `多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Read the attached 16-frame audio spectrogram & waveform (F1–F16).Infer the sound's rhythm, pitch movement, texture, and energy purely from the image, and invent an animation in [STYLE] as a square 1:1 4x4 sprite sheet (16 equal cells, left-to-right, top-to-bottom = F1 to F16) synced frame-by-frame to every hit, sweep, swell, and silence.
+
+Uniform solid pitch-black #000000 background, consistent centered framing across all 16 cells, no gridlines, no borders, no text or numbers.
+```
+
+</details>
+
+作者 [@rikard_io](https://x.com/rikard_io) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-538-synchronize-16-sprite-frames-with-audio.md) (CC-BY-4.0) · [原帖](https://x.com/rikard_io/status/2131073812942684484) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 博物馆级高抛光大理石雕像微距质感重塑
 
 <img src="../images/a2000d1aed.webp" alt="博物馆级高抛光大理石雕像微距质感重塑" width="420">
@@ -151,6 +170,41 @@ The status screen should be rich and stylish, like a game from 2025.
 </details>
 
 作者 [AI_Kei75](https://x.com/AI_Kei75) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#rpg-character-status-ui-card-template) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Paint a Maze Solution into the Game Map
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/535-f31defde.gif" alt="Paint a Maze Solution into the Game Map" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+これは迷路を色のマスで表した地図です。マスの色の意味は右の凡例のとおりです。この迷路を解いて、スタートからゴールまでの正解の道を黄色で塗って。壁（岩）のマスは変えず、マス目の位置と大きさもそのままにしてください。
+```
+
+</details>
+
+作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md) (CC-BY-4.0) · [原帖](https://x.com/KanaWorks_AI/status/2131181395120972225) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Split a Live2D Character into 34 Parts by Region
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/509-5736853d.gif" alt="Split a Live2D Character into 34 Parts by Region" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この絵を同じ大きさの層に分けて。位置と画風はそのままで、重ねると元の絵に戻るように
+・白目だけ
+・黒目だけ（まぶたに隠れた所も描き足して丸く）
+・上まつ毛だけ
+・下まつ毛だけ
+・眉だけ
+```
+
+</details>
+
+作者 [@videoai_otaku](https://x.com/videoai_otaku) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md) (CC-BY-4.0) · [原帖](https://x.com/videoai_otaku/status/2131314503178735800) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Point-and-click adventure game background
 

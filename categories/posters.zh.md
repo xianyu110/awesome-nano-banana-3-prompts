@@ -71,6 +71,23 @@ Using the uploaded reference photo of this azure glass eau de parfum bottle, gen
 
 作者 [Ur Meer](https://x.com/UrMeer289) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 浅蓝校舍群像漫画书脊
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg" alt="浅蓝校舍群像漫画书脊" width="420">
+
+`HEX 锁色` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a book spine design based on this poster. The title is rotated 90 degrees counterclockwise, reading from bottom to top along the book spine.
+```
+
+</details>
+
+作者 [@aimikoda](https://x.com/aimikoda) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-390-generate-vertical-book-spines-from-anime-posters.md) (CC-BY-4.0) · [原帖](https://x.com/aimikoda/status/2130802788535845104) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 高速快门柚子气泡水飞溅商业主图
 
 <img src="../images/56fbf3f70d.webp" alt="高速快门柚子气泡水飞溅商业主图" width="420">
@@ -355,6 +372,23 @@ Swap: [ITEM] / [MATERIAL] / [LABEL STYLE]
 
 作者 [SRKDAN](https://x.com/SRKDAN) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#four-season-packaging-campaign-matrix) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 《哈姆雷特》第三幕文字肖像海报
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/550-fa80abbc.jpg" alt="《哈姆雷特》第三幕文字肖像海报" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+a stunning poster for hamlet, made completely out of the text in act 3 scene 1
+```
+
+</details>
+
+作者 [@emollick](https://x.com/emollick) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-550-typeset-a-hamlet-scene-as-a-poster.md) (CC-BY-4.0) · [原帖](https://x.com/emollick/status/2131131371724959961) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Poster from a YouTube video
 
 <img src="../images/077c562a81.webp" alt="Poster from a YouTube video" width="420">
@@ -414,21 +448,6 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Generate vertical book spines from anime posters
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg" alt="Generate vertical book spines from anime posters" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a book spine design based on this poster. The title is rotated 90 degrees counterclockwise, reading from bottom to top along the book spine.
-```
-
-</details>
-
-作者 [@aimikoda](https://x.com/aimikoda) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-390-generate-vertical-book-spines-from-anime-posters.md) (CC-BY-4.0) · [原帖](https://x.com/aimikoda/status/2130802788535845104) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 无限递归的唱片店抓拍
 

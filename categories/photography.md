@@ -291,6 +291,23 @@ By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano
 
 By [@katedeyneka](https://x.com/katedeyneka) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-nighttime-restaurant-portrait-u118.md) (CC-BY-4.0) · [Original post](https://x.com/katedeyneka/status/2130373826408226819) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Compare six models with one portrait prompt
+
+<img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="Compare six models with one portrait prompt" width="420">
+
+`layers` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+写实电影摄影，温暖精致的法式复古室内书房场景，奶油白墙面、胡桃木书桌、黄铜台灯、柔软织物与少量鲜切小花点缀，柔和暖调室内灯光，一位丰满的气质优雅的年轻中国美女坐在木质书桌前，身着米白色针织开衫，双手自然放在桌面边缘，手指舒展、姿态放松，十只手指完整清晰可见，指甲涂有精致亮蓝色指甲油，但一只手食指指甲油是红色，另外一只手中指是指甲油是白底红点波点，形成细微层次，手部皮肤自然、关节结构准确、指节比例真实。背景墙面上有一个圆形挂钟，挂钟位于人物背后，清晰显示时间为三点整。桌面摆放一只大半杯拿铁的白色瓷杯，一只半杯清水的玻璃杯，以及一只空的透明玻璃杯，三个杯子都清晰可见，位于双手侧边，物件层次清楚，不遮挡双手。浅景深，细腻皮肤质感，针织织物、瓷器、木质桌面和黄铜材质清晰，柔和通透色调，胶片质感，细腻颗粒，电影剧照构图，高级写实，自然光影。
+```
+
+</details>
+
+By [@xulijian1994](https://x.com/xulijian1994) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-six-models-with-one-portrait-prompt-c085.md) (CC-BY-4.0) · [Original post](https://x.com/xulijian1994/status/2130468549370187948) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Ask for realism, style switching and humour
 
 <img src="https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg" alt="Ask for realism, style switching and humour" width="420">
@@ -427,6 +444,40 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 </details>
 
 By [@simonecanciello](https://x.com/simonecanciello) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-twilight-portraits-at-the-authors-stated-per-image-cost-c093.md) (CC-BY-4.0) · [Original post](https://x.com/simonecanciello/status/2130379137022075200) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare two models across nine visual scenarios
+
+<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A raw, candid handheld documentary photograph taken from the perspective of a
+commuter stepping out of a car during a bumper-to-bumper evening rush-hour
+traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
+right after heavy rain. Wet asphalt glistens with smeared red brake lights from
+rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
+an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
+midground. Dozens of ordinary commuters in damp raincoats and jackets have
+stepped out onto the wet highway, frozen in silent awe, staring upward and
+holding up smartphones—whose glowing tiny screens visibly capture the sky above.
+Dominating the entire upper sky, partially veiled behind drifting dark gray
+stratocumulus rain clouds and faded realistically through Earth's thick
+atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
+planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
+icy rings arc across half the horizon, casting an eerie, cold, low-contrast
+eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
+full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
+grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
+real-world news photograph from the end of history.
+```
+
+</details>
+
+By [@ZondarkAI](https://x.com/ZondarkAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [Original post](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare four models for UGC-style portrait realism
 
@@ -590,6 +641,21 @@ Environmental portrait of an eighty-year-old Japanese woodworker in his small wo
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#woodworker-workshop-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hide Readable Words Inside Photos
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="Hide Readable Words Inside Photos" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
+```
+
+</details>
+
+By [@nateherk](https://x.com/nateherk) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md) (CC-BY-4.0) · [Original post](https://x.com/nateherk/status/2131085963816251727) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Add a knitted wizard hat to a cat photo
 
@@ -840,38 +906,6 @@ Environmental portrait of a Middle Eastern woman in her fifties, the head chef o
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#head-chef-kitchen-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Compare two models across nine visual scenarios
-
-<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A raw, candid handheld documentary photograph taken from the perspective of a
-commuter stepping out of a car during a bumper-to-bumper evening rush-hour
-traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
-right after heavy rain. Wet asphalt glistens with smeared red brake lights from
-rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
-an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
-midground. Dozens of ordinary commuters in damp raincoats and jackets have
-stepped out onto the wet highway, frozen in silent awe, staring upward and
-holding up smartphones—whose glowing tiny screens visibly capture the sky above.
-Dominating the entire upper sky, partially veiled behind drifting dark gray
-stratocumulus rain clouds and faded realistically through Earth's thick
-atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
-planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
-icy rings arc across half the horizon, casting an eerie, cold, low-contrast
-eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
-full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
-grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
-real-world news photograph from the end of history.
-```
-
-</details>
-
-By [@ZondarkAI](https://x.com/ZondarkAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [Original post](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Anamorphic 35mm Indie Film Still (Golden Hour)
 
 <img src="../images/c2cfdc002f.webp" alt="Anamorphic 35mm Indie Film Still (Golden Hour)" width="420">
@@ -971,21 +1005,6 @@ Overhead food photography of a bowl of tonkotsu ramen with chashu pork slices, a
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tonkotsu-ramen-overhead) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Compare six models with one portrait prompt
-
-<img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="Compare six models with one portrait prompt" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-写实电影摄影，温暖精致的法式复古室内书房场景，奶油白墙面、胡桃木书桌、黄铜台灯、柔软织物与少量鲜切小花点缀，柔和暖调室内灯光，一位丰满的气质优雅的年轻中国美女坐在木质书桌前，身着米白色针织开衫，双手自然放在桌面边缘，手指舒展、姿态放松，十只手指完整清晰可见，指甲涂有精致亮蓝色指甲油，但一只手食指指甲油是红色，另外一只手中指是指甲油是白底红点波点，形成细微层次，手部皮肤自然、关节结构准确、指节比例真实。背景墙面上有一个圆形挂钟，挂钟位于人物背后，清晰显示时间为三点整。桌面摆放一只大半杯拿铁的白色瓷杯，一只半杯清水的玻璃杯，以及一只空的透明玻璃杯，三个杯子都清晰可见，位于双手侧边，物件层次清楚，不遮挡双手。浅景深，细腻皮肤质感，针织织物、瓷器、木质桌面和黄铜材质清晰，柔和通透色调，胶片质感，细腻颗粒，电影剧照构图，高级写实，自然光影。
-```
-
-</details>
-
-By [@xulijian1994](https://x.com/xulijian1994) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-six-models-with-one-portrait-prompt-c085.md) (CC-BY-4.0) · [Original post](https://x.com/xulijian1994/status/2130468549370187948) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### City skyline with traffic light trails
 
@@ -1129,7 +1148,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Daylight street portrait in a white dress | @Aimi_kute | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Aimi_kute/status/2130533048978726927) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-street-portrait-in-a-white-dress.md) |
 | Rain-soaked late-night Tokyo ramen bar (CineStill 800T) | [@mhdfaran](https://x.com/mhdfaran) | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://x.com/mhdfaran/status/2130368817985634508) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-81) |
 | Cinematic fashion portrait of a young man | [@rovvmut_](https://x.com/rovvmut_) | Photography & portraits case using 8k, layers - see the original for the full prompt. | [Original post](https://x.com/rovvmut_/status/2130514411542696435) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-83) |
-| A quiet drink beside a busy dance floor | @Kinzhixun | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Kinzhixun/status/2130531539117298159) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-quiet-drink-beside-a-busy-dance-floor.md) |
+| A quiet drink beside a busy dance floor | @Kinzhixun | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Kinzhixun/status/2130531539117298159) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-quiet-drink-beside-a-busy-dance-floor.md) |
 | Direct flash outside a Hong Kong café | 数字生命卡兹克 | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E9%A6%99%E6%B8%AF%E7%8B%AC%E7%AB%8B%E6%97%B6%E5%B0%9A%E6%9D%82%E5%BF%97%E9%A3%8E%E6%A0%BC%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%A4%9C%E9%97%B4%E6%91%84) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hong-kong-cafe-flash.md) |
 | Cyberpunk soldier and a flickering drone | [@Noctis_Frame](https://x.com/Noctis_Frame) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Noctis_Frame/status/2130395185347445129) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0011) |
 | Red light on a foggy stairway | @jerrod_lew | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/jerrod_lew/status/2130416239139078480) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-light-on-a-foggy-stairway.md) |
@@ -1145,6 +1164,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Submerged brutalist museum luxury fashion editorial | fal | Photography & portraits case - see the original for the full prompt. | [Original post](https://fal.ai/models/google/nano-banana-3/examples) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/fal-brutalist-museum-fashion.md) |
 | Cantilevered Concrete & Glass Library | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/05-brutalist-library-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-05-brutalist-library.md) |
 | Golden Gate Bridge at dusk | @yash_patidar_ai | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/yash_patidar_ai/status/2130438220253176140) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/golden-gate-bridge-at-dusk.md) |
+| Rainy-night portrait under an oil-paper umbrella | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Goodmanprotocol/status/2130639669029413253) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0039) |
 | A Macau skincare snapshot | @pichalabs | Photography & portraits case using mask - see the original for the full prompt. | [Original post](https://x.com/pichalabs/status/2130351666561999063) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/macau-skincare-snapshot.md) |
 | Rain-slicked street portrait with inflated bubble lettering | Google Cloud | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#image-generation) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-street-bubble-type.md) |
 | A candlelit steakhouse date | @ItsGoharr | Photography & portraits case using upscale - see the original for the full prompt. | [Original post](https://x.com/ItsGoharr/status/2130436880030384323) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/steakhouse-date.md) |
@@ -1155,7 +1175,8 @@ _These sources do not license prompt text for redistribution, so we only list th
 | High-Speed Golden-Hour Barrel Wave | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/23-surfer-barrel-wave-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-23-surfer-barrel-wave.md) |
 | Cobalt and orange fashion editorial | 数字生命卡兹克 | Photography & portraits case using hex-lock - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E6%9E%81%E7%AB%AF%E8%89%B2%E5%BD%A9%E6%8E%A7%E5%88%B6%E7%9A%841970%E5%B9%B4%E4%BB%A3%E5%85%88%E9%94%8B%E6%97%B6%E8%A3%85%E5%B9%BF) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cobalt-orange-fashion.md) |
 | A model at a café terrace | @Ghostaisystems | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Ghostaisystems/status/2130394231827222575) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cafe-terrace-portrait.md) |
+| Vacation photo roll that never happened | [@nicdunz](https://x.com/nicdunz) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/nicdunz/status/2130399516712903018) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nicdunz-nano-banana-3-vacation-roll-2130399516712903018.md) |
 | Aurora over an icy Svalbard fjord | @RockGrokAI | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2130457656880157169) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/aurora-over-an-icy-svalbard-fjord.md) |
 | Tailor fitting clothes on a miniature version of herself | [@aniyaintel](https://x.com/aniyaintel) | Photography & portraits case using 8k, text-render - see the original for the full prompt. | [Original post](https://x.com/aniyaintel/status/2130526893984403503) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0027) |
-| Four expressions in a Korean beauty editorial | @Goodmanprotocol | Photography & portraits case using layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/Goodmanprotocol/status/2130516889487200373) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-expressions-in-a-korean-beauty-editorial.md) |
+| Four expressions in a Korean beauty editorial | @Goodmanprotocol | Photography & portraits case using layers, multi-ref, transparent - see the original for the full prompt. | [Original post](https://x.com/Goodmanprotocol/status/2130516889487200373) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-expressions-in-a-korean-beauty-editorial.md) |
 | A daylight city street portrait | u/NTC21HD_ | Photography & portraits case - see the original for the full prompt. | [Original post](https://www.reddit.com/r/GeminiAI/comments/1ygarxd/2_simple_prompts_nano_banana_21_first_2_vs_nano/) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-city-walk.md) |
