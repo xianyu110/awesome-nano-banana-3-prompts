@@ -354,6 +354,21 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six-view reference sheet
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/cc7e4129-151542.jpg" alt="Six-view reference sheet" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate @ image2 as a character reference sheet, matching the exact layout, poses, and angles of @ image1 while preserving identity and appearance across all six views.
+```
+
+</details>
+
+By [@brestho](https://x.com/brestho) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-794.md) (CC-BY-4.0) · [Original post](https://x.com/brestho/status/2131395665515151542) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Keep a character’s identity in a 1970s portrait
 
 <img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait" width="420">
@@ -410,13 +425,17 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Case | Author | About | Links |
 |---|---|---|---|
 | Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
+| nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi… | [@rya_nooo](https://x.com/rya_nooo) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/rya_nooo/status/2130543604292805104) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rya-nooo-nano-banana-3-805104.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | Characters & multi-reference consistency case using layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | Character final-form mech evolution poster | @edizkan_ | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | 180° Back-Side Camera Orbit of Existing Diorama | @halshin (hal-shin) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
 | Five-frame cinematic sunset portrait series | [@harboriis](https://x.com/harboriis) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
+| Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
 | Reference image rendered as a blackwork calf tattoo | [@RockGrokAI](https://x.com/RockGrokAI) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
 | 3×3 brand identity grid in 8K | [@azed_ai](https://x.com/azed_ai) | Characters & multi-reference consistency case using 8k, multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/azed_ai/status/2130711561324945765) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037) |
+| 《尖帽子的魔法工房》旧城双页漫画 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504052832096673) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56b80c8b/README.md) |
 | Three-panel Y2K editorial photo collage | [@john_my07](https://x.com/john_my07) | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

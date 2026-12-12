@@ -102,6 +102,21 @@ A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night
 
 作者 [@boss_leo_liu](https://x.com/boss_leo_liu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-218-colored-pencil-butterfly-illustration.md) (CC-BY-4.0) · [原帖](https://x.com/boss_leo_liu/status/2130699717059449209) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Riverside city in Blender
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/811f34b0-227246.gif" alt="Riverside city in Blender" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate a photorealistic architectural photograph of a futuristic riverside pedestrian promenade after light rain in warm golden afternoon sunlight. Wide wet dark stone walkway with crisp reflections. On the right, a long arched canopy of curved white steel ribs and glass over warm wood-and-glass cafes, outdoor tables, blue vertical digital kiosks, and a small white autonomous delivery robot. On the left, purple lavender planter beds, green trees, glass river railings, tall streetlamps with glowing white halo rings and vertical orange banners, and an elevated white track over the river with a sleek silver maglev train gliding past. In the center distance, a massive futuristic ring-shaped torus tower framing organic white glass skyscrapers, elevated skybridges, and neat lanes of delivery drones in the sunlit blue sky.
+```
+
+</details>
+
+作者 [@parumezan6](https://x.com/parumezan6) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-767.md) (CC-BY-4.0) · [原帖](https://x.com/parumezan6/status/2131510400353227246) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Retro 80s synthwave drive
 
 <img src="https://banana3.pro/prompts/synthwave-sunset-drive.webp" alt="Retro 80s synthwave drive" width="420">
@@ -225,5 +240,6 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 宋代工笔画表现郑愁予《错误》意境 | [@jiangding01](https://x.com/jiangding01) | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/jiangding01/status/2130520650330878218) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034) |
 | Floating weather-bureau diorama (3D) | neshath | 3D、等距与插画案例，涉及 HEX 锁色, 图层, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | 把巴别塔重想成古代人工智能 | [@hanaponodata](https://x.com/hanaponodata) | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
+| 雨夜街角小酒馆 2.5D 剖面插画 | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
 | 雨后便利店门口的日系动画场景 | [@cwww2332](https://x.com/cwww2332) | 3D、等距与插画案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | 冷门孔版印刷插画书内页 | [@offxaii](https://x.com/offxaii) | 3D、等距与插画案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

@@ -354,6 +354,21 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six-view reference sheet
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/cc7e4129-151542.jpg" alt="Six-view reference sheet" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate @ image2 as a character reference sheet, matching the exact layout, poses, and angles of @ image1 while preserving identity and appearance across all six views.
+```
+
+</details>
+
+作者 [@brestho](https://x.com/brestho) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-794.md) (CC-BY-4.0) · [原帖](https://x.com/brestho/status/2131395665515151542) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Keep a character’s identity in a 1970s portrait
 
 <img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait" width="420">
@@ -410,13 +425,17 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
 | Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
+| nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi… | [@rya_nooo](https://x.com/rya_nooo) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/rya_nooo/status/2130543604292805104) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rya-nooo-nano-banana-3-805104.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 角色终极机甲进化双人海报 | @edizkan_ | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | 将镜头绕微缩模型旋转 180° 看背面 | @halshin (hal-shin) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
 | 五帧电影感日落人像组图 | [@harboriis](https://x.com/harboriis) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
+| Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
 | Reference image rendered as a blackwork calf tattoo | [@RockGrokAI](https://x.com/RockGrokAI) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
 | 8K 九宫格品牌识别系统 | [@azed_ai](https://x.com/azed_ai) | 角色与多图一致性案例，涉及 8K, 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/azed_ai/status/2130711561324945765) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037) |
+| 《尖帽子的魔法工房》旧城双页漫画 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504052832096673) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56b80c8b/README.md) |
 | 三联 Y2K 风时尚写真拼图 | [@john_my07](https://x.com/john_my07) | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

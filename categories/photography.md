@@ -90,6 +90,40 @@
 
 By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-macro-views-of-an-openworked-watch-u106.md) (CC-BY-4.0) · [Original post](https://x.com/maxxmalist/status/2130378622100009461) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Compare two models across nine visual scenarios
+
+<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios" width="420">
+
+`8k` `multi-ref` `svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A raw, candid handheld documentary photograph taken from the perspective of a
+commuter stepping out of a car during a bumper-to-bumper evening rush-hour
+traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
+right after heavy rain. Wet asphalt glistens with smeared red brake lights from
+rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
+an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
+midground. Dozens of ordinary commuters in damp raincoats and jackets have
+stepped out onto the wet highway, frozen in silent awe, staring upward and
+holding up smartphones—whose glowing tiny screens visibly capture the sky above.
+Dominating the entire upper sky, partially veiled behind drifting dark gray
+stratocumulus rain clouds and faded realistically through Earth's thick
+atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
+planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
+icy rings arc across half the horizon, casting an eerie, cold, low-contrast
+eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
+full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
+grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
+real-world news photograph from the end of history.
+```
+
+</details>
+
+By [@ZondarkAI](https://x.com/ZondarkAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [Original post](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare gaming-room portraits across two versions
 
 <img src="https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg" alt="Compare gaming-room portraits across two versions" width="420">
@@ -231,6 +265,42 @@ By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-gaming-room-portraits-across-two-versions-c094.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2130379048442593657) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Three photo calendars
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/f5d39d47-102398.jpg" alt="Three photo calendars" width="420">
+
+`layers` `multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a photorealistic 4×4 collage featuring the same woman from the reference image, preserving her exact facial features, hairstyle, skin tone, and identity in every panel. Use a top-down flat-lay perspective on a soft white textured background, with playful hand-drawn black doodles interacting with her poses.
+Each panel showcases a different everyday adventure theme and outfits.
+Morning Pages: Oversized cream knit cardigan, holding an open journal and coffee, surrounded by doodle books, pens, and steaming mug.
+Beach Escape: White linen shirt and denim shorts, lying on a towel, with doodle waves, sun, and seashells.
+City Wanderer: Black turtleneck and leather jacket, walking pose with tote bag, surrounded by doodle skyscrapers, coffee cup, and street map.
+Garden Day: Floral sundress and wide-brim hat, kneeling with watering can, surrounded by doodle flowers, butterflies, and watering can.
+Home Chef: White chef apron over tank top, stirring a pot, with doodle vegetables, pasta, and floating spices.
+Yoga Flow: Matching lavender set, seated meditation pose, surrounded by doodle sun, plants, and “Breathe” text.
+Night Out: Little black dress and heels, dancing pose, with doodle disco ball, stars, and music notes.
+Rainy Cozy: Oversized grey hoodie, sitting by window with tea, surrounded by doodle raindrops, clouds, and open book.
+Trail Hiker: Olive tank and hiking shorts, reaching pose, with doodle mountains, trees, and compass.
+Studio Artist: Paint-splattered overalls, holding brush, surrounded by doodle canvases, color palettes, and stars.
+Gamer Mode: Graphic tee and shorts, lounging with controller, surrounded by doodle game icons, headphones, and “Player 1”.
+Fashion Moment: Tailored blazer and jeans, confident pose, with doodle hangers, mirrors, and “Style” text.
+Dog Mom: Casual hoodie and leggings, sitting with doodle dog, bones, and heart.
+Stargazer: Cozy sweater, looking up with binoculars, surrounded by doodle moon, stars, and telescope.
+Baking Session: Apron and messy bun, holding mixing bowl, with doodle cookies, flour dust, and whisk.
+Spa Evening: Silk robe, reclining with cucumber slices, surrounded by doodle candles, bubbles, and “Relax”.
+Overall Style: Ultra-realistic lifestyle photography, minimalist white aesthetic, playful black hand-drawn doodles, bright natural lighting, clean 4×4 grid, premium editorial quality, sharp details, and consistent character identity.
+Important: Keep the exact same woman and facial identity across all sixteen panels. Each scene must have a different outfit and pose, with realistic anatomy, natural skin texture, and photorealistic details. No cartoon or anime styling.
+```
+
+</details>
+
+By [@MrDasCreates](https://x.com/MrDasCreates) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-753.md) (CC-BY-4.0) · [Original post](https://x.com/MrDasCreates/status/2131420104349102398) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare a nighttime restaurant portrait
 
 <img src="https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg" alt="Compare a nighttime restaurant portrait" width="420">
@@ -342,6 +412,23 @@ A casual iPhone front-camera selfie of a young woman in her early 20s sitting in
 
 By [@Octoberry](https://x.com/Octoberry) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-back-seat-selfies-at-night-u111.md) (CC-BY-4.0) · [Original post](https://x.com/Octoberry/status/2130376200535322638) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Winter fashion portraits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/f6fb26f5-551026.jpg" alt="Winter fashion portraits" width="420">
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic luxury winter fashion beauty campaign featuring a young adult woman with fair skin, delicate natural freckles across her cheeks and nose, striking blue eyes, softly defined eyebrows and naturally full pink lips. She wears a light-blue ribbed knitted beanie with the word “Vayen” embroidered prominently in orange cursive lettering across the front. Oversized ski goggles with a sculptural black-and-white frame and reflective purple-tinted lenses rest on top of her beanie. She is dressed in a plush white faux-fur winter jacket with an oversized fluffy collar, partially revealing a matching sky-blue knitted neck warmer. Frame her face in a close-up three-quarter portrait, with her head slightly tilted and her gaze directed straight into the camera. Her lips are gently parted, creating a sophisticated, effortless expression. Soft strands of natural hair peek out around the sides of the beanie. Clean warm-white studio background, soft directional beauty lighting, realistic freckles and skin pores, detailed knitted fibers, premium winter sports fashion advertising, 85mm portrait lens, editorial color grading.
+```
+
+</details>
+
+By [@Ziha_ai](https://x.com/Ziha_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-768.md) (CC-BY-4.0) · [Original post](https://x.com/Ziha_ai/status/2131595199172551026) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Qipao Portrait across Image Models
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-1.jpg" alt="Qipao Portrait across Image Models" width="420">
@@ -445,39 +532,22 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 
 By [@simonecanciello](https://x.com/simonecanciello) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-twilight-portraits-at-the-authors-stated-per-image-cost-c093.md) (CC-BY-4.0) · [Original post](https://x.com/simonecanciello/status/2130379137022075200) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Compare two models across nine visual scenarios
+### Four workflow layouts
 
-<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b27c3d31-029959.jpg" alt="Four workflow layouts" width="420">
 
-`8k`
+`text-render`
 
 <details>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
-A raw, candid handheld documentary photograph taken from the perspective of a
-commuter stepping out of a car during a bumper-to-bumper evening rush-hour
-traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
-right after heavy rain. Wet asphalt glistens with smeared red brake lights from
-rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
-an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
-midground. Dozens of ordinary commuters in damp raincoats and jackets have
-stepped out onto the wet highway, frozen in silent awe, staring upward and
-holding up smartphones—whose glowing tiny screens visibly capture the sky above.
-Dominating the entire upper sky, partially veiled behind drifting dark gray
-stratocumulus rain clouds and faded realistically through Earth's thick
-atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
-planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
-icy rings arc across half the horizon, casting an eerie, cold, low-contrast
-eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
-full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
-grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
-real-world news photograph from the end of history.
+Create four separate portrait 4:5 versions of this workflow graphic, not a collage. Keep the same three nodes, arrows, checkmark, colors and visual style. Vary only the composition: 1. centered horizontally, 2. placed in the lower third with space above for a headline, 3. arranged vertically, 4. compact and centered. Keep the full graphic visible in every version. Add no text or objects.
 ```
 
 </details>
 
-By [@ZondarkAI](https://x.com/ZondarkAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [Original post](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+By [@MyPassion_M9T](https://x.com/MyPassion_M9T) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-810.md) (CC-BY-4.0) · [Original post](https://x.com/MyPassion_M9T/status/2131472633783029959) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare four models for UGC-style portrait realism
 
@@ -642,6 +712,21 @@ Environmental portrait of an eighty-year-old Japanese woodworker in his small wo
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#woodworker-workshop-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Portrait shoot backstage
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/96da761a-530798.jpg" alt="Portrait shoot backstage" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+I'd like to see a behind the scenes of a photoshoot how this photograph was created
+```
+
+</details>
+
+By [@icreatelife](https://x.com/icreatelife) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-742.md) (CC-BY-4.0) · [Original post](https://x.com/icreatelife/status/2131437284725530798) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Hide Readable Words Inside Photos
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="Hide Readable Words Inside Photos" width="420">
@@ -733,6 +818,21 @@ A warrior in heavy sci-fi armor glares right with gritted teeth. Vivid green neo
 </details>
 
 By [@jeff_brito](https://x.com/jeff_brito) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-286-compare-neon-lit-retro-armor-portraits.md) (CC-BY-4.0) · [Original post](https://x.com/jeff_brito/status/2130753204337938805) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Winter street portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b4863e93-176075.jpg" alt="Winter street portrait" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+9:16 candid: woman, long dark brown hair, camel wool coat, burgundy scarf, cream turtleneck, leather gloves, holding fresh evergreen branches, laughing over her shoulder, snowy Christmas tree farm, golden hour, 50mm f/2. Real skin pores, clean, no grain.
+```
+
+</details>
+
+By [@nansolooo](https://x.com/nansolooo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-826.md) (CC-BY-4.0) · [Original post](https://x.com/nansolooo/status/2131436501519176075) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Winter Café Portrait Lighting Comparison
 
@@ -1006,6 +1106,23 @@ Overhead food photography of a bowl of tonkotsu ramen with chashu pork slices, a
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tonkotsu-ramen-overhead) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Supercar reinterpretations
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/029e2c1e-851720.jpg" alt="Supercar reinterpretations" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+I want you to take this old midjourney image and make it look like a photoreal place. Use my original prompt to have context for what this is supposed to be:
+
+"supercar
+```
+
+</details>
+
+By [@wartech_ari](https://x.com/wartech_ari) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-800.md) (CC-BY-4.0) · [Original post](https://x.com/wartech_ari/status/2131483012239851720) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### City skyline with traffic light trails
 
 <img src="https://banana3.pro/prompts/blue-hour-skyline-light-trails.webp" alt="City skyline with traffic light trails" width="420">
@@ -1052,6 +1169,35 @@ Vertical travel photograph for a destination guide. A traveler seen from behind,
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#rooftop-village-golden-hour) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Two sequin dress portraits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/3495da6c-257450.jpg" alt="Two sequin dress portraits" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Full body fashion shot against a green limewash studio background. Sony A7Rv full-frame camera, 85mm lens, f/4 aperture. Soft flash photography with gradual fall-off. Use same face, hair and makeup to create a female fashion supermodel.
+
+New attire: She wears a tight sleeveless high-neck mini dress running to mid-thighs. The dress is made of gold hollow circular disc sequins. Gold glossy leather sandals with ankle buckle straps, single toe straps, half to one inch platforms and long chunky heels.
+
+Body Pose:
+• Torso: Her body faces forward with a relaxed posture and her back resting against the wall.
+• Head: Her head is angled slightly up with her gaze directed straight at the camera.
+
+Arm Poses:
+• Right Arm: Her right arm is bent at the elbow, resting her hand lightly on the front of her right thigh with relaxed fingers.
+• Left Arm: Her left arm hangs straight down alongside her body, with her fingers grazing the outer edge of her left thigh.
+
+Leg Poses:
+• Legs: Her legs are crossed at the ankles, with her right leg crossed over in front of her left leg.
+• Knees and Feet: Her right knee is bent forward while her weight rests mostly on her straight left leg, keeping both feet flat on the floor.
+```
+
+</details>
+
+By [@asheem01](https://x.com/asheem01) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-792.md) (CC-BY-4.0) · [Original post](https://x.com/asheem01/status/2131418508915257450) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Low-key portrait of a woman in her seventies
 
@@ -1142,9 +1288,11 @@ _These sources do not license prompt text for redistribution, so we only list th
 
 | Case | Author | About | Links |
 |---|---|---|---|
+| First experiment with Nano Banana 3. Pretty interesting results so far. Swipe to the next… | [@Sheldon056](https://x.com/Sheldon056) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Sheldon056/status/2130507495886258280) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/sheldon056-nano-banana-3-258280.md) |
 | Blue-Hour Harbor Portrait | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/01-icelandic-fisherman-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-01-icelandic-fisherman.md) |
 | A dragon’s blood tree on Socotra | Google DeepMind | Photography & portraits case - see the original for the full prompt. | [Original post](https://lh3.googleusercontent.com/Mpg_NQWtHyhzr9hNorsn08fXIDvMYK_m6sq0GDtpVrnXNGz1TMANa7PnNOSjP-7KaJ0Dn3z1xsQW_7JtjBFQT6EaqxHLdFU3iK8HA8Th5VVRu6bS=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/socotra-dragon-tree.md) |
 | Photorealistic scene | kibovrwa | Photography & portraits case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#1-photorealistic-scene) |
+| Physically honest spacecraft shots in vacuum (2x2) | [@Gdgtify](https://x.com/Gdgtify) | Photography & portraits case using svg - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131362362053583135) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0049) |
 | Daylight street portrait in a white dress | @Aimi_kute | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Aimi_kute/status/2130533048978726927) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/daylight-street-portrait-in-a-white-dress.md) |
 | Rain-soaked late-night Tokyo ramen bar (CineStill 800T) | [@mhdfaran](https://x.com/mhdfaran) | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://x.com/mhdfaran/status/2130368817985634508) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-81) |
 | Cinematic fashion portrait of a young man | [@rovvmut_](https://x.com/rovvmut_) | Photography & portraits case using 8k, layers - see the original for the full prompt. | [Original post](https://x.com/rovvmut_/status/2130514411542696435) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-83) |
@@ -1170,6 +1318,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | A candlelit steakhouse date | @ItsGoharr | Photography & portraits case using upscale - see the original for the full prompt. | [Original post](https://x.com/ItsGoharr/status/2130436880030384323) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/steakhouse-date.md) |
 | Candid candlelit Paris bistro portrait | @zvx_exe | Photography & portraits case using upscale - see the original for the full prompt. | [Original post](https://x.com/zvx_exe/status/2130447580077469972) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/paris-candlelit-dinner-portrait.md) |
 | Salt Flat Doorway to the Ocean | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/16-surreal-ocean-door-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-16-surreal-ocean-door.md) |
+| Nano Banana 3 直出。这个脱衣影子照片不用再用什么 skill，直接让 nano banana 自己去分辨有哪些衣服，甚至它连什么小蕾丝都给你勾出来了，真的不要太懂… | [@ichardrv](https://x.com/ichardrv) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/ichardrv/status/2130541463637561538) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/ichardrv-nano-banana-3-561538.md) |
 | Variable-based fashion shot in a brutalist interior | [@Dav338876](https://x.com/Dav338876) | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Dav338876/status/2130535701351686175) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0031) |
 | Leaf stomata under a microscope | Google DeepMind | Photography & portraits case using svg - see the original for the full prompt. | [Original post](https://lh3.googleusercontent.com/7Ze3KegG2k-pTxXQopuQesFrsoF41Hkz2G5ngUeKUYfL176lQ4tBFWYHAKAj4MMnKKmc5LPx4AcrvaRZppkeLsZMcPnON-mm_lcUOSzfgG3Mg_DG=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/leaf-stomata.md) |
 | High-Speed Golden-Hour Barrel Wave | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/23-surfer-barrel-wave-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-23-surfer-barrel-wave.md) |

@@ -105,6 +105,25 @@ A photorealistic image of an ultra-detailed sculpture of the subject in image ma
 
 作者 [umesh_ai](https://x.com/umesh_ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#carved-polished-marble-sculpture-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six-layer side scroller
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b87e51a4-013435.gif" alt="Six-layer side scroller" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+「この絵を同じ大きさの層に分けて。空・城・森・地面・主人公・手前の草の順に、隠れた所も描き足して」
+3. 6枚をCodexに渡して演出の名前で頼む
+「この6枚の層でブラウザの横スクロールのゲームを作って。奥の層ほど遅く流す多重スクロールにして、地面と手前の草は継ぎ目なしで繰り返して。主人公は矢印キーで走ってスペースでジャンプ」
+```
+
+</details>
+
+作者 [@UT_Codex](https://x.com/UT_Codex) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-696.md) (CC-BY-4.0) · [原帖](https://x.com/UT_Codex/status/2131405124535013435) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 日式浮世绘水墨镭射闪卡集换式卡牌系列模板
 
 <img src="../images/0214a243c4.webp" alt="日式浮世绘水墨镭射闪卡集换式卡牌系列模板" width="420">
@@ -146,6 +165,36 @@ Make a simple but stylish graphic of last night's Arsenal game in the Champion's
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-56) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Webcam tracking in WebGL2
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9f4e7cbd-839045.gif" alt="Webcam tracking in WebGL2" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+用 /nb3-live2d-character-creator 把这个角色拆解打包成 Live2D 角色包，角色 ID：My-Char
+```
+
+</details>
+
+作者 [@vonzoxo](https://x.com/vonzoxo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-691.md) (CC-BY-4.0) · [原帖](https://x.com/vonzoxo/status/2131402320407839045) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Seamless 12-second loop
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8e7a1ad5-074517.gif" alt="Seamless 12-second loop" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+ループアニメーションを作成するために、sample.png から Nano Banana 3 でパーツ分けを行ってください。
+```
+
+</details>
+
+作者 [@makeryinc](https://x.com/makeryinc) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-710.md) (CC-BY-4.0) · [原帖](https://x.com/makeryinc/status/2131618364045074517) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 幻想 RPG 角色属性面板 UI 卡牌批处理模板
 

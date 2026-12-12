@@ -377,6 +377,21 @@ a birdview photo of https://t.co/7qFctHmAU3
 
 作者 [@akokoi1](https://x.com/akokoi1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [原帖](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Dense Japanese diagrams
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg" alt="Dense Japanese diagrams" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+青色申告を霞が関風のポンチ絵で詳細解説した文字ぎゅうぎゅうの画像生成して
+```
+
+</details>
+
+作者 [@tetumemo](https://x.com/tetumemo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-807.md) (CC-BY-4.0) · [原帖](https://x.com/tetumemo/status/2131381486008066360) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 零样本深度图 / 法线贴图 / 分割掩码提取模板
 
 `深度/重打光` `蒙版`
@@ -492,10 +507,11 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 19 世纪博物学风格的水母石版画 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
 | 桌面静物的精确计数与颜色匹配 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
 | 烫金认证徽章的超微距 | [@AmirMushich](https://x.com/AmirMushich) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2130392134268203493) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md) |
+| 办公室对话的 180 度反打镜头 | [@ThePromptGeek](https://x.com/ThePromptGeek) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/ThePromptGeek/status/2130370182401184136) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c399ace8/README.md) |
 | 森林巨型手机上的微缩人物（短发） | [@MrDasCreates](https://x.com/MrDasCreates) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md) |
 | Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | 信息图、UI 与图解案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
 | 意式咖啡机的等距剖面图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
-| 用不同纯色分离每一粒种子 | @pratishhhhh | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
+| 用不同纯色分离每一粒种子 | @pratishhhhh | 信息图、UI 与图解案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
 | 逐颗玉米粒的实例分割 | 数字生命卡兹克 | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
 | 意式咖啡与牛奶的配比速查图 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 图层, SVG，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |

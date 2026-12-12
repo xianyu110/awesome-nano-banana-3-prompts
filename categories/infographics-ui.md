@@ -377,6 +377,21 @@ By [@GoranMitic](https://x.com/GoranMitic) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 By [@akokoi1](https://x.com/akokoi1) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [Original post](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Dense Japanese diagrams
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg" alt="Dense Japanese diagrams" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+青色申告を霞が関風のポンチ絵で詳細解説した文字ぎゅうぎゅうの画像生成して
+```
+
+</details>
+
+By [@tetumemo](https://x.com/tetumemo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-807.md) (CC-BY-4.0) · [Original post](https://x.com/tetumemo/status/2131381486008066360) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Zero-shot depth map / surface normal / mask extraction
 
 `depth-relight` `mask`
@@ -492,10 +507,11 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 19th-Century Natural History Plate | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
 | Exact Counting & Color-Binding Tabletop | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
 | 烫金认证徽章的超微距 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2130392134268203493) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md) |
+| 办公室对话的 180 度反打镜头 | [@ThePromptGeek](https://x.com/ThePromptGeek) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/ThePromptGeek/status/2130370182401184136) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c399ace8/README.md) |
 | 森林巨型手机上的微缩人物（短发） | [@MrDasCreates](https://x.com/MrDasCreates) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/MrDasCreates/status/2130369406140391540) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md) |
 | Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | Infographics, UI & diagrams case using text-render - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
 | Espresso Machine Cutaway Blueprint | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
-| Individual seeds isolated in flat colors | @pratishhhhh | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
+| Individual seeds isolated in flat colors | @pratishhhhh | Infographics, UI & diagrams case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
 | Individual corn kernels in a segmentation map | 数字生命卡兹克 | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
 | The Espresso Ratio Cheat-Sheet | @halshin (hal-shin) | Infographics, UI & diagrams case using layers, svg - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |

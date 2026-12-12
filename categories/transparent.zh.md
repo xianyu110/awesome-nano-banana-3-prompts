@@ -206,6 +206,23 @@ Avoid: black silhouette figure, blacked-out face, dark featureless head, portrai
 
 作者 [Emmma__0](https://x.com/Emmma__0) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#travel-souvenir-enamel-pin-badge-cutout) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six matching stickers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e289aa2-595188.jpg" alt="Six matching stickers" width="420">
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Die-cut sticker sheet, six glossy stickers of one person, white border, charcoal background, one red accent, keep the face identical.
+```
+
+</details>
+
+作者 [@officialvikinga](https://x.com/officialvikinga) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-817.md) (CC-BY-4.0) · [原帖](https://x.com/officialvikinga/status/2131587248617595188) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### macOS 轻拟物圆角矩形（Squircle）应用图标设计
 
 <img src="../images/6fb8e41a75.webp" alt="macOS 轻拟物圆角矩形（Squircle）应用图标设计" width="420">
@@ -425,6 +442,67 @@ A whimsical 3D isometric Christmas slide design. The layout features a low-poly 
 </details>
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#whimsical-3d-isometric-clay-diorama-frame) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Six species profile sheets
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b9c595b0-256480.jpg" alt="Six species profile sheets" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+地球異星生命檔案 × Scientific Imaging 科學成像 × Low-key Photography 低調攝影 × Scientific Visualization 科學可視化 × Integrated Editorial Typography 融合式編輯排版。
+
+依序為以下六種真實存在且具有強烈外星感的地球生物，各創作一張現代科幻風格的生物檔案。
+
+EA 001｜小口管眼魚（Macropinna microstoma）
+透明頭罩、可旋轉管狀眼、微光視覺。
+
+EA 002｜大鰭魷魚（Magnapinna spp.）
+大型鰭、肘狀彎折附肢、超長絲狀腕足與觸腕。
+
+EA 003｜球形放射蟲（Spumellaria）
+矽質骨架、放射對稱、精密網孔結構。
+
+EA 004｜絨毛管水母（Apolemia lanosa）
+群體生命、功能單元分工、鏈式捕食結構。
+
+EA 005｜多頭絨泡菌（Physarum polycephalum）
+多核單細胞、網絡重組、路徑優化能力。
+
+EA 006｜鱗角腹足蝸牛（Chrysomallon squamiferum）
+黑色族群的硫化鐵礦化鱗片、化學合成共生、深海熱液環境。
+
+保留各種生物真實的形態、生理構造、身體比例、色彩、材質及生態習性。
+
+根據生物自身的尺度與棲息環境，自由選擇水下攝影、微距攝影、顯微成像等科學影像方式，運用具有物理可信度的低調光影與真實生態空間，營造深邃、神秘而富有視覺衝擊力的異星生命氛圍。
+
+突出最具辨識度的生物形態，根據其特殊構造與生命機制，自由選擇局部放大、結構引線、比例比較、功能示意、顯微構造或生理機制圖解等解析方式。
+
+採用現代科幻風格的大字體編輯排版，統一使用 EARTH ALIENS｜地球異星生命檔案作為系列標識。
+
+突出檔案編號、生物中文名稱及拉丁文分類名稱，呈現三項核心生物特徵，每項以醒目的繁體中文關鍵詞搭配20字以內的簡短說明。
+
+基本生物資訊以大字數據與簡潔圖形呈現，另以一句精煉文字揭示其具有外星感的核心原因。
+
+以生物影像為絕對視覺核心，使科學解析與文字自然融入生態背景。建立鮮明的文字層級、清晰的圖地對比及充足留白，確保手機正常瀏覽時文字清晰可讀。
+
+六張保持統一的系列設計語言，根據各種生物特徵自由變化構圖、視角、配色、背景及資訊布局。
+
+所有生物學資訊以可核實的科學事實為依據，明確區分生態影像、科學示意與實驗結果，避免虛構器官、能力及數據。無法確認的精確數據不予標註。
+
+避免過度銳化、虛假生物發光、裝飾性科技線框、密集資訊卡片及重複解析內容。
+
+2:3 直式，逐張獨立單圖。
+左下深藍小圓點，後接白色極細體 DeepBlue。
+n=6
+```
+
+</details>
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-840.md) (CC-BY-4.0) · [原帖](https://x.com/DeepBlueX0/status/2131629480842256480) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Kawaii red panda sticker
 

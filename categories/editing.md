@@ -253,6 +253,23 @@ Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration cre
 
 By [AI_GIRL_DESIGN](https://x.com/AI_GIRL_DESIGN) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#giant-neon-creature-city-skyline-mask) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Swap a character in place
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/7e0a31dd-383125.jpg" alt="Swap a character in place" width="420">
+
+`hex-lock` `layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{"meta":{"image_quality":"High","image_type":"Photo","resolution_estimation":"1080x1440","camera_characteristics":{"noise":"Low","sharpness":"Sharp","artifacts":"Compression","lens_character":{"type":"Wide","distortion":"Mild","focal_feel":"Phone"}},"transfer_mode":"identity_preserved_single_target_replacement_multi_subject_scene_retention"},"subject_selection":{"person_count_visible":1,"primary_subject":"single_replaceable_subject","selection_basis":["dominant_in_frame","closest_to_camera","most_centered","largest_visible_body_area"],"secondary_subjects":"scene_preserved_not_replaced"},"global_context":{"scene_description":"Warm, elegant bedroom with antique off-white furniture, plush rug, and hardwood flooring.","environment_type":"Indoor","time_of_day":"Evening","lighting":{"source":"Artificial","direction":"Side","quality":"Soft","color_temp":"Warm","contrast":"Medium","light_character":{"type":"Natural","falloff":"Soft","specularity":"Low"},"shadow_behavior":{"presence":"Soft","edge":"Soft","direction":"Behind","distance_from_subject":"Close","intensity":"Low"},"surface_response":{"skin_specularity":"Medium","highlight_behavior":"Soft","shadow_rolloff":"Soft"}}},"composition":{"camera_angle":"Low","framing":"Medium","depth_of_field":"Moderate","subject_layout":"Centered crouching figure reflected in mirror frame","interaction_structure":"Solo subject taking mirror selfie","occlusion_structure":"Partial mirror frame along outer boundaries"},"primary_subject":{"role_in_scene":"Mirror selfie subject","pose_description":"Crouched on rug, resting on folded right leg, left knee upright with foot grounded, holding phone to face.","body_orientation":"Torso three-quarters left, hips rotated, head turned toward mirror","body_physics":{"weight_distribution":"back","gravity_effect":"Medium","soft_tissue_behavior":"Natural","compression_zones":"Under thigh resting on heel, seated hip, bent joints","tension_areas":"Raised knee tights stretch, taut bodysuit across chest"},"perspective_behavior":{"foreshortening":"Mild","foreground_emphasis":"Medium","camera_to_body_distance":"Close","distortion_on_body":"Mild"},"expression_state":"playful","expression_intensity":"moderate","wardrobe":{"outfit_description":"Form-fitting black long-sleeve bodysuit paired with textured white lace tights and glossy black platform Mary Janes.","materials":["Stretch cotton","Textured lace knit","Patent leather"],"colors":["#080808","#F0ECE6"],"fit":"Fitted","layering":"Yes","wear_state":"New","fabric_behavior":{"stretch":"High","thickness":"Thin","structure":"Soft","edge_response":"Tight","opacity":"Semi"},"accessories":["Phone in dark case"]},"secondary_subjects":[],"environment_assets":{"background_elements":["Carved off-white vanity with mirror and stool","Cane-inset headboard and white ruffled bedding","Nightstand with glowing shaded lamp","Gold mirror edge"],"surfaces_textures":["White shag carpet","Polished wood floor","Painted plaster wall"]},"style_constraints":{"mood":"Intimate, relaxed, UGC mirror capture","aesthetic":"UGC","post_processing":"Warm tone bias, gentle digital compression"},"texture_fidelity":{"skin":"Natural","hair":"Frizzy","fabric_detail":"High","material_response":"Glossy"},"reconstruction_notes":{"transfer_priority":["Pose","Clothing","BodyPhysics","LightingIntegration","ShadowAccuracy","CameraRealism","Perspective","Environment","Mood"],"identity_lock":"Preserve identity from target image while allowing full physical lighting interaction","scene_lock":"Maintain composition; replace only primary subject"}}
+```
+
+</details>
+
+By [@socialart_ai](https://x.com/socialart_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-738.md) (CC-BY-4.0) · [Original post](https://x.com/socialart_ai/status/2131398030297383125) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Add a QR code to an Underground advertisement
 
 <img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="Add a QR code to an Underground advertisement" width="420">
@@ -362,6 +379,49 @@ Naturalistic editorial portrait of a ceramic artist with short dark curly hair i
 </details>
 
 By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#window-lit-ceramic-artist-natural-portrait) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Masked portrait details
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/67dc73f9-448430.jpg" alt="Masked portrait details" width="420">
+
+`mask`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use the attached image as a visual reference for composition, camera perspective, clothing, color palette, indoor environment, and lighting.
+
+Create a new photorealistic portrait featuring a fictional 25-year-old adult Japanese woman with an original facial appearance.
+
+Preserve the following visual characteristics:
+- Pale baby pink structured disposable face mask with a central seam.
+- Long dark brown straight hair with irregular see-through bangs.
+- Ivory white sleeveless ribbed knit top with dark brown buttons.
+- Delicate thin gold necklace with a tiny cross pendant.
+- Slightly angled upper-body pose with direct eye contact.
+- White brick-pattern wall and light oak wooden furniture.
+- Close-range smartphone selfie perspective.
+
+Recreate the physical interaction between the different materials: soft shadows on the mask, subtle stretching of the knitted fabric, individual hair strands, and realistic skin texture.
+
+Use broad, soft frontal indoor lighting with gentle shadows under the bangs and mask. Preserve the natural perspective of a smartphone held at approximately arm's length.
+
+Avoid excessive background blur or professional studio aesthetics. The image should feel like a spontaneous everyday fashion snapshot.
+
+Exclude the back button, search interface icon, rounded screenshot corners, and other application interface elements.
+
+Create a clean vertical 4:5 photographic composition, preferably 1200 × 1500 pixels, with natural proportions and restrained image processing.
+
+3枚目Midjourney
+⏬️プロンプト⏬️
+
+Photorealistic candid smartphone selfie of a fictional 25-year-old adult Japanese woman, soft approachable eyes, natural dark brown eyes looking directly into the camera, long straight dark brown hair, wispy see-through bangs with irregular hair strands, pale baby pink structured disposable face mask with a visible central seam and subtle fabric folds, fitted ivory white sleeveless ribbed knit top with a rounded scoop neckline and dark brown tortoiseshell buttons, delicate thin gold necklace with a tiny cross pendant, natural feminine proportions, upper body slightly turned sideways, one shoulder closer to the camera, subtle head tilt, gentle smiling eyes, natural skin texture and subtle imperfections, white brick-pattern interior wall, light oak wooden furniture, partially visible neutral bedding, soft frontal indoor illumination, delicate natural shadows beneath the bangs and mask, close-range 26mm equivalent smartphone perspective, relatively deep depth of field, tightly framed upper-body portrait, realistic fabric tension, muted neutral colors, subtle smartphone HDR, authentic everyday Japanese social media snapshot, understated casual beauty, clean photographic composition --ar 4:5 --no text, interface icons, illustration, plastic skin, exaggerated anatomy
+```
+
+</details>
+
+By [@Live_life_style](https://x.com/Live_life_style) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-838.md) (CC-BY-4.0) · [Original post](https://x.com/Live_life_style/status/2131561021110448430) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Transfer an illustration style to horseback riders
 
@@ -937,6 +997,21 @@ Editorial portrait photo of a woman in her sixties with short silver curly hair 
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#potter-studio-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-chatbot meme
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/019912e1-951034.jpg" alt="Four-chatbot meme" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Hace un meme mal editado y sin sentido en que estén chatgpt, gémini, Claude y grok.
+```
+
+</details>
+
+By [@Kyujin_d](https://x.com/Kyujin_d) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-755.md) (CC-BY-4.0) · [Original post](https://x.com/Kyujin_d/status/2131493518442951034) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Click-Select Jacket Fabric Swap to Waxed Canvas
 
 <img src="../images/67d068bace.webp" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="420">
@@ -1394,7 +1469,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | An illustrated field guide to the electric guitar | @GlennHasABeard | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/GlennHasABeard/status/2130418790982668410) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/electric-guitar-field-guide.md) |
 | Sketch annotation: move a lounge chair and swap a cube for a floor lamp | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Precision editing & masks case using depth-relight, mask - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-09) |
 | The Road to Shu in an illustrated poetry textbook | @meishengsimon | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/meishengsimon/status/2130271172717593072) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/the-road-to-shu.md) |
-| The solo developer starter pack | @EmmaHotakainen | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/EmmaHotakainen/status/2130423873846084029) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/solo-dev-starter-pack.md) |
+| The solo developer starter pack | @EmmaHotakainen | Precision editing & masks case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/EmmaHotakainen/status/2130423873846084029) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/solo-dev-starter-pack.md) |
 | Eye-level photo → high-angle bird's-eye view (Chinese prompt) | [@hchunchun4](https://x.com/hchunchun4) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/hchunchun4/status/2130540862476288484) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-41) |
 | Click-to-edit: recolor the coin, then two edits in one pass | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | Precision editing & masks case using mask - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
 | Editorial keyboard photo, then "change the lamp shade to brushed brass" | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask, text-render - see the original for the full prompt (needs a reference image). | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-40) |
@@ -1403,7 +1478,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | VERTIGO in torn paper and ink | 数字生命卡兹克 | Precision editing & masks case using text-render - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E6%B3%A2%E5%85%B0%E8%89%BA%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%B0%94%E8%B4%A8%E7%9A%84%E5%8E%9F%E5%88%9B%E6%88%8F%E5%89%A7%E8%A7%86) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/vertigo-paper-collage.md) |
 | Night Mooring by Maple Bridge with an ink landscape | @lingo24 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/lingo24/status/2130208158769660191) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/maple-bridge.md) |
 | Mask-bounded keyboard swap vs. a "keep" clause | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask - see the original for the full prompt. | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-39) |
-| Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
+| Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | Precision editing & masks case using text-render - see the original for the full prompt. | [Original post](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
 | Seattle Sasquatch logo, two-turn chat edit | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Precision editing & masks case using mask, svg, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-28) |
 | High-CTR Tech YouTube Thumbnail | @halshin (hal-shin) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/03-youtube-thumbnail-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-03-youtube-thumbnail.md) |
 | Shanghai skyline in a photo and a miniature painting | @jixinzi | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/jixinzi/status/2130537025724142051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |

@@ -23,6 +23,43 @@ WPA National Park poster style, flat vector illustration, majestic mountain land
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#wpa-national-park-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Travel poster comparison
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e90ac791-469110.jpg" alt="Travel poster comparison" width="420">
+
+`8K` `图层` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a premium luxury travel poster for {DESTINATION}, designed as an elegant collectible tourism advertisement.
+
+Main Subject: A joyful young female traveler sits naturally on a beautifully crafted miniature globe inspired by {DESTINATION}. She wears modern neutral-toned travel clothing and white sneakers, holds a vintage camera, and expresses a relaxed, adventurous spirit.
+
+Miniature World: Transform the globe into a highly detailed miniature diorama featuring {DESTINATION}'s most iconic landmarks, architecture, mountains, coastlines, forests, rivers, villages, transportation, and famous attractions. Blend everything into a seamless handcrafted paper-cut world with realistic miniature textures.
+
+Surrounding Details: Add authentic destination-inspired elements, including traditional food, flowers, cultural artifacts, wildlife, flags, passport stamps, souvenirs, local transportation, and recognizable cultural symbols.
+
+Typography & Layout:
+
+- Top: Display "{DESTINATION}" in oversized, elegant serif typography spanning almost the entire width.
+- Below the title: Add the handwritten slogan "{DESTINATION TAGLINE}".
+- Top left: "Collect Moments. Not Things."
+- Top right: A circular tourism badge featuring "{DESTINATION TOURISM SLOGAN}".
+- Left side: A clean vertical icon list featuring New Places, Real Stories, Local Flavors, Slow Travel, and Lasting Memories.
+- Bottom: Arrange premium miniature souvenirs, local foods, flowers, cultural objects, and destination-inspired transportation.
+- Bottom caption: "Travel. Experience. Live."
+
+Visual Style: Premium tourism campaign, luxury editorial design, handcrafted paper sculpture, layered paper-cut artwork, miniature diorama, realistic clay-model aesthetic, ultra-detailed textures, cinematic composition, soft warm natural lighting, subtle volumetric effects, ambient occlusion, gentle depth of field, cream background, muted earth-tone palette, sophisticated typography, balanced composition, photorealistic details, 8K quality.
+
+Overall Feel: A sophisticated, immersive and visually rich collectible travel poster that captures the culture, identity, beauty, and spirit of {DESTINATION}.
+```
+
+</details>
+
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-729.md) (CC-BY-4.0) · [原帖](https://x.com/Goodmanprotocol/status/2131413068647469110) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）
 
 <img src="../images/56cf53f89f.webp" alt="巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）" width="420">
@@ -200,6 +237,23 @@ New Chinese-style minimalist illustration, hierarchical composition of dark wall
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#new-chinese-ink-wash-minimalist-courtyard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Neon courier
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/2f2e0a20-654226.jpg" alt="Neon courier" width="420">
+
+`HEX 锁色`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A cinematic low-angle 35mm street-level photograph of a lone cybernetic courier standing beneath a rain-drenched pedestrian overpass in a dense futuristic metropolis at midnight. Wet black asphalt and puddles reflect towering holographic kanji billboards in electric cyan (#00F0FF) and magenta (#FF007F). The figure wears a weathered matte carbon-fiber trench coat with glowing amber optical implants and brushed chrome prosthetic fingers holding a translucent leaded-glass data canister. Volumetric steam rises from street vents through shafts of neon rim light, with fine rain droplets caught mid-air, anamorphic lens flare, deep tenebrist shadows, hyper-detailed wet textures, no text, no watermarks, no anatomical distortions.
+```
+
+</details>
+
+作者 [@RockGrokAI](https://x.com/RockGrokAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-793.md) (CC-BY-4.0) · [原帖](https://x.com/RockGrokAI/status/2131414957862654226) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Design magazine cover
 
 <img src="https://banana3.pro/prompts/design-magazine-cover.webp" alt="Design magazine cover" width="420">
@@ -296,6 +350,68 @@ Ultra-detailed, realistic, clean, aesthetic, and highly shareable.
 </details>
 
 作者 [Preda2005](https://x.com/Preda2005) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matcha-brand-complete-touchpoint-system-board) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Rebuild a bottle ad
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/598c0e54-099153.gif" alt="Rebuild a bottle ad" width="420">
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Gemini Nano Banana 3の画像生成・編集・レイヤー分解能力の凄さがひと目で伝わる、X投稿向けの短尺動画（16:9・1920×1080・30fps・25〜30秒）を制作してください。
+
+【テーマ】
+「完成した1枚の広告画像を、分解して作り直す。」
+
+【企画・素材生成のルール】
+- 素材はすべてゼロから生成し、広告の題材・商品・人物・ブランド名・世界観（編集前／編集後）の企画もすべて任せる。
+- 元画像（編集前）は「背景・人物・商品・文字と装飾」の4要素が明確に分かれた、雑誌広告レベルの高完成度な16:9ビジュアルにすること（例：朝の明るいスタジオ広告 → 都会の夜景ネオン広告のように、色温度と世界観が大きく対比する変化にする）。
+- Nano Banana 3のネイティブRGBA透過PNG出力・背面補完・オブジェクト単位の部分編集を使い、以下をすべて実生成・実編集で用意すること（演出だけで存在しない機能に見せないこと）。
+  1. 元広告画像（1枚）
+  2. 元広告から抽出した4レイヤー（人物・商品・文字を消して背面補完した背景1枚＋人物・商品・文字装飾それぞれの透過PNG 3枚）
+  3. 段階的な部分編集画像（①商品だけを変更・移動、②背景だけ別世界へ変更、③文字・配色・照明を夜景／新世界観に合わせて自然に統合、の計3枚）
+  4. 最終広告画像から抽出した4レイヤー（再統合演出用）
+- 別の動画生成AI（Veo等）は使わず、Nano Banana 3の実出力画像のみをプログラム編集（Python/FFmpeg等）で動かして動画化すること。
+
+【タイムライン構成（計約28秒）】
+- 0〜4秒：ダーク背景にキネティック文字「AIで作った画像、もうただの1枚の画像じゃありません。」→ 元広告ビジュアルが立体的にフレームイン。
+- 4〜6秒：元広告をフル画面表示（緩やかなズームイン＋「ORIGINAL」バッジ）。
+- 6〜10秒：元広告が3Dパースで傾き、背景・人物・商品・文字装飾の4レイヤーが奥行き方向に立体分離（各レイヤーに枠線とラベル表示）。
+- 10〜13秒：正面に戻り、商品エリアにターゲット枠 → スキャンワイプで商品だけ変更・移動（人物・背景・文字は完全固定）。
+- 13〜16秒：光ワイプで背景だけを別の世界観へ一変（人物・商品は維持）。
+- 16〜19秒：放射状ワイプで文字・配色・人物への環境光／リムライトまで一気に刷新。
+- 19〜23秒：最終広告の4レイヤーが3D空間から勢いよく再統合して1枚にスナップ → 縦分割の「BEFORE / AFTER」スライダー比較。
+- 23〜28秒：完成した新広告のフル表示 → 締めコピー「完成した1枚を、分解して作り直す。／ Gemini Nano Banana 3」。
+
+【デザイン・音声・進め方】
+- 洗練されたテック製品発表風のミニマルUI（左上の工程バッジ、下部の視認性が高い日本語テロップ）にする。
+- モダンなエレクトロニック系インストBGM、各切り替え・立体分離に合わせた効果音、テンポの良い日本語ナレーションを組み合わせ、ナレーション中はBGMを自動ダッキングすること。
+- 途中確認や素材提供依頼は不要。企画・画像生成・動画編集・音量バランスおよびフレーム品質確認まで一貫して行い、そのままXに投稿できる完成MP4を出力すること（投稿自体は不要）。
+```
+
+</details>
+
+作者 [@nikopo545](https://x.com/nikopo545) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-771.md) (CC-BY-4.0) · [原帖](https://x.com/nikopo545/status/2131591636308099153) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 无限递归的唱片店抓拍
+
+<img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="无限递归的唱片店抓拍" width="420">
+
+`SVG`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo "Recursive Records", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded "Nano" tattoo visible on her forearm, she has large golden monstera leaf earrings
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-recursive-record-sleeve-u173.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130355228239122825) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Sci-fi movie poster
 
@@ -449,20 +565,20 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 无限递归的唱片店抓拍
+### Coordinates and a date
 
-<img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="无限递归的唱片店抓拍" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/ef2c1d54-478996.jpg" alt="Coordinates and a date" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-make a self-recursive disposable camera photo of a woman at a thrift store pulling a worn vinyl record sleeve out of a wooden crate and holding it angled toward the camera, having just noticed the album cover art is this exact photo of her holding the record in the store, no datestamp, she's holding it slightly rotated, include a logo "Recursive Records", vibrant and modern fashion choices in a modern store. she is wearing a patterned wooly top that has a repeating 3x bunch of bananas motif, she is wearing thick yellow rimmed glasses, her long hair has a yellow highlight strip, there's an old and faded "Nano" tattoo visible on her forearm, she has large golden monstera leaf earrings
+Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
 ```
 
 </details>
 
-作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-recursive-record-sleeve-u173.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2130355228239122825) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@xerias_x](https://x.com/xerias_x) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-748.md) (CC-BY-4.0) · [原帖](https://x.com/xerias_x/status/2131425903645478996) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Dew-covered dragonfly macro
 

@@ -21,6 +21,21 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ink-noir-comic-panel) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Swap a comic character
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+三毛猫の事務員と青いペンギン。関西弁。4コマで最後にオチ
+```
+
+</details>
+
+By [@yukky_lucky_3](https://x.com/yukky_lucky_3) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-757.md) (CC-BY-4.0) · [Original post](https://x.com/yukky_lucky_3/status/2131550207108399502) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ## More cases (link to original)
 
 _These sources do not license prompt text for redistribution, so we only list the case and link to the original._

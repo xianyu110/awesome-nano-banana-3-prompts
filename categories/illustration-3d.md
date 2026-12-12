@@ -102,6 +102,21 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 By [@boss_leo_liu](https://x.com/boss_leo_liu) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-218-colored-pencil-butterfly-illustration.md) (CC-BY-4.0) · [Original post](https://x.com/boss_leo_liu/status/2130699717059449209) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Riverside city in Blender
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/811f34b0-227246.gif" alt="Riverside city in Blender" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a photorealistic architectural photograph of a futuristic riverside pedestrian promenade after light rain in warm golden afternoon sunlight. Wide wet dark stone walkway with crisp reflections. On the right, a long arched canopy of curved white steel ribs and glass over warm wood-and-glass cafes, outdoor tables, blue vertical digital kiosks, and a small white autonomous delivery robot. On the left, purple lavender planter beds, green trees, glass river railings, tall streetlamps with glowing white halo rings and vertical orange banners, and an elevated white track over the river with a sleek silver maglev train gliding past. In the center distance, a massive futuristic ring-shaped torus tower framing organic white glass skyscrapers, elevated skybridges, and neat lanes of delivery drones in the sunlit blue sky.
+```
+
+</details>
+
+By [@parumezan6](https://x.com/parumezan6) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-767.md) (CC-BY-4.0) · [Original post](https://x.com/parumezan6/status/2131510400353227246) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Retro 80s synthwave drive
 
 <img src="https://banana3.pro/prompts/synthwave-sunset-drive.webp" alt="Retro 80s synthwave drive" width="420">
@@ -225,5 +240,6 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Song-dynasty gongbi painting of a modern poem | [@jiangding01](https://x.com/jiangding01) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/jiangding01/status/2130520650330878218) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034) |
 | Floating weather-bureau diorama (3D) | neshath | 3D, isometric & illustration case using hex-lock, layers, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | Tower of Babel reimagined as ancient AI | [@hanaponodata](https://x.com/hanaponodata) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
+| 2.5D cutaway of a corner bistro at night | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
 | Anime after-school scene at a convenience store | [@cwww2332](https://x.com/cwww2332) | 3D, isometric & illustration case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | A page from an unusual risograph illustration book | [@offxaii](https://x.com/offxaii) | 3D, isometric & illustration case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

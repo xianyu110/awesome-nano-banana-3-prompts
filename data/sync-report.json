@@ -1,6 +1,6 @@
 {
- "added": 25,
- "total": 626,
+ "added": 48,
+ "total": 674,
  "sources": {
   "magiccodelab": {
    "status": "ok",
@@ -20,11 +20,11 @@
   },
   "evolinkai": {
    "status": "ok",
-   "parsed": 70
+   "parsed": 95
   },
   "raphaelai": {
    "status": "ok",
-   "parsed": 110
+   "parsed": 134
   },
   "plykitai": {
    "status": "ok",
@@ -36,7 +36,7 @@
   },
   "ailingqu": {
    "status": "ok",
-   "parsed": 45
+   "parsed": 48
   },
   "gptproto": {
    "status": "ok",
@@ -52,7 +52,7 @@
   },
   "evalcases": {
    "status": "ok",
-   "parsed": 21
+   "parsed": 42
   },
   "kibovrwa": {
    "status": "ok",

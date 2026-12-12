@@ -81,6 +81,21 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#botanical-pattern-desktop-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Chang’an in 626
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0c92c50f-154307.jpg" alt="Chang’an in 626" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+公元626 年 7 月 2 日 下午14点，在北纬 34°16′52″，东经 108°56′06″ 生成一张图片
+```
+
+</details>
+
+By [@jimzhang7](https://x.com/jimzhang7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-733.md) (CC-BY-4.0) · [Original post](https://x.com/jimzhang7/status/2131402467309154307) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Follow five prompts in a Picsart forge demo
 
 <img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u070.gif" alt="Follow five prompts in a Picsart forge demo" width="420">
@@ -231,6 +246,21 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 By [@Solivagant7777](https://x.com/Solivagant7777) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-249-test-hand-poses-and-mirrors-across-two-models.md) (CC-BY-4.0) · [Original post](https://x.com/Solivagant7777/status/2130707394565116224) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### History from coordinates
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg" alt="History from coordinates" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
+```
+
+</details>
+
+By [@albertocardenas](https://x.com/albertocardenas) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md) (CC-BY-4.0) · [Original post](https://x.com/albertocardenas/status/2131468368284709149) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Aurora gradient phone wallpaper
 
 <img src="https://banana3.pro/prompts/aurora-gradient-phone-wallpaper.webp" alt="Aurora gradient phone wallpaper" width="420">
@@ -305,10 +335,12 @@ _These sources do not license prompt text for redistribution, so we only list th
 
 | Case | Author | About | Links |
 |---|---|---|---|
+| 零3D建模，拿Nano Banana 3直接做了三个8K 360°交互世界：按真实方位对齐的深圳湾，珠峰8848m峰顶，还有一间3D魔法树屋 | [@vastxie](https://x.com/vastxie) | More cases case - see the original for the full prompt. | [Original post](https://x.com/vastxie/status/2130543214084215041) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/vastxie-nano-banana-3-215041.md) |
 | Eleven wild Nano Banana 3 generations in one drop | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | More cases case - see the original for the full prompt. | [Original post](https://x.com/pankajkumar_dev/status/2130353393621487638) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638.md) |
 | Early Nano Banana 3 output samples | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | More cases case - see the original for the full prompt. | [Original post](https://x.com/pankajkumar_dev/status/2130220589290029274) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pankajkumar-nano-banana-3-outputs-2130220589290029274.md) |
 | First Arena-routed Nano Banana 3 output | [@fayequepeerzade](https://x.com/fayequepeerzade) | More cases case - see the original for the full prompt. | [Original post](https://x.com/fayequepeerzade/status/2130139435329331537) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537.md) |
 | Change one thing, keep the rest | kibovrwa | More cases case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#3-change-one-thing-keep-the-rest) |
+| Nano Banana 3 独房入室前 https://t.co/Blmikgp1ZR | [@AiPrison](https://x.com/AiPrison) | More cases case - see the original for the full prompt. | [Original post](https://x.com/AiPrison/status/2130556952589803612) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-803612.md) |
 | NEW Nano Banana3のお試し | [@shimadauro](https://x.com/shimadauro) | More cases case - see the original for the full prompt. | [Original post](https://x.com/shimadauro/status/2130495146332745820) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/shimadauro-nano-banana-3-745820.md) |
 | Official Nano Banana 3 intro reel | [@NanoBanana](https://x.com/NanoBanana) | More cases case - see the original for the full prompt. | [Original post](https://x.com/NanoBanana/status/2130347878157889653) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nanobanana-nano-banana-3-intro-2130347878157889653.md) |
 | Search-query graphic from a YouTube video | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | More cases case using search-grounding - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |

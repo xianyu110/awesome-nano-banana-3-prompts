@@ -508,6 +508,23 @@ Product design, object or vehicle with material accents, exploded view diagram, 
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 四道亚洲名菜的 AR 食材拆解图
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="四道亚洲名菜的 AR 食材拆解图" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）
 
 `HEX 锁色` `图层` `SVG` `文字渲染` · 4:5 · 2K
@@ -664,6 +681,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 高定人像拆分出的人物图层 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356725471727760) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md) |
 | 精准改成克莱因蓝的沙发 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%8D%A2%E6%88%90%E5%85%8B%E8%8E%B1%E5%9B%A0%E8%93%9D%23002FA7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/klein-blue-sofa.md) |
 | Conference title card as a layered SVG with live text | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 HEX 锁色, 图层, SVG，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-24) |
+| 蓝釉陶瓷杯三场景商品图 | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4eb101dd/README.md) |
 | Finished illustration → stackable layer assets (JP prompt) | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
 | Extract characters and layers, then build a mini game | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/CreaitiveLabs/status/2130459084944007376) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-15) |
 | 五渔村海报 4 层全画幅对齐拆解（实测约 50s · 4,480 图像 Token） | @flaviocopes | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://flaviocopes.com/nano-banana-3/) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers) |
@@ -680,11 +698,11 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 保留原照片构图，把拉面变成浮世绘木版画 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-42-style-transfer-ukiyoe.md) |
 | 把 1980 年代住宅改成太平洋西北地区的现代民居 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/31-staging-house-exterior-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-31-staging-house-exterior.md) |
 | Runway ships Nano Banana 3 with 8K, layers, and SVG | [@runwayml](https://x.com/runwayml) | 图层拆分案例，涉及 8K, 图层, SVG，完整提示词见原文。 | [原帖](https://x.com/runwayml/status/2130350896899035367) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/runwayml-nano-banana-3-2130350896899035367.md) |
-| 从山间转到棚内的登山者 | @RockGrokAI | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130403291700043943) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hiker-studio-pose.md) |
-| 棚拍绿裙回眸人像 | @RockGrokAI | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130426753428431224) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/green-dress-studio.md) |
+| 从山间转到棚内的登山者 | @RockGrokAI | 图层拆分案例，涉及 图层, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130403291700043943) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/hiker-studio-pose.md) |
+| 棚拍绿裙回眸人像 | @RockGrokAI | 图层拆分案例，涉及 图层, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130426753428431224) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/green-dress-studio.md) |
 | 按色号给沙发换面料 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 图层拆分案例，涉及 HEX 锁色, 图层, 蒙版，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#precise-edits) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0015) |
 | Nano Banana 3 splits flat images into editable layers | [@Google](https://x.com/Google) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348008009089133) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-layers-2130348008009089133.md) |
-| 给校服少女漫画跨页上色 | @amjustadam | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504063359803575) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/colorizing-a-school-uniform-manga-spread.md) |
+| 给校服少女漫画跨页上色 | @amjustadam | 图层拆分案例，涉及 图层, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504063359803575) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/colorizing-a-school-uniform-manga-spread.md) |
 | 把日出时的图书馆改成暴雪冬夜 | @halshin (hal-shin) | 图层拆分案例，涉及 深度/重打光, 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/25-edit-winter-blizzard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-25-edit-winter-blizzard.md) |
 | Whiteboard explainer: one transformer layer processing a token | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-73) |
 | 修复并上色一张 1920 年代的受损照片 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/41-photo-restoration-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-41-photo-restoration.md) |
