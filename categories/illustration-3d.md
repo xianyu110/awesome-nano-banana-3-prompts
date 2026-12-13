@@ -147,6 +147,21 @@ Anime illustration of a teenage girl with a short bob riding a bicycle along a s
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-seaside-bike-ride) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Blender walk through Seoul
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/a5eb994b-896251.gif" alt="Blender walk through Seoul" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+build this seoul street in blender and walk through it
+```
+
+</details>
+
+By [@yesvanrein](https://x.com/yesvanrein) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-874.md) (CC-BY-4.0) · [Original post](https://x.com/yesvanrein/status/2131664145929896251) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Toy-like 3D camper van
 
 <img src="https://banana3.pro/prompts/toy-camper-van-3d.webp" alt="Toy-like 3D camper van" width="420">
@@ -233,6 +248,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | Miniature suburban neighborhood at golden hour | [@RockGrokAI](https://x.com/RockGrokAI) | 3D, isometric & illustration case using 8k - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D, isometric & illustration case - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
+| Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D, isometric & illustration case using text-render - see the original for the full prompt. | [Original post](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | Kids' coloring page with a colored key | [@woleswoosh](https://x.com/woleswoosh) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |

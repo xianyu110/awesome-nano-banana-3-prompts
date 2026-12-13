@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/cases-674-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-716-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-_共 674 个案例 · 399 个含完整提示词 · 16 个来源 · 更新于 2026-12-12_
+_共 716 个案例 · 422 个含完整提示词 · 16 个来源 · 更新于 2026-12-13_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -25,20 +25,20 @@ _共 674 个案例 · 399 个含完整提示词 · 16 个来源 · 更新于 202
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 79 |
+| [🧩 图层拆分](categories/layers.zh.md) | 82 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 48 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 80 |
-| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 99 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 36 |
-| [🖼️ 海报与版式](categories/posters.zh.md) | 35 |
-| [🛍️ 产品与电商](categories/product.zh.md) | 33 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 48 |
-| [📷 摄影与人像](categories/photography.zh.md) | 94 |
-| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 29 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 87 |
+| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 101 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 38 |
+| [🖼️ 海报与版式](categories/posters.zh.md) | 36 |
+| [🛍️ 产品与电商](categories/product.zh.md) | 34 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 56 |
+| [📷 摄影与人像](categories/photography.zh.md) | 102 |
+| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 31 |
 | [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 18 |
-| [💬 漫画与分镜](categories/comics.zh.md) | 35 |
+| [💬 漫画与分镜](categories/comics.zh.md) | 37 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 8 |
-| [✨ 更多案例](categories/other.zh.md) | 32 |
+| [✨ 更多案例](categories/other.zh.md) | 38 |
 
 ## 精选案例
 
@@ -377,9 +377,9 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 作者 [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-floating-island-multilang) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Travel poster comparison
+### 微缩地球旅行海报模板
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e90ac791-469110.jpg" alt="Travel poster comparison" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e90ac791-469110.jpg" alt="微缩地球旅行海报模板" width="420">
 
 `8K` `图层` `文字渲染`
 
@@ -413,6 +413,261 @@ Overall Feel: A sophisticated, immersive and visually rich collectible travel po
 </details>
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-729.md) (CC-BY-4.0) · [原帖](https://x.com/Goodmanprotocol/status/2131413068647469110) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Structured phone portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e07af5c4-693458.jpg" alt="Structured phone portrait" width="420">
+
+`HEX 锁色` `图层` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic close-up smartphone beauty selfie captured indoors against a minimal pale wall, authentic social media lifestyle photography featuring detailed facial features, voluminous layered brunette hair, realistic skin texture, soft natural daylight and subtle consumer-camera processing.",
+  "aspect_ratio": "9:16 vertical",
+  "resolution": "1080x1920",
+  "reference_instructions": {
+    "primary_goal": "Recreate the reference photograph as closely as possible, preserving the original facial appearance, hairstyle, pose, camera perspective, clothing construction, lighting, background and color grading.",
+    "clothing_modification": "Replace the original black lace underlayer with clean white lace while keeping the light heather-gray ribbed outer top completely unchanged.",
+    "preservation": "Apart from recoloring the black lace to white and removing any visible text or interface elements, maintain all other visual characteristics of the original photograph."
+  },
+  "subject": {
+    "description": "Young adult woman with warm golden-olive skin, exceptionally thick layered brunette hair with subtle caramel highlights, defined feminine facial features and a naturally composed appearance, taking an intimate close-range smartphone selfie.",
+    "face": {
+      "shape": "Soft elongated oval face with naturally prominent cheekbones, a gently tapered jawline and a softly rounded chin.",
+      "eyes": "Almond-shaped deep chocolate-brown eyes with warm undertones, realistic natural catchlights and relaxed upper eyelids.",
+      "eye_shape": "Slightly elongated almond-shaped eyes with subtly lifted outer corners and naturally defined lower eyelids.",
+      "eyebrows": "Thick dark brown eyebrows with softly angular arches, naturally feathered inner edges, gently tapered outer ends and individually visible hairs.",
+      "nose": "Slim straight nose with a naturally defined bridge, softly rounded tip and delicate highlights along the nose bridge.",
+      "lips": "Full naturally shaped lips with a pronounced Cupid's bow, slightly fuller lower lip, muted rose-pink coloring and a glossy moisturized finish.",
+      "expression": "Calm, composed and slightly serious expression with gently pursed closed lips, relaxed facial muscles and confident direct eye contact.",
+      "skin": "Warm medium golden-olive complexion with realistic visible pores, delicate freckles, subtle natural imperfections and authentic tonal variations.",
+      "beauty_marks": "Small subtle brown beauty mark on the cheek on the right side of the image, positioned below the outer corner of the eye.",
+      "cheeks": "Soft natural peach-rose flush across the upper cheeks with gently defined cheekbone contours.",
+      "facial_details": "Natural facial asymmetry, realistic under-eye texture, subtle fine lines, delicate skin grain and natural illumination across the forehead, cheeks and nose.",
+      "critical_requirement": "Preserve the original facial proportions, dark brown eyes, natural cheek contours, small beauty mark and relaxed closed-mouth expression. Avoid excessive facial smoothing, exaggerated facial features or artificial beauty-filter effects."
+    },
+    "makeup": {
+      "style": "Polished understated soft-glam makeup with natural warm tones and a fresh luminous finish.",
+      "foundation": "Light-to-medium coverage warm olive-toned foundation that preserves visible pores and realistic fine skin texture.",
+      "eyebrows": "Naturally groomed dark eyebrows with subtle cosmetic definition and visible individual hairs.",
+      "eyeshadow": "Softly blended neutral taupe, muted beige and warm brown eyeshadow.",
+      "eyeliner": "Fine dark eyeliner concentrated along the upper lash line, extending into a delicate elongated wing at the outer corners.",
+      "eyelashes": "Long naturally curled dark eyelashes with individually defined strands and subtle mascara.",
+      "lower_lashes": "Fine natural lower eyelashes with restrained definition.",
+      "blush": "Muted warm peach-pink blush blended softly across the upper cheeks and toward the temples.",
+      "bronzer": "Subtle natural golden-brown definition around the forehead, temples and cheekbones.",
+      "highlighter": "Delicate luminous highlights along the nose bridge, nose tip and upper cheekbones.",
+      "lip_makeup": "Soft brownish-rose lip liner blended into natural glossy rose-pink lip color with realistic fine lip texture.",
+      "overall_finish": "Fresh, naturally glamorous makeup without heavy contouring, excessive foundation, theatrical false eyelashes or aggressive beauty retouching."
+    },
+    "hair": {
+      "primary_color": "Rich deep chocolate brown.",
+      "secondary_colors": [
+        "Warm chestnut brown",
+        "Muted caramel brown",
+        "Soft golden-brown highlights",
+        "Subtle sandy-brown face-framing highlights"
+      ],
+      "root_color": "Deep natural espresso-brown roots.",
+      "length": "Long hair extending below the chest and beyond portions of the lower image boundary.",
+      "texture": "Exceptionally thick, smooth and silky hair with large flowing S-shaped waves, loose bends and softly curled layered ends.",
+      "hairstyle": "Voluminous layered brunette blowout with long curtain-style face-framing sections and substantial natural volume around the crown.",
+      "parting": "Slightly off-center natural part with gently lifted roots and irregular hair placement.",
+      "crown": "Thick elevated hair at the top of the head, forming a softly rounded voluminous silhouette that approaches and partially extends beyond the upper frame boundary.",
+      "face_framing": {
+        "left_side_in_image": "Broad sweeping brunette section with subtle caramel highlights curves around the temple, partially covers the outer cheek and continues downward into the layered hair.",
+        "right_side_in_image": "Prominent smooth face-framing section with a narrow warm caramel-blonde highlight follows the outer edge of the forehead and cheek before curling inward near the jawline."
+      },
+      "left_side_in_image": "Large voluminous section of dark brown hair cascades over the shoulder, with multiple overlapping curved layers extending diagonally across the upper torso.",
+      "right_side_in_image": "Thick smooth brunette hair falls naturally over the shoulder and sweeps outward toward the right image boundary, revealing subtle warm brown highlights.",
+      "lower_layers": "Long layered sections form irregular inward and outward bends, creating realistic overlapping curves and natural dimensional volume.",
+      "highlights": "Delicate caramel and sandy-brown highlighted strands concentrated around the face and distributed subtly throughout the longer brunette sections.",
+      "shine": "Natural satin-like daylight reflections following the curvature of individual hair strands without appearing artificially glossy.",
+      "details": "Individually visible fine hairs, realistic layered density, natural flyaways, irregular strand placement, subtle natural frizz and deep dimensional shadows between overlapping hair sections.",
+      "critical_requirement": "Preserve the original luxurious layered brunette blowout, subtle off-center part, lifted crown, long face-framing sections and caramel highlights. Avoid uniform synthetic curls, excessively blonde hair, flat straight hair or an artificial wig appearance."
+    },
+    "skin_details": {
+      "complexion": "Natural warm golden-olive skin with balanced peach and subtle bronze undertones.",
+      "shoulders": "Naturally smooth shoulders with delicate pores, subtle tonal variation and realistic fine skin texture.",
+      "finish": "Natural matte-to-satin complexion with restrained luminous highlights.",
+      "imperfections": "Small natural beauty marks, subtle skin grain and realistic variations in pigmentation.",
+      "critical_requirement": "Do not lighten, darken or otherwise alter the original skin complexion when recoloring the black lace underlayer."
+    }
+  },
+  "clothing": {
+    "garment": "Light heather-gray ribbed button-front camisole layered over a delicate white lace-trimmed undergarment.",
+    "outer_top": {
+      "type": "Fitted sleeveless ribbed Henley-style camisole.",
+      "primary_color": "Original light heather gray with subtle cool silver-gray undertones.",
+      "color_reference": "#C7C9CB",
+      "neckline": "Low gently curved neckline with a central button-front opening.",
+      "straps": "Narrow light-gray shoulder straps made from matching ribbed fabric, partially concealed beneath the long brunette hair.",
+      "construction": "Soft fitted camisole with a narrow stitched central button placket and clean curved neckline edging.",
+      "buttons": {
+        "type": "Small round pale gray-white clothing buttons.",
+        "placement": "Arranged vertically along the narrow center-front placket.",
+        "visibility": "Several small buttons and corresponding stitched buttonholes are visible near the lower-center portion of the photograph.",
+        "details": "Realistic button construction, subtle fabric stitching and physically plausible attachment."
+      },
+      "styling": "Upper section of the button-front opening remains naturally unfastened, allowing the white lace underlayer to be visible along the neckline.",
+      "fabric": {
+        "material": "Soft fine-ribbed stretch cotton jersey.",
+        "texture": "Numerous closely spaced vertical knitted ribs with fine gray-and-white heathered fibers.",
+        "finish": "Matte fabric with subtle natural daylight reflections, delicate textile grain and realistic elasticity."
+      },
+      "fit": "Naturally fitted silhouette with realistic fabric tension and subtle natural folds.",
+      "details": "Clean minimalist garment construction without printed graphics, logos, lettering or decorative branding.",
+      "critical_requirement": "Keep the original light heather-gray ribbed camisole completely unchanged in color, neckline, strap thickness, button placement, material texture, construction and fit."
+    },
+    "lace_underlayer": {
+      "type": "Delicate white floral lace-trimmed undergarment visible beneath the gray camisole.",
+      "original_color": "Black.",
+      "new_color": "Clean soft ivory-white with subtle neutral-white highlights.",
+      "color_reference": "#F8F7F4",
+      "lace_pattern": "Intricate miniature floral lace motifs composed of delicate overlapping embroidered petals, fine threads and irregular scalloped edges.",
+      "edge_design": "Soft scalloped floral lace border following the exact original neckline shape.",
+      "placement": "Visible immediately above the gray camisole neckline on both sides of the central button-front opening.",
+      "left_side_in_image": "Small section of white floral lace partially concealed beneath overlapping brunette hair strands.",
+      "right_side_in_image": "More prominent section of white scalloped floral lace visible along the upper edge of the gray camisole.",
+      "material": "Fine embroidered textile with realistic individual lace fibers, subtle raised floral details and natural layered construction.",
+      "fabric_behavior": "Natural material tension and physically plausible contact with the outer gray garment, preserving the original coverage and positioning.",
+      "lighting_behavior": "Soft white daylight reflections across the raised embroidered threads, with subtle pale-gray shadows between the intricate floral lace details.",
+      "critical_requirement": "Replace every visible black lace section with clean white lace. Preserve the exact original floral pattern, scalloped edges, placement, construction, coverage and textile detail. Do not replace the lace with plain white fabric."
+    },
+    "global_clothing_instruction": "The finished outfit must be a light heather-gray ribbed camisole with a white floral lace underlayer. Only the original black lace material should be recolored. Keep the gray outer garment, physical clothing buttons and original fabric construction unchanged."
+  },
+  "accessories": {
+    "jewelry": "No prominent visible jewelry, necklace, earrings or bracelets.",
+    "other": "No sunglasses, hat, hair accessories or additional decorative objects.",
+    "critical_requirement": "Maintain the original minimalist styling without adding accessories that are absent from the reference."
+  },
+  "pose": {
+    "body_position": "Standing or sitting close to the smartphone camera, upper torso angled subtly toward the right side of the photograph.",
+    "torso": "Relaxed naturally upright posture with a gentle rotation toward the camera.",
+    "head_position": "Head tilted subtly toward the left side of the image, with the face turned slightly into a natural three-quarter angle.",
+    "chin": "Chin lowered very slightly, producing a relaxed and composed facial angle.",
+    "gaze": "Looking directly into the smartphone camera lens with softly relaxed eyelids.",
+    "shoulders": "Naturally relaxed and asymmetrical shoulders, with the shoulder on the left side of the photograph positioned slightly closer to the camera.",
+    "left_arm_in_image": "Upper arm extends naturally downward and outside the left frame boundary.",
+    "right_arm_in_image": "Mostly concealed by the voluminous hair and close portrait framing.",
+    "hands": "Both hands remain outside the visible frame.",
+    "facial_gesture": "Gently pursed glossy lips with a neutral, relaxed and confident expression.",
+    "overall_feeling": "Effortless intimate beauty selfie with natural body language and a softly posed appearance rather than rigid professional posing."
+  },
+  "environment": {
+    "location": "Simple residential indoor space with an understated pale neutral wall.",
+    "background": {
+      "wall_color": "Soft cool off-white with subtle pale blue-gray undertones.",
+      "material": "Smooth matte painted plaster.",
+      "texture": "Very subtle natural surface texture and slight tonal variation.",
+      "appearance": "Clean uninterrupted neutral background with no visible furniture, decorations, household objects or prominent architectural features.",
+      "left_side": "Small section of pale wall visible behind the voluminous brunette hair and exposed shoulder.",
+      "upper_background": "Narrow pale wall area surrounding the upper silhouette of the hair.",
+      "right_side": "Small area of softly illuminated cool-white wall visible beside the darker brunette hair."
+    },
+    "background_depth": "Subject appears relatively close to the wall, creating minimal visible environmental depth.",
+    "people": "No additional people visible.",
+    "decorations": "No framed pictures, plants, mirrors, windows or distracting decorative objects.",
+    "atmosphere": "Quiet, clean and naturally illuminated indoor environment that allows the subject's face, layered hair and gray-and-white outfit to remain the primary visual focus.",
+    "critical_requirement": "Preserve the original simple pale wall background. Do not introduce a bedroom scene, luxury interior, studio backdrop or additional furnishings."
+  },
+  "composition": {
+    "aspect_ratio": "Native vertical 9:16 portrait.",
+    "canvas_dimensions": "1080 pixels wide by 1920 pixels tall.",
+    "framing": "Extremely close vertical beauty portrait extending from the partially cropped crown of the hairstyle to the upper torso.",
+    "subject_placement": "Woman occupies nearly the entire photograph, with her face positioned prominently in the upper-middle portion of the image.",
+    "face_placement": "Face centered approximately 48 percent across the frame and 31 percent down from the top.",
+    "headroom": "Almost no headroom, with the voluminous hair naturally touching and partially extending beyond the upper image boundary.",
+    "camera_angle": "Close-range frontal smartphone perspective from approximately eye level or slightly above, with a subtle diagonal angle.",
+    "camera_distance": "Approximately 35 to 55 centimeters from the subject's face.",
+    "perspective": "Authentic close-range smartphone perspective with natural facial proportions and very subtle foreground enlargement.",
+    "foreground": "Long overlapping brunette hair sections, gray ribbed camisole, white floral lace edging and visible center-front clothing buttons.",
+    "middle_ground": "Subject's face, dark brown eyes, glossy rose-pink lips, naturally defined eyebrows and caramel-highlighted face-framing hair.",
+    "background": "Minimal pale cool-white wall visible through narrow gaps around the subject.",
+    "cropping": {
+      "top": "Upper portion of the voluminous hairstyle is naturally cropped.",
+      "left": "Shoulder, upper arm and several loose hair strands extend beyond the boundary.",
+      "right": "Long layered brunette hair extends beyond the image edge.",
+      "bottom": "Gray camisole and white lace underlayer continue naturally beyond the lower boundary."
+    },
+    "visual_structure": "Soft diagonal lines created by the tilted face, sweeping layered hair, gently curved neckline and overlapping loose hair sections.",
+    "visual_balance": "Warm illuminated facial tones and rich brunette hair contrast naturally against the cool light-gray fabric, white lace and pale neutral wall.",
+    "depth_of_field": "Natural smartphone focus with crisp facial details, clearly visible hair strands and recognizable clothing texture. The plain wall remains naturally unobtrusive without exaggerated artificial blur.",
+    "orientation": "Authentic handheld vertical social media selfie composition with natural asymmetry and close intimate framing.",
+    "critical_requirement": "Preserve the exact original native 9:16 composition, tight framing, facial scale, partially cropped hairstyle, subtle diagonal head angle and overlapping hair placement. Do not zoom out, add excessive headroom or convert the image into a wider portrait."
+  },
+  "lighting": {
+    "primary_source": "Soft natural daylight entering through an unseen nearby window.",
+    "secondary_source": "Subtle reflected ambient daylight bouncing naturally from the pale surrounding walls.",
+    "direction": "Broad directional illumination arriving from the front and upper-left side of the photograph.",
+    "quality": "Soft but directional natural daylight with gentle shadow transitions, realistic skin reflections and natural dimensional contrast.",
+    "facial_lighting": "Warm-neutral daylight illuminates the forehead, eyes, cheeks, nose and lips, revealing realistic skin texture and subtle cosmetic details.",
+    "forehead_lighting": "Broad soft illumination across the forehead, with gentle shadows near the roots and sweeping face-framing hair.",
+    "eye_lighting": "Small realistic window-shaped catchlights in the dark brown irises, preserving authentic pupil and iris texture.",
+    "nose_lighting": "Delicate natural highlight along the bridge and rounded tip of the nose.",
+    "cheek_lighting": "Soft warm daylight reveals subtle peach-pink blush, realistic pores and the small natural beauty mark.",
+    "lip_lighting": "Fine natural specular reflections across the glossy rose-pink lips without exaggerated artificial shine.",
+    "hair_lighting": "Elongated soft daylight reflections follow the smooth curved brunette strands and subtle caramel highlights.",
+    "hair_shadows": "Deep natural espresso-brown shadows between the overlapping layers, creating authentic volume and realistic hair density.",
+    "skin_lighting": "Soft warm illumination across the exposed shoulders, neck and collarbones, with realistic shadows created by the surrounding hair.",
+    "gray_top_lighting": "Cool-neutral daylight preserves the original light-gray heathered coloration and fine vertical ribbed textile texture.",
+    "white_lace_lighting": "Soft neutral-white highlights reveal the delicate floral lace fibers, scalloped edges and dimensional embroidery without overexposing the material.",
+    "background_lighting": "Even subdued cool-white ambient illumination across the plain wall, providing a clean contrast against the warm complexion and brunette hair.",
+    "shadow_behavior": "Physically realistic soft shadows beneath the chin, beside the nose, around the neckline and between the overlapping hair layers.",
+    "exposure": "Naturally balanced smartphone exposure with correctly illuminated facial features, preserved skin texture and detailed hair shadows.",
+    "white_balance": "Natural neutral daylight balance combining warm golden-olive skin tones with cool-gray clothing and pale neutral architectural surfaces.",
+    "critical_requirement": "Preserve the original photograph's lighting direction, intensity, exposure, facial highlights, hair shadows and white balance completely. Recoloring the black lace to white must not change the illumination, skin complexion, gray camisole or surrounding background."
+  },
+  "camera_settings": {
+    "device": "Modern premium iPhone-style smartphone front-facing camera.",
+    "capture_method": "Handheld close-range vertical beauty selfie.",
+    "capture_orientation": "Native full-screen 9:16 vertical smartphone orientation.",
+    "focal_length_equivalent": "Approximately 24-28mm wide-angle lens.",
+    "aperture_equivalent": "Approximately f/2.0-f/2.4.",
+    "iso": "Low-to-moderate ISO appropriate for naturally illuminated indoor photography.",
+    "focus": "Automatic smartphone autofocus prioritizing the subject's eyes and facial features.",
+    "sharpness": "Naturally crisp smartphone detail around the eyelashes, eyebrows, facial pores, individual hair strands and fine ribbed clothing texture.",
+    "dynamic_range": "Realistic consumer smartphone dynamic range with preserved soft facial highlights and deep dimensional hair shadows.",
+    "image_texture": "Clean digital smartphone rendering with subtle JPEG compression, fine natural detail and authentic computational photography.",
+    "resolution_character": "High-quality casually uploaded social media selfie rather than a pristine professional full-frame beauty portrait.",
+    "processing": "Minimal automatic exposure and white-balance correction without aggressive beauty processing, excessive HDR or artificial portrait-mode background blur."
+  },
+  "color_grading": {
+    "style": "Natural polished smartphone beauty photography with warm realistic skin tones, dimensional brunette hair and cool neutral clothing colors.",
+    "palette": [
+      "Warm golden-olive skin tones",
+      "Subtle peach and rosy facial undertones",
+      "Glossy muted rose-pink lips",
+      "Deep chocolate-brown eyes",
+      "Rich espresso-brown hair roots",
+      "Warm chestnut-brown hair",
+      "Soft caramel-brown highlights",
+      "Muted sandy-brown face-framing strands",
+      "Light heather-gray ribbed camisole",
+      "Clean soft ivory-white floral lace",
+      "Subtle pale-gray lace shadows",
+      "Small pale gray-white clothing buttons",
+      "Cool off-white wall",
+      "Subtle pale blue-gray background undertones"
+    ],
+    "contrast": "Medium natural contrast between the softly illuminated face, rich dark brunette hair and light neutral surroundings.",
+    "saturation": "Moderate natural saturation, preserving realistic warm complexion tones and restrained clothing colors.",
+    "highlights": "Soft luminous neutral-warm facial highlights, delicate glossy lip reflections and natural sheen across individual brunette hair strands.",
+    "shadows": "Deep chocolate-brown hair shadows and soft neutral-gray shadows with realistic texture retention.",
+    "skin_tones": "Natural warm golden-olive complexion with balanced peach and subtle bronze undertones, avoiding excessive orange coloration.",
+    "hair_tones": "Rich multidimensional brunette coloring with restrained caramel highlights and natural dark roots.",
+    "processing": "Minimal stylized editing, no cinematic LUT, no vintage film filter, no artificial film grain, no excessive HDR and no heavy beauty retouching.",
+    "critical_requirement": "Maintain the original photograph's overall color grading completely. Replace black with white exclusively within the visible floral lace underlayer. The gray ribbed outer top must retain its original cool heather-gray coloration."
+  },
+}
+```
+
+</details>
+
+作者 [@filipugc](https://x.com/filipugc) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-930.md) (CC-BY-4.0) · [原帖](https://x.com/filipugc/status/2131714330068693458) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 创意语义融合极简字体 Logo 设计（字形即图形）
 
@@ -752,263 +1007,214 @@ Perform smart layer decomposition on the uploaded flattened campaign poster, sep
 
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#layer-decomp-campaign-poster-psd-split) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 写实美食摄影与牛皮纸袋线描插画无缝融合创意包装
-
-<img src="images/cd6faf4a2a.webp" alt="写实美食摄影与牛皮纸袋线描插画无缝融合创意包装" width="420">
-
-`HEX 锁色` `图层` `文字渲染` · 4:3
-
-> 4:3 极简俯拍创意包装概念图：纸袋外露部分是酥脆掉渣的真实摄影可颂，袋内遮挡部分无缝衔接印在牛皮纸上的极简黑线轮廓插画。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Minimalist editorial studio flat-lay photograph on a pure matte off-white surface (#F7F5F0), 4:3 horizontal composition. A freshly baked golden-brown flaky butter croissant emerging halfway out of a sleek unbleached ivory kraft bakery paper sleeve. The exposed half of the croissant outside the paper bag is 100% hyper-realistic food photography with crisp laminated pastry layers and tiny crumbs; the concealed half inside the bag continues seamlessly as a clean minimalist black ink contour line-art illustration printed directly onto the paper sleeve, aligning perfectly edge-to-edge with the real croissant silhouette. Small refined black sans-serif typography printed in the lower-right corner of the paper bag reads "ATELIER FARINE · PARIS". The illustration stays strictly printed on the paper texture with subtle paper grain and soft directional morning window shadow, zero floating ink, witty modern luxury packaging design.
-```
-
-</details>
-
-作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/007-minimalist-packaging-lineart-blend.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 最新收录
 
-### Six species profile sheets
+### News cartoon grid
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b9c595b0-256480.jpg" alt="Six species profile sheets" width="420">
-
-`文字渲染`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d425e9f-124477.jpg" alt="News cartoon grid" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-地球異星生命檔案 × Scientific Imaging 科學成像 × Low-key Photography 低調攝影 × Scientific Visualization 科學可視化 × Integrated Editorial Typography 融合式編輯排版。
+2x2 grid, 16:9, ai picks topics in the news: class EditorialInkCartoon:
+    def __init__(self, TOPIC):
+        self.s = infer(TOPIC)          # metaphor, villain, masses, labels, punchline, accent
 
-依序為以下六種真實存在且具有強烈外星感的地球生物，各創作一張現代科幻風格的生物檔案。
+    def render(self):
+        scene = metaphor_scene(self.s.metaphor, villain=self.s.villain, masses=self.s.masses,
+                               asymmetry=POWER_SCALE)                                   # L₂·L₅
+        scene = letter_on_objects(scene, self.s.labels, hand=True)                      # L₃
+        scene = one_bubble(scene, speaker=self.s.villain, text=self.s.punchline, ironic=True)  # L₄
+        return ink_crosshatch(scene, ground=WHITE, red_accents=self.s.accent[:2])       # L₁
 
-EA 001｜小口管眼魚（Macropinna microstoma）
-透明頭罩、可旋轉管狀眼、微光視覺。
+    def verify(self, img):
+        assert crosshatch(img) and white_ground(img) and red_count(img) <= 2,   "L₁: flat / color"
+        assert one_mechanism(img) and power_physics(img, TOPIC),                 "L₂: literal / muddled"
+        assert all(on_object(l) for l in img.labels) and hand_lettered(img.labels), "L₃: typeset / floating"
+        assert bubble_count(img) == 1 and ironic(img.bubble, img.scene),          "L₄: none / sincere / two"
+        assert scale_ratio(img) >= TAU and crowd_count(img) >= TAU,               "L₅: equal / no masses"
 
-EA 002｜大鰭魷魚（Magnapinna spp.）
-大型鰭、肘狀彎折附肢、超長絲狀腕足與觸腕。
-
-EA 003｜球形放射蟲（Spumellaria）
-矽質骨架、放射對稱、精密網孔結構。
-
-EA 004｜絨毛管水母（Apolemia lanosa）
-群體生命、功能單元分工、鏈式捕食結構。
-
-EA 005｜多頭絨泡菌（Physarum polycephalum）
-多核單細胞、網絡重組、路徑優化能力。
-
-EA 006｜鱗角腹足蝸牛（Chrysomallon squamiferum）
-黑色族群的硫化鐵礦化鱗片、化學合成共生、深海熱液環境。
-
-保留各種生物真實的形態、生理構造、身體比例、色彩、材質及生態習性。
-
-根據生物自身的尺度與棲息環境，自由選擇水下攝影、微距攝影、顯微成像等科學影像方式，運用具有物理可信度的低調光影與真實生態空間，營造深邃、神秘而富有視覺衝擊力的異星生命氛圍。
-
-突出最具辨識度的生物形態，根據其特殊構造與生命機制，自由選擇局部放大、結構引線、比例比較、功能示意、顯微構造或生理機制圖解等解析方式。
-
-採用現代科幻風格的大字體編輯排版，統一使用 EARTH ALIENS｜地球異星生命檔案作為系列標識。
-
-突出檔案編號、生物中文名稱及拉丁文分類名稱，呈現三項核心生物特徵，每項以醒目的繁體中文關鍵詞搭配20字以內的簡短說明。
-
-基本生物資訊以大字數據與簡潔圖形呈現，另以一句精煉文字揭示其具有外星感的核心原因。
-
-以生物影像為絕對視覺核心，使科學解析與文字自然融入生態背景。建立鮮明的文字層級、清晰的圖地對比及充足留白，確保手機正常瀏覽時文字清晰可讀。
-
-六張保持統一的系列設計語言，根據各種生物特徵自由變化構圖、視角、配色、背景及資訊布局。
-
-所有生物學資訊以可核實的科學事實為依據，明確區分生態影像、科學示意與實驗結果，避免虛構器官、能力及數據。無法確認的精確數據不予標註。
-
-避免過度銳化、虛假生物發光、裝飾性科技線框、密集資訊卡片及重複解析內容。
-
-2:3 直式，逐張獨立單圖。
-左下深藍小圓點，後接白色極細體 DeepBlue。
-n=6
+EditorialInkCartoon(TOPIC).render()      # → one ink editorial cartoon
+series([t1, t2, t3, t4]).grid(2, 2)      # → the 2×2 sheet (the image = four runs)
 ```
 
 </details>
 
-作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-840.md) (CC-BY-4.0) · [原帖](https://x.com/DeepBlueX0/status/2131629480842256480) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-940.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131788923731124477) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 四道亚洲名菜的 AR 食材拆解图
+### Salvador in 1926
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="四道亚洲名菜的 AR 食材拆解图" width="420">
-
-`图层`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03b5c068-423620.jpg" alt="Salvador in 1926" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
+Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 hours.
 ```
 
 </details>
 
-作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@everaldoSRN](https://x.com/everaldoSRN) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-945.md) (CC-BY-4.0) · [原帖](https://x.com/everaldoSRN/status/2131766029743423620) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Two sequin dress portraits
+### Curupira foot direction
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/3495da6c-257450.jpg" alt="Two sequin dress portraits" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/aec74660-703117.jpg" alt="Curupira foot direction" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Full body fashion shot against a green limewash studio background. Sony A7Rv full-frame camera, 85mm lens, f/4 aperture. Soft flash photography with gradual fall-off. Use same face, hair and makeup to create a female fashion supermodel.
-
-New attire: She wears a tight sleeveless high-neck mini dress running to mid-thighs. The dress is made of gold hollow circular disc sequins. Gold glossy leather sandals with ankle buckle straps, single toe straps, half to one inch platforms and long chunky heels.
-
-Body Pose:
-• Torso: Her body faces forward with a relaxed posture and her back resting against the wall.
-• Head: Her head is angled slightly up with her gaze directed straight at the camera.
-
-Arm Poses:
-• Right Arm: Her right arm is bent at the elbow, resting her hand lightly on the front of her right thigh with relaxed fingers.
-• Left Arm: Her left arm hangs straight down alongside her body, with her fingers grazing the outer edge of her left thigh.
-
-Leg Poses:
-• Legs: Her legs are crossed at the ankles, with her right leg crossed over in front of her left leg.
-• Knees and Feet: Her right knee is bent forward while her weight rests mostly on her straight left leg, keeping both feet flat on the floor.
+desenhe o curupira, MANTENHA OS PÉS INVERTIDOS.
 ```
 
 </details>
 
-作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-792.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2131418508915257450) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@nardeli03](https://x.com/nardeli03) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-920.md) (CC-BY-4.0) · [原帖](https://x.com/nardeli03/status/2131881009788703117) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Supercar reinterpretations
+### Switch off one lantern
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/029e2c1e-851720.jpg" alt="Supercar reinterpretations" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03ae6f17-877016.gif" alt="Switch off one lantern" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-I want you to take this old midjourney image and make it look like a photoreal place. Use my original prompt to have context for what this is supposed to be:
-
-"supercar
+赤いちょうちんの灯りだけ消して。ほかは何も変えないで。
 ```
 
 </details>
 
-作者 [@wartech_ari](https://x.com/wartech_ari) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-800.md) (CC-BY-4.0) · [原帖](https://x.com/wartech_ari/status/2131483012239851720) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@AI_bakuchi](https://x.com/AI_bakuchi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-950.md) (CC-BY-4.0) · [原帖](https://x.com/AI_bakuchi/status/2131879360042877016) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### History from coordinates
+### Dew on skin
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg" alt="History from coordinates" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="Dew on skin" width="420">
+
+`8K`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
+Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
 ```
 
 </details>
 
-作者 [@albertocardenas](https://x.com/albertocardenas) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md) (CC-BY-4.0) · [原帖](https://x.com/albertocardenas/status/2131468368284709149) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Dense Japanese diagrams
+### Three-photo vertical collage
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg" alt="Dense Japanese diagrams" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d0db0ae-224179.jpg" alt="Three-photo vertical collage" width="420">
+
+`多图参考`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-青色申告を霞が関風のポンチ絵で詳細解説した文字ぎゅうぎゅうの画像生成して
+Create a beautiful 3-photo vertical collage using the three reference images. Preserve the same girl’s identity, natural appearance, body proportions, hairstyle, hands, rings and realistic photography style.
+
+Photo 1 – Main photograph: A candid outdoor portrait of the girl sitting beside a beautiful stone fountain in a peaceful garden, covering her face playfully with both hands. Change her maroon sweater into a cozy oversized BLACK knitted sweater with long sleeves. Keep the natural sunlight, greenery and fountain background.
+
+Photo 2 – Jewellery close-up: An aesthetic close-up of her neck, dark hair and black knitted sweater. Replace the original crown pendant with a delicate, tiny SILVER HEART-SHAPED pendant on a fine silver chain. Keep the necklace realistic and elegant.
+
+Photo 3 – Outfit detail: A top-down aesthetic photograph of her hand holding a small white flower, showing her silver rings and black sweater sleeves. Change the original jeans into relaxed, oversized BAGGY BLUE DENIM JEANS and retain simple white sneakers.
+
+Collage design: Three photographs arranged in a stylish Pinterest-inspired editorial collage, one larger main image and two smaller detail photographs. Soft natural lighting, subtle film grain, authentic camera photography, muted colours, beautiful textures and clean spacing.
+
+Keep the black sweater and baggy jeans consistent across all photographs. Do not change the girl’s identity or introduce extra accessories. No artificial-looking skin, no cartoon effects, no unnecessary text. High-resolution 9:16 wallpaper.
 ```
 
 </details>
 
-作者 [@tetumemo](https://x.com/tetumemo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-807.md) (CC-BY-4.0) · [原帖](https://x.com/tetumemo/status/2131381486008066360) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-931.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2131767735789224179) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Four workflow layouts
+### Six lights in a claw machine
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b27c3d31-029959.jpg" alt="Four workflow layouts" width="420">
-
-`文字渲染`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e4bc086a-319501.gif" alt="Six lights in a claw machine" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create four separate portrait 4:5 versions of this workflow graphic, not a collage. Keep the same three nodes, arrows, checkmark, colors and visual style. Vary only the composition: 1. centered horizontally, 2. placed in the lower third with space above for a headline, 3. arranged vertically, 4. compact and centered. Keep the full graphic visible in every version. Add no text or objects.
+用链接里免费的 Nano Banana 3 生成一张电影级写实的深夜抓娃娃机照片，橘猫藏在玩偶中，设置六个独立光源。以原图为基准，分别生成只关闭其中一盏灯的六张图片，保持其他像素不变，再生成深度图和法线图。用 Python 对齐图片并在线性空间差分提取六个独立光层，通过 three.js WebGPU 实现逐灯开关、多色光球拖动、实时反射、光层拆解和原图对比，最终交付可交互网页
 ```
 
 </details>
 
-作者 [@MyPassion_M9T](https://x.com/MyPassion_M9T) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-810.md) (CC-BY-4.0) · [原帖](https://x.com/MyPassion_M9T/status/2131472633783029959) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Astronaut_1216](https://x.com/Astronaut_1216) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-860.md) (CC-BY-4.0) · [原帖](https://x.com/Astronaut_1216/status/2131765878031319501) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Swap a character in place
+### Cat jump motion reference
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/7e0a31dd-383125.jpg" alt="Swap a character in place" width="420">
-
-`HEX 锁色` `图层`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/1a69a0d2-503387.gif" alt="Cat jump motion reference" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-{"meta":{"image_quality":"High","image_type":"Photo","resolution_estimation":"1080x1440","camera_characteristics":{"noise":"Low","sharpness":"Sharp","artifacts":"Compression","lens_character":{"type":"Wide","distortion":"Mild","focal_feel":"Phone"}},"transfer_mode":"identity_preserved_single_target_replacement_multi_subject_scene_retention"},"subject_selection":{"person_count_visible":1,"primary_subject":"single_replaceable_subject","selection_basis":["dominant_in_frame","closest_to_camera","most_centered","largest_visible_body_area"],"secondary_subjects":"scene_preserved_not_replaced"},"global_context":{"scene_description":"Warm, elegant bedroom with antique off-white furniture, plush rug, and hardwood flooring.","environment_type":"Indoor","time_of_day":"Evening","lighting":{"source":"Artificial","direction":"Side","quality":"Soft","color_temp":"Warm","contrast":"Medium","light_character":{"type":"Natural","falloff":"Soft","specularity":"Low"},"shadow_behavior":{"presence":"Soft","edge":"Soft","direction":"Behind","distance_from_subject":"Close","intensity":"Low"},"surface_response":{"skin_specularity":"Medium","highlight_behavior":"Soft","shadow_rolloff":"Soft"}}},"composition":{"camera_angle":"Low","framing":"Medium","depth_of_field":"Moderate","subject_layout":"Centered crouching figure reflected in mirror frame","interaction_structure":"Solo subject taking mirror selfie","occlusion_structure":"Partial mirror frame along outer boundaries"},"primary_subject":{"role_in_scene":"Mirror selfie subject","pose_description":"Crouched on rug, resting on folded right leg, left knee upright with foot grounded, holding phone to face.","body_orientation":"Torso three-quarters left, hips rotated, head turned toward mirror","body_physics":{"weight_distribution":"back","gravity_effect":"Medium","soft_tissue_behavior":"Natural","compression_zones":"Under thigh resting on heel, seated hip, bent joints","tension_areas":"Raised knee tights stretch, taut bodysuit across chest"},"perspective_behavior":{"foreshortening":"Mild","foreground_emphasis":"Medium","camera_to_body_distance":"Close","distortion_on_body":"Mild"},"expression_state":"playful","expression_intensity":"moderate","wardrobe":{"outfit_description":"Form-fitting black long-sleeve bodysuit paired with textured white lace tights and glossy black platform Mary Janes.","materials":["Stretch cotton","Textured lace knit","Patent leather"],"colors":["#080808","#F0ECE6"],"fit":"Fitted","layering":"Yes","wear_state":"New","fabric_behavior":{"stretch":"High","thickness":"Thin","structure":"Soft","edge_response":"Tight","opacity":"Semi"},"accessories":["Phone in dark case"]},"secondary_subjects":[],"environment_assets":{"background_elements":["Carved off-white vanity with mirror and stool","Cane-inset headboard and white ruffled bedding","Nightstand with glowing shaded lamp","Gold mirror edge"],"surfaces_textures":["White shag carpet","Polished wood floor","Painted plaster wall"]},"style_constraints":{"mood":"Intimate, relaxed, UGC mirror capture","aesthetic":"UGC","post_processing":"Warm tone bias, gentle digital compression"},"texture_fidelity":{"skin":"Natural","hair":"Frizzy","fabric_detail":"High","material_response":"Glossy"},"reconstruction_notes":{"transfer_priority":["Pose","Clothing","BodyPhysics","LightingIntegration","ShadowAccuracy","CameraRealism","Perspective","Environment","Mood"],"identity_lock":"Preserve identity from target image while allowing full physical lighting interaction","scene_lock":"Maintain composition; replace only primary subject"}}
+猫がテーブルの上にジャンプして乗るgif動画ください
 ```
 
 </details>
 
-作者 [@socialart_ai](https://x.com/socialart_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-738.md) (CC-BY-4.0) · [原帖](https://x.com/socialart_ai/status/2131398030297383125) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@megyo9](https://x.com/megyo9) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-923.md) (CC-BY-4.0) · [原帖](https://x.com/megyo9/status/2131751555678503387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Swap a comic character
+### Chang’an by coordinates
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/12dafdc6-124946.jpg" alt="Chang’an by coordinates" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-三毛猫の事務員と青いペンギン。関西弁。4コマで最後にオチ
+Create an ultra-realistic 35mm film photo at 34.2658° N, 108.9540° E, October 15, 742 CE, 17:30, natural film grain.
 ```
 
 </details>
 
-作者 [@yukky_lucky_3](https://x.com/yukky_lucky_3) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-757.md) (CC-BY-4.0) · [原帖](https://x.com/yukky_lucky_3/status/2131550207108399502) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Kkvsb6](https://x.com/Kkvsb6) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-944.md) (CC-BY-4.0) · [原帖](https://x.com/Kkvsb6/status/2131728517088124946) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Six matching stickers
+### Night street portrait
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e289aa2-595188.jpg" alt="Six matching stickers" width="420">
-
-`透明`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/020af45d-083115.jpg" alt="Night street portrait" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Die-cut sticker sheet, six glossy stickers of one person, white border, charcoal background, one red accent, keep the face identical.
+Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
+Create a candid paparazzi-style night photograph of me in 4:5 portrait format, framed from the waist up, as if a photographer caught me on a night out.
+Camera and film: shot on a 35mm point-and-shoot film camera with a 35mm lens, Kodak Portra 400 colour, visible fine film grain, slightly soft focus, a slight tilt to the frame and imperfect off-centre snapshot framing.
+Lighting: one hard direct on-camera flash aimed straight at me. I am lit brightly and evenly from the front, with a crisp dark shadow just behind me and fast light falloff, so the background stays dark. No studio lighting, no softbox, no rim light, no coloured gels.
+Skin and detail: real unretouched skin with visible pores, natural texture and a slight shine on the forehead, nose and cheekbones from the flash. A few stray flyaway hairs. Natural creases and wrinkles in the clothes. Sharp catchlight from the flash in both eyes.
+Background: night-time, dark and slightly out of focus, with blurred lights behind me in red, green, amber and white, and a little motion blur in the background only. No readable signs, logos or text anywhere.
+Mood: relaxed, confident and caught in the moment, looking into the lens, like a fashion magazine party photo or a celebrity street snap.
+Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
 ```
 
 </details>
 
-作者 [@officialvikinga](https://x.com/officialvikinga) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-817.md) (CC-BY-4.0) · [原帖](https://x.com/officialvikinga/status/2131587248617595188) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@weiinberg](https://x.com/weiinberg) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-934.md) (CC-BY-4.0) · [原帖](https://x.com/weiinberg/status/2131745185940083115) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 79 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 82 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 48 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 80 个案例 →
-- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 99 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 36 个案例 →
-- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 35 个案例 →
-- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 33 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 48 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 94 个案例 →
-- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 29 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 87 个案例 →
+- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 101 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 38 个案例 →
+- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 36 个案例 →
+- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 34 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 56 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 102 个案例 →
+- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 31 个案例 →
 - [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 18 个案例 →
-- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 35 个案例 →
+- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 37 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 8 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 32 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 38 个案例 →
 
 ## 来源与致谢
 
@@ -1018,11 +1224,11 @@ Die-cut sticker sheet, six glossy stickers of one person, white border, charcoal
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 96 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 15 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 119 / 0 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 31 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 37 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 40 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |

@@ -90,6 +90,21 @@ Ultra-clean studio commercial product render showing an exploded mechanical view
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-exploded-tech-earbuds) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Trucker cap mockup
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c8d8ab96-065183.jpg" alt="Trucker cap mockup" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A professional close-up, rear-view product mockup photo of a woman wearing a two-tone trucker hat backwards, with the white front panel facing the camera and clearly visible, and the black brim and mesh back oriented toward the front. Her blonde hair is styled in a loose, thick braid. Her right hand is raised to touch the side of the hat, showcasing several rings on her fingers and a stack of chunky silver link bracelets and cuffs on her wrist. She is wearing a plain sage green t-shirt. Soft, flattering studio lighting, crisp realistic fabric and jewelry details, clean commercial product photography, and a soft-focus neutral-toned textured wall background with shallow depth of field.
+```
+
+</details>
+
+By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-913.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2131841520492065183) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Lipstick trio on rose acrylic
 
 <img src="https://banana3.pro/prompts/lipstick-trio-rose-acrylic.webp" alt="Lipstick trio on rose acrylic" width="420">
@@ -313,7 +328,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Gulab jamun served in a metal bowl | @chaturvedikun | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/chaturvedikun/status/2130504662990401626) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/gulab-jamun-served-in-a-metal-bowl.md) |
 | Invented hybrid products in a 2×2 grid | [@Gdgtify](https://x.com/Gdgtify) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131020609782235646) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0043) |
 | 3D-Printed Hardware Exploded Assembly Sheet | @halshin (hal-shin) | Product & e-commerce case using layers - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/40-3dprint-exploded-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-40-3dprint-exploded.md) |
-| A seaside destination framed inside a camera lens | @Naiknelofar788 | Product & e-commerce case using 8k, text-render - see the original for the full prompt. | [Original post](https://x.com/Naiknelofar788/status/2130528977622311152) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-seaside-destination-framed-inside-a-camera-lens.md) |
+| A seaside destination framed inside a camera lens | @Naiknelofar788 | Product & e-commerce case using 8k, svg, text-render - see the original for the full prompt. | [Original post](https://x.com/Naiknelofar788/status/2130528977622311152) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-seaside-destination-framed-inside-a-camera-lens.md) |
 | Product shot | kibovrwa | Product & e-commerce case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#2-product-shot) |
 | Kiri Matcha Brand Identity Flat-Lay | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/24-matcha-brand-flatlay-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-24-matcha-brand-flatlay.md) |
 | A sedan parked outside a modern house | @Ufdcqg | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/Ufdcqg/status/2130524904340570213) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-sedan-parked-outside-a-modern-house.md) |

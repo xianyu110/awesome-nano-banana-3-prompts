@@ -21,6 +21,21 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ink-noir-comic-panel) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-panel school comic
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/472a9ff8-951617.jpg" alt="Four-panel school comic" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付のキャラを使って、女子高生の日常を描いた４コママンガを作成して
+```
+
+</details>
+
+作者 [@kawainao3](https://x.com/kawainao3) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-938.md) (CC-BY-4.0) · [原帖](https://x.com/kawainao3/status/2131690097598951617) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Swap a comic character
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
@@ -35,6 +50,40 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 </details>
 
 作者 [@yukky_lucky_3](https://x.com/yukky_lucky_3) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-757.md) (CC-BY-4.0) · [原帖](https://x.com/yukky_lucky_3/status/2131550207108399502) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### News cartoon grid
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d425e9f-124477.jpg" alt="News cartoon grid" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, ai picks topics in the news: class EditorialInkCartoon:
+    def __init__(self, TOPIC):
+        self.s = infer(TOPIC)          # metaphor, villain, masses, labels, punchline, accent
+
+    def render(self):
+        scene = metaphor_scene(self.s.metaphor, villain=self.s.villain, masses=self.s.masses,
+                               asymmetry=POWER_SCALE)                                   # L₂·L₅
+        scene = letter_on_objects(scene, self.s.labels, hand=True)                      # L₃
+        scene = one_bubble(scene, speaker=self.s.villain, text=self.s.punchline, ironic=True)  # L₄
+        return ink_crosshatch(scene, ground=WHITE, red_accents=self.s.accent[:2])       # L₁
+
+    def verify(self, img):
+        assert crosshatch(img) and white_ground(img) and red_count(img) <= 2,   "L₁: flat / color"
+        assert one_mechanism(img) and power_physics(img, TOPIC),                 "L₂: literal / muddled"
+        assert all(on_object(l) for l in img.labels) and hand_lettered(img.labels), "L₃: typeset / floating"
+        assert bubble_count(img) == 1 and ironic(img.bubble, img.scene),          "L₄: none / sincere / two"
+        assert scale_ratio(img) >= TAU and crowd_count(img) >= TAU,               "L₅: equal / no masses"
+
+EditorialInkCartoon(TOPIC).render()      # → one ink editorial cartoon
+series([t1, t2, t3, t4]).grid(2, 2)      # → the 2×2 sheet (the image = four runs)
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-940.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131788923731124477) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 更多案例（链接到原文）
 
@@ -67,7 +116,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 同一角色的三视图 | @Peter05704721 (hx23840) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/05-character-3view-consistency.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/three-view-character.md) |
 | 纸雕温泉梯田 | Google DeepMind | 漫画与分镜案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://lh3.googleusercontent.com/NhYPjA5oiVunOxz39qk97xyrG_99HkdzCL_g6LcVMKWncjfW4mVIzFwBvwd34QEkYcBkCZGSJDWNv4NxA_C0Dk7t-jfq9GJyhWLfwWSEnySVRenn=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/paper-travertine-terraces.md) |
 | 明暗对照法绘制的天文学家骑士油画 | @halshin (hal-shin) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/10-astronomer-knight-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-10-astronomer-knight.md) |
-| 海边喷绘风插画 | @RockGrokAI | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130411793990262925) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/airbrushed-beach-portrait.md) |
+| 海边喷绘风插画 | @RockGrokAI | 漫画与分镜案例，涉及 SVG，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130411793990262925) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/airbrushed-beach-portrait.md) |
 | 紫色光影的动作漫画页 | @viyaan_mishra | 漫画与分镜案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-purple-lit-action-manhwa-page.md) |
 | 赤陶色与蓝色的树纹插画 | @Goycifer | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/Goycifer/status/2130461941995119098) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-patterned-tree-in-terracotta-and-blue.md) |
 | 东京斜坡上的滑板动画关键帧 | 数字生命卡兹克 | 漫画与分镜案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%B9%85%E4%B9%9D%E5%8D%81%E5%B9%B4%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%8A%A8%E7%94%BB%E7%94%B5%E5%BD%B1%E9%BB%84%E9%87%91%E6%97%B6%E6%9C%9F%E9%A3%8E%E6%A0%BC%E7%9A%84%E5%85%B3%E9%94%AE%E5%B8%A7) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/tokyo-skateboard-keyframe.md) |

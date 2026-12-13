@@ -476,6 +476,31 @@ Replace the cracked blue mug inside the masked area with a matte terracotta cera
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#hard-mask-editing) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-45) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Freckled editorial portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/a76619bf-186543.jpg" alt="Freckled editorial portrait" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a hyper-realistic artistic portrait of a beautiful young woman with delicate facial features, natural freckles, glossy lips, and messy voluminous black hair. She wears an oversized outfit covered in thick, vibrant acrylic paint strokes in hot pink, electric blue, yellow, orange, and lime green, with paint dripping naturally across her shoulders and neck. Her hair is also splattered with colorful paint.
+
+Pose & Expression: Three-quarter portrait, head slightly turned, looking directly at the camera with a calm, confident expression and slightly parted lips.
+
+Background: Textured teal-blue canvas wall covered in expressive multicolored paint splashes, thick brushstrokes, and dripping acrylic paint.
+
+Art Style: Fusion of photorealistic fashion photography and bold impasto painting, rich colors, heavy paint textures, glossy wet-paint details, dramatic artistic composition, soft natural lighting, ultra-detailed skin texture, cinematic depth of field.
+
+Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered, professional editorial photography, 8K detail, no text, no watermark.
+```
+
+</details>
+
+By [@Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-928.md) (CC-BY-4.0) · [Original post](https://x.com/Goodmanprotocol/status/2131656905739186543) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Pixel-Boundary Sofa Fabric & Color Swap
 
 <img src="../images/62e78a1c5c.webp" alt="Pixel-Boundary Sofa Fabric & Color Swap" width="420">
@@ -610,6 +635,74 @@ Commercial hero product photograph of a sleek matte-black insulated cycling bott
 </details>
 
 By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matte-black-cycling-bottle-volcanic-rim-light) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Emerald fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/890284cb-950531.jpg" alt="Emerald fashion editorial" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an extraordinary, world-class luxury fashion editorial featuring the exact same woman from the reference photograph. The final result must look like a prestigious international fashion-house campaign, photographed by an award-winning editorial photographer. Every element must communicate exclusivity, elegance, confidence and timeless beauty.
+
+### 1. FACE & IDENTITY — ABSOLUTE PRIORITY
+Preserve her exact original facial identity. Maintain her natural eyes, nose, lips, facial structure, jawline, skin tone and original facial proportions. Keep her authentic beauty and recognizable appearance. No face swapping, no artificial facial reconstruction, no excessive retouching and no plastic-looking skin.
+
+### 2. HAIRSTYLE & BEAUTY
+Give her gorgeous, voluminous dark chocolate-brown curly hair with beautifully defined natural curls, soft movement and elegant fringe bangs. Maintain realistic individual hair strands.
+
+Sophisticated natural makeup, softly defined eyes, beautifully natural lips and realistic skin texture.
+
+### 3. THE OUTFIT — SIGNATURE EMERALD LUXURY
+Dress her in an exclusive deep forest-green oversized suede designer jacket with exquisite tailoring, structured shoulders, premium texture and elegant minimal detailing.
+
+Underneath, a fitted black luxury top with a sophisticated neckline.
+
+Pair it with perfectly tailored charcoal-black wide-leg designer trousers with subtle architectural stitching.
+
+Complete the look with pristine premium white leather sneakers, a refined silver luxury wristwatch, delicate gold jewellery and elegant black sunglasses with subtle gold frames.
+
+The complete outfit must look like a custom-designed luxury collection, not ordinary streetwear.
+
+### 4. THE POSE — ICONIC EDITORIAL ATTITUDE
+Create a completely different standing fashion pose.
+
+She stands confidently beside a beautiful architectural travertine stone structure. One hand rests naturally inside her trouser pocket while the other gently adjusts her sunglasses. Her shoulders are relaxed, her posture is naturally elegant and her head is slightly turned towards the camera.
+
+One leg is positioned slightly forward, creating a beautifully balanced editorial silhouette.
+
+Her expression is effortlessly confident, mysterious and sophisticated.
+
+The pose must feel spontaneous, artistic and incredibly photogenic.
+
+### 5. THE BACKGROUND — QUIET LUXURY ARCHITECTURE
+Create an extraordinary minimalist luxury architectural environment featuring enormous cream travertine stone walls, subtle geometric detailing, elegant architectural steps and a beautifully designed contemporary structure.
+
+Use a refined combination of warm ivory, champagne beige and soft mocha tones.
+
+Add natural late-afternoon sunlight entering from one side, creating beautiful architectural shadows and cinematic depth.
+
+The background must feel like an exclusive European luxury fashion destination.
+
+### 6. CINEMATIC LIGHTING & CAMERA
+Capture the photograph using the visual characteristics of a professional medium-format fashion camera with an 85mm portrait lens.
+
+Beautiful golden-hour illumination, sophisticated natural contrast, delicate highlights on her hair, realistic skin tones, exceptional fabric definition and premium cinematic colour grading.
+
+Use an editorial composition with intentional negative space, balanced framing and beautifully controlled perspective.
+
+### 7. FINAL PHOTOGRAPHIC QUALITY
+Ultra-photorealistic 8K detail, realistic human anatomy, natural hands, authentic skin pores, exceptionally detailed curly hair, luxurious suede texture, immaculate clothing construction and professional fashion-magazine photography.
+
+No artificial AI appearance, no cartoon effects, no exaggerated body proportions, no distorted hands, no extra fingers, no oversaturated colours, no unnecessary accessories.
+```
+
+</details>
+
+By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-933.md) (CC-BY-4.0) · [Original post](https://x.com/AaqibVx/status/2131690319246950531) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Nostalgic 35mm Kodak Portra Analog Film Light-Leak Aesthetic
 

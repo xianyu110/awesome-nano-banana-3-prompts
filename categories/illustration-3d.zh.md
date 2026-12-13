@@ -147,6 +147,21 @@ Anime illustration of a teenage girl with a short bob riding a bicycle along a s
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#anime-seaside-bike-ride) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Blender walk through Seoul
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/a5eb994b-896251.gif" alt="Blender walk through Seoul" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+build this seoul street in blender and walk through it
+```
+
+</details>
+
+作者 [@yesvanrein](https://x.com/yesvanrein) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-874.md) (CC-BY-4.0) · [原帖](https://x.com/yesvanrein/status/2131664145929896251) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Toy-like 3D camper van
 
 <img src="https://banana3.pro/prompts/toy-camper-van-3d.webp" alt="Toy-like 3D camper van" width="420">
@@ -233,6 +248,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | 黄金时刻的微缩郊区街区 | [@RockGrokAI](https://x.com/RockGrokAI) | 3D、等距与插画案例，涉及 8K，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D、等距与插画案例，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
+| 漂流木拼出的历史瞬间微缩场景 | [@Gdgtify](https://x.com/Gdgtify) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D、等距与插画案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | 儿童涂色卡（附彩色参考小图） | [@woleswoosh](https://x.com/woleswoosh) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |

@@ -90,6 +90,261 @@
 
 By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-macro-views-of-an-openworked-watch-u106.md) (CC-BY-4.0) · [Original post](https://x.com/maxxmalist/status/2130378622100009461) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Structured phone portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e07af5c4-693458.jpg" alt="Structured phone portrait" width="420">
+
+`hex-lock` `layers` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic close-up smartphone beauty selfie captured indoors against a minimal pale wall, authentic social media lifestyle photography featuring detailed facial features, voluminous layered brunette hair, realistic skin texture, soft natural daylight and subtle consumer-camera processing.",
+  "aspect_ratio": "9:16 vertical",
+  "resolution": "1080x1920",
+  "reference_instructions": {
+    "primary_goal": "Recreate the reference photograph as closely as possible, preserving the original facial appearance, hairstyle, pose, camera perspective, clothing construction, lighting, background and color grading.",
+    "clothing_modification": "Replace the original black lace underlayer with clean white lace while keeping the light heather-gray ribbed outer top completely unchanged.",
+    "preservation": "Apart from recoloring the black lace to white and removing any visible text or interface elements, maintain all other visual characteristics of the original photograph."
+  },
+  "subject": {
+    "description": "Young adult woman with warm golden-olive skin, exceptionally thick layered brunette hair with subtle caramel highlights, defined feminine facial features and a naturally composed appearance, taking an intimate close-range smartphone selfie.",
+    "face": {
+      "shape": "Soft elongated oval face with naturally prominent cheekbones, a gently tapered jawline and a softly rounded chin.",
+      "eyes": "Almond-shaped deep chocolate-brown eyes with warm undertones, realistic natural catchlights and relaxed upper eyelids.",
+      "eye_shape": "Slightly elongated almond-shaped eyes with subtly lifted outer corners and naturally defined lower eyelids.",
+      "eyebrows": "Thick dark brown eyebrows with softly angular arches, naturally feathered inner edges, gently tapered outer ends and individually visible hairs.",
+      "nose": "Slim straight nose with a naturally defined bridge, softly rounded tip and delicate highlights along the nose bridge.",
+      "lips": "Full naturally shaped lips with a pronounced Cupid's bow, slightly fuller lower lip, muted rose-pink coloring and a glossy moisturized finish.",
+      "expression": "Calm, composed and slightly serious expression with gently pursed closed lips, relaxed facial muscles and confident direct eye contact.",
+      "skin": "Warm medium golden-olive complexion with realistic visible pores, delicate freckles, subtle natural imperfections and authentic tonal variations.",
+      "beauty_marks": "Small subtle brown beauty mark on the cheek on the right side of the image, positioned below the outer corner of the eye.",
+      "cheeks": "Soft natural peach-rose flush across the upper cheeks with gently defined cheekbone contours.",
+      "facial_details": "Natural facial asymmetry, realistic under-eye texture, subtle fine lines, delicate skin grain and natural illumination across the forehead, cheeks and nose.",
+      "critical_requirement": "Preserve the original facial proportions, dark brown eyes, natural cheek contours, small beauty mark and relaxed closed-mouth expression. Avoid excessive facial smoothing, exaggerated facial features or artificial beauty-filter effects."
+    },
+    "makeup": {
+      "style": "Polished understated soft-glam makeup with natural warm tones and a fresh luminous finish.",
+      "foundation": "Light-to-medium coverage warm olive-toned foundation that preserves visible pores and realistic fine skin texture.",
+      "eyebrows": "Naturally groomed dark eyebrows with subtle cosmetic definition and visible individual hairs.",
+      "eyeshadow": "Softly blended neutral taupe, muted beige and warm brown eyeshadow.",
+      "eyeliner": "Fine dark eyeliner concentrated along the upper lash line, extending into a delicate elongated wing at the outer corners.",
+      "eyelashes": "Long naturally curled dark eyelashes with individually defined strands and subtle mascara.",
+      "lower_lashes": "Fine natural lower eyelashes with restrained definition.",
+      "blush": "Muted warm peach-pink blush blended softly across the upper cheeks and toward the temples.",
+      "bronzer": "Subtle natural golden-brown definition around the forehead, temples and cheekbones.",
+      "highlighter": "Delicate luminous highlights along the nose bridge, nose tip and upper cheekbones.",
+      "lip_makeup": "Soft brownish-rose lip liner blended into natural glossy rose-pink lip color with realistic fine lip texture.",
+      "overall_finish": "Fresh, naturally glamorous makeup without heavy contouring, excessive foundation, theatrical false eyelashes or aggressive beauty retouching."
+    },
+    "hair": {
+      "primary_color": "Rich deep chocolate brown.",
+      "secondary_colors": [
+        "Warm chestnut brown",
+        "Muted caramel brown",
+        "Soft golden-brown highlights",
+        "Subtle sandy-brown face-framing highlights"
+      ],
+      "root_color": "Deep natural espresso-brown roots.",
+      "length": "Long hair extending below the chest and beyond portions of the lower image boundary.",
+      "texture": "Exceptionally thick, smooth and silky hair with large flowing S-shaped waves, loose bends and softly curled layered ends.",
+      "hairstyle": "Voluminous layered brunette blowout with long curtain-style face-framing sections and substantial natural volume around the crown.",
+      "parting": "Slightly off-center natural part with gently lifted roots and irregular hair placement.",
+      "crown": "Thick elevated hair at the top of the head, forming a softly rounded voluminous silhouette that approaches and partially extends beyond the upper frame boundary.",
+      "face_framing": {
+        "left_side_in_image": "Broad sweeping brunette section with subtle caramel highlights curves around the temple, partially covers the outer cheek and continues downward into the layered hair.",
+        "right_side_in_image": "Prominent smooth face-framing section with a narrow warm caramel-blonde highlight follows the outer edge of the forehead and cheek before curling inward near the jawline."
+      },
+      "left_side_in_image": "Large voluminous section of dark brown hair cascades over the shoulder, with multiple overlapping curved layers extending diagonally across the upper torso.",
+      "right_side_in_image": "Thick smooth brunette hair falls naturally over the shoulder and sweeps outward toward the right image boundary, revealing subtle warm brown highlights.",
+      "lower_layers": "Long layered sections form irregular inward and outward bends, creating realistic overlapping curves and natural dimensional volume.",
+      "highlights": "Delicate caramel and sandy-brown highlighted strands concentrated around the face and distributed subtly throughout the longer brunette sections.",
+      "shine": "Natural satin-like daylight reflections following the curvature of individual hair strands without appearing artificially glossy.",
+      "details": "Individually visible fine hairs, realistic layered density, natural flyaways, irregular strand placement, subtle natural frizz and deep dimensional shadows between overlapping hair sections.",
+      "critical_requirement": "Preserve the original luxurious layered brunette blowout, subtle off-center part, lifted crown, long face-framing sections and caramel highlights. Avoid uniform synthetic curls, excessively blonde hair, flat straight hair or an artificial wig appearance."
+    },
+    "skin_details": {
+      "complexion": "Natural warm golden-olive skin with balanced peach and subtle bronze undertones.",
+      "shoulders": "Naturally smooth shoulders with delicate pores, subtle tonal variation and realistic fine skin texture.",
+      "finish": "Natural matte-to-satin complexion with restrained luminous highlights.",
+      "imperfections": "Small natural beauty marks, subtle skin grain and realistic variations in pigmentation.",
+      "critical_requirement": "Do not lighten, darken or otherwise alter the original skin complexion when recoloring the black lace underlayer."
+    }
+  },
+  "clothing": {
+    "garment": "Light heather-gray ribbed button-front camisole layered over a delicate white lace-trimmed undergarment.",
+    "outer_top": {
+      "type": "Fitted sleeveless ribbed Henley-style camisole.",
+      "primary_color": "Original light heather gray with subtle cool silver-gray undertones.",
+      "color_reference": "#C7C9CB",
+      "neckline": "Low gently curved neckline with a central button-front opening.",
+      "straps": "Narrow light-gray shoulder straps made from matching ribbed fabric, partially concealed beneath the long brunette hair.",
+      "construction": "Soft fitted camisole with a narrow stitched central button placket and clean curved neckline edging.",
+      "buttons": {
+        "type": "Small round pale gray-white clothing buttons.",
+        "placement": "Arranged vertically along the narrow center-front placket.",
+        "visibility": "Several small buttons and corresponding stitched buttonholes are visible near the lower-center portion of the photograph.",
+        "details": "Realistic button construction, subtle fabric stitching and physically plausible attachment."
+      },
+      "styling": "Upper section of the button-front opening remains naturally unfastened, allowing the white lace underlayer to be visible along the neckline.",
+      "fabric": {
+        "material": "Soft fine-ribbed stretch cotton jersey.",
+        "texture": "Numerous closely spaced vertical knitted ribs with fine gray-and-white heathered fibers.",
+        "finish": "Matte fabric with subtle natural daylight reflections, delicate textile grain and realistic elasticity."
+      },
+      "fit": "Naturally fitted silhouette with realistic fabric tension and subtle natural folds.",
+      "details": "Clean minimalist garment construction without printed graphics, logos, lettering or decorative branding.",
+      "critical_requirement": "Keep the original light heather-gray ribbed camisole completely unchanged in color, neckline, strap thickness, button placement, material texture, construction and fit."
+    },
+    "lace_underlayer": {
+      "type": "Delicate white floral lace-trimmed undergarment visible beneath the gray camisole.",
+      "original_color": "Black.",
+      "new_color": "Clean soft ivory-white with subtle neutral-white highlights.",
+      "color_reference": "#F8F7F4",
+      "lace_pattern": "Intricate miniature floral lace motifs composed of delicate overlapping embroidered petals, fine threads and irregular scalloped edges.",
+      "edge_design": "Soft scalloped floral lace border following the exact original neckline shape.",
+      "placement": "Visible immediately above the gray camisole neckline on both sides of the central button-front opening.",
+      "left_side_in_image": "Small section of white floral lace partially concealed beneath overlapping brunette hair strands.",
+      "right_side_in_image": "More prominent section of white scalloped floral lace visible along the upper edge of the gray camisole.",
+      "material": "Fine embroidered textile with realistic individual lace fibers, subtle raised floral details and natural layered construction.",
+      "fabric_behavior": "Natural material tension and physically plausible contact with the outer gray garment, preserving the original coverage and positioning.",
+      "lighting_behavior": "Soft white daylight reflections across the raised embroidered threads, with subtle pale-gray shadows between the intricate floral lace details.",
+      "critical_requirement": "Replace every visible black lace section with clean white lace. Preserve the exact original floral pattern, scalloped edges, placement, construction, coverage and textile detail. Do not replace the lace with plain white fabric."
+    },
+    "global_clothing_instruction": "The finished outfit must be a light heather-gray ribbed camisole with a white floral lace underlayer. Only the original black lace material should be recolored. Keep the gray outer garment, physical clothing buttons and original fabric construction unchanged."
+  },
+  "accessories": {
+    "jewelry": "No prominent visible jewelry, necklace, earrings or bracelets.",
+    "other": "No sunglasses, hat, hair accessories or additional decorative objects.",
+    "critical_requirement": "Maintain the original minimalist styling without adding accessories that are absent from the reference."
+  },
+  "pose": {
+    "body_position": "Standing or sitting close to the smartphone camera, upper torso angled subtly toward the right side of the photograph.",
+    "torso": "Relaxed naturally upright posture with a gentle rotation toward the camera.",
+    "head_position": "Head tilted subtly toward the left side of the image, with the face turned slightly into a natural three-quarter angle.",
+    "chin": "Chin lowered very slightly, producing a relaxed and composed facial angle.",
+    "gaze": "Looking directly into the smartphone camera lens with softly relaxed eyelids.",
+    "shoulders": "Naturally relaxed and asymmetrical shoulders, with the shoulder on the left side of the photograph positioned slightly closer to the camera.",
+    "left_arm_in_image": "Upper arm extends naturally downward and outside the left frame boundary.",
+    "right_arm_in_image": "Mostly concealed by the voluminous hair and close portrait framing.",
+    "hands": "Both hands remain outside the visible frame.",
+    "facial_gesture": "Gently pursed glossy lips with a neutral, relaxed and confident expression.",
+    "overall_feeling": "Effortless intimate beauty selfie with natural body language and a softly posed appearance rather than rigid professional posing."
+  },
+  "environment": {
+    "location": "Simple residential indoor space with an understated pale neutral wall.",
+    "background": {
+      "wall_color": "Soft cool off-white with subtle pale blue-gray undertones.",
+      "material": "Smooth matte painted plaster.",
+      "texture": "Very subtle natural surface texture and slight tonal variation.",
+      "appearance": "Clean uninterrupted neutral background with no visible furniture, decorations, household objects or prominent architectural features.",
+      "left_side": "Small section of pale wall visible behind the voluminous brunette hair and exposed shoulder.",
+      "upper_background": "Narrow pale wall area surrounding the upper silhouette of the hair.",
+      "right_side": "Small area of softly illuminated cool-white wall visible beside the darker brunette hair."
+    },
+    "background_depth": "Subject appears relatively close to the wall, creating minimal visible environmental depth.",
+    "people": "No additional people visible.",
+    "decorations": "No framed pictures, plants, mirrors, windows or distracting decorative objects.",
+    "atmosphere": "Quiet, clean and naturally illuminated indoor environment that allows the subject's face, layered hair and gray-and-white outfit to remain the primary visual focus.",
+    "critical_requirement": "Preserve the original simple pale wall background. Do not introduce a bedroom scene, luxury interior, studio backdrop or additional furnishings."
+  },
+  "composition": {
+    "aspect_ratio": "Native vertical 9:16 portrait.",
+    "canvas_dimensions": "1080 pixels wide by 1920 pixels tall.",
+    "framing": "Extremely close vertical beauty portrait extending from the partially cropped crown of the hairstyle to the upper torso.",
+    "subject_placement": "Woman occupies nearly the entire photograph, with her face positioned prominently in the upper-middle portion of the image.",
+    "face_placement": "Face centered approximately 48 percent across the frame and 31 percent down from the top.",
+    "headroom": "Almost no headroom, with the voluminous hair naturally touching and partially extending beyond the upper image boundary.",
+    "camera_angle": "Close-range frontal smartphone perspective from approximately eye level or slightly above, with a subtle diagonal angle.",
+    "camera_distance": "Approximately 35 to 55 centimeters from the subject's face.",
+    "perspective": "Authentic close-range smartphone perspective with natural facial proportions and very subtle foreground enlargement.",
+    "foreground": "Long overlapping brunette hair sections, gray ribbed camisole, white floral lace edging and visible center-front clothing buttons.",
+    "middle_ground": "Subject's face, dark brown eyes, glossy rose-pink lips, naturally defined eyebrows and caramel-highlighted face-framing hair.",
+    "background": "Minimal pale cool-white wall visible through narrow gaps around the subject.",
+    "cropping": {
+      "top": "Upper portion of the voluminous hairstyle is naturally cropped.",
+      "left": "Shoulder, upper arm and several loose hair strands extend beyond the boundary.",
+      "right": "Long layered brunette hair extends beyond the image edge.",
+      "bottom": "Gray camisole and white lace underlayer continue naturally beyond the lower boundary."
+    },
+    "visual_structure": "Soft diagonal lines created by the tilted face, sweeping layered hair, gently curved neckline and overlapping loose hair sections.",
+    "visual_balance": "Warm illuminated facial tones and rich brunette hair contrast naturally against the cool light-gray fabric, white lace and pale neutral wall.",
+    "depth_of_field": "Natural smartphone focus with crisp facial details, clearly visible hair strands and recognizable clothing texture. The plain wall remains naturally unobtrusive without exaggerated artificial blur.",
+    "orientation": "Authentic handheld vertical social media selfie composition with natural asymmetry and close intimate framing.",
+    "critical_requirement": "Preserve the exact original native 9:16 composition, tight framing, facial scale, partially cropped hairstyle, subtle diagonal head angle and overlapping hair placement. Do not zoom out, add excessive headroom or convert the image into a wider portrait."
+  },
+  "lighting": {
+    "primary_source": "Soft natural daylight entering through an unseen nearby window.",
+    "secondary_source": "Subtle reflected ambient daylight bouncing naturally from the pale surrounding walls.",
+    "direction": "Broad directional illumination arriving from the front and upper-left side of the photograph.",
+    "quality": "Soft but directional natural daylight with gentle shadow transitions, realistic skin reflections and natural dimensional contrast.",
+    "facial_lighting": "Warm-neutral daylight illuminates the forehead, eyes, cheeks, nose and lips, revealing realistic skin texture and subtle cosmetic details.",
+    "forehead_lighting": "Broad soft illumination across the forehead, with gentle shadows near the roots and sweeping face-framing hair.",
+    "eye_lighting": "Small realistic window-shaped catchlights in the dark brown irises, preserving authentic pupil and iris texture.",
+    "nose_lighting": "Delicate natural highlight along the bridge and rounded tip of the nose.",
+    "cheek_lighting": "Soft warm daylight reveals subtle peach-pink blush, realistic pores and the small natural beauty mark.",
+    "lip_lighting": "Fine natural specular reflections across the glossy rose-pink lips without exaggerated artificial shine.",
+    "hair_lighting": "Elongated soft daylight reflections follow the smooth curved brunette strands and subtle caramel highlights.",
+    "hair_shadows": "Deep natural espresso-brown shadows between the overlapping layers, creating authentic volume and realistic hair density.",
+    "skin_lighting": "Soft warm illumination across the exposed shoulders, neck and collarbones, with realistic shadows created by the surrounding hair.",
+    "gray_top_lighting": "Cool-neutral daylight preserves the original light-gray heathered coloration and fine vertical ribbed textile texture.",
+    "white_lace_lighting": "Soft neutral-white highlights reveal the delicate floral lace fibers, scalloped edges and dimensional embroidery without overexposing the material.",
+    "background_lighting": "Even subdued cool-white ambient illumination across the plain wall, providing a clean contrast against the warm complexion and brunette hair.",
+    "shadow_behavior": "Physically realistic soft shadows beneath the chin, beside the nose, around the neckline and between the overlapping hair layers.",
+    "exposure": "Naturally balanced smartphone exposure with correctly illuminated facial features, preserved skin texture and detailed hair shadows.",
+    "white_balance": "Natural neutral daylight balance combining warm golden-olive skin tones with cool-gray clothing and pale neutral architectural surfaces.",
+    "critical_requirement": "Preserve the original photograph's lighting direction, intensity, exposure, facial highlights, hair shadows and white balance completely. Recoloring the black lace to white must not change the illumination, skin complexion, gray camisole or surrounding background."
+  },
+  "camera_settings": {
+    "device": "Modern premium iPhone-style smartphone front-facing camera.",
+    "capture_method": "Handheld close-range vertical beauty selfie.",
+    "capture_orientation": "Native full-screen 9:16 vertical smartphone orientation.",
+    "focal_length_equivalent": "Approximately 24-28mm wide-angle lens.",
+    "aperture_equivalent": "Approximately f/2.0-f/2.4.",
+    "iso": "Low-to-moderate ISO appropriate for naturally illuminated indoor photography.",
+    "focus": "Automatic smartphone autofocus prioritizing the subject's eyes and facial features.",
+    "sharpness": "Naturally crisp smartphone detail around the eyelashes, eyebrows, facial pores, individual hair strands and fine ribbed clothing texture.",
+    "dynamic_range": "Realistic consumer smartphone dynamic range with preserved soft facial highlights and deep dimensional hair shadows.",
+    "image_texture": "Clean digital smartphone rendering with subtle JPEG compression, fine natural detail and authentic computational photography.",
+    "resolution_character": "High-quality casually uploaded social media selfie rather than a pristine professional full-frame beauty portrait.",
+    "processing": "Minimal automatic exposure and white-balance correction without aggressive beauty processing, excessive HDR or artificial portrait-mode background blur."
+  },
+  "color_grading": {
+    "style": "Natural polished smartphone beauty photography with warm realistic skin tones, dimensional brunette hair and cool neutral clothing colors.",
+    "palette": [
+      "Warm golden-olive skin tones",
+      "Subtle peach and rosy facial undertones",
+      "Glossy muted rose-pink lips",
+      "Deep chocolate-brown eyes",
+      "Rich espresso-brown hair roots",
+      "Warm chestnut-brown hair",
+      "Soft caramel-brown highlights",
+      "Muted sandy-brown face-framing strands",
+      "Light heather-gray ribbed camisole",
+      "Clean soft ivory-white floral lace",
+      "Subtle pale-gray lace shadows",
+      "Small pale gray-white clothing buttons",
+      "Cool off-white wall",
+      "Subtle pale blue-gray background undertones"
+    ],
+    "contrast": "Medium natural contrast between the softly illuminated face, rich dark brunette hair and light neutral surroundings.",
+    "saturation": "Moderate natural saturation, preserving realistic warm complexion tones and restrained clothing colors.",
+    "highlights": "Soft luminous neutral-warm facial highlights, delicate glossy lip reflections and natural sheen across individual brunette hair strands.",
+    "shadows": "Deep chocolate-brown hair shadows and soft neutral-gray shadows with realistic texture retention.",
+    "skin_tones": "Natural warm golden-olive complexion with balanced peach and subtle bronze undertones, avoiding excessive orange coloration.",
+    "hair_tones": "Rich multidimensional brunette coloring with restrained caramel highlights and natural dark roots.",
+    "processing": "Minimal stylized editing, no cinematic LUT, no vintage film filter, no artificial film grain, no excessive HDR and no heavy beauty retouching.",
+    "critical_requirement": "Maintain the original photograph's overall color grading completely. Replace black with white exclusively within the visible floral lace underlayer. The gray ribbed outer top must retain its original cool heather-gray coloration."
+  },
+}
+```
+
+</details>
+
+By [@filipugc](https://x.com/filipugc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-930.md) (CC-BY-4.0) · [Original post](https://x.com/filipugc/status/2131714330068693458) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare two models across nine visual scenarios
 
 <img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios" width="420">
@@ -395,6 +650,35 @@ make a image so that world can see how good you are at realism , style switching
 
 By [@chetaslua](https://x.com/chetaslua) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/ask-for-realism-style-switching-and-humour-u254.md) (CC-BY-4.0) · [Original post](https://x.com/chetaslua/status/2130344335061454889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Street portrait comparison
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/305ea5f9-400151.jpg" alt="Street portrait comparison" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic candid street-style portrait photograph of a young woman with a short, voluminous, layered dark brown-black bob haircut, soft messy curtain bangs, and a warm, natural smile showing her teeth. She has delicate facial features, expressive dark eyes, subtle natural makeup, and small silver hoop earrings.
+
+She is wearing an oversized beige/khaki utility jacket with a high collar over a dark inner outfit. Large black over-ear headphones rest around her neck. One hand, wearing a dark charcoal-gray knitted glove, is gently raised beside her neck, casually touching her hair.
+
+Pose & Expression: Relaxed, spontaneous candid pose, shoulders slightly angled, looking directly into the camera with a genuine cheerful smile. Natural body language, effortless personality.
+
+Photography Style: Professional editorial street photography, authentic behind-the-scenes candid atmosphere, shot on a high-end DSLR camera with an 85mm portrait lens, shallow depth of field, beautifully blurred urban background, soft natural overcast daylight, realistic skin texture, subtle film grain, gentle muted color grading.
+
+Composition: Vertical 9:16 portrait, medium close-up framing from the waist up, subject positioned centrally, face in sharp focus, softly blurred neutral gray and white architectural background.
+
+Overall Aesthetic: Photorealistic, cinematic, natural imperfections, soft contrast, muted earthy tones, premium fashion editorial photography, unposed spontaneous moment, exceptionally realistic details.
+
+No text, no watermark, no artificial beauty filters, no exaggerated facial features.
+```
+
+</details>
+
+By [@harboriis](https://x.com/harboriis) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-957.md) (CC-BY-4.0) · [Original post](https://x.com/harboriis/status/2131742490143400151) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare back-seat selfies at night
 
 <img src="https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg" alt="Compare back-seat selfies at night" width="420">
@@ -493,6 +777,31 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 
 By [@RezAIT00](https://x.com/RezAIT00) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-a-miniature-city-inside-a-pocket-watch-u204.md) (CC-BY-4.0) · [Original post](https://x.com/RezAIT00/status/2130350139990511650) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Riverboat portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/dd6aae9f-646824.jpg" alt="Riverboat portrait" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an extremely photorealistic candid lifestyle photograph of a beautiful young East Asian woman sitting inside a small old wooden boat floating on a peaceful countryside river.
+Character: A young East Asian woman with naturally fair skin, soft delicate facial features, warm brown eyes, a small nose, rosy natural lips and a genuine cheerful smile. She has shoulder-length light chestnut-brown hair, casually styled with a slightly messy side part and a few loose strands framing her face.
+Outfit: An oversized deep burgundy-red long-sleeve sweatshirt layered underneath light-wash blue denim overalls. A delicate thin necklace around her neck. Casual, youthful countryside fashion.
+Pose: She is sitting comfortably on the boat seat, tilting her head playfully toward one shoulder, smiling naturally with her eyes slightly squinted. One hand gently rests against her cheek while the other arm stays relaxed near her body. Her posture should feel spontaneous rather than professionally posed.
+Environment: A real peaceful countryside river surrounded by dense green vegetation, tall grasses and distant trees. Calm water with natural reflections. An old small wooden boat with slightly worn white-painted interior and visible wooden edges.
+Photography: An authentic spontaneous photograph taken by a friend using an ordinary modern smartphone. Slight handheld camera movement, imperfect framing, naturally occurring motion blur, realistic background depth, subtle autofocus imperfections and soft evening daylight. The image should feel like a genuine personal travel memory, not a commercial photoshoot.
+Realism and Detail: Extremely realistic human anatomy, natural facial asymmetry, visible skin pores, fine baby hairs, individual hair strands, authentic fabric folds, realistic denim texture, natural hands and fingers, believable water reflections and genuine environmental lighting.
+Color grading: Soft natural colors, slightly muted greens, realistic skin tones, gentle nostalgic countryside atmosphere.
+Important: Make it look like a real unedited photograph captured in everyday life. Avoid artificial AI beauty, overly perfect facial features, plastic skin, excessive sharpening, CGI, illustration, cinematic artificial lighting, exaggerated bokeh, distorted hands, extra fingers, text and watermarks.
+```
+
+</details>
+
+By [@Aqsahere_](https://x.com/Aqsahere_) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-929.md) (CC-BY-4.0) · [Original post](https://x.com/Aqsahere_/status/2131726904755646824) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare twilight portraits at the author’s stated per-image cost
 
 <img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="Compare twilight portraits at the author’s stated per-image cost" width="420">
@@ -548,6 +857,33 @@ Create four separate portrait 4:5 versions of this workflow graphic, not a colla
 </details>
 
 By [@MyPassion_M9T](https://x.com/MyPassion_M9T) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-810.md) (CC-BY-4.0) · [Original post](https://x.com/MyPassion_M9T/status/2131472633783029959) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Three-photo vertical collage
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d0db0ae-224179.jpg" alt="Three-photo vertical collage" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a beautiful 3-photo vertical collage using the three reference images. Preserve the same girl’s identity, natural appearance, body proportions, hairstyle, hands, rings and realistic photography style.
+
+Photo 1 – Main photograph: A candid outdoor portrait of the girl sitting beside a beautiful stone fountain in a peaceful garden, covering her face playfully with both hands. Change her maroon sweater into a cozy oversized BLACK knitted sweater with long sleeves. Keep the natural sunlight, greenery and fountain background.
+
+Photo 2 – Jewellery close-up: An aesthetic close-up of her neck, dark hair and black knitted sweater. Replace the original crown pendant with a delicate, tiny SILVER HEART-SHAPED pendant on a fine silver chain. Keep the necklace realistic and elegant.
+
+Photo 3 – Outfit detail: A top-down aesthetic photograph of her hand holding a small white flower, showing her silver rings and black sweater sleeves. Change the original jeans into relaxed, oversized BAGGY BLUE DENIM JEANS and retain simple white sneakers.
+
+Collage design: Three photographs arranged in a stylish Pinterest-inspired editorial collage, one larger main image and two smaller detail photographs. Soft natural lighting, subtle film grain, authentic camera photography, muted colours, beautiful textures and clean spacing.
+
+Keep the black sweater and baggy jeans consistent across all photographs. Do not change the girl’s identity or introduce extra accessories. No artificial-looking skin, no cartoon effects, no unnecessary text. High-resolution 9:16 wallpaper.
+```
+
+</details>
+
+By [@Naiknelofar788](https://x.com/Naiknelofar788) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-931.md) (CC-BY-4.0) · [Original post](https://x.com/Naiknelofar788/status/2131767735789224179) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare four models for UGC-style portrait realism
 
@@ -834,6 +1170,21 @@ By [@jeff_brito](https://x.com/jeff_brito) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 By [@nansolooo](https://x.com/nansolooo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-826.md) (CC-BY-4.0) · [Original post](https://x.com/nansolooo/status/2131436501519176075) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Paris by coordinates
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/4250f7af-465760.jpg" alt="Paris by coordinates" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a realistic photograph at 48.8584° N, 2.2945° E, May 6, 1889, 14:00 hours.
+```
+
+</details>
+
+By [@asd03521822](https://x.com/asd03521822) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-943.md) (CC-BY-4.0) · [Original post](https://x.com/asd03521822/status/2131814172568465760) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Winter Café Portrait Lighting Comparison
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130700561976844799/image-1.jpg" alt="Winter Café Portrait Lighting Comparison" width="420">
@@ -990,6 +1341,43 @@ Portrait shot on 35mm color negative film of a South Asian woman in her twenties
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-window-film-portrait) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Night street portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/020af45d-083115.jpg" alt="Night street portrait" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
+Create a candid paparazzi-style night photograph of me in 4:5 portrait format, framed from the waist up, as if a photographer caught me on a night out.
+Camera and film: shot on a 35mm point-and-shoot film camera with a 35mm lens, Kodak Portra 400 colour, visible fine film grain, slightly soft focus, a slight tilt to the frame and imperfect off-centre snapshot framing.
+Lighting: one hard direct on-camera flash aimed straight at me. I am lit brightly and evenly from the front, with a crisp dark shadow just behind me and fast light falloff, so the background stays dark. No studio lighting, no softbox, no rim light, no coloured gels.
+Skin and detail: real unretouched skin with visible pores, natural texture and a slight shine on the forehead, nose and cheekbones from the flash. A few stray flyaway hairs. Natural creases and wrinkles in the clothes. Sharp catchlight from the flash in both eyes.
+Background: night-time, dark and slightly out of focus, with blurred lights behind me in red, green, amber and white, and a little motion blur in the background only. No readable signs, logos or text anywhere.
+Mood: relaxed, confident and caught in the moment, looking into the lens, like a fashion magazine party photo or a celebrity street snap.
+Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
+```
+
+</details>
+
+By [@weiinberg](https://x.com/weiinberg) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-934.md) (CC-BY-4.0) · [Original post](https://x.com/weiinberg/status/2131745185940083115) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Chang’an by coordinates
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/12dafdc6-124946.jpg" alt="Chang’an by coordinates" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic 35mm film photo at 34.2658° N, 108.9540° E, October 15, 742 CE, 17:30, natural film grain.
+```
+
+</details>
+
+By [@Kkvsb6](https://x.com/Kkvsb6) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-944.md) (CC-BY-4.0) · [Original post](https://x.com/Kkvsb6/status/2131728517088124946) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Head chef in a busy kitchen
 
@@ -1322,6 +1710,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Variable-based fashion shot in a brutalist interior | [@Dav338876](https://x.com/Dav338876) | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Dav338876/status/2130535701351686175) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0031) |
 | Leaf stomata under a microscope | Google DeepMind | Photography & portraits case using svg - see the original for the full prompt. | [Original post](https://lh3.googleusercontent.com/7Ze3KegG2k-pTxXQopuQesFrsoF41Hkz2G5ngUeKUYfL176lQ4tBFWYHAKAj4MMnKKmc5LPx4AcrvaRZppkeLsZMcPnON-mm_lcUOSzfgG3Mg_DG=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/leaf-stomata.md) |
 | High-Speed Golden-Hour Barrel Wave | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/23-surfer-barrel-wave-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-23-surfer-barrel-wave.md) |
+| Gothic jewellery campaign ear close-ups | [@genevieve__h](https://x.com/genevieve__h) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/genevieve__h/status/2131408068235677817) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0058) |
 | Cobalt and orange fashion editorial | 数字生命卡兹克 | Photography & portraits case using hex-lock - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E4%B8%80%E5%BC%A0%E5%85%B7%E6%9C%89%E6%9E%81%E7%AB%AF%E8%89%B2%E5%BD%A9%E6%8E%A7%E5%88%B6%E7%9A%841970%E5%B9%B4%E4%BB%A3%E5%85%88%E9%94%8B%E6%97%B6%E8%A3%85%E5%B9%BF) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cobalt-orange-fashion.md) |
 | A model at a café terrace | @Ghostaisystems | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Ghostaisystems/status/2130394231827222575) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cafe-terrace-portrait.md) |
 | Vacation photo roll that never happened | [@nicdunz](https://x.com/nicdunz) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/nicdunz/status/2130399516712903018) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nicdunz-nano-banana-3-vacation-roll-2130399516712903018.md) |

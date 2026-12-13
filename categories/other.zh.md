@@ -21,6 +21,49 @@ Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın
 
 作者 [@ozansihay](https://x.com/ozansihay) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/check-hands-holding-two-cups-while-pouring-a-third-c102.md) (CC-BY-4.0) · [原帖](https://x.com/ozansihay/status/2130335900798222386) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Seven shots from one reference
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c6818f61-007561.gif" alt="Seven shots from one reference" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Gemini Nano Banana 3の画像生成・編集能力（特にキャラクター一貫性）の凄さがひと目で伝わる、X投稿向けの映画予告編風動画（16:9・1920×1080・30fps・約30秒）を制作してください。
+
+【テーマ】
+「たった1枚のキャラクター画像から、映画を作ってみた。」
+
+【企画・素材生成のルール】
+- 画像・動画・音声の素材はすべてゼロから生成し、主人公のデザイン・世界観・ストーリー・架空の映画タイトルもすべて任せる。
+- 主人公は、角度や表情が変わっても「確実に同一キャラクター」と一目で認識できる強い視覚的特徴（シルエット、配色、身につける小物、発光・質感など3〜5点の明確なアンカー要素）を持つオリジナルキャラクターにすること。
+- 最初に中立なスタジオ背景で主人公の基準画像（16:9）を1枚だけ生成し、続く全7シーンは必ずその基準画像を直接参照してNano Banana 3で生成すること（前シーンからの数珠つなぎ編集は避け、全カットで顔・体型・服装・小物を維持する）。
+- 7シーンすべてでカメラアングル（アップ・背面ワイド・ローアングル・横トラッキング・ダッチアングル・煽り・横顔）、表情、ポーズ、時間帯・照明を大胆に変え、劇場版アニメ映画のワンシーンのような映像美にすること。
+- 別の動画生成AI（Veo等）は使わず、Nano Banana 3で実際に生成した静止画のみをプログラム編集（FFmpeg/Python等）で滑らかに動かして動画化すること。
+
+【タイムライン構成（計30〜31秒）】
+1. 0〜3.5秒（フック）：基準画像を緩やかにズームイン。左上に控えめな「REFERENCE IMAGE | Gemini Nano Banana 3」バッジ、中央下にテロップ「たった1枚のキャラクター画像から、」→「映画を作ってみた。」を表示。
+2. 3.5〜6.5秒（紹介）：物語の始まり・主人公の目覚めをミディアムクローズアップで見せる。
+3. 6.5〜10.5秒（旅立ち）：背面〜斜め後ろの超ワイド構図で壮大な世界へ踏み出すカット（緩やかなプルアウト＋パン）。
+4. 10.5〜15.5秒（冒険）：雰囲気の異なる2つの冒険カット（幻想的な静のカット＋躍動的な動のカット）をテンポよく繋ぐ。
+5. 15.5〜20秒（危機）：激しい嵐や巨大な脅威に直面するカット。カットイン直後にカメラの衝撃シェイクと微細なフラッシュ演出を入れる。
+6. 20〜24.5秒（クライマックス）：閃光トランジションから一気に希望が爆発する煽り構図。感情を動かす一言テロップを重ねる。
+7. 24.5〜27.5秒（余韻）：静かな夜明けや再生を象徴する穏やかなカット（テロップなし・余韻重視）。
+8. 27.5〜31秒（タイトルカード）：余韻カットを暗くぼかした背景に光の粒子を漂わせ、架空の日本語映画タイトル・英語サブタイトル・下部に「All visuals generated from 1 character image with Gemini Nano Banana 3」のクレジットを表示してフェードアウト。
+
+【デザイン・音声】
+- テロップは明朝体（Noto Serif CJK等）＋柔らかなドロップシャドウ＋画面下部の控えめな暗幕グラデーションで映画予告編らしい品格を保つこと。
+- 静かなピアノ導入→冒険のオーケストラ高揚→危機のドロップ→壮大なクライマックス→静かな余韻の起承転結を持つインストBGMを用意し、日本語ナレーションと場面転換の効果音（チャイム、衝撃の低音、ライザー、クライマックスの閃光音）を合わせ、ナレーション中はBGMを自動ダッキングすること。
+
+【進め方・納品】
+- 途中確認や素材提供の依頼は不要。企画・画像生成・動画編集・音声ミックス・主要フレームの目視品質確認まで一貫して行うこと。
+- 完成動画はチャットに提示したうえで、Googleドライブのマイドライブ直下にもHD版MP4を保存し、リンクと保存先パスを提示すること（Xへの投稿自体は不要）。
+```
+
+</details>
+
+作者 [@nikopo545](https://x.com/nikopo545) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-899.md) (CC-BY-4.0) · [原帖](https://x.com/nikopo545/status/2131865192506007561) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Batch-generate varied images with one instruction
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130829856426561640/image-1.jpg" alt="Batch-generate varied images with one instruction" width="420">
@@ -35,6 +78,22 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 </details>
 
 作者 [@Suzukiphill](https://x.com/Suzukiphill) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-446-batch-generate-varied-images-with-one-instruction.md) (CC-BY-4.0) · [原帖](https://x.com/Suzukiphill/status/2130829856426561640) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Change only the pose
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/30c5b3cb-813957.jpg" alt="Change only the pose" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付画像と同じ人物・同じ絵柄・同じ服・同じメガネで、ポーズだけを【納得してうなずいている】に変えて。
+入れないもの：ネックレス、文字、ロゴ、小物
+```
+
+</details>
+
+作者 [@yuuu_lazylife](https://x.com/yuuu_lazylife) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-949.md) (CC-BY-4.0) · [原帖](https://x.com/yuuu_lazylife/status/2131694470395813957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Count seven Turkish coffee cups and check their positions
 
@@ -231,6 +290,21 @@ Studio headshot for a professional profile page. A Black woman in her forties wi
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#studio-headshot-rust-blazer) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Cat jump motion reference
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/1a69a0d2-503387.gif" alt="Cat jump motion reference" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+猫がテーブルの上にジャンプして乗るgif動画ください
+```
+
+</details>
+
+作者 [@megyo9](https://x.com/megyo9) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-923.md) (CC-BY-4.0) · [原帖](https://x.com/megyo9/status/2131751555678503387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Test hand poses and mirrors across two models
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707394565116224/image-1.jpg" alt="Test hand poses and mirrors across two models" width="420">
@@ -261,6 +335,36 @@ Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
 
 作者 [@albertocardenas](https://x.com/albertocardenas) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md) (CC-BY-4.0) · [原帖](https://x.com/albertocardenas/status/2131468368284709149) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Switch off one lantern
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03ae6f17-877016.gif" alt="Switch off one lantern" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+赤いちょうちんの灯りだけ消して。ほかは何も変えないで。
+```
+
+</details>
+
+作者 [@AI_bakuchi](https://x.com/AI_bakuchi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-950.md) (CC-BY-4.0) · [原帖](https://x.com/AI_bakuchi/status/2131879360042877016) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Curupira foot direction
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/aec74660-703117.jpg" alt="Curupira foot direction" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+desenhe o curupira, MANTENHA OS PÉS INVERTIDOS.
+```
+
+</details>
+
+作者 [@nardeli03](https://x.com/nardeli03) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-920.md) (CC-BY-4.0) · [原帖](https://x.com/nardeli03/status/2131881009788703117) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Aurora gradient phone wallpaper
 
 <img src="https://banana3.pro/prompts/aurora-gradient-phone-wallpaper.webp" alt="Aurora gradient phone wallpaper" width="420">
@@ -275,6 +379,21 @@ Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like col
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#aurora-gradient-phone-wallpaper) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Salvador in 1926
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03b5c068-423620.jpg" alt="Salvador in 1926" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 hours.
+```
+
+</details>
+
+作者 [@everaldoSRN](https://x.com/everaldoSRN) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-945.md) (CC-BY-4.0) · [原帖](https://x.com/everaldoSRN/status/2131766029743423620) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Futuristic city inside a glass bottle (thinking levels)
 

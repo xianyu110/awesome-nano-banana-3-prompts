@@ -315,6 +315,68 @@ Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of th
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#surface-normals) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-43) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four diagrams from notes
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9205adaf-682952.jpg" alt="Four diagrams from notes" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+以下の業務メモをもとに、新入社員でも営業活動の流れをひと目で理解できるフローチャートを画像として作成してください。
+
+（業務メモ）
+新規問い合わせが入ったら、会社名・担当者・相談内容を確認して、1営業日以内に初回連絡する。
+ヒアリングでは現状の課題、予算、導入希望時期、決裁者を確認。導入意欲が高ければ提案資料と見積書を作成。
+まだ検討段階の場合は、導入事例やお役立ち資料を定期的に送付して関係を維持する。
+商談後は顧客の反応を確認し、契約が決まれば契約手続きと導入支援を進める。
+契約に至らなかった場合は理由を記録し、再提案できる時期を営業チーム内で共有する。
+
+（図解の構成）
+・タイトルは「新規顧客への営業フロー」
+・左から右に業務が進むフローチャート形式
+・各工程をボックスと矢印でつなぐ
+・判断が必要な箇所はひし形で表現する
+・導入意欲の高さと契約成立の有無による分岐をわかりやすく表現する
+・各工程に電話、資料、商談、契約書などのアイコンを配置する
+・「1営業日以内」などの重要な情報は強調する
+・長い文章は短い見出しと補足説明に整理する
+
+（デザイン）
+・横長16:9の高解像度画像
+・白背景、ネイビーとブルーを基調とした配色
+・判断箇所はオレンジ、契約成立はグリーンで強調
+・日本企業のビジネス資料に適した洗練されたデザイン
+・シンプルで統一感のあるフラットアイコン
+・太めの日本語ゴシック体を使用
+・タイトルは上部に大きく配置
+・余白を十分に確保し、文字は大きく読みやすくする
+・過度な装飾や立体表現、写真は使用しない
+
+（注意事項）
+・元のメモの内容を正確に反映し、記載のない情報は追加しないでください。
+・矢印の向きや分岐の関係に矛盾がないようにしてください。
+```
+
+</details>
+
+By [@shota7180](https://x.com/shota7180) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-924.md) (CC-BY-4.0) · [Original post](https://x.com/shota7180/status/2131679212226682952) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Interactive jewelry fitting
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/bd942c30-655565.gif" alt="Interactive jewelry fitting" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Side-angle luxury haute joaillerie campaign photograph (16:9): a graceful bare female left hand and forearm entering horizontally from the left, resting gently in profile on a textured warm beige travertine stone plinth tabletop in the lower third of the frame. Soft sunlit plaster gallery wall in the background with shallow depth-of-field bokeh. Clean bare skin, zero rings or bracelets, natural soft directional daylight, editorial luxury aesthetic.
+```
+
+</details>
+
+By [@SuiHuiJi](https://x.com/SuiHuiJi) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-856.md) (CC-BY-4.0) · [Original post](https://x.com/SuiHuiJi/status/2131693694969655565) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Instance segmentation: color-coded corn kernels
 
 <img src="../images/093cc88e59.webp" alt="Instance segmentation: color-coded corn kernels" width="420">
@@ -376,6 +438,21 @@ By [@GoranMitic](https://x.com/GoranMitic) · Source [EvoLinkAI/Awesome-Nano-Ban
 </details>
 
 By [@akokoi1](https://x.com/akokoi1) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/build-a-browser-dungeon-game-with-generated-assets.md) (CC-BY-4.0) · [Original post](https://x.com/akokoi1/status/2130520010221355298) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Six lights in a claw machine
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e4bc086a-319501.gif" alt="Six lights in a claw machine" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+用链接里免费的 Nano Banana 3 生成一张电影级写实的深夜抓娃娃机照片，橘猫藏在玩偶中，设置六个独立光源。以原图为基准，分别生成只关闭其中一盏灯的六张图片，保持其他像素不变，再生成深度图和法线图。用 Python 对齐图片并在线性空间差分提取六个独立光层，通过 three.js WebGPU 实现逐灯开关、多色光球拖动、实时反射、光层拆解和原图对比，最终交付可交互网页
+```
+
+</details>
+
+By [@Astronaut_1216](https://x.com/Astronaut_1216) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-860.md) (CC-BY-4.0) · [Original post](https://x.com/Astronaut_1216/status/2131765878031319501) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Dense Japanese diagrams
 
@@ -501,12 +578,16 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Case | Author | About | Links |
 |---|---|---|---|
 | Step-by-step mushroom pasta recipe infographic | [@egeberkina](https://x.com/egeberkina) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
+| 施工至观景台的东京塔 | [@Preda2005](https://x.com/Preda2005) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Preda2005/status/2130798600330649670) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e59e2436/README.md) |
 | How an LLM Predicts the Next Word | @halshin (hal-shin) | Infographics, UI & diagrams case using svg, text-render - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |
 | Web-grounded "Bean to Bar" process slide | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using 8k, search-grounding, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0024) |
 | Localize every label on a slide into Spanish | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Infographics, UI & diagrams case using text-render - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#localization) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0023) |
+| 蓝图上的在建东京晴空塔 | [@Preda2005](https://x.com/Preda2005) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Preda2005/status/2130792725008249204) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1b451c3e/README.md) |
+| 银白模块化音频插件界面 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2131041596648935622) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-06d991c3/README.md) |
 | 19th-Century Natural History Plate | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/18-jellyfish-lithograph-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-18-jellyfish-lithograph.md) |
 | Exact Counting & Color-Binding Tabletop | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/13-spatial-counting-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-13-spatial-counting.md) |
 | 烫金认证徽章的超微距 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2130392134268203493) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-801bb2c2/README.md) |
+| 绿柄不锈钢细嘴壶概念图 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2131158061243105457) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2577ecb5/README.md) |
 | 办公室对话的 180 度反打镜头 | [@ThePromptGeek](https://x.com/ThePromptGeek) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/ThePromptGeek/status/2130370182401184136) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c399ace8/README.md) |
 | 森林巨型手机上的微缩人物（短发） | [@MrDasCreates](https://x.com/MrDasCreates) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/MrDasCreates/status/2130369406140391540) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c47594a/README.md) |
 | Nano Banana 3 summarizes its own launch blog as a feature map | [@fofrAI](https://x.com/fofrAI) | Infographics, UI & diagrams case using text-render - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2130348639533092909) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fofr-nano-banana-3-blog-summary-2130348639533092909.md) |
@@ -520,4 +601,5 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Jet engine cutaway (3D + engineering knowledge) | neshath | Infographics, UI & diagrams case using hex-lock, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
 | 3-Turn Interior Staging Sequence + Final 4K Upscale Discipline | @roosnewsletter | Infographics, UI & diagrams case using upscale - see the original for the full prompt. | [Original post](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
 | Radial editorial atlas with routed callouts | [@Gdgtify](https://x.com/Gdgtify) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131140398840234369) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046) |
+| 金色圣诞挂球里的灰猫 | [@googlejapan](https://x.com/googlejapan) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/googlejapan/status/2131252639505547443) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4ba06132/README.md) |
 | Chinese textbook page for the poem "Shu Dao Nan" | [@Miku_010603](https://x.com/Miku_010603) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/Miku_010603/status/2130301582290161976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0033) |
