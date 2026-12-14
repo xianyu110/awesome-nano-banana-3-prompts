@@ -4,6 +4,37 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
+### 广角直闪抓拍·跃起的虎斑猫
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small room.
+
+WOMAN: A woman in her twenties with a small oval face, almond-shaped light brown eyes with soft double eyelids, straight thin brows, a slim straight nose, full lips with a natural rosy tint. Short, layered, chin-length bob in soft dark brown, flung hard toward the left side of the frame, strands separated and frozen mid-motion by the flash, a few flyaway strands standing up from the crown. She leans in close to the camera from the bottom edge of the frame, head tilted slightly forward, chin lowered, eyes looking straight into the lens. A deadpan, slightly sultry blank expression, lips closed and relaxed in a soft pout, heavy-lidded eyes. Small sparkling stud earrings. A fitted black sleeveless turtleneck top in a fine knit, with a high folded collar covering her neck and collarbones, leaving her shoulders bare. Only her head, turtleneck-covered neck, and bare shoulders are in frame.
+
+CAT: A chubby brown tabby cat with dark mackerel stripes and a pale cream belly, caught at the peak of a jump in the upper right of the frame, level with her head or slightly higher, a little farther from the camera than she is. Its belly faces the camera, all four legs are flung outward with toes spread and claws slightly out, and the tail hangs straight down. Its ears are up and its wide-open eyes, with large dark pupils, stare into the lens. Its mouth is open, with a pink tongue visible. Dense, individual fur strands, slightly ruffled by the jump, and whiskers catching the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest; the word "NEKO" is engraved into the metal in recessed letters, the cut grooves catching the flash.
+
+COMPOSITION: Her face sits left of center in the lower half of the frame, cropped at the upper chest; the airborne cat fills the upper right. Behind them is a plain off-white painted ceiling and the corner where it meets the upper walls, with a simple molding line. The ceiling edges bend slightly from wide-angle distortion. Deep focus, so her face and the cat are both sharp.
+
+LIGHTING: A single hard, direct flash from the camera, positioned slightly to the right of the lens, freezing the flying hair and the jumping cat. Flat, frontal light on her face with crisp specular highlights on the tip of her nose, her lips and her earrings. The cat casts a hard, dark shadow onto the wall behind it, offset to the left. The flash falls off toward the edges, darkening the corners and the lower left of the frame; the room beyond the flash's reach goes grey.
+
+SKIN: ultra-realistic bare skin, visible pores, subtle freckles, natural skin luminance, dewy texture, uneven skin tone, natural flush on cheeks, no retouching, no AI smoothing, no plastic skin, authentic skin imperfections.
+
+COLOR: Cool, neutral white balance, muted and slightly desaturated colors, a grey-white ceiling, soft contrast, the tonal feel of a film flash snapshot.
+
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motion blur on the cat, no watermark, no text other than "NEKO" on the tag.
+```
+
+</details>
+
+作者 [@aChow_hz](https://x.com/aChow_hz) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1071.md) (CC-BY-4.0) · [原帖](https://x.com/aChow_hz/status/2132133194778497434) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 土耳其茶馆倒茶手部特写
 
 <img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="土耳其茶馆倒茶手部特写" width="420">
@@ -78,6 +109,21 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 </details>
 
 作者 [@Suzukiphill](https://x.com/Suzukiphill) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-446-batch-generate-varied-images-with-one-instruction.md) (CC-BY-4.0) · [原帖](https://x.com/Suzukiphill/status/2130829856426561640) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Maximalist raccoon
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg" alt="Maximalist raccoon" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
+```
+
+</details>
+
+作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Change only the pose
 
@@ -320,6 +366,21 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 作者 [@Solivagant7777](https://x.com/Solivagant7777) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-249-test-hand-poses-and-mirrors-across-two-models.md) (CC-BY-4.0) · [原帖](https://x.com/Solivagant7777/status/2130707394565116224) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Toy material test
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg" alt="Toy material test" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
+```
+
+</details>
+
+作者 [@doodlestein](https://x.com/doodlestein) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1082.md) (CC-BY-4.0) · [原帖](https://x.com/doodlestein/status/2131894050793853298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### History from coordinates
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg" alt="History from coordinates" width="420">
@@ -460,6 +521,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | First Arena-routed Nano Banana 3 output | [@fayequepeerzade](https://x.com/fayequepeerzade) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/fayequepeerzade/status/2130139435329331537) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537.md) |
 | Change one thing, keep the rest | kibovrwa | 更多案例案例，完整提示词见原文。 | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#3-change-one-thing-keep-the-rest) |
 | Nano Banana 3 独房入室前 https://t.co/Blmikgp1ZR | [@AiPrison](https://x.com/AiPrison) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/AiPrison/status/2130556952589803612) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-803612.md) |
+| Pixel study-room scene with depth and occlusion | [@Cayden970207](https://x.com/Cayden970207) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/Cayden970207/status/2132164349829738788) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pixel-study-room-nano-banana-3.md) |
 | NEW Nano Banana3のお試し | [@shimadauro](https://x.com/shimadauro) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/shimadauro/status/2130495146332745820) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/shimadauro-nano-banana-3-745820.md) |
 | Official Nano Banana 3 intro reel | [@NanoBanana](https://x.com/NanoBanana) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/NanoBanana/status/2130347878157889653) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nanobanana-nano-banana-3-intro-2130347878157889653.md) |
 | Search-query graphic from a YouTube video | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 更多案例案例，涉及 搜索增强，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |

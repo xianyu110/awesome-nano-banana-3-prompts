@@ -105,6 +105,37 @@ A photorealistic image of an ultra-detailed sculpture of the subject in image ma
 
 作者 [umesh_ai](https://x.com/umesh_ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#carved-polished-marble-sculpture-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Cyberpunk sprite walk cycle
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif" alt="Cyberpunk sprite walk cycle" width="420">
+
+`HEX 锁色` `图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Redesign the pixel-art character in Image 1 into a brand-new original character while
+preserving Image 1's EXACT pixel craftsmanship, exact virtual pixel block size, exact
+head-to-body ratio, exact 1px closed dark colored outline, exact 4-tone shading style,
+and exact eye rendering style.
+
+NEW CHARACTER DESIGN:
+- Role / Theme: <e.g., silver-haired cyber-alchemist girl / fiery red-robed spear warrior>.
+- Hair & Accessories: <hairstyle, hair color, hairpin/hat/scarf>.
+- Outfit & Palette (3-4 signature colors): <layered outfit details & boots>.
+- Camera & Pose: Keep the exact same standing angle and compact silhouette as Image 1.
+
+STRICT RULES:
+- <COPY EXACT FACE BUDGET FROM TABLE BELOW>.
+- 100% flat solid pure magenta (#FF00FF) background.
+- ZERO ground shadow, ZERO anti-aliasing, ZERO blur, ZERO text or labels, crisp square pixel blocks.
+```
+
+</details>
+
+作者 [@cayden970207](https://github.com/cayden970207) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1095.md) (CC-BY-4.0) · [原帖](https://github.com/cayden970207/nb3-pixel-character-craft) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Six-layer side scroller
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b87e51a4-013435.gif" alt="Six-layer side scroller" width="420">
@@ -165,6 +196,23 @@ Make a simple but stylish graphic of last night's Arsenal game in the Champion's
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-56) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Paper plane over Andean rooftops
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg" alt="Paper plane over Andean rooftops" width="420">
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Separa este paisaje con Nano Banana 3 en cinco capas para un juego 2D. De atrás hacia delante: cielo con sol y nubes, cordillera lejana, colinas cercanas, pueblo con cúpulas y tejados del primer plano. Entrega cinco PNG independientes alineados, con el mismo lienzo 16:9. Fondo completo y transparencia real en las demás capas. Rellena lo que estaba tapado. Sin collage, sin texto y sin cambiar el estilo.
+```
+
+</details>
+
+作者 [@dbanegasl](https://github.com/dbanegasl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1096.md) (CC-BY-4.0) · [原帖](https://github.com/dbanegasl/banegasdev-viento-de-papel) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 地下神庙像素冒险场景
 
@@ -336,4 +384,5 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
+| SNES-style pixel village brought to life as a game | [@lucianlamp](https://x.com/lucianlamp) | 游戏素材与 Live2D案例，完整提示词见原文。 | [原帖](https://x.com/lucianlamp/status/2132212525165064536) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/snes-pixel-village-game-engine.md) |
 | Pokémon HG/SS-style overworld tileset / sprite sheet | [u/Reasonable_Tea_1229 (image); prompt by commenter u/maxneuds](https://www.reddit.com/user/Reasonable_Tea_1229) | 游戏素材与 Live2D案例，完整提示词见原文。 | [原帖](https://www.reddit.com/r/GeminiAI/comments/1yg3ixx/nano_banana_3_seems_great/) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-70) |

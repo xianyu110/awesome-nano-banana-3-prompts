@@ -38,6 +38,21 @@ Flat vector illustration for a website hero section: a bright co-working space w
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Isometric balcony
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create Isometric view from my queesntown balcony pano
+```
+
+</details>
+
+By [@NekDenis](https://x.com/NekDenis) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1078.md) (CC-BY-4.0) · [Original post](https://x.com/NekDenis/status/2132020806805000571) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Storybook hedgehog picnic
 
 <img src="https://banana3.pro/prompts/storybook-hedgehog-picnic.webp" alt="Storybook hedgehog picnic" width="420">
@@ -243,7 +258,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 
 | Case | Author | About | Links |
 |---|---|---|---|
-| A desert snake on rippled sand | @aditya4f | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/aditya4f/status/2130361532446081089) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-desert-snake-on-rippled-sand.md) |
+| A desert snake on rippled sand | @aditya4f | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/aditya4f/status/2130361532446081089) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-desert-snake-on-rippled-sand.md) |
 | Extraterrestrial imperial capital in the desert | [@Alin_Reaper05](https://x.com/Alin_Reaper05) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Alin_Reaper05/status/2131010870956404897) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038) |
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | Miniature suburban neighborhood at golden hour | [@RockGrokAI](https://x.com/RockGrokAI) | 3D, isometric & illustration case using 8k - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |

@@ -419,6 +419,23 @@ Industrial product design exploded-view technical diagram of an aero-EV carbon-f
 
 By [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Food in four panels
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="Food in four panels" width="420">
+
+`layers` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Low-poly lake and cabin scene
 
 <img src="https://banana3.pro/prompts/low-poly-lake-cabin.webp" alt="Low-poly lake and cabin scene" width="420">
@@ -507,23 +524,6 @@ Product design, object or vehicle with material accents, exploded view diagram, 
 </details>
 
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Food in four panels
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="Food in four panels" width="420">
-
-`layers`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
-```
-
-</details>
-
-By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)
 
@@ -674,6 +674,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | An isolated figure from a layered landscape | Google DeepMind | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://deepmind.google/models/nano-banana/nano-banana-3/#transparency-and-layers-canvas) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/extracted-figure-layer.md) |
 | "LAUNCH" poster → registered layers with hidden letters restored | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Layer decomposition case using layers - see the original for the full prompt (needs a reference image). | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-19) |
 | Six-layer apartment living room decomposition with RGBA cutouts | Google Cloud | Layer decomposition case using layers, mask, transparent - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-living-room-layers.md) |
+| LIPO AURA 脂质体精华广告首屏 | [@tas_buppan](https://x.com/tas_buppan) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/tas_buppan/status/2130676710354059674) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-711676e1/README.md) |
 | Empty Room → Warm Japandi Living Room | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/29-staging-japandi-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-29-staging-japandi.md) |
 | 白色旗袍回眸自拍 | [@dannywayli](https://x.com/dannywayli) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/dannywayli/status/2130569483689603574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5172a23/README.md) |
 | Surgical Hardware Color & OLED Text Edit | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/26-edit-synth-hardware-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-26-edit-synth-hardware.md) |
@@ -695,6 +696,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nick Knight–style editorial portrait, then split into layers | [@ximanuki](https://x.com/ximanuki) | Layer decomposition case using layers - see the original for the full prompt. | [Original post](https://x.com/ximanuki/status/2130356721843573015) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-14) |
 | Identity-Locked Wardrobe & Eyeglasses Edit | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/27-edit-portrait-wardrobe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-27-edit-portrait-wardrobe.md) |
 | A lavender record sleeve with Instrument Serif lettering | Google DeepMind | Layer decomposition case using layers, mask, text-render - see the original for the full prompt. | [Original post](https://deepmind.google/models/nano-banana/nano-banana-3/#color-and-font-control) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lavender-record-sleeve.md) |
+| 透明玻璃 PlayStation 5 主机 | [@egeberkina](https://x.com/egeberkina) | Layer decomposition case using hex-lock, layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/egeberkina/status/2130610035050901701) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5eafbc04/README.md) |
 | A cold brew poster in four aligned layers | 数字生命卡兹克 | Layer decomposition case using layers, mask, transparent - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
 | Composition-Locked Photo → Ukiyo-e Woodblock Print | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-42-style-transfer-ukiyoe.md) |
 | 1980s House → Pacific Northwest Modern Remodel | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/31-staging-house-exterior-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-31-staging-house-exterior.md) |

@@ -419,6 +419,23 @@ Industrial product design exploded-view technical diagram of an aero-EV carbon-f
 
 作者 [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#industrial-product-exploded-view-component-disassembly) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 四道亚洲名菜的 AR 食材拆解图
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="四道亚洲名菜的 AR 食材拆解图" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Low-poly lake and cabin scene
 
 <img src="https://banana3.pro/prompts/low-poly-lake-cabin.webp" alt="Low-poly lake and cabin scene" width="420">
@@ -507,23 +524,6 @@ Product design, object or vehicle with material accents, exploded view diagram, 
 </details>
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 四道亚洲名菜的 AR 食材拆解图
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/179d1f0b-990087.jpg" alt="四道亚洲名菜的 AR 食材拆解图" width="420">
-
-`图层`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-2x2 grid, do this for 4 famous asian meals  scene: "AR Culinary Deconstruction" target_variable: "$DISH_NAME" environment: "Clean white studio, soft overhead softbox" physical_layer:   base: "Textured dark slate + clean white plate"   food: "Semantic inference: Separate primary ingredients of $ DISH_NAME"   actor: "1/12 scale plastic country of origin chef action figure posing with tools"   prop: "Background Menu box displaying completed $ DISH_NAME" digital_layer:   ui_type: "Frosted glass spatial UI cards"   ui_content: "Semantic inference: Flavor radar chart for $ DISH_NAME"   fx: "Floating flat graphic steam and herbs"
-```
-
-</details>
-
-作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-731.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131405647035990087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）
 
@@ -674,6 +674,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 从山地风景中拆出的独立人物图层 | Google DeepMind | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://deepmind.google/models/nano-banana/nano-banana-3/#transparency-and-layers-canvas) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/extracted-figure-layer.md) |
 | "LAUNCH" poster → registered layers with hidden letters restored | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-19) |
 | 室内客厅 6 层原生拆解与自动补全背景 | Google Cloud | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#layer-decomposition) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-living-room-layers.md) |
+| LIPO AURA 脂质体精华广告首屏 | [@tas_buppan](https://x.com/tas_buppan) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/tas_buppan/status/2130676710354059674) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-711676e1/README.md) |
 | 把空房间布置成温暖的日式北欧客厅 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/29-staging-japandi-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-29-staging-japandi.md) |
 | 白色旗袍回眸自拍 | [@dannywayli](https://x.com/dannywayli) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/dannywayli/status/2130569483689603574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5172a23/README.md) |
 | 只改合成器旋钮颜色和 OLED 屏幕文字 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/26-edit-synth-hardware-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-26-edit-synth-hardware.md) |
@@ -695,6 +696,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 液态铬与玻璃花瓣高定人像 | [@ximanuki](https://x.com/ximanuki) | 图层拆分案例，涉及 图层，完整提示词见原文。 | [原帖](https://x.com/ximanuki/status/2130356721843573015) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-14) |
 | 保留面部特征，替人像换装配眼镜 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/27-edit-portrait-wardrobe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-27-edit-portrait-wardrobe.md) |
 | 换成淡紫色与衬线字体的唱片封套 | Google DeepMind | 图层拆分案例，涉及 图层, 蒙版, 文字渲染，完整提示词见原文。 | [原帖](https://deepmind.google/models/nano-banana/nano-banana-3/#color-and-font-control) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lavender-record-sleeve.md) |
+| 透明玻璃 PlayStation 5 主机 | [@egeberkina](https://x.com/egeberkina) | 图层拆分案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/egeberkina/status/2130610035050901701) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5eafbc04/README.md) |
 | 冷萃咖啡海报的四个对齐图层 | 数字生命卡兹克 | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E5%B0%86%E8%BF%99%E5%BC%A0%E5%86%B7%E8%90%83%E5%92%96%E5%95%A1%E6%B5%B7%E6%8A%A5%E5%88%86%E8%A7%A3%E6%88%90%204%20%E4%B8%AA%E5%AF%B9%E9%BD%90%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%9B%BE) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/cold-brew-four-layers.md) |
 | 保留原照片构图，把拉面变成浮世绘木版画 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/42-style-transfer-ukiyoe-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-42-style-transfer-ukiyoe.md) |
 | 把 1980 年代住宅改成太平洋西北地区的现代民居 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/31-staging-house-exterior-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-31-staging-house-exterior.md) |

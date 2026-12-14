@@ -38,6 +38,21 @@ Flat vector illustration for a website hero section: a bright co-working space w
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Isometric balcony
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create Isometric view from my queesntown balcony pano
+```
+
+</details>
+
+作者 [@NekDenis](https://x.com/NekDenis) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1078.md) (CC-BY-4.0) · [原帖](https://x.com/NekDenis/status/2132020806805000571) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Storybook hedgehog picnic
 
 <img src="https://banana3.pro/prompts/storybook-hedgehog-picnic.webp" alt="Storybook hedgehog picnic" width="420">
@@ -243,7 +258,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
-| 波纹沙地上的蛇 | @aditya4f | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/aditya4f/status/2130361532446081089) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-desert-snake-on-rippled-sand.md) |
+| 波纹沙地上的蛇 | @aditya4f | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/aditya4f/status/2130361532446081089) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-desert-snake-on-rippled-sand.md) |
 | 金色沙漠中的外星帝国都城 | [@Alin_Reaper05](https://x.com/Alin_Reaper05) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Alin_Reaper05/status/2131010870956404897) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038) |
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | 黄金时刻的微缩郊区街区 | [@RockGrokAI](https://x.com/RockGrokAI) | 3D、等距与插画案例，涉及 8K，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |

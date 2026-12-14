@@ -4,6 +4,23 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
+### Relight a portrait with the cursor
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg" alt="Relight a portrait with the cursor" width="420">
+
+`深度/重打光` `图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Decompose this image into 5 separate full-canvas registered layers, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer). Return one image per layer, in this order: (1) the clean, fully inpainted studio background with the woman and all fabric removed; (2) only the long hair that falls behind her shoulders and back, completed where her body hid it, on a transparent background; (3) the woman herself with her face, the hair close to her head, neck, shoulders, both arms, the opaque black velvet gown with its silver crystal embroidery, stockinged legs and heels, with every sheer organza piece removed and everything behind it completed, on a transparent background; (4) only the sheer smoke-grey organza: both off-shoulder sleeves, the side drape and the trailing train, truly semi-transparent, on a transparent background; (5) only the long loose hair that falls in front of her body on the left side of the picture, with its fine flyaway strands, on a transparent background.
+```
+
+</details>
+
+作者 [@Druchiii](https://github.com/Druchiii) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1097.md) (CC-BY-4.0) · [原帖](https://github.com/Druchiii/one-image-alive) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 复古地图长出立体高架路：微缩移轴城市旅行海报
 
 <img src="../images/e20a92109f.webp" alt="复古地图长出立体高架路：微缩移轴城市旅行海报" width="420">
@@ -28,6 +45,50 @@ Aspect ratio 1:1.
 </details>
 
 作者 [SimplyAnnisa](https://x.com/SimplyAnnisa) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#miniature-tilt-shift-city-map-diorama-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Kyoto light switches
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif" alt="Kyoto light switches" width="420">
+
+`深度/重打光` `图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+1. IMAGES (Nano Banana 3, all the same size)
+- Hero: a night scene with exactly five to seven separate, nameable light sources and wet ground. Ask for no other lights anywhere, no bloom, no falling rain, no people, no legible text.
+- One edit per light, each branched fresh from the hero, never chained: "Turn off only [LIGHT]. It should be completely dark, including its glow and its reflections. Change nothing else."
+- Two lights side by side need three edits: left off, right off, both off.
+- "Convert this exact image into a camera-space surface normal map, pixel-aligned."
+- "Convert this exact image into a depth map, pixel-aligned, nearest white, farthest black."
+
+2. LIGHT LAYERS (linear light)
+- Trap: every edit redraws fine texture. Don't subtract from the hero. Use the per-pixel median of the "off" edits as the lit base.
+- Match brightness first. Each edit drifts a few percent; use the median ratio over pixels that light doesn't reach.
+- Layer = max(base - edit, 0), kept only where the blurred difference is above about 8% of local brightness. Drop small isolated blobs. That removes redraw noise.
+- Side-by-side lights: split the "both off" layer by each single edit's share.
+
+3. RELIGHTING
+Output = max(base + sum of (gain - 1) x layer, 0). Every gain at 1 gives back the photo exactly. To go brighter than 1, add in HDR through an invertible tone curve.
+
+4. DEPTH AND NORMALS
+- What they are: the depth map says how far each pixel is from the camera. The normal map says which way each surface faces. Nano Banana 3 makes both from the photo itself.
+- What they do: together they give every pixel a position in 3D with no modelling. That is why the ball of light falls across walls and road correctly, fog thickens down the street, and rain passes behind the utility pole.
+- Trap: the depth map is relative, not metres. Assume a 35mm lens and a camera height, find the horizon, and calibrate grey value to distance using the road pixels.
+- Check the normal map's axes against known surfaces. Mine had X flipped.
+
+5. VIEWER (one WebGL shader over those textures)
+- Lights: a slider each, click to toggle. Fluorescents stutter on, sodium lamps warm from red to orange over 3 s, filament lamps redden as they dim.
+- Ball of light: a point light using depth and normals, with a shadow march through the depth map. Give it soft falloff or it only lights the ground.
+- Rain: streaks in depth layers, hidden behind nearer objects, lit by each light with a narrow forward-scatter lobe so only backlit rain glows.
+- Fog: thickens with distance and picks up each light's blurred glow.
+- Sound: switches are one short high tick with no low thump. Rain is thousands of tiny unpitched drops.
+```
+
+</details>
+
+作者 [@Jonathan360](https://x.com/Jonathan360) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-988.md) (CC-BY-4.0) · [原帖](https://x.com/Jonathan360/status/2132200886072225872) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Linear 级暗黑模式 AI 可观测性 SaaS 数据看板 UI 样机
 
@@ -394,6 +455,21 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-41) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Chair fabric picker with a difference map
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg" alt="Chair fabric picker with a difference map" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Edit this photo. Change only the chair's upholstery to smooth cognac brown leather with soft creases at the seams, same shape, same cushions. Keep everything else exactly as it is: the walls, the floor, the side table and the cup, the window light and every band of shadow, the framing.
+```
+
+</details>
+
+作者 [@Sam1983Aing](https://github.com/Sam1983Aing) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1101.md) (CC-BY-4.0) · [原帖](https://github.com/Sam1983Aing/nano-banana-3-detail-sheet) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Request four render passes in PixVerse Canvas
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130799901579813060/image-1.jpg" alt="Request four render passes in PixVerse Canvas" width="420">
@@ -594,6 +670,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 意式咖啡机的等距剖面图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/04-espresso-cutaway-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-04-espresso-cutaway.md) |
 | 用不同纯色分离每一粒种子 | @pratishhhhh | 信息图、UI 与图解案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/individual-seeds-isolated-in-flat-colors.md) |
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
+| AXIOM 黑金模块化音频插件界面 | [@AmirMushich](https://x.com/AmirMushich) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2131041604844585457) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e3a881f/README.md) |
 | 逐颗玉米粒的实例分割 | 数字生命卡兹克 | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
 | 意式咖啡与牛奶的配比速查图 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 图层, SVG，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |
 | 京都 48 小时手绘旅行地图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-34-infographic-kyoto-map.md) |

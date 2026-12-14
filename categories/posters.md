@@ -108,6 +108,23 @@ Using the uploaded reference photo of this azure glass eau de parfum bottle, gen
 
 By [Ur Meer](https://x.com/UrMeer289) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Kashmir travel collage
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg" alt="Kashmir travel collage" width="420">
+
+`layers` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a stylized travel poster / graphic collage for KASHEER. The main subject should be a stylish international tourist visiting KASHEER, clearly presented as a traveler and not a local resident. Show the tourists wearing modern travel fashion, with details such as a camera, backpack, sunglasses, map, or suitcase, exploring the culture and atmosphere of KASHEER. Place the tourist in a dynamic composition surrounded by iconic architecture, streets, landscapes, landmarks, transportation, food, signage, and cultural elements associated with KASHEER. Blend realistic character detail with a graphic collage background made of layered paper textures, torn poster edges, sticker elements, halftone dots, editorial typography, and bold geometric shapes. Include authentic visual motifs from KASEER, but keep the tourist’s appearance and styling globally fashionable and clearly foreign to the setting. Add a large readable headline: “LOST IN KASHEER”. Modern, artistic, premium editorial travel poster aesthetic, balanced layout, print-worthy composition.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1036.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2132132886136697192) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Generate vertical book spines from anime posters
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802788535845104/image-1.jpg" alt="Generate vertical book spines from anime posters" width="420">
@@ -596,6 +613,38 @@ Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
 </details>
 
 By [@xerias_x](https://x.com/xerias_x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-748.md) (CC-BY-4.0) · [Original post](https://x.com/xerias_x/status/2131425903645478996) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Social cover hierarchy
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg" alt="Social cover hierarchy" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+画图：画一个小红书封面。
+要求：
+有足够的吸引力吸引用户点击；
+字体醒目，选择有个性的字体；
+文字大小按重要度分级，体现文案的逻辑结构；
+标题是普通文字的至少2倍；
+文字段落之间留白。
+只对要强调的文字用醒目色吸引用户注意；
+背景使用吸引眼球的图案（包括不限于纸张，记事本，微信聊天窗口，选择一种）
+使用合适的图标或图片增加视觉层次，但要减少干扰。
+
+文案：重磅！ChatGPT又变强了！
+多任务处理更牛✨
+编程能力更强💪
+创造力爆表🎨
+快来试试！
+
+图像9:16比例
+```
+
+</details>
+
+By [@antonyaigc](https://x.com/antonyaigc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1060.md) (CC-BY-4.0) · [Original post](https://x.com/antonyaigc/status/2132111839110525019) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Dew-covered dragonfly macro
 

@@ -103,6 +103,53 @@ Create a 360° product turnaround reference sheet of the exact physical object i
 
 作者 [Simone Canc](https://x.com/simonecanciello) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#8-angle-360-degree-product-turnaround-sheet-2x4-grid) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Harajuku styling
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec33ec76ff.jpg" alt="Harajuku styling" width="420">
+
+`图层` `超分`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "subject": {
+    "identity": "an exceptionally beautiful 19-year-old adult Japanese Harajuku pop idol, 155 cm tall, with a naturally proportioned heart-shaped face with subtle facial asymmetry, expressive eyes of natural size relative to her face, softly rounded cheeks, a gently defined nose, naturally shaped lips, and a playful smile with small cheek and eyelid creases and subtle skin-tone variation, solid cherry-blossom pink hair, and a petite curvy dancer's hourglass figure with a full bust, narrow waist, and rounded hips (measurements: 88-56-91 cm)",
+    "hair": "solid cherry-blossom pink layered waves",
+    "expression": "Soft, sleepy morning ease with a subtle relaxed closed-lip smile (head above the neck crop)",
+    "pose": "Standing in a half-side three-quarter angle toward the mirror with weight shifted onto her left hip, torso slightly arched in a relaxed morning stance, both hands cradling the iPhone steadily at chest height with elbows tucked close to her sides"
+  },
+  "wardrobe": {
+    "silhouette": "Fitted spaghetti-strap cropped camisole ending above the navel exposing a bare toned midriff and navel, paired with low-rise briefs featuring a playful cat-face print on the front",
+    "material": "Soft ribbed cotton knit for the cropped camisole and smooth cotton jersey for the printed low-rise briefs, with natural seam tension and subtle fabric folds",
+    "color": "blush pink, carried by the ribbed cotton knit cropped camisole and the low-rise cotton jersey briefs with a playful cat-face print on the front",
+    "footwear": "Barefoot (cropped above the feet)",
+    "accessories": "Minimalist clear-toned iPhone case held in both hands; delicate plain hair clip resting near the collarbone; no other jewelry"
+  },
+  "scene": {
+    "location": "Upscale modern residential bathroom in front of a large vanity mirror",
+    "atmosphere": "Candid, authentic, just-woken-up morning relaxation with effortless girl-next-door ease",
+    "background": "Clean white bathroom walls, a gray-veined marble countertop atop a dark wood vanity cabinet, neatly folded white cotton bath towels, and a clear glass shower door",
+    "composition": "Vertical 9:16 reflected mirror selfie framing tightly filling the frame from top to bottom edge, cropped from the neck down to the upper thighs, with the subject turned in a half-side three-quarter angle toward the mirror",
+    "lighting": "Uneven overhead and side bathroom lighting illuminating the subject while leaving the background noticeably dimmer, with natural shadow falloff and soft skin highlights",
+    "camera": "Casual smartphone mirror selfie photographed through the mirror glass using an iPhone held at chest height, broad smartphone depth of field keeping both subject and bathroom surroundings legible without shallow portrait bokeh",
+    "grade": "Realistic smartphone photograph with natural skin texture, subtle tonal variation, light mirror-glass surface character, mild digital sensor grain in dimmer areas, and restrained, unairbrushed processing"
+  },
+  "scene_text": {
+    "archetype": "linen",
+    "carrier": "small cursive linen embroidery",
+    "placement": "beside the towel's stitched hem",
+    "text": "alicehan_ai"
+  },
+  "compiled_prompt": "A candid smartphone mirror-selfie photograph of an exceptionally beautiful 19-year-old adult Japanese Harajuku pop idol, 155 cm tall, with a naturally proportioned heart-shaped face, subtle facial asymmetry, expressive natural-sized eyes, softly rounded cheeks, a gently defined nose, naturally shaped lips, solid cherry-blossom pink hair in layered waves, and a petite curvy dancer's hourglass figure with a full natural bust, defined 56 cm waist, softly rounded hips, and a toned stomach. Photographed through a large vanity mirror in an upscale modern residential bathroom from an iPhone held at chest height, the tall vertical frame shows one figure centered and filling the height of the picture from top to bottom edge, tightly cropped from the neck down to the upper thighs so her head above the neck and her bare feet below the thighs sit outside the frame. She conveys soft, sleepy morning ease with a subtle relaxed closed-lip smile suggested just at the upper edge, while the ends of her solid cherry-blossom pink layered waves fall near her shoulders. Standing in a half-side three-quarter angle toward the mirror with her weight shifted onto her left hip and her torso slightly arched in a relaxed morning stance, she cradles the iPhone in a minimalist clear-toned case with both hands at chest height, elbows tucked close to her sides. A delicate plain hair clip rests near her collarbone with no other jewelry. She wears a fitted blush pink spaghetti-strap cropped camisole in soft ribbed cotton knit ending above her navel, exposing her bare toned midriff and navel, paired with blush pink low-rise briefs in smooth cotton jersey featuring a playful cat-face print on the front. Behind her, the bathroom features clean white walls, a gray-veined marble countertop atop a dark wood vanity cabinet, a clear glass shower door, and neatly folded white cotton bath towels, with small cursive linen embroidery reading \"alicehan_ai\" placed beside the towel's stitched hem. Uneven overhead and side bathroom lighting illuminates her while leaving the background noticeably dimmer, casting natural shadow falloff across the blush pink ribbed cotton knit camisole and blush pink smooth cotton jersey briefs, highlighting their natural seam tension and subtle fabric folds while her skin retains natural texture and subtle tonal variation. Captured with broad smartphone depth of field keeping both subject and surroundings legible without shallow portrait bokeh, the image exhibits light mirror-glass surface character, mild digital sensor grain in dimmer areas, and restrained, unairbrushed processing."
+}
+```
+
+</details>
+
+作者 [@alicehan_ai](https://x.com/alicehan_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1065.md) (CC-BY-4.0) · [原帖](https://x.com/alicehan_ai/status/2132149857146253380) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）
 
 <img src="../images/4a6f2dbe61.webp" alt="手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）" width="420">
@@ -424,7 +471,8 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
-| Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| 六张参考图拼出整套穿搭 | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
+| 角色插画的水彩风转换 | [@munou_ac](https://x.com/munou_ac) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/munou_ac/status/2130619323387613452) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-954b72fe/README.md) |
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |

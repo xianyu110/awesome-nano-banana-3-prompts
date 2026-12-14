@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/cases-716-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-756-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-_共 716 个案例 · 422 个含完整提示词 · 16 个来源 · 更新于 2026-12-13_
+_共 756 个案例 · 448 个含完整提示词 · 16 个来源 · 更新于 2026-12-14_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -25,20 +25,20 @@ _共 716 个案例 · 422 个含完整提示词 · 16 个来源 · 更新于 202
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 82 |
+| [🧩 图层拆分](categories/layers.zh.md) | 84 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 48 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 87 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 91 |
 | [🎯 精准编辑与蒙版](categories/editing.zh.md) | 101 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 38 |
-| [🖼️ 海报与版式](categories/posters.zh.md) | 36 |
-| [🛍️ 产品与电商](categories/product.zh.md) | 34 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 56 |
-| [📷 摄影与人像](categories/photography.zh.md) | 102 |
-| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 31 |
-| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 18 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 40 |
+| [🖼️ 海报与版式](categories/posters.zh.md) | 38 |
+| [🛍️ 产品与电商](categories/product.zh.md) | 36 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 60 |
+| [📷 摄影与人像](categories/photography.zh.md) | 118 |
+| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 32 |
+| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 21 |
 | [💬 漫画与分镜](categories/comics.zh.md) | 37 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 8 |
-| [✨ 更多案例](categories/other.zh.md) | 38 |
+| [✨ 更多案例](categories/other.zh.md) | 42 |
 
 ## 精选案例
 
@@ -810,6 +810,23 @@ Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazi
 
 作者 [Anaya_Ai12](https://x.com/Anaya_Ai12) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#double-exposure-editorial-fashion-portrait) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Relight a portrait with the cursor
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg" alt="Relight a portrait with the cursor" width="420">
+
+`深度/重打光` `图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Decompose this image into 5 separate full-canvas registered layers, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer). Return one image per layer, in this order: (1) the clean, fully inpainted studio background with the woman and all fabric removed; (2) only the long hair that falls behind her shoulders and back, completed where her body hid it, on a transparent background; (3) the woman herself with her face, the hair close to her head, neck, shoulders, both arms, the opaque black velvet gown with its silver crystal embroidery, stockinged legs and heels, with every sheer organza piece removed and everything behind it completed, on a transparent background; (4) only the sheer smoke-grey organza: both off-shoulder sleeves, the side drape and the trailing train, truly semi-transparent, on a transparent background; (5) only the long loose hair that falls in front of her body on the left side of the picture, with its fine flyaway strands, on a transparent background.
+```
+
+</details>
+
+作者 [@Druchiii](https://github.com/Druchiii) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1097.md) (CC-BY-4.0) · [原帖](https://github.com/Druchiii/one-image-alive) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT
 
 <img src="images/b3423c1cb2.webp" alt="精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT" width="420">
@@ -988,126 +1005,650 @@ A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot
 
 作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/001-transparent-3d-clay-sticker-sheet.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）
-
-<img src="images/cbcc6c0df4.webp" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="420">
-
-`图层` `文字渲染` `透明` · 4:5 · 4K · 🖼️ 需参考图
-
-> 将成稿海报一键拆分为纯净背景、主商品、前景装饰与标题文字 4 层，并自动补全商品和字样背后的完整背景。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into 4 layers (clean background, hero product, foreground botanicals, headline typography) delivered as an aligned RGBA PNG stack with alpha mattes. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.
-```
-
-</details>
-
-作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#layer-decomp-campaign-poster-psd-split) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 最新收录
 
-### News cartoon grid
+### Abstractions in pictures
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d425e9f-124477.jpg" alt="News cartoon grid" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-2x2 grid, 16:9, ai picks topics in the news: class EditorialInkCartoon:
-    def __init__(self, TOPIC):
-        self.s = infer(TOPIC)          # metaphor, villain, masses, labels, punchline, accent
-
-    def render(self):
-        scene = metaphor_scene(self.s.metaphor, villain=self.s.villain, masses=self.s.masses,
-                               asymmetry=POWER_SCALE)                                   # L₂·L₅
-        scene = letter_on_objects(scene, self.s.labels, hand=True)                      # L₃
-        scene = one_bubble(scene, speaker=self.s.villain, text=self.s.punchline, ironic=True)  # L₄
-        return ink_crosshatch(scene, ground=WHITE, red_accents=self.s.accent[:2])       # L₁
-
-    def verify(self, img):
-        assert crosshatch(img) and white_ground(img) and red_count(img) <= 2,   "L₁: flat / color"
-        assert one_mechanism(img) and power_physics(img, TOPIC),                 "L₂: literal / muddled"
-        assert all(on_object(l) for l in img.labels) and hand_lettered(img.labels), "L₃: typeset / floating"
-        assert bubble_count(img) == 1 and ironic(img.bubble, img.scene),          "L₄: none / sincere / two"
-        assert scale_ratio(img) >= TAU and crowd_count(img) >= TAU,               "L₅: equal / no masses"
-
-EditorialInkCartoon(TOPIC).render()      # → one ink editorial cartoon
-series([t1, t2, t3, t4]).grid(2, 2)      # → the 2×2 sheet (the image = four runs)
-```
-
-</details>
-
-作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-940.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2131788923731124477) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Salvador in 1926
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03b5c068-423620.jpg" alt="Salvador in 1926" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg" alt="Abstractions in pictures" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 hours.
+Without using the following text, create a 16K photo resolution slopcore metamaximalist image that exemplifies and fully describes 'LLMs are wasting trillions of tokens on useless abstractions'
 ```
 
 </details>
 
-作者 [@everaldoSRN](https://x.com/everaldoSRN) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-945.md) (CC-BY-4.0) · [原帖](https://x.com/everaldoSRN/status/2131766029743423620) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1052.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132240089338261545) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Curupira foot direction
+### Four-brand grid
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/aec74660-703117.jpg" alt="Curupira foot direction" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg" alt="Four-brand grid" width="420">
+
+`图层` `多图参考` `SVG`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-desenhe o curupira, MANTENHA OS PÉS INVERTIDOS.
+2x2 grid, 16:9, do this for fortune 500 brands: INPUT: PHOTO
+
+// ========================================================
+// 1. ANALYZE THE UPLOADED PHOTO
+// ========================================================
+
+S = analyze(PHOTO)
+
+SUBJECT = {
+    hero          : identify_primary_subject(S),
+    category      : infer_subject_category(S),
+    silhouette    : extract_most_recognizable_outer_shape(S.hero),
+    pose          : infer_pose_orientation_and_motion(S.hero),
+    identity      : rank_identity_critical_features(S.hero),
+    geometry      : decompose_into_major_planes_and_axes(S.hero),
+    context       : infer_scene_topic_function_and_meaning(S),
+    secondary     : identify_meaningful_secondary_elements(S),
+    trajectory    : infer_direction_growth_motion_or_goal(S),
+    concepts      : extract_4_to_8_visual_concepts_from(S),
+    palette       : extract_characteristic_colors(S)
+}
+
+// ========================================================
+// 2. MASTER STYLE
+// ========================================================
+
+STYLE = {
+    <retro_futurist_progress_poster>
+
+    MEDIUM:
+    Mid-century modernist science poster +
+    retro-futurist editorial illustration +
+    geometric screenprint +
+    atomic-age educational diagram.
+
+    PALETTE:
+    deep navy,
+    burnt orange,
+    golden yellow,
+    muted teal,
+    cream,
+    occasional brick red.
+
+    GEOMETRY:
+    angular faceted figures,
+    long directional wedges,
+    polygonal anatomy,
+    sweeping arcs,
+    circular orbital structures,
+    radial diagrams.
+
+    LINEWORK:
+    thin technical rules,
+    orbital paths,
+    grid lines,
+    geometric construction marks,
+    precise diagram connectors.
+
+    PRINT:
+    slightly aged offset/screenprint texture,
+    subtle ink grain,
+    warm cream paper.
+
+    MOOD:
+    aspirational,
+    intellectual,
+    cosmic,
+    energetic,
+    visionary,
+    educational,
+    monumental.
+
+    </retro_futurist_progress_poster>
+}
+
+// ========================================================
+// 3. CORE TRANSFORMATION
+// ========================================================
+
+TRANSFORM {
+
+    - Convert the uploaded subject into a bold geometric
+      retro-futurist illustration.
+
+    - Preserve recognizable identity, pose, orientation,
+      and major proportions.
+
+    - Replace photorealistic anatomy, surfaces, machinery,
+      architecture, or organic texture with faceted polygonal planes.
+
+    - Simplify curved forms into strong angular segments,
+      tapered wedges, and graphic color blocks.
+
+    - Use the PHOTO's actual gesture or directional structure
+      to determine the poster's movement.
+
+    - Make the subject feel like it is advancing toward,
+      reaching toward, emerging from, orbiting, building,
+      discovering, transforming, or interacting with
+      a larger symbolic system when supported by the image.
+
+    - Do not force running, athletics, space travel,
+      or human anatomy onto unrelated inputs.
+
+}
+
+// ========================================================
+// 4. GEOMETRIC SUBJECT CONSTRUCTION
+// ========================================================
+
+HERO = rebuild(
+    SUBJECT.hero,
+
+    using=[
+        "triangular planes",
+        "trapezoidal masses",
+        "long tapered shapes",
+        "sharp angular joints",
+        "large flat color facets",
+        "minimal internal shading"
+    ],
+
+    preserve=[
+        SUBJECT.silhouette,
+        SUBJECT.pose,
+        SUBJECT.identity
+    ]
+)
+
+SHADING = {
+    method:
+        "adjacent flat color planes instead of smooth gradients",
+
+    logic:
+        "dark plane / mid plane / warm highlight plane",
+
+    detail:
+        "graphic rather than realistic"
+}
+
+// ========================================================
+// 5. DIRECTIONAL ENERGY SYSTEM
+// ========================================================
+
+VECTOR = infer_primary_direction(
+    from=[
+        SUBJECT.pose,
+        SUBJECT.trajectory,
+        SUBJECT.geometry,
+        scene_flow(S)
+    ]
+)
+
+Create:
+
+    - long diagonal ribbons
+    - directional wedges
+    - sweeping arrows
+    - trailing geometric paths
+    - curved orbit lines
+    - forward-pointing forms
+
+aligned with VECTOR.
+
+RULE:
+    motion graphics must grow from the PHOTO's composition,
+    not from a fixed template.
+
+// ========================================================
+// 6. SYMBOLIC DIAGRAM FIELD
+// ========================================================
+
+SYMBOLS = derive(
+    from=SUBJECT.concepts,
+
+    format="simple line icons and pictograms",
+
+    count="approximately 8–20 total",
+
+    examples_of_logic=[
+        "tools from the subject",
+        "environmental motifs",
+        "related activities",
+        "functional components",
+        "natural symbols",
+        "knowledge symbols",
+        "process stages",
+        "objects already visible in PHOTO",
+        "abstract concepts inferred from the PHOTO"
+    ],
+
+    forbid=[
+        "random science icons",
+        "generic fitness symbols",
+        "generic rockets",
+        "generic planets",
+        "unrelated educational imagery"
+    ]
+)
+
+Render SYMBOLS as:
+    cream or light line-art pictograms,
+    extremely simplified,
+    consistent stroke weight,
+    screenprint-friendly.
+
+// ========================================================
+// 7. EMBEDDED ICONOGRAPHY
+// ========================================================
+
+Select suitable large surfaces on HERO.
+
+If broad surface exists:
+
+    embed(
+        SYMBOLS,
+        into=surface,
+        mode="flat decorative pictogram field"
+    )
+
+Possible regions:
+    clothing,
+    armor,
+    body panels,
+    vehicle panels,
+    architecture,
+    product surfaces,
+    broad natural forms.
+
+RULE:
+    icons should appear intentionally integrated,
+    like symbolic textile, mural, diagram, or printed ornament.
+
+Do not:
+    plaster icons across faces,
+    eyes,
+    essential identity features,
+    fragile details.
+
+// ========================================================
+// 8. BACKGROUND COSMIC / DIAGRAM SYSTEM
+// ========================================================
+
+BACKGROUND = construct(
+    from=SUBJECT.context,
+
+    using=[
+        "large circular diagrams",
+        "orbital paths",
+        "radial targets",
+        "sunburst forms",
+        "constellation-like nodes",
+        "fine technical grids",
+        "long sweeping curves",
+        "small stars or dots only when compositionally useful"
+    ]
+)
+
+IMPORTANT:
+    These are abstract diagram devices,
+    not automatically literal astronomy.
+
+For non-space subjects:
+    reinterpret circles as:
+        systems,
+        cycles,
+        networks,
+        stages,
+        targets,
+        fields,
+        radiating influence,
+        conceptual focus.
+
+// ========================================================
+// 9. SYMBOLIC DESTINATION / FOCAL GOAL
+// ========================================================
+
+FOCAL_GOAL = derive(
+    from=SUBJECT.trajectory,
+
+    form=[
+        "radiant circle",
+        "concentric target",
+        "geometric opening",
+        "bright focal node",
+        "large symbolic disc"
+    ],
+
+    placement=
+        "ahead of the subject along the dominant vector"
+)
+
+Use:
+    cream → yellow → orange concentric layers,
+    fine radial lines,
+    bright center.
+
+Optional:
+    one major arrow may point toward FOCAL_GOAL.
+
+RULE:
+    the destination symbolizes the PHOTO's inferred
+    action, purpose, transformation, or visual emphasis.
+
+// ========================================================
+// 10. SUBJECT-ADAPTIVE LOGIC
+// ========================================================
+
+if person(SUBJECT):
+    preserve(
+        "pose, hair silhouette, clothing shape, face readability"
+    )
+    convert(
+        "body and clothing into angular geometric planes"
+    )
+
+if animal(SUBJECT):
+    preserve(
+        "species silhouette, head, limbs, wings, tail, markings"
+    )
+    convert(
+        "anatomy into elegant faceted graphic forms"
+    )
+
+if vehicle_or_machine(SUBJECT):
+    preserve(
+        "body profile, wheels, cockpit, major mechanical identity"
+    )
+    convert(
+        "panels into geometric color facets and technical diagram language"
+    )
+
+if architecture(SUBJECT):
+    preserve(
+        "facade, roofline, structural massing"
+    )
+    reinterpret(
+        "building as monumental geometric protagonist"
+    )
+
+if product_or_object(SUBJECT):
+    preserve(
+        "recognizable silhouette and functional components"
+    )
+    elevate(
+        "object into symbolic modernist hero form"
+    )
+
+if landscape(SUBJECT):
+    select(
+        "one dominant terrain or natural feature as the hero"
+    )
+    convert(
+        "terrain into large angular planes and sweeping directional ribbons"
+    )
+
+if abstract(SUBJECT):
+    derive(
+        hero_from="dominant visual mass, direction, and shape rhythm"
+    )
+
+// ========================================================
+// 11. SECONDARY STORY BANDS
+// ========================================================
+
+Use long diagonal or curved graphic bands
+through the lower or peripheral composition.
+
+Fill selectively with small subject-relevant icons.
+
+Examples of conceptual roles:
+    origin,
+    process,
+    environment,
+    tools,
+    knowledge,
+    milestones,
+    consequences,
+    future direction.
+
+RULE:
+    treat these as visual storytelling strips,
+    not decorative clutter.
+
+// ========================================================
+// 12. COLOR LOGIC
+// ========================================================
+
+PALETTE = adapt(
+    SUBJECT.palette,
+
+    into={
+        dark        : deep navy / blue-black,
+        hot         : burnt orange / vermilion,
+        warm        : golden yellow,
+        cool        : muted teal,
+        light       : warm cream,
+        secondary   : earthy brown-red
+    }
+)
+
+RULES:
+
+    - use large flat color fields
+    - alternate warm/cool planes on the hero
+    - reserve brightest yellow/orange for key focal energy
+    - use navy for structural weight and background depth
+    - use cream for negative space and icon linework
+
+Avoid:
+    rainbow palettes,
+    neon cyberpunk colors,
+    smooth digital gradients.
+
+// ========================================================
+// 13. COMPOSITION
+// ========================================================
+
+COMPOSITION = {
+
+    format:
+        vertical editorial poster;
+
+    hero:
+        large,
+        diagonal or dynamically oriented,
+        occupying approximately 45–65% of frame;
+
+    focal_goal:
+        upper or forward region;
+
+    background:
+        layered diagram fields;
+
+    secondary_bands:
+        lower diagonal region;
+
+    balance:
+        dense information + large clean cream shapes;
+
+    border:
+        thin technical framing lines and geometric corner marks optional.
+}
+
+// ========================================================
+// 14. PRINT CHARACTER
+// ========================================================
+
+PRINT = {
+
+    paper:
+        warm ivory / cream,
+        subtle tooth;
+
+    ink:
+        matte,
+        slightly imperfect;
+
+    texture:
+        subtle speckle,
+        fine grain,
+        faint registration irregularity;
+
+    edge:
+        crisp graphic silhouettes with tiny analog softness;
+
+    finish:
+        vintage educational exhibition print.
+}
+
+// ========================================================
+// 15. DETAIL HIERARCHY
+// ========================================================
+
+DISTANCE_READ:
+
+    1. main subject silhouette
+    2. direction of movement
+    3. large radiant focal symbol
+    4. warm/cool geometric color rhythm
+
+CLOSE_READ:
+
+    5. tiny pictograms
+    6. orbital diagrams
+    7. technical lines
+    8. miniature narrative symbols
+    9. print texture
+
+RULE:
+    never let micro-detail compete with the hero.
+
+// ========================================================
+// 16. UNIVERSAL STYLE RULE
+// ========================================================
+
+The uploaded PHOTO determines:
+
+    subject,
+    icons,
+    pose,
+    semantic theme,
+    movement,
+    supporting symbols,
+    environmental references.
+
+The REFERENCE determines only:
+
+    geometric abstraction,
+    poster hierarchy,
+    scientific-diagram language,
+    limited palette,
+    symbolic integration,
+    dynamic arrows,
+    retro-futurist print finish.
+
+Do not inherit literal content from the reference.
+
+// ========================================================
+// 17. AVOID
+// ========================================================
+
+AVOID = [
+    "photorealism",
+    "3D rendering",
+    "soft painterly shading",
+    "generic astronaut imagery",
+    "generic rockets",
+    "generic planets",
+    "generic fitness icons",
+    "forcing every subject to run",
+    "forcing every subject into human anatomy",
+    "random science symbols",
+    "modern corporate infographic styling",
+    "neon cyberpunk palette",
+    "smooth glossy surfaces",
+    "icons covering key identity features",
+    "decorative arrows with no compositional purpose",
+    "tiny detail everywhere",
+    "losing the input subject's identity"
+]
+
+// ========================================================
+// 18. VERIFY
+// ========================================================
+
+assert recognizable(SUBJECT)
+assert faceted_geometric_transformation()
+assert movement_derived_from_photo()
+assert icons_are_subject_relevant()
+assert diagrams_support_theme()
+assert strong_warm_cool_palette()
+assert clear_radiant_focal_point()
+assert bold_midcentury_poster_hierarchy()
+assert analog_print_character()
+assert no_reference_specific_content_leakage()
+assert works_for_any_uploaded_photo()
+
+RENDER()
 ```
 
 </details>
 
-作者 [@nardeli03](https://x.com/nardeli03) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-920.md) (CC-BY-4.0) · [原帖](https://x.com/nardeli03/status/2131881009788703117) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1038.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132028755044380946) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Switch off one lantern
+### Autumn contact sheet
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03ae6f17-877016.gif" alt="Switch off one lantern" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg" alt="Autumn contact sheet" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-赤いちょうちんの灯りだけ消して。ほかは何も変えないで。
+Create a highly realistic, Pinterest-style four-panel autumn aesthetic photo collage in a vertical 4:5 layout, divided into four equal photographs with thin, clean white borders. The overall mood should feel cozy, candid, warm, and naturally photographed, with rich autumn colors and realistic textures.
+
+Top Left: A top-down outfit photograph of a person standing on a ground covered with scattered dry autumn leaves, wearing a deep burgundy chunky knitted button-down cardigan, extremely baggy chocolate-brown wide-leg denim jeans with natural fabric folds, and tan suede platform slip-on shoes. A minimal tan leather shoulder bag completes the outfit.
+
+Top Right: A close-up of a hand wearing a burgundy knitted sleeve holding a natural brown cardboard drink carrier over fallen autumn leaves. Inside are a white takeaway coffee cup with a clear burgundy COSTA COFFEE logo, a golden flaky croissant, a white Chanel hand cream egg, and a pretty pink hair claw clip. Keep the arrangement minimal, neat, and realistic. No AirPods, earphones, lip balms, or extra objects.
+
+Bottom Left: A relaxed lifestyle photograph of feet resting on a dark forest-green metal park bench, wearing tan suede platform slippers and cozy Fair Isle knitted socks featuring beautiful autumn-inspired stripes in mustard yellow, burgundy, forest green, cream, and burnt orange. A few naturally scattered dry leaves surround the bench.
+
+Bottom Right: A genuinely photorealistic autumn woodland park pathway, photographed like a professional travel photograph. A quiet walking trail stretches into the distance, surrounded by tall mature trees with golden yellow, burnt orange, and muted brown foliage. Natural fallen leaves cover the pathway, with a subtle black vintage park lamp and wooden railing along the side. Soft overcast daylight, realistic depth, natural shadows, and authentic outdoor photography. Avoid artificial-looking trees, exaggerated colors, fantasy effects, or illustration styles.
+
+Overall aesthetic: Authentic autumn lifestyle photography, warm earthy color grading, burgundy and chocolate-brown tones, natural daylight, subtle film grain, realistic fabric textures, candid Pinterest moodboard aesthetic. All four panels should look like separate real photographs taken during the same cozy autumn day.
+
+No giant decorative maple leaf in the centre, no floating leaves, no extra collage decorations, no text, no watermark, and no artificial AI-looking details.
 ```
 
 </details>
 
-作者 [@AI_bakuchi](https://x.com/AI_bakuchi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-950.md) (CC-BY-4.0) · [原帖](https://x.com/AI_bakuchi/status/2131879360042877016) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1085.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2132000750179844294) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Dew on skin
+### High-angle street shot
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="Dew on skin" width="420">
-
-`8K`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg" alt="High-angle street shot" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
+Create an extremely realistic photograph of a beautiful young Japanese woman standing on a quiet outdoor street, captured from a slightly elevated top-down camera angle.
+She has a naturally beautiful Japanese face, soft facial features, expressive dark brown eyes, a gentle smile, and long, voluminous dark brown hair with natural loose waves falling over her shoulders.
+Outfit: She is wearing a navy blue oversized winter hoodie jacket with a thick cream-colored fluffy fleece lining around the hood, a simple white inner top, dark blue wide-leg jeans, and shiny black leather loafers.
+Pose: She is looking up directly at the camera with a sweet natural smile. One hand is casually tucked inside her jacket pocket, while the other hand is holding a beautiful bouquet of fresh red roses mixed with tiny white baby's breath flowers and green leaves. The bouquet is wrapped in elegant white cream-colored paper.
+Background: A real grey asphalt street with subtle natural texture, a few tiny fallen leaves, and soft afternoon sunlight.
+Photography: Candid Japanese street-style photography, shot from above by another person using a professional DSLR camera, natural perspective, realistic facial details, authentic skin texture with visible pores, naturally flowing hair, accurate hands and fingers, realistic clothing folds, soft natural shadows, beautiful warm daylight.
+Composition: Vertical 9:16 full-body portrait, subject centered, shoes visible, bouquet clearly visible, natural relaxed posture.
+The photograph must look like a genuine spontaneous photo taken on a real Japanese street, not an AI-generated image. Ultra photorealistic, natural colors, high detail, professional photography, 4K quality.
 ```
 
 </details>
 
-作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Aqsahere_](https://x.com/Aqsahere_) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1088.md) (CC-BY-4.0) · [原帖](https://x.com/Aqsahere_/status/2132110485223031022) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Three-photo vertical collage
+### Photo and drawing
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d0db0ae-224179.jpg" alt="Three-photo vertical collage" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg" alt="Photo and drawing" width="420">
 
 `多图参考`
 
@@ -1115,106 +1656,156 @@ Extreme macro beauty portrait of a young woman with natural freckles and vivid g
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create a beautiful 3-photo vertical collage using the three reference images. Preserve the same girl’s identity, natural appearance, body proportions, hairstyle, hands, rings and realistic photography style.
+Transform the uploaded photograph into a beautiful two-panel photo-to-illustration artwork in a vertical 4:5 composition.
 
-Photo 1 – Main photograph: A candid outdoor portrait of the girl sitting beside a beautiful stone fountain in a peaceful garden, covering her face playfully with both hands. Change her maroon sweater into a cozy oversized BLACK knitted sweater with long sleeves. Keep the natural sunlight, greenery and fountain background.
+TOP PANEL – ORIGINAL PHOTO: Display the original photograph naturally, preserving its authentic details, subject, environment, lighting, clothing, and composition.
 
-Photo 2 – Jewellery close-up: An aesthetic close-up of her neck, dark hair and black knitted sweater. Replace the original crown pendant with a delicate, tiny SILVER HEART-SHAPED pendant on a fine silver chain. Keep the necklace realistic and elegant.
+BOTTOM PANEL – CHIBI ILLUSTRATION: Reimagine the exact same subject and moment as an adorable hand-drawn chibi character. Preserve recognizable facial features, hairstyle, clothing, accessories, colors, poses, and important objects from the original photograph. Use charming watercolor and colored-pencil textures, delicate black sketch outlines, soft pastel colors, subtle paper grain, and a handmade scrapbook aesthetic.
 
-Photo 3 – Outfit detail: A top-down aesthetic photograph of her hand holding a small white flower, showing her silver rings and black sweater sleeves. Change the original jeans into relaxed, oversized BAGGY BLUE DENIM JEANS and retain simple white sneakers.
+CREATIVE DETAILS: Add small playful doodles, stars, hearts, movement lines, and cute illustrations inspired by the original activity. Include a beautiful handwritten title such as a short phrase describing the moment, decorated with colorful watercolor brush strokes.
 
-Collage design: Three photographs arranged in a stylish Pinterest-inspired editorial collage, one larger main image and two smaller detail photographs. Soft natural lighting, subtle film grain, authentic camera photography, muted colours, beautiful textures and clean spacing.
-
-Keep the black sweater and baggy jeans consistent across all photographs. Do not change the girl’s identity or introduce extra accessories. No artificial-looking skin, no cartoon effects, no unnecessary text. High-resolution 9:16 wallpaper.
+IMPORTANT: The illustration must clearly represent the exact original photograph, not a random character or scene. Maintain strong visual resemblance and consistent details. Warm, whimsical, expressive, artistic, and irresistibly cute. No watermarks, no social media interface, no unnecessary borders.
 ```
 
 </details>
 
-作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-931.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2131767735789224179) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1083.md) (CC-BY-4.0) · [原帖](https://x.com/Goodmanprotocol/status/2132057953473871894) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Six lights in a claw machine
+### Fantasy fashion
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e4bc086a-319501.gif" alt="Six lights in a claw machine" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg" alt="Fantasy fashion" width="420">
+
+`图层`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-用链接里免费的 Nano Banana 3 生成一张电影级写实的深夜抓娃娃机照片，橘猫藏在玩偶中，设置六个独立光源。以原图为基准，分别生成只关闭其中一盏灯的六张图片，保持其他像素不变，再生成深度图和法线图。用 Python 对齐图片并在线性空间差分提取六个独立光层，通过 three.js WebGPU 实现逐灯开关、多色光球拖动、实时反射、光层拆解和原图对比，最终交付可交互网页
+Create an extraordinarily photorealistic cinematic fantasy fashion portrait of a beautiful adult woman in her mid-twenties, embodying an enchanting woodland fairy inside a luxurious candlelit botanical courtyard. The atmosphere evokes ethereal femininity, magical elegance, romantic mysticism, and the timeless sophistication of fairytale-inspired couture editorials. The image must resemble an authentic luxury fashion photograph, never CGI or digital artwork.
+
+Woman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped hazel-green eyes. Her makeup features softly defined brows, shimmering champagne eyeshadow, delicate eyeliner, peach blush, and glossy rosy lipstick. Her expression is serene and enchantingly mysterious as she looks over her shoulder toward the camera.
+
+Hair: Her extraordinarily long, thick chocolate-brown hair cascades toward her waist in magnificent natural waves. A romantic half-up hairstyle features miniature ivory blossoms, delicate green leaves, and softly tousled face-framing strands.
+
+Outfit and Accessories: She wears an exquisite moss-green fairy-inspired mini dress featuring delicate spaghetti straps, a fitted embroidered bodice, intricate botanical lace, and layered asymmetrical leaf-shaped skirt panels. Magnificent translucent emerald-green butterfly wings extend gracefully from her back, featuring intricate organic vein patterns, iridescent surfaces, and delicate golden reflections. Fine gold botanical armlets with miniature dangling crystals complete her enchanting appearance.
+
+Pose and Composition: Capture her from a rear three-quarter angle, her torso turned sideways while her face looks gracefully back toward the camera. Her arms rest naturally beside her body, allowing the elaborate wings to remain prominently visible.
+
+Environment and Photography: An enchanting courtyard featuring ivy-covered limestone columns, cascading white blossoms, tall black-framed glass doors, glowing candles, and antique lanterns. Warm amber illumination, rich emerald shadows, realistic skin pores, intricate fabric textures, delicate film grain, and dreamy cinematic depth. Shot with an 85mm portrait lens at f/1.8. Luxury woodland fairy couture aesthetic, vertical 9:16 composition. No text, logos, watermarks, artificial skin smoothing, or exaggerated anatomy.
 ```
 
 </details>
 
-作者 [@Astronaut_1216](https://x.com/Astronaut_1216) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-860.md) (CC-BY-4.0) · [原帖](https://x.com/Astronaut_1216/status/2131765878031319501) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1086.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2132016259772661874) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Cat jump motion reference
+### Toy material test
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/1a69a0d2-503387.gif" alt="Cat jump motion reference" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg" alt="Toy material test" width="420">
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-猫がテーブルの上にジャンプして乗るgif動画ください
+Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
 ```
 
 </details>
 
-作者 [@megyo9](https://x.com/megyo9) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-923.md) (CC-BY-4.0) · [原帖](https://x.com/megyo9/status/2131751555678503387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@doodlestein](https://x.com/doodlestein) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1082.md) (CC-BY-4.0) · [原帖](https://x.com/doodlestein/status/2131894050793853298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Chang’an by coordinates
+### Cyberpunk sprite walk cycle
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/12dafdc6-124946.jpg" alt="Chang’an by coordinates" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif" alt="Cyberpunk sprite walk cycle" width="420">
+
+`HEX 锁色` `图层`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create an ultra-realistic 35mm film photo at 34.2658° N, 108.9540° E, October 15, 742 CE, 17:30, natural film grain.
+Redesign the pixel-art character in Image 1 into a brand-new original character while
+preserving Image 1's EXACT pixel craftsmanship, exact virtual pixel block size, exact
+head-to-body ratio, exact 1px closed dark colored outline, exact 4-tone shading style,
+and exact eye rendering style.
+
+NEW CHARACTER DESIGN:
+- Role / Theme: <e.g., silver-haired cyber-alchemist girl / fiery red-robed spear warrior>.
+- Hair & Accessories: <hairstyle, hair color, hairpin/hat/scarf>.
+- Outfit & Palette (3-4 signature colors): <layered outfit details & boots>.
+- Camera & Pose: Keep the exact same standing angle and compact silhouette as Image 1.
+
+STRICT RULES:
+- <COPY EXACT FACE BUDGET FROM TABLE BELOW>.
+- 100% flat solid pure magenta (#FF00FF) background.
+- ZERO ground shadow, ZERO anti-aliasing, ZERO blur, ZERO text or labels, crisp square pixel blocks.
 ```
 
 </details>
 
-作者 [@Kkvsb6](https://x.com/Kkvsb6) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-944.md) (CC-BY-4.0) · [原帖](https://x.com/Kkvsb6/status/2131728517088124946) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@cayden970207](https://github.com/cayden970207) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1095.md) (CC-BY-4.0) · [原帖](https://github.com/cayden970207/nb3-pixel-character-craft) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Night street portrait
+### 广角直闪抓拍·跃起的虎斑猫
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/020af45d-083115.jpg" alt="Night street portrait" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="420">
+
+`图层` `透明`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Use my uploaded photo as the person. Keep my exact face, facial features, skin tone, hairstyle, hair colour and body type. Do not change my identity, age or ethnicity, and do not beautify or reshape my face.
-Create a candid paparazzi-style night photograph of me in 4:5 portrait format, framed from the waist up, as if a photographer caught me on a night out.
-Camera and film: shot on a 35mm point-and-shoot film camera with a 35mm lens, Kodak Portra 400 colour, visible fine film grain, slightly soft focus, a slight tilt to the frame and imperfect off-centre snapshot framing.
-Lighting: one hard direct on-camera flash aimed straight at me. I am lit brightly and evenly from the front, with a crisp dark shadow just behind me and fast light falloff, so the background stays dark. No studio lighting, no softbox, no rim light, no coloured gels.
-Skin and detail: real unretouched skin with visible pores, natural texture and a slight shine on the forehead, nose and cheekbones from the flash. A few stray flyaway hairs. Natural creases and wrinkles in the clothes. Sharp catchlight from the flash in both eyes.
-Background: night-time, dark and slightly out of focus, with blurred lights behind me in red, green, amber and white, and a little motion blur in the background only. No readable signs, logos or text anywhere.
-Mood: relaxed, confident and caught in the moment, looking into the lens, like a fashion magazine party photo or a celebrity street snap.
-Outfit, pose and location: Long black wool coat over a cream knit. On a river bridge at night beside an ornate lamp post, back mostly to the camera, turning to look at the lens with one hand lifting the collar. City lights reflected in the water.
+A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small room.
+
+WOMAN: A woman in her twenties with a small oval face, almond-shaped light brown eyes with soft double eyelids, straight thin brows, a slim straight nose, full lips with a natural rosy tint. Short, layered, chin-length bob in soft dark brown, flung hard toward the left side of the frame, strands separated and frozen mid-motion by the flash, a few flyaway strands standing up from the crown. She leans in close to the camera from the bottom edge of the frame, head tilted slightly forward, chin lowered, eyes looking straight into the lens. A deadpan, slightly sultry blank expression, lips closed and relaxed in a soft pout, heavy-lidded eyes. Small sparkling stud earrings. A fitted black sleeveless turtleneck top in a fine knit, with a high folded collar covering her neck and collarbones, leaving her shoulders bare. Only her head, turtleneck-covered neck, and bare shoulders are in frame.
+
+CAT: A chubby brown tabby cat with dark mackerel stripes and a pale cream belly, caught at the peak of a jump in the upper right of the frame, level with her head or slightly higher, a little farther from the camera than she is. Its belly faces the camera, all four legs are flung outward with toes spread and claws slightly out, and the tail hangs straight down. Its ears are up and its wide-open eyes, with large dark pupils, stare into the lens. Its mouth is open, with a pink tongue visible. Dense, individual fur strands, slightly ruffled by the jump, and whiskers catching the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest; the word "NEKO" is engraved into the metal in recessed letters, the cut grooves catching the flash.
+
+COMPOSITION: Her face sits left of center in the lower half of the frame, cropped at the upper chest; the airborne cat fills the upper right. Behind them is a plain off-white painted ceiling and the corner where it meets the upper walls, with a simple molding line. The ceiling edges bend slightly from wide-angle distortion. Deep focus, so her face and the cat are both sharp.
+
+LIGHTING: A single hard, direct flash from the camera, positioned slightly to the right of the lens, freezing the flying hair and the jumping cat. Flat, frontal light on her face with crisp specular highlights on the tip of her nose, her lips and her earrings. The cat casts a hard, dark shadow onto the wall behind it, offset to the left. The flash falls off toward the edges, darkening the corners and the lower left of the frame; the room beyond the flash's reach goes grey.
+
+SKIN: ultra-realistic bare skin, visible pores, subtle freckles, natural skin luminance, dewy texture, uneven skin tone, natural flush on cheeks, no retouching, no AI smoothing, no plastic skin, authentic skin imperfections.
+
+COLOR: Cool, neutral white balance, muted and slightly desaturated colors, a grey-white ceiling, soft contrast, the tonal feel of a film flash snapshot.
+
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motion blur on the cat, no watermark, no text other than "NEKO" on the tag.
 ```
 
 </details>
 
-作者 [@weiinberg](https://x.com/weiinberg) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-934.md) (CC-BY-4.0) · [原帖](https://x.com/weiinberg/status/2131745185940083115) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@aChow_hz](https://x.com/aChow_hz) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1071.md) (CC-BY-4.0) · [原帖](https://x.com/aChow_hz/status/2132133194778497434) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Visual metaphor
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg" alt="Visual metaphor" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a 16K photo resolution slopcore metamaximalist image fully describing AI psychosis visually
+```
+
+</details>
+
+作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1053.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132236006393041254) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 82 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 84 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 48 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 87 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 91 个案例 →
 - [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 101 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 38 个案例 →
-- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 36 个案例 →
-- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 34 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 56 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 102 个案例 →
-- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 31 个案例 →
-- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 18 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 40 个案例 →
+- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 38 个案例 →
+- [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 36 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 60 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 118 个案例 →
+- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 32 个案例 →
+- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 21 个案例 →
 - [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 37 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 8 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 38 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 42 个案例 →
 
 ## 来源与致谢
 
@@ -1224,15 +1815,15 @@ Outfit, pose and location: Long black wool coat over a cream knit. On a river br
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 119 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 31 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 145 / 0 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 35 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 40 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 43 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 36 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 43 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | 仅链接 | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | 仅链接 | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | 全文 | 0 |

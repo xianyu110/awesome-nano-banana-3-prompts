@@ -23,6 +23,581 @@ Minimalist editorial studio flat-lay photograph on a pure matte off-white surfac
 
 By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/007-minimalist-packaging-lineart-blend.json) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-brand grid
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg" alt="Four-brand grid" width="420">
+
+`layers` `multi-ref` `svg`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, 16:9, do this for fortune 500 brands: INPUT: PHOTO
+
+// ========================================================
+// 1. ANALYZE THE UPLOADED PHOTO
+// ========================================================
+
+S = analyze(PHOTO)
+
+SUBJECT = {
+    hero          : identify_primary_subject(S),
+    category      : infer_subject_category(S),
+    silhouette    : extract_most_recognizable_outer_shape(S.hero),
+    pose          : infer_pose_orientation_and_motion(S.hero),
+    identity      : rank_identity_critical_features(S.hero),
+    geometry      : decompose_into_major_planes_and_axes(S.hero),
+    context       : infer_scene_topic_function_and_meaning(S),
+    secondary     : identify_meaningful_secondary_elements(S),
+    trajectory    : infer_direction_growth_motion_or_goal(S),
+    concepts      : extract_4_to_8_visual_concepts_from(S),
+    palette       : extract_characteristic_colors(S)
+}
+
+// ========================================================
+// 2. MASTER STYLE
+// ========================================================
+
+STYLE = {
+    <retro_futurist_progress_poster>
+
+    MEDIUM:
+    Mid-century modernist science poster +
+    retro-futurist editorial illustration +
+    geometric screenprint +
+    atomic-age educational diagram.
+
+    PALETTE:
+    deep navy,
+    burnt orange,
+    golden yellow,
+    muted teal,
+    cream,
+    occasional brick red.
+
+    GEOMETRY:
+    angular faceted figures,
+    long directional wedges,
+    polygonal anatomy,
+    sweeping arcs,
+    circular orbital structures,
+    radial diagrams.
+
+    LINEWORK:
+    thin technical rules,
+    orbital paths,
+    grid lines,
+    geometric construction marks,
+    precise diagram connectors.
+
+    PRINT:
+    slightly aged offset/screenprint texture,
+    subtle ink grain,
+    warm cream paper.
+
+    MOOD:
+    aspirational,
+    intellectual,
+    cosmic,
+    energetic,
+    visionary,
+    educational,
+    monumental.
+
+    </retro_futurist_progress_poster>
+}
+
+// ========================================================
+// 3. CORE TRANSFORMATION
+// ========================================================
+
+TRANSFORM {
+
+    - Convert the uploaded subject into a bold geometric
+      retro-futurist illustration.
+
+    - Preserve recognizable identity, pose, orientation,
+      and major proportions.
+
+    - Replace photorealistic anatomy, surfaces, machinery,
+      architecture, or organic texture with faceted polygonal planes.
+
+    - Simplify curved forms into strong angular segments,
+      tapered wedges, and graphic color blocks.
+
+    - Use the PHOTO's actual gesture or directional structure
+      to determine the poster's movement.
+
+    - Make the subject feel like it is advancing toward,
+      reaching toward, emerging from, orbiting, building,
+      discovering, transforming, or interacting with
+      a larger symbolic system when supported by the image.
+
+    - Do not force running, athletics, space travel,
+      or human anatomy onto unrelated inputs.
+
+}
+
+// ========================================================
+// 4. GEOMETRIC SUBJECT CONSTRUCTION
+// ========================================================
+
+HERO = rebuild(
+    SUBJECT.hero,
+
+    using=[
+        "triangular planes",
+        "trapezoidal masses",
+        "long tapered shapes",
+        "sharp angular joints",
+        "large flat color facets",
+        "minimal internal shading"
+    ],
+
+    preserve=[
+        SUBJECT.silhouette,
+        SUBJECT.pose,
+        SUBJECT.identity
+    ]
+)
+
+SHADING = {
+    method:
+        "adjacent flat color planes instead of smooth gradients",
+
+    logic:
+        "dark plane / mid plane / warm highlight plane",
+
+    detail:
+        "graphic rather than realistic"
+}
+
+// ========================================================
+// 5. DIRECTIONAL ENERGY SYSTEM
+// ========================================================
+
+VECTOR = infer_primary_direction(
+    from=[
+        SUBJECT.pose,
+        SUBJECT.trajectory,
+        SUBJECT.geometry,
+        scene_flow(S)
+    ]
+)
+
+Create:
+
+    - long diagonal ribbons
+    - directional wedges
+    - sweeping arrows
+    - trailing geometric paths
+    - curved orbit lines
+    - forward-pointing forms
+
+aligned with VECTOR.
+
+RULE:
+    motion graphics must grow from the PHOTO's composition,
+    not from a fixed template.
+
+// ========================================================
+// 6. SYMBOLIC DIAGRAM FIELD
+// ========================================================
+
+SYMBOLS = derive(
+    from=SUBJECT.concepts,
+
+    format="simple line icons and pictograms",
+
+    count="approximately 8–20 total",
+
+    examples_of_logic=[
+        "tools from the subject",
+        "environmental motifs",
+        "related activities",
+        "functional components",
+        "natural symbols",
+        "knowledge symbols",
+        "process stages",
+        "objects already visible in PHOTO",
+        "abstract concepts inferred from the PHOTO"
+    ],
+
+    forbid=[
+        "random science icons",
+        "generic fitness symbols",
+        "generic rockets",
+        "generic planets",
+        "unrelated educational imagery"
+    ]
+)
+
+Render SYMBOLS as:
+    cream or light line-art pictograms,
+    extremely simplified,
+    consistent stroke weight,
+    screenprint-friendly.
+
+// ========================================================
+// 7. EMBEDDED ICONOGRAPHY
+// ========================================================
+
+Select suitable large surfaces on HERO.
+
+If broad surface exists:
+
+    embed(
+        SYMBOLS,
+        into=surface,
+        mode="flat decorative pictogram field"
+    )
+
+Possible regions:
+    clothing,
+    armor,
+    body panels,
+    vehicle panels,
+    architecture,
+    product surfaces,
+    broad natural forms.
+
+RULE:
+    icons should appear intentionally integrated,
+    like symbolic textile, mural, diagram, or printed ornament.
+
+Do not:
+    plaster icons across faces,
+    eyes,
+    essential identity features,
+    fragile details.
+
+// ========================================================
+// 8. BACKGROUND COSMIC / DIAGRAM SYSTEM
+// ========================================================
+
+BACKGROUND = construct(
+    from=SUBJECT.context,
+
+    using=[
+        "large circular diagrams",
+        "orbital paths",
+        "radial targets",
+        "sunburst forms",
+        "constellation-like nodes",
+        "fine technical grids",
+        "long sweeping curves",
+        "small stars or dots only when compositionally useful"
+    ]
+)
+
+IMPORTANT:
+    These are abstract diagram devices,
+    not automatically literal astronomy.
+
+For non-space subjects:
+    reinterpret circles as:
+        systems,
+        cycles,
+        networks,
+        stages,
+        targets,
+        fields,
+        radiating influence,
+        conceptual focus.
+
+// ========================================================
+// 9. SYMBOLIC DESTINATION / FOCAL GOAL
+// ========================================================
+
+FOCAL_GOAL = derive(
+    from=SUBJECT.trajectory,
+
+    form=[
+        "radiant circle",
+        "concentric target",
+        "geometric opening",
+        "bright focal node",
+        "large symbolic disc"
+    ],
+
+    placement=
+        "ahead of the subject along the dominant vector"
+)
+
+Use:
+    cream → yellow → orange concentric layers,
+    fine radial lines,
+    bright center.
+
+Optional:
+    one major arrow may point toward FOCAL_GOAL.
+
+RULE:
+    the destination symbolizes the PHOTO's inferred
+    action, purpose, transformation, or visual emphasis.
+
+// ========================================================
+// 10. SUBJECT-ADAPTIVE LOGIC
+// ========================================================
+
+if person(SUBJECT):
+    preserve(
+        "pose, hair silhouette, clothing shape, face readability"
+    )
+    convert(
+        "body and clothing into angular geometric planes"
+    )
+
+if animal(SUBJECT):
+    preserve(
+        "species silhouette, head, limbs, wings, tail, markings"
+    )
+    convert(
+        "anatomy into elegant faceted graphic forms"
+    )
+
+if vehicle_or_machine(SUBJECT):
+    preserve(
+        "body profile, wheels, cockpit, major mechanical identity"
+    )
+    convert(
+        "panels into geometric color facets and technical diagram language"
+    )
+
+if architecture(SUBJECT):
+    preserve(
+        "facade, roofline, structural massing"
+    )
+    reinterpret(
+        "building as monumental geometric protagonist"
+    )
+
+if product_or_object(SUBJECT):
+    preserve(
+        "recognizable silhouette and functional components"
+    )
+    elevate(
+        "object into symbolic modernist hero form"
+    )
+
+if landscape(SUBJECT):
+    select(
+        "one dominant terrain or natural feature as the hero"
+    )
+    convert(
+        "terrain into large angular planes and sweeping directional ribbons"
+    )
+
+if abstract(SUBJECT):
+    derive(
+        hero_from="dominant visual mass, direction, and shape rhythm"
+    )
+
+// ========================================================
+// 11. SECONDARY STORY BANDS
+// ========================================================
+
+Use long diagonal or curved graphic bands
+through the lower or peripheral composition.
+
+Fill selectively with small subject-relevant icons.
+
+Examples of conceptual roles:
+    origin,
+    process,
+    environment,
+    tools,
+    knowledge,
+    milestones,
+    consequences,
+    future direction.
+
+RULE:
+    treat these as visual storytelling strips,
+    not decorative clutter.
+
+// ========================================================
+// 12. COLOR LOGIC
+// ========================================================
+
+PALETTE = adapt(
+    SUBJECT.palette,
+
+    into={
+        dark        : deep navy / blue-black,
+        hot         : burnt orange / vermilion,
+        warm        : golden yellow,
+        cool        : muted teal,
+        light       : warm cream,
+        secondary   : earthy brown-red
+    }
+)
+
+RULES:
+
+    - use large flat color fields
+    - alternate warm/cool planes on the hero
+    - reserve brightest yellow/orange for key focal energy
+    - use navy for structural weight and background depth
+    - use cream for negative space and icon linework
+
+Avoid:
+    rainbow palettes,
+    neon cyberpunk colors,
+    smooth digital gradients.
+
+// ========================================================
+// 13. COMPOSITION
+// ========================================================
+
+COMPOSITION = {
+
+    format:
+        vertical editorial poster;
+
+    hero:
+        large,
+        diagonal or dynamically oriented,
+        occupying approximately 45–65% of frame;
+
+    focal_goal:
+        upper or forward region;
+
+    background:
+        layered diagram fields;
+
+    secondary_bands:
+        lower diagonal region;
+
+    balance:
+        dense information + large clean cream shapes;
+
+    border:
+        thin technical framing lines and geometric corner marks optional.
+}
+
+// ========================================================
+// 14. PRINT CHARACTER
+// ========================================================
+
+PRINT = {
+
+    paper:
+        warm ivory / cream,
+        subtle tooth;
+
+    ink:
+        matte,
+        slightly imperfect;
+
+    texture:
+        subtle speckle,
+        fine grain,
+        faint registration irregularity;
+
+    edge:
+        crisp graphic silhouettes with tiny analog softness;
+
+    finish:
+        vintage educational exhibition print.
+}
+
+// ========================================================
+// 15. DETAIL HIERARCHY
+// ========================================================
+
+DISTANCE_READ:
+
+    1. main subject silhouette
+    2. direction of movement
+    3. large radiant focal symbol
+    4. warm/cool geometric color rhythm
+
+CLOSE_READ:
+
+    5. tiny pictograms
+    6. orbital diagrams
+    7. technical lines
+    8. miniature narrative symbols
+    9. print texture
+
+RULE:
+    never let micro-detail compete with the hero.
+
+// ========================================================
+// 16. UNIVERSAL STYLE RULE
+// ========================================================
+
+The uploaded PHOTO determines:
+
+    subject,
+    icons,
+    pose,
+    semantic theme,
+    movement,
+    supporting symbols,
+    environmental references.
+
+The REFERENCE determines only:
+
+    geometric abstraction,
+    poster hierarchy,
+    scientific-diagram language,
+    limited palette,
+    symbolic integration,
+    dynamic arrows,
+    retro-futurist print finish.
+
+Do not inherit literal content from the reference.
+
+// ========================================================
+// 17. AVOID
+// ========================================================
+
+AVOID = [
+    "photorealism",
+    "3D rendering",
+    "soft painterly shading",
+    "generic astronaut imagery",
+    "generic rockets",
+    "generic planets",
+    "generic fitness icons",
+    "forcing every subject to run",
+    "forcing every subject into human anatomy",
+    "random science symbols",
+    "modern corporate infographic styling",
+    "neon cyberpunk palette",
+    "smooth glossy surfaces",
+    "icons covering key identity features",
+    "decorative arrows with no compositional purpose",
+    "tiny detail everywhere",
+    "losing the input subject's identity"
+]
+
+// ========================================================
+// 18. VERIFY
+// ========================================================
+
+assert recognizable(SUBJECT)
+assert faceted_geometric_transformation()
+assert movement_derived_from_photo()
+assert icons_are_subject_relevant()
+assert diagrams_support_theme()
+assert strong_warm_cool_palette()
+assert clear_radiant_focal_point()
+assert bold_midcentury_poster_hierarchy()
+assert analog_print_character()
+assert no_reference_specific_content_leakage()
+assert works_for_any_uploaded_photo()
+
+RENDER()
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1038.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2132028755044380946) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Generate a brand-specific authenticity card
 
 <img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="Generate a brand-specific authenticity card" width="420">
@@ -328,6 +903,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Gulab jamun served in a metal bowl | @chaturvedikun | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/chaturvedikun/status/2130504662990401626) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/gulab-jamun-served-in-a-metal-bowl.md) |
 | Invented hybrid products in a 2×2 grid | [@Gdgtify](https://x.com/Gdgtify) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131020609782235646) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0043) |
 | 3D-Printed Hardware Exploded Assembly Sheet | @halshin (hal-shin) | Product & e-commerce case using layers - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/40-3dprint-exploded-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-40-3dprint-exploded.md) |
+| Magenta Smooche color-changing foundation bottle | [@i](https://x.com/i) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://x.com/i/status/2132209268913029409) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/magenta-smooche-foundation-bottle.md) |
 | A seaside destination framed inside a camera lens | @Naiknelofar788 | Product & e-commerce case using 8k, svg, text-render - see the original for the full prompt. | [Original post](https://x.com/Naiknelofar788/status/2130528977622311152) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-seaside-destination-framed-inside-a-camera-lens.md) |
 | Product shot | kibovrwa | Product & e-commerce case - see the original for the full prompt. | [kibovrwa](https://github.com/kibovrwa/nano-banana-3-prompts#2-product-shot) |
 | Kiri Matcha Brand Identity Flat-Lay | @halshin (hal-shin) | Product & e-commerce case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/24-matcha-brand-flatlay-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-24-matcha-brand-flatlay.md) |
