@@ -368,6 +368,23 @@ Ultra-detailed, realistic, clean, aesthetic, and highly shareable.
 
 By [Preda2005](https://x.com/Preda2005) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#matcha-brand-complete-touchpoint-system-board) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Coordinates and a date
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/ef2c1d54-478996.jpg" alt="Coordinates and a date" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
+```
+
+</details>
+
+By [@xerias_x](https://x.com/xerias_x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-748.md) (CC-BY-4.0) · [Original post](https://x.com/xerias_x/status/2131425903645478996) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Rebuild a bottle ad
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/598c0e54-099153.gif" alt="Rebuild a bottle ad" width="420">
@@ -599,21 +616,6 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Coordinates and a date
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/ef2c1d54-478996.jpg" alt="Coordinates and a date" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
-```
-
-</details>
-
-By [@xerias_x](https://x.com/xerias_x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-748.md) (CC-BY-4.0) · [Original post](https://x.com/xerias_x/status/2131425903645478996) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Social cover hierarchy
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg" alt="Social cover hierarchy" width="420">
@@ -745,4 +747,4 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Case | Author | About | Links |
 |---|---|---|---|
 | One-sentence "creative, artistic poster" (CN prompt) | [@0xbawan](https://x.com/0xbawan) | Posters & editorial case - see the original for the full prompt. | [Original post](https://x.com/0xbawan/status/2130493321730781360) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-67) |
-| Japanese anime-style girl (one-line JP prompt) | [@gomdanjp](https://x.com/gomdanjp) | Posters & editorial case - see the original for the full prompt. | [Original post](https://x.com/gomdanjp/status/2130520129939337345) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-66) |
+| Japanese anime-style girl (one-line JP prompt) | [@gomdanjp](https://x.com/gomdanjp) | Posters & editorial case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/gomdanjp/status/2130520129939337345) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-66) |

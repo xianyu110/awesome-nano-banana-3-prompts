@@ -4,6 +4,31 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
+### Vintage holiday card
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg" alt="Vintage holiday card" width="420">
+
+`text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform the uploaded reference photo into a charming, hand-drawn vintage Christmas greeting-card illustration. Preserve both people's exact facial identities, recognizable features, hairstyles, skin tones, and overall likeness from the uploaded photo.
+
+Illustrate the couple in a cute, romantic cartoon-storybook style, with warm expressions, soft rosy cheeks, and natural poses. Surround them with a decorated Christmas tree, red bows, golden stars, poinsettia flowers, festive lights, and a cozy Christmas atmosphere.
+
+Add large, bold, hand-painted red lettering at the top reading "MERRY CHRISTMAS".
+
+Use a warm cream paper background, rich Christmas red, forest green, golden yellow, and dark brown. Vintage gouache and colored-pencil texture, visible brush strokes, slightly imperfect hand-drawn outlines, and nostalgic handmade greeting-card aesthetics.
+
+Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded reference. No photorealism, no extra people, no watermark.
+```
+
+</details>
+
+By [@Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1166.md) (CC-BY-4.0) · [Original post](https://x.com/Goodmanprotocol/status/2132390490477896119) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Glossy 3D app icon set
 
 <img src="https://banana3.pro/prompts/glossy-3d-icon-set.webp" alt="Glossy 3D app icon set" width="420">
@@ -20,6 +45,33 @@ A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#glossy-3d-icon-set) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Storefront reconstruction
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif" alt="Storefront reconstruction" width="420">
+
+`transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a detailed 16:9 landscape illustration of a Japanese restaurant storefront open at night. The background features wooden lattice sliding doors, a light-gray exterior wall with fine texture, and warm light coming from inside. Above the entrance hangs a horizontal wooden sign with the exact text “SKYEVAL”. In the left foreground, a red paper lantern partially obscures the left side of the sign. A dark-blue Japanese noren curtain with separate lower panels hangs across the entrance and hides part of the sliding doors. In the lower-right foreground, a small potted maple tree partially obscures the curtain. Make the object boundaries and depth relationships easy to distinguish. Do not add any other signs or text.
+
+Separate this image into five independent image files: 
+
+① the complete storefront background, including the reconstructed exterior wall, wooden lattice sliding doors, and interior lighting, with the other four foreground objects removed; 
+② the complete wooden “SKYEVAL” sign, including the letters and wood grain hidden by the lantern; 
+③ the red paper lantern; 
+④ the complete dark-blue noren curtain, including the fabric and lower panels hidden by the potted tree; and 
+⑤ the small maple tree with its pot. 
+
+Files 2 through 5 must each have a transparent background. Keep all five files at the original canvas size, with every object in its original position and at its original scale, so stacking them in order reproduces the source image as closely as possible. Output the five files separately.
+```
+
+</details>
+
+By [@SKYEVAL_AI](https://x.com/SKYEVAL_AI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1131.md) (CC-BY-4.0) · [Original post](https://x.com/SKYEVAL_AI/status/2132392652805189703) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Flat vector co-working hero
 
@@ -147,6 +199,21 @@ Retro 1980s synthwave illustration: a sleek wedge-shaped sports car with no badg
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#synthwave-sunset-drive) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Coloring page
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg" alt="Coloring page" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A black and white coloring page featuring a grid-like composition of various rectangular and oval frames, each containing simple, stylized botanical and geometric illustrations. The elements include single flowers with stems, clusters of small blossoms, a heart shape, and abstract wavy patterns. The lines are thick, bold, and hand-drawn, creating a playful, doodle-style aesthetic with a clean white background.
+```
+
+</details>
+
+By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1150.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2132566300190703789) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Anime seaside bike ride
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
@@ -236,6 +303,21 @@ Isometric 3D miniature diorama of a tiny banana-yellow tram stop on a cobbleston
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-stop-diorama) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four-view texturing
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif" alt="Four-view texturing" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Texture this grey clay render of a 3D character. Do not change the pose, shape, proportions, camera angle or framing, and keep the white background. Don’t add or remove anything. Make it a fully painted stylized fantasy game character with [your colors and materials]. Use soft, even lighting with almost no shadows, no shiny highlights, no text and no shadow on the ground.
+```
+
+</details>
+
+By [@danikkk_wqs](https://x.com/danikkk_wqs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1127.md) (CC-BY-4.0) · [Original post](https://x.com/danikkk_wqs/status/2132375819536228455) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Scientific illustration of a polychaete worm on coral
 

@@ -110,6 +110,21 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 By [@Suzukiphill](https://x.com/Suzukiphill) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-446-batch-generate-varied-images-with-one-instruction.md) (CC-BY-4.0) · [Original post](https://x.com/Suzukiphill/status/2130829856426561640) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Floating knitwear
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg" alt="Floating knitwear" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+一件燕麦色的粗棒针高领毛衣悬浮在半空中，两只袖子像在拥抱自己一样交叉在胸前，毛衣周围漂浮着几片雪花、两颗松果和一根肉桂棒。背景是深墨绿色纯色。画面顶部用细长的白色无衬线字体写着 "WINTER KNIT"，底部居中一行小字 "100% Merino Wool"。棚拍布光，侧逆光把毛线的粗纹理和表面细细的绒毛照得清清楚楚，地上有柔和的投影。高级服装品牌的杂志海报质感，干净克制。
+```
+
+</details>
+
+By [@Rakel076](https://x.com/Rakel076) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1146.md) (CC-BY-4.0) · [Original post](https://x.com/Rakel076/status/2132415357407113600) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Maximalist raccoon
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg" alt="Maximalist raccoon" width="420">
@@ -124,6 +139,21 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 </details>
 
 By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Film haze
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg" alt="Film haze" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+35mm日系强雾面低对比度胶片人像摄影，3:4竖屏近景特写，高度还原日系朦胧抓拍氛围。年轻东亚女孩微侧身回眸看向镜头，眼神清冷无辜带微醺感，空气感碎刘海与深棕长发自然垂落并泛着柔润光泽。头戴浅蓝与奶白毛绒拼接兔耳发箍，发箍上点缀多颗珍珠与细闪，佩戴长条排钻串珠耳环并带有轻微星芒反光，手戴细戒指轻托玩偶。精致幼态五官，圆润深棕大眼搭配细长睫毛、眼尾细碎亮钻与卧蚕阴影，脸颊与鼻梁晕染淡粉腮红，水润珊瑚蜜桃唇微张微嘟；肌肤呈现清透水光感，保留自然毛孔与鼻尖、颧骨、肩部及唇部的细腻反光，不过度磨皮。她身穿浅米色无袖上衣，将一只蓬松卷毛的白色毛绒小熊紧贴在脸颊与嘴角旁，小熊拥有红棕圆眼睛与亮面珊瑚粉大鼻子。背景为室内热闹场景的强烈虚化画面，上方可见倾斜灯管、模糊招牌与柔和光斑。整体采用极低对比度日系胶片滤镜，阴影偏青灰发白、暗部不死黑，高光柔和泛白扩散并带轻微光晕，满屏细腻胶片颗粒与雾面朦胧感，焦点集中在眼神、睫毛、发箍与毛绒质感上。
+```
+
+</details>
+
+By [@Juntaohello](https://x.com/Juntaohello) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1165.md) (CC-BY-4.0) · [Original post](https://x.com/Juntaohello/status/2132412890095419502) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Change only the pose
 
@@ -185,6 +215,21 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#botanical-pattern-desktop-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Blue bandana
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg" alt="Blue bandana" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+黄色いバンダナだけ青に。毛並み・表情・背景は変えない
+```
+
+</details>
+
+By [@aidaoboro](https://x.com/aidaoboro) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1139.md) (CC-BY-4.0) · [Original post](https://x.com/aidaoboro/status/2132445509595902308) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Chang’an in 626
 

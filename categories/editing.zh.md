@@ -440,6 +440,58 @@ The mountain landscape scene with horseback riders in <Picture 1> is <Subject 1>
 
 作者 [@ttywisp](https://x.com/ttywisp) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-451-transfer-an-illustration-style-to-horseback-riders.md) (CC-BY-4.0) · [原帖](https://x.com/ttywisp/status/2130831898741965087) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Chair pose study
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg" alt="Chair pose study" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extraordinary, ultra-photorealistic luxury fashion editorial photograph featuring a beautiful adult female fashion model. The image should look like a genuine photograph captured for an internationally renowned fashion magazine, not AI-generated artwork.
+
+### 1. THE MODEL
+A naturally beautiful adult woman with long, voluminous, softly wavy chestnut-brown hair, expressive hazel-brown eyes, naturally defined facial features and realistic skin texture. Elegant facial proportions, subtle natural makeup, softly glossy lips and a confident yet effortless expression.
+
+### 2. ICONIC NEW POSE
+The model is seated diagonally on a premium minimalist black designer chair in a sophisticated photography studio. Her upper body leans slightly forward with relaxed shoulders. One elbow rests casually on the chair's back while her fingers gently touch the brim of her baseball cap. Her other hand rests naturally on her upper thigh.
+
+One leg is comfortably extended forward while the other is slightly bent, creating an asymmetrical editorial composition. Her head turns subtly toward the camera, maintaining direct eye contact with a captivating, understated expression.
+
+The pose must feel spontaneous, fashionable and naturally confident — like an authentic behind-the-scenes moment from a luxury fashion campaign.
+
+### 3. PREMIUM OUTFIT
+- Oversized vintage-wash blue denim jacket with beautifully detailed stitching.
+- Fitted premium black cropped T-shirt.
+- High-waisted charcoal-grey distressed wide-leg jeans.
+- Stylish faded-grey baseball cap.
+- Premium black-and-white retro sneakers.
+- Delicate silver necklace, elegant bracelet and minimalist luxury wristwatch.
+
+Every garment must have realistic fabric texture, natural folds and accurate proportions.
+
+### 4. ENVIRONMENT & BACKGROUND
+A beautifully designed deep midnight-blue photography studio with subtle architectural textures, a sophisticated matte-black chair and a clean, uncluttered environment. Soft blue-grey tonal gradients create depth without distracting from the model.
+
+### 5. PROFESSIONAL PHOTOGRAPHY
+Captured using a high-end full-frame professional camera, 85mm portrait lens, realistic optical depth of field, carefully controlled studio lighting, soft directional key light and subtle natural shadows.
+
+Show incredibly detailed skin pores, realistic facial micro-textures, individual hair strands, natural hands, authentic denim stitching and lifelike material reflections.
+
+### 6. FINAL VISUAL QUALITY
+Ultra-photorealistic 8K editorial photography, premium international fashion advertising, sophisticated composition, natural human anatomy, realistic proportions, cinematic colour science, exquisite details and exceptional photographic realism.
+
+**STRICT QUALITY RULES:** No plastic skin, no excessive beauty filters, no cartoon appearance, no artificial facial symmetry, no distorted fingers, no extra limbs, no unrealistic body proportions, no over-sharpening, no text, no logos, no watermark.
+
+**FORMAT:** Vertical 9:16 luxury fashion wallpaper. The final result must look like an actual high-budget professional fashion photoshoot.
+```
+
+</details>
+
+作者 [@AaqibVx](https://x.com/AaqibVx) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1156.md) (CC-BY-4.0) · [原帖](https://x.com/AaqibVx/status/2132476973004042334) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影
 
 <img src="../images/4c35e8c2a5.webp" alt="基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影" width="420">
@@ -520,6 +572,23 @@ Using the uploaded living room photo, isolate ONLY the 3-seater sofa along its e
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-object-isolated-sofa-material) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 四款 AI 助手围桌聊天的迷因
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/019912e1-951034.jpg" alt="四款 AI 助手围桌聊天的迷因" width="420">
+
+`多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Hace un meme mal editado y sin sentido en que estén chatgpt, gémini, Claude y grok.
+```
+
+</details>
+
+作者 [@Kyujin_d](https://x.com/Kyujin_d) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-755.md) (CC-BY-4.0) · [原帖](https://x.com/Kyujin_d/status/2131493518442951034) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 一键商业级自动修图（提亮光影、增强对比与构图裁剪）
 
 <img src="../images/65c4c5828e.webp" alt="一键商业级自动修图（提亮光影、增强对比与构图裁剪）" width="420">
@@ -597,6 +666,33 @@ Shot in a vertical 3:4 frame at slightly above eye level, medium close-up to thr
 </details>
 
 作者 [iamaiistudio](https://x.com/iamaiistudio) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#late-night-phone-glow-sofa-portrait-relight) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Crimson shirt
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg" alt="Crimson shirt" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
+
+He is standing and leaning his shoulder casually against a wall, one hand running through his messy hair, the other hand tucked in his pocket with the wristwatch clearly visible. His head is tilted slightly, and he looks straight into the camera with a confident, calm, slightly playful expression and a subtle smirk.
+
+Capture a medium waist-up portrait from a slightly low camera angle. Position the subject slightly off-center to the left, leaving generous negative space on the right side of the frame.
+
+The background is a rich textured teal wall with a hard diagonal beam of warm golden sunlight cutting across it, casting a crisp natural shadow of his head and shoulders on the wall. Use directional golden-hour light from the left, warmly illuminating his face, hand and shirt, with soft shadow falloff on the other side. Bold complementary color contrast between the red shirt and the teal wall, rich saturated colors, cinematic color grading, subtle analog film grain, authentic skin pores, natural facial imperfections, realistic hair strands, candid editorial photography, 50mm portrait lens, shallow depth of field, photorealistic, 8K resolution, vertical 3:4 aspect ratio.
+
+Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, beard and glasses only. The pose, clothing color, background, lighting and composition should follow this prompt instead of the reference.
+
+Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
+```
+
+</details>
+
+作者 [@Fujimoto_hina](https://x.com/Fujimoto_hina) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1158.md) (CC-BY-4.0) · [原帖](https://x.com/Fujimoto_hina/status/2132402041624687005) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 深度图感知黄金时刻重打光 + 大理石台面物理植入
 
@@ -1089,21 +1185,6 @@ Editorial portrait photo of a woman in her sixties with short silver curly hair 
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#potter-studio-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Four-chatbot meme
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/019912e1-951034.jpg" alt="Four-chatbot meme" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Hace un meme mal editado y sin sentido en que estén chatgpt, gémini, Claude y grok.
-```
-
-</details>
-
-作者 [@Kyujin_d](https://x.com/Kyujin_d) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-755.md) (CC-BY-4.0) · [原帖](https://x.com/Kyujin_d/status/2131493518442951034) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 局部点选外套面料替换（保留内搭、发型与自然褶皱）
 

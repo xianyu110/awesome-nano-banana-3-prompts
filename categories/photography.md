@@ -4,97 +4,11 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
-### Compare macro views of an openworked watch
-
-<img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="Compare macro views of an openworked watch" width="420">
-
-`8k` `layers` `text-render` `transparent`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-{
-  "prompt_type": "photorealistic_luxury_watch_macro",
-  "subject": {
-    "primary_object": "Audemars Piguet Royal Oak Openworked (Skeleton) stainless steel luxury wristwatch",
-    "orientation": "Tilted slightly counterclockwise (approximately 10-15 degrees), held upright in a vertical portrait orientation",
-    "condition": "Pristine, mint condition with crisp brushed metal grain and mirror-polished chamfers"
-  },
-  "watch_details": {
-    "case": {
-      "material": "Stainless steel",
-      "shape": "Iconic octagonal Royal Oak case with angular, integrated lugs",
-      "finish": "Vertical satin-brushed flat surfaces paired with mirror-polished beveled edges (chamfers) reflecting dark and bright highlights",
-      "crown": "Hexagonal stainless steel crown positioned at 3 o'clock, featuring brushed and polished facets"
-    },
-    "bezel": {
-      "shape": "Flat octagonal bezel",
-      "finish": "Fine vertical satin-brushed top surface with a sharp, mirror-polished sloped outer bevel",
-      "screws": "8 hexagonal slotted screws recessed symmetrically around the bezel, each slot precisely aligned tangentially to the circular dial opening"
-    },
-    "dial_and_movement": {
-      "style": "Fully openworked (skeletonized) mechanical movement with deep three-dimensional layering",
-      "bridges_and_plates": "Intricately hand-finished, rhodium-toned silver-grey openworked bridges with polished beveled edges, circular graining, and fine cutouts",
-      "gears_and_components": "Exposed brass and gold-toned gear trains visible beneath the silver bridges (most prominent around 7 to 8 o'clock and 10 to 11 o'clock), visible balance wheel/escapement details, and tiny metallic screws",
-      "jewels": "Multiple vibrant magenta-red ruby pivot jewels visible at key mechanical junctions (notably near 7:30, 10:30, and 1:30)",
-      "chapter_ring": "Dark anthracite-grey metallic outer minute track ring with crisp white minute hash marks",
-      "hour_markers": "Applied polished white gold baton hour markers with luminous inserts around the outer ring",
-      "typography": {
-        "top_arc": "'AUDEMARS PIGUET' printed in crisp, curved white serif capital letters at 12 o'clock on the dark chapter ring",
-        "bottom_arc": "'SWISS MADE' printed in tiny white capital letters flanking the 6 o'clock position"
-      },
-      "hands": {
-        "style": "Two-hand Royal Oak baton-style hour and minute hands in polished metal with central white luminescent strips",
-        "time_displayed": "Approximately 10:10 (hour hand pointing toward 10, minute hand pointing toward 2)"
-      },
-      "crystal": "Flat, anti-reflective sapphire crystal with ultra-clear visibility into the movement and minimal subtle glare"
-    },
-    "bracelet": {
-      "type": "Integrated stainless steel Royal Oak tapering link bracelet",
-      "finish": "Horizontal satin-brushed main links with mirror-polished bevels and mirror-polished intermediate connecting links (studs) that catch bright white highlights and dark contrasting reflections"
-    }
-  },
-  "hand_and_glove": {
-    "pose": "A left hand entering from the left side of the frame, holding the watch delicately between the index finger (positioned behind the upper bracelet links) and the thumb (curled underneath the lower-left case and bracelet), with the middle finger partially visible curled behind the watch case",
-    "glove": {
-      "type": "Fitted matte black microfiber/cotton watchmaker's handling glove",
-      "texture": "Fine visible fabric weave, natural creases and folds around the knuckles and palm, and subtle stitched seams running along the edges of the fingers"
-    }
-  },
-  "background": {
-    "surface": "Light, natural beige-tan wooden tabletop or surface with soft, subtle wood grain running diagonally from bottom-left to top-right",
-    "blur": "Heavily softened with creamy, shallow depth-of-field bokeh so the background remains unobtrusive and neutral"
-  },
-  "composition_and_framing": {
-    "aspect_ratio": "3:4 vertical portrait",
-    "framing": "Tight close-up product shot; the watch sits slightly right of center, filling roughly 60% of the vertical frame, balanced by the black-gloved hand on the left",
-    "angle": "Slightly angled top-down perspective, almost straight-on to the watch face"
-  },
-  "lighting_and_atmosphere": {
-    "lighting_type": "Soft, diffused natural daylight from the upper-left and front",
-    "reflections": "Clean, bright specular highlights across the brushed steel and polished bracelet studs; deep, high-contrast dark reflections in the polished bezel bevels",
-    "shadows": "Soft, natural micro-shadows within the layered openworked movement and beneath the watch against the gloved fingers"
-  },
-  "camera_and_photography_style": {
-    "style": "Authentic, unretouched luxury horology photography (watch collector / boutique showcase aesthetic)",
-    "lens": "Macro lens (equivalent to 85mm–100mm) at a wide aperture (f/2.8–f/4)",
-    "focus": "Tack-sharp focus on the skeletonized dial, hands, and octagonal bezel, with gentle optical falloff toward the far ends of the bracelet and complete blur on the background",
-    "color_palette": "Cool metallic silvers, charcoal greys, and matte black contrasted against warm neutral beige wood tones and subtle accents of gold gears and ruby red jewels",
-    "quality": "8k resolution, ultra-detailed micro-textures, natural filmic grain, no artificial HDR or CGI sheen"
-  }
-}
-```
-
-</details>
-
-By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-macro-views-of-an-openworked-watch-u106.md) (CC-BY-4.0) · [Original post](https://x.com/maxxmalist/status/2130378622100009461) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Structured phone portrait
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e07af5c4-693458.jpg" alt="Structured phone portrait" width="420">
 
-`hex-lock` `layers` `text-render`
+`hex-lock` `layers` `text-render` `transparent`
 
 <details>
 <summary><b>📋 Prompt</b></summary>
@@ -344,6 +258,366 @@ By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Ban
 </details>
 
 By [@filipugc](https://x.com/filipugc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-930.md) (CC-BY-4.0) · [Original post](https://x.com/filipugc/status/2131714330068693458) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare macro views of an openworked watch
+
+<img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="Compare macro views of an openworked watch" width="420">
+
+`8k` `layers` `text-render` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "prompt_type": "photorealistic_luxury_watch_macro",
+  "subject": {
+    "primary_object": "Audemars Piguet Royal Oak Openworked (Skeleton) stainless steel luxury wristwatch",
+    "orientation": "Tilted slightly counterclockwise (approximately 10-15 degrees), held upright in a vertical portrait orientation",
+    "condition": "Pristine, mint condition with crisp brushed metal grain and mirror-polished chamfers"
+  },
+  "watch_details": {
+    "case": {
+      "material": "Stainless steel",
+      "shape": "Iconic octagonal Royal Oak case with angular, integrated lugs",
+      "finish": "Vertical satin-brushed flat surfaces paired with mirror-polished beveled edges (chamfers) reflecting dark and bright highlights",
+      "crown": "Hexagonal stainless steel crown positioned at 3 o'clock, featuring brushed and polished facets"
+    },
+    "bezel": {
+      "shape": "Flat octagonal bezel",
+      "finish": "Fine vertical satin-brushed top surface with a sharp, mirror-polished sloped outer bevel",
+      "screws": "8 hexagonal slotted screws recessed symmetrically around the bezel, each slot precisely aligned tangentially to the circular dial opening"
+    },
+    "dial_and_movement": {
+      "style": "Fully openworked (skeletonized) mechanical movement with deep three-dimensional layering",
+      "bridges_and_plates": "Intricately hand-finished, rhodium-toned silver-grey openworked bridges with polished beveled edges, circular graining, and fine cutouts",
+      "gears_and_components": "Exposed brass and gold-toned gear trains visible beneath the silver bridges (most prominent around 7 to 8 o'clock and 10 to 11 o'clock), visible balance wheel/escapement details, and tiny metallic screws",
+      "jewels": "Multiple vibrant magenta-red ruby pivot jewels visible at key mechanical junctions (notably near 7:30, 10:30, and 1:30)",
+      "chapter_ring": "Dark anthracite-grey metallic outer minute track ring with crisp white minute hash marks",
+      "hour_markers": "Applied polished white gold baton hour markers with luminous inserts around the outer ring",
+      "typography": {
+        "top_arc": "'AUDEMARS PIGUET' printed in crisp, curved white serif capital letters at 12 o'clock on the dark chapter ring",
+        "bottom_arc": "'SWISS MADE' printed in tiny white capital letters flanking the 6 o'clock position"
+      },
+      "hands": {
+        "style": "Two-hand Royal Oak baton-style hour and minute hands in polished metal with central white luminescent strips",
+        "time_displayed": "Approximately 10:10 (hour hand pointing toward 10, minute hand pointing toward 2)"
+      },
+      "crystal": "Flat, anti-reflective sapphire crystal with ultra-clear visibility into the movement and minimal subtle glare"
+    },
+    "bracelet": {
+      "type": "Integrated stainless steel Royal Oak tapering link bracelet",
+      "finish": "Horizontal satin-brushed main links with mirror-polished bevels and mirror-polished intermediate connecting links (studs) that catch bright white highlights and dark contrasting reflections"
+    }
+  },
+  "hand_and_glove": {
+    "pose": "A left hand entering from the left side of the frame, holding the watch delicately between the index finger (positioned behind the upper bracelet links) and the thumb (curled underneath the lower-left case and bracelet), with the middle finger partially visible curled behind the watch case",
+    "glove": {
+      "type": "Fitted matte black microfiber/cotton watchmaker's handling glove",
+      "texture": "Fine visible fabric weave, natural creases and folds around the knuckles and palm, and subtle stitched seams running along the edges of the fingers"
+    }
+  },
+  "background": {
+    "surface": "Light, natural beige-tan wooden tabletop or surface with soft, subtle wood grain running diagonally from bottom-left to top-right",
+    "blur": "Heavily softened with creamy, shallow depth-of-field bokeh so the background remains unobtrusive and neutral"
+  },
+  "composition_and_framing": {
+    "aspect_ratio": "3:4 vertical portrait",
+    "framing": "Tight close-up product shot; the watch sits slightly right of center, filling roughly 60% of the vertical frame, balanced by the black-gloved hand on the left",
+    "angle": "Slightly angled top-down perspective, almost straight-on to the watch face"
+  },
+  "lighting_and_atmosphere": {
+    "lighting_type": "Soft, diffused natural daylight from the upper-left and front",
+    "reflections": "Clean, bright specular highlights across the brushed steel and polished bracelet studs; deep, high-contrast dark reflections in the polished bezel bevels",
+    "shadows": "Soft, natural micro-shadows within the layered openworked movement and beneath the watch against the gloved fingers"
+  },
+  "camera_and_photography_style": {
+    "style": "Authentic, unretouched luxury horology photography (watch collector / boutique showcase aesthetic)",
+    "lens": "Macro lens (equivalent to 85mm–100mm) at a wide aperture (f/2.8–f/4)",
+    "focus": "Tack-sharp focus on the skeletonized dial, hands, and octagonal bezel, with gentle optical falloff toward the far ends of the bracelet and complete blur on the background",
+    "color_palette": "Cool metallic silvers, charcoal greys, and matte black contrasted against warm neutral beige wood tones and subtle accents of gold gears and ruby red jewels",
+    "quality": "8k resolution, ultra-detailed micro-textures, natural filmic grain, no artificial HDR or CGI sheen"
+  }
+}
+```
+
+</details>
+
+By [@maxxmalist](https://x.com/maxxmalist) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-macro-views-of-an-openworked-watch-u106.md) (CC-BY-4.0) · [Original post](https://x.com/maxxmalist/status/2130378622100009461) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Direct flash at night
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg" alt="Direct flash at night" width="420">
+
+`hex-lock` `layers` `multi-ref` `upscale`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic nighttime fashion lifestyle portrait captured with direct on-camera flash inside a dimly illuminated social venue. Authentic social media photography featuring sophisticated evening styling, realistic skin texture, pronounced frontal flash illumination, deep background shadows and subtle consumer digital-camera imperfections.",
+  "aspect_ratio": "9:14 vertical",
+  "reference_instructions": {
+    "primary_goal": "Recreate the reference photograph as closely as possible, preserving the original facial appearance, sleek hairstyle, seated posture, hand placement, clothing construction, jewelry, camera perspective, background environment and lighting.",
+    "clothing_modification": "Replace the original black floral lace outfit with a sophisticated deep forest-green floral lace outfit.",
+    "color_reference": "#183D30",
+    "preservation": "Only recolor the original black garment fabric, lace, shoulder straps and structural seams. Preserve the original jewelry colors, skin complexion, hairstyle, chair, background and overall photographic color grading."
+  },
+  "subject": {
+    "description": "Young adult woman with warm golden-bronze skin, sleek dark brunette hair, light hazel-green eyes and elegantly defined facial features, seated in a rounded white lounge chair inside a dimly illuminated nightlife venue.",
+    "face": {
+      "shape": "Soft elongated oval face with prominent cheekbones, a gently tapered jawline and softly rounded chin.",
+      "eyes": "Almond-shaped light hazel-green eyes with subtle gray undertones, realistic camera-flash catchlights and direct eye contact with the camera.",
+      "eyebrows": "Full medium-dark brown eyebrows with softly angular arches, precisely groomed edges and naturally feathered individual hairs.",
+      "nose": "Slim straight nose with a delicately defined bridge, softly rounded tip and noticeable natural flash highlights.",
+      "lips": "Full naturally shaped lips with a defined Cupid's bow, slightly fuller lower lip, muted caramel-nude coloring and a delicate satin-gloss finish.",
+      "expression": "Calm, composed and serious expression with gently closed lips, relaxed facial muscles and confident direct eye contact.",
+      "skin": "Rich warm golden-bronze complexion with subtle peach and reddish undertones, realistic pores, delicate natural imperfections and authentic tonal variations.",
+      "cheeks": "Softly sculpted cheekbones with noticeable warm rosy-peach blush and subtle luminous highlights.",
+      "facial_details": "Natural facial asymmetry, fine under-eye texture, subtle redness around the nose tip and realistic dimensional shadows around the jawline.",
+      "critical_requirement": "Preserve the original facial proportions, light hazel-green eyes, neutral closed-mouth expression and warm bronze complexion. Avoid excessive facial smoothing, exaggerated features or artificial beauty-filter effects."
+    },
+    "makeup": {
+      "style": "Sophisticated warm-toned evening soft-glam makeup with a luminous bronzed finish.",
+      "foundation": "Medium-coverage warm caramel foundation with a natural satin finish that preserves realistic skin texture.",
+      "eyeshadow": "Softly blended muted taupe, champagne beige and warm brown eyeshadow, with slightly darker definition around the outer corners.",
+      "eyeliner": "Delicate black definition along the upper lash line without an exaggerated elongated wing.",
+      "eyelashes": "Long individually defined curled dark eyelashes with noticeable volume and natural upward separation.",
+      "lower_lashes": "Fine naturally defined lower eyelashes.",
+      "eyebrows": "Carefully groomed medium-dark brown eyebrows with softly feathered inner sections.",
+      "blush": "Warm rosy-pink blush across the upper cheeks and subtle natural redness across the nose.",
+      "bronzer": "Soft golden-brown definition around the forehead, temples, cheekbones and jawline.",
+      "highlighter": "Pronounced luminous highlights across the center of the forehead, nose bridge, upper cheekbones and chin.",
+      "lip_makeup": "Muted brown-nude lip liner blended into soft caramel-pink lipstick with delicate glossy reflections.",
+      "overall_finish": "Elegant evening makeup with realistic cosmetic texture, natural dimensionality and a slightly glossy appearance under direct camera flash."
+    },
+    "hair": {
+      "primary_color": "Deep natural espresso brown, almost black.",
+      "secondary_colors": "Extremely subtle warm chocolate-brown reflections visible beneath the direct camera flash.",
+      "texture": "Naturally smooth straight hair with a tightly styled polished finish.",
+      "hairstyle": "Elegant slicked-back hairstyle secured into a compact bun or ponytail behind the head.",
+      "parting": "Precise narrow center part beginning at the middle of the forehead and extending backward toward the crown.",
+      "roots": "Smooth dark brunette roots arranged tightly against the scalp.",
+      "sides": "Hair pulled neatly backward around both temples, leaving the ears and facial contours exposed.",
+      "crown": "Smooth rounded silhouette following the natural curvature of the head without excessive height or volume.",
+      "rear_section": "Secured portion of the hairstyle remains mostly concealed behind the head.",
+      "hairline": "Realistic natural hairline with fine baby hairs and subtle irregularities.",
+      "details": "Individually visible fine strands, realistic scalp transitions and restrained glossy flash reflections following the direction of the slicked-back hair.",
+      "critical_requirement": "Preserve the original sleek center-parted dark hairstyle. Do not introduce loose flowing hair, face-framing curls, excessive crown volume or a visibly oversized bun."
+    },
+    "physique": {
+      "body_type": "Naturally athletic adult feminine physique with realistic anatomical proportions.",
+      "shoulders": "Naturally rounded shoulders with relaxed positioning and subtle muscular definition.",
+      "arms": "Naturally toned arms with realistic muscle contours and joint positioning.",
+      "waist": "Naturally defined waist emphasized by the structured fitted garment.",
+      "legs": "Naturally proportioned thighs with realistic skin texture and anatomical contours.",
+      "skin_finish": "Warm golden-bronze satin complexion with pronounced but realistic direct-flash reflections.",
+      "preservation": "Maintain the original body proportions, seated posture and natural anatomical positioning without exaggeration."
+    }
+  },
+  "clothing": {
+    "garment": "Sophisticated fitted dark forest-green floral lace corset-style mini dress with thin shoulder straps and structured curved seam detailing.",
+    "original_color": "Black floral lace with warm nude-toned lining.",
+    "new_color": "Deep forest green with subtle emerald and muted pine-green undertones.",
+    "color_reference": "#183D30",
+    "secondary_tones": [
+      "Deep emerald green",
+      "Muted pine green",
+      "Dark botanical green",
+      "Nearly black forest-green shadows"
+    ],
+    "upper_section": {
+      "type": "Structured fitted corset-inspired bodice.",
+      "neckline": "Curved sweetheart-style neckline with delicate scalloped floral lace edging.",
+      "shoulder_straps": "Two very thin dark forest-green spaghetti straps extending naturally over the shoulders.",
+      "construction": "Two softly structured curved upper fabric panels with narrow reinforced seams following the original garment construction.",
+      "seams": "Distinctive curved dark-green structural seams with additional vertical seam detailing extending downward through the bodice.",
+      "lace_edge": "Delicate irregular eyelash-lace fringe along the upper edges, formed by tiny projecting embroidered threads.",
+      "center_detail": "Small central connecting fabric section preserving the original neckline geometry.",
+      "fit": "Naturally fitted structured silhouette maintaining the original garment coverage and proportions."
+    },
+    "bodice": {
+      "construction": "Close-fitting elongated corset-style bodice with subtle vertical shaping seams and realistic fabric tension.",
+      "pattern": "Intricate repeating floral lace featuring organic flower petals, delicate leaves, fine connecting threads and small mesh openings.",
+      "lace_color": "Rich deep forest green.",
+      "lining": "Opaque warm nude-toned lining beneath the green lace, preserving the original layered visual appearance and appropriate garment coverage.",
+      "structural_seams": "Matching dark forest-green reinforced fabric seams extending vertically and diagonally through the bodice.",
+      "texture": "Highly detailed embroidered floral lace with realistic individual textile fibers, fine mesh construction and subtle dimensional shadows.",
+      "finish": "Matte embroidered lace with restrained satin-like reflections across the reinforced seams."
+    },
+    "lower_section": {
+      "type": "Matching fitted floral lace mini-dress skirt section.",
+      "color": "Identical deep forest green matching the upper bodice.",
+      "pattern": "Continuous intricate floral lace pattern consistent with the original upper garment.",
+      "construction": "Close-fitting short skirt section extending naturally around the hips and upper thighs.",
+      "hemline": "Preserve the original short hemline and naturally angled appearance caused by the seated posture.",
+      "fabric_behavior": "Realistic slight compression and natural folds where the dress contacts the rounded chair and follows the seated body position."
+    },
+    "material": {
+      "primary_fabric": "Fine embroidered floral lace layered over a smooth opaque lining.",
+      "secondary_fabric": "Smooth matching dark-green structural trim and reinforced seam material.",
+      "texture": "Delicate visible embroidery, fine floral details, realistic textile grain and physically plausible garment construction.",
+      "lighting_behavior": "Direct camera flash reveals muted emerald-green highlights across the raised lace threads and deep pine-green shadows between the embroidered motifs.",
+      "critical_requirement": "The dark-green garment must retain visible floral lace detail and must not appear as a flat featureless dark shape."
+    },
+    "global_clothing_instruction": "Replace all original black garment elements with sophisticated deep forest green, including the floral lace, thin shoulder straps, reinforced seams, neckline edging and skirt section. Preserve the exact original garment construction, floral pattern, opaque lining, length, coverage and fit. Do not introduce bright lime green, neon green, turquoise, olive khaki or unrelated decorative elements."
+  },
+  "accessories": {
+    "earrings": {
+      "type": "Small elegant four-leaf clover-shaped stud earrings.",
+      "design": "Compact black four-petal clover centerpiece surrounded by delicate warm gold-colored edging.",
+      "placement": "Clearly visible on the exposed ear on the right side of the image.",
+      "material": "Polished yellow-gold metal with a dark enamel or gemstone center.",
+      "details": "Tiny realistic metallic flash reflections, subtle dimensional construction and physically plausible contact with the earlobe.",
+      "critical_requirement": "Keep the black clover-shaped earring centerpiece unchanged. Do not recolor the jewelry green."
+    },
+    "right_wrist_in_image": {
+      "type": "Delicate gold chain bracelet featuring several small openwork decorative charms.",
+      "design": "Fine polished gold chain with small interconnected oval or clover-inspired metallic elements.",
+      "placement": "Resting naturally around the wrist of the hand placed across the foreground thigh.",
+      "details": "Realistic individual chain links, delicate hanging sections and small metallic flash reflections."
+    },
+    "left_wrist_in_image": {
+      "watch": {
+        "type": "Small elegant gold-toned wristwatch or metallic linked bracelet.",
+        "material": "Polished warm yellow-gold metal.",
+        "placement": "Partially visible around the lowered wrist beside the subject's hip.",
+        "details": "Fine metallic link construction and subtle direct-flash reflections."
+      },
+      "bracelet": {
+        "type": "Delicate thin gold bracelet with a small black clover-shaped charm.",
+        "placement": "Immediately below the gold-toned wrist accessory.",
+        "details": "Fine individual chain links, tiny polished gold edging and realistic natural draping."
+      }
+    },
+    "nails": {
+      "length": "Medium-to-long manicured nails.",
+      "shape": "Soft square shape with straight tips and slightly rounded corners.",
+      "design": "Classic pale nude-and-white French manicure.",
+      "base_color": "Natural translucent milky nude-pink.",
+      "tip_color": "Clean opaque ivory-white.",
+      "finish": "Smooth glossy finish with subtle bright camera-flash reflections.",
+      "visibility": "Clearly visible on the fingers of the hand resting naturally across the foreground thigh.",
+      "critical_requirement": "Preserve the original white-tipped square manicure. Do not recolor the nails green."
+    },
+    "other": "No necklace, sunglasses, hat or additional prominent accessories."
+  },
+  "pose": {
+    "body_position": "Seated comfortably in a rounded white lounge chair, upper body facing the camera with a subtle diagonal rotation.",
+    "head_position": "Head held naturally upright with a very slight tilt toward the left side of the image.",
+    "chin": "Chin held comfortably forward and slightly lowered.",
+    "gaze": "Looking directly into the camera with calm confident eye contact.",
+    "shoulders": "Naturally relaxed shoulders with subtle asymmetry caused by the seated posture.",
+    "torso": "Upright relaxed seated posture with a slight natural lean toward the left side of the image.",
+    "right_arm_in_image": {
+      "position": "Bent naturally at the elbow beside the torso.",
+      "upper_arm": "Extends diagonally downward toward the right-middle portion of the frame.",
+      "forearm": "Angles inward across the lap.",
+      "hand": "Resting flat and relaxed across the upper thigh in the foreground.",
+      "fingers": "Long fingers naturally spread with gentle curvature and visible white French-tip manicure.",
+      "wrist": "Relaxed natural wrist angle with the delicate gold chain bracelet clearly visible."
+    },
+    "left_arm_in_image": {
+      "position": "Extends naturally downward beside the torso toward the edge of the chair.",
+      "hand": "Mostly concealed behind the foreground thigh and lower body.",
+      "wrist": "Partially visible gold-toned linked accessory and thin black-clover bracelet."
+    },
+    "hips": "Resting naturally against the rounded chair with a subtle asymmetric seated weight distribution.",
+    "legs": {
+      "position": "Legs arranged naturally across the chair, with one bent thigh extending diagonally across the lower foreground.",
+      "foreground_leg": "Prominent upper thigh extends from the lower-left corner toward the center-right portion of the frame.",
+      "opposite_leg": "Mostly concealed by the seated posture and foreground leg.",
+      "cropping": "Lower legs and feet remain completely outside the photograph."
+    },
+    "overall_feeling": "Elegant, composed and casually confident evening portrait captured by a companion during a social outing."
+  },
+  "environment": {
+    "location": "Dimly illuminated nightlife venue, upscale lounge, restaurant terrace or private social gathering with a dark crowded background and understated warm architectural materials.",
+    "chair": {
+      "type": "Modern rounded white lounge chair with a broad curved shell.",
+      "color": "Clean soft ivory-white.",
+      "construction": "Smooth sculptural curved seat wrapping around the seated subject.",
+      "shape": "Broad rounded bowl-like silhouette with gently rising sides.",
+      "material": "Smooth matte molded material or lightly upholstered white seating surface.",
+      "placement": "Occupies most of the lower-left and lower-right background surrounding the subject.",
+      "details": "Realistic curved geometry, subtle surface shading and natural contact shadows where the subject rests against the seat.",
+      "critical_requirement": "Preserve the original rounded white chair without changing its color, shape or placement."
+    },
+    "wooden_railing": {
+      "type": "Horizontal warm wooden railing or low partition behind the subject.",
+      "color": "Natural honey-brown and muted golden wood.",
+      "position": "Extends horizontally across the middle background at approximately the subject's upper-torso height.",
+      "construction": "Broad rectangular wooden rail with a smooth finished upper surface.",
+      "texture": "Visible natural wood grain, subtle irregularities and warm reflected camera-flash highlights.",
+      "supports": "Partially visible pale vertical structural panels and darker supporting elements beneath the horizontal rail."
+    },
+    "background_people": {
+      "left_person": {
+        "description": "Partially cropped adult standing with their side or back toward the camera.",
+        "clothing": "Loose light-blue button-down shirt with narrow vertical white stripes and muted gray trousers.",
+        "placement": "Occupies much of the far-left background, extending beyond the top and left boundaries.",
+        "visibility": "Face is completely outside the image.",
+        "details": "Natural shirt folds, realistic vertical stripe pattern and subdued flash illumination."
+      },
+      "central_person": {
+        "description": "Partially visible adult standing behind the seated woman.",
+        "clothing": "Loose pale white or light-gray shirt.",
+        "placement": "Directly behind the subject's head and upper-right shoulder.",
+        "visibility": "Mostly obscured by the main subject and dark environmental shadows."
+      },
+      "right_background_person": {
+        "description": "Distant adult wearing a muted beige or light gray short-sleeved shirt.",
+        "placement": "Visible within the dark central-right background.",
+        "lighting": "Very subdued ambient illumination with facial features mostly indistinct."
+      },
+      "importance": "All background figures remain incidental and visually secondary. Do not make them sharply illuminated or introduce prominent identifiable facial details."
+    },
+    "speaker": {
+      "type": "Large rectangular professional audio speaker cabinet.",
+      "color": "Deep charcoal-black and muted dark gray.",
+      "placement": "Prominently visible along the upper-right edge of the photograph.",
+      "construction": "Tall rectangular enclosure with a dark textured front grille and subtle structural framing.",
+      "details": "Fine dark mesh texture, small recessed hardware details and subdued uneven flash reflections.",
+      "visibility": "Partially cropped by the right and upper image boundaries."
+    },
+    "ambient_background": {
+      "color": "Extremely dark charcoal-black with subtle deep brown undertones.",
+      "lighting": "Sparse low-intensity ambient illumination with tiny muted red light accents.",
+      "red_accent": "Small indistinct red illuminated area visible beneath or beside the large speaker.",
+      "depth": "Overlapping standing figures, dark architectural surfaces and audio equipment create realistic nightlife venue depth.",
+      "atmosphere": "Intimate, sophisticated evening social venue with deep environmental shadows and subdued background activity."
+    },
+    "critical_requirement": "Preserve the original nightlife environment, including the white curved chair, warm horizontal wooden railing, partially visible blue-striped shirt, pale-shirted background figures and large dark speaker. Do not simplify the background into an empty black studio."
+  },
+  "composition": {
+    "aspect_ratio": "Tall vertical 9:14 portrait, matching the original reference framing.",
+    "framing": "Medium-close seated fashion portrait extending from slightly above the subject's slicked-back hairstyle to the upper thighs.",
+    "subject_placement": "Woman positioned centrally, with the face slightly left of the horizontal center.",
+    "face_placement": "Face centered approximately 42 percent across the frame and 22 percent down from the top.",
+    "headroom": "Minimal environmental space above the subject's head, containing dark background figures and subdued venue details.",
+    "camera_angle": "Nearly straight-on frontal camera perspective from approximately the seated subject's eye level or slightly above.",
+    "camera_distance": "Approximately 0.8 to 1.3 meters from the subject.",
+    "perspective": "Natural consumer-camera perspective with subtle foreground enlargement of the bent thigh and resting hand.",
+    "foreground": "Naturally positioned thigh, relaxed manicured hand, delicate gold bracelet and dark-green floral lace outfit.",
+    "middle_ground": "Subject's warmly illuminated face, slicked-back hairstyle, structured green lace bodice and rounded white lounge chair.",
+    "background": "Horizontal wooden railing, partially visible standing guests, large dark speaker and deep nightlife shadows.",
+    "cropping": {
+      "top": "Background figures and speaker continue beyond the upper edge, while the subject's hairstyle remains mostly visible.",
+      "left": "Blue-striped shirt, gray trousers and curved white chair are partially cropped.",
+      "right": "Dark speaker and rounded chair approach or extend beyond the right boundary.",
+      "bottom": "Foreground thigh and lower portion of the green lace garment continue beyond the lower edge."
+    },
+    "visual_structure": "Strong vertical seated silhouette balanced by the diagonal foreground leg, naturally angled forearm and horizontal wooden railing.",
+    "depth_of_field": "Natural consumer-camera focus with clear facial features, detailed floral lace texture and recognizable nearby background elements. Distant background softness results primarily from low illumination rather than artificial portrait-mode blur.",
+    "critical_requirement": "Preserve the exact original seated composition, facial scale, hand placement, foreground thigh position, white chair geometry and dark nightlife background. Do not zoom into a tighter face portrait or expand into a full-body photograph."
+  },
+}
+```
+
+</details>
+
+By [@filipugc](https://x.com/filipugc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1154.md) (CC-BY-4.0) · [Original post](https://x.com/filipugc/status/2132372091580383673) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare two models across nine visual scenarios
 
@@ -649,6 +923,75 @@ By [@katedeyneka](https://x.com/katedeyneka) · Source [EvoLinkAI/Awesome-Nano-B
 </details>
 
 By [@xulijian1994](https://x.com/xulijian1994) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-six-models-with-one-portrait-prompt-c085.md) (CC-BY-4.0) · [Original post](https://x.com/xulijian1994/status/2130468549370187948) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Art café portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg" alt="Art café portrait" width="420">
+
+`layers` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic, cinematic editorial portrait photograph of a beautiful young adult woman sitting at a rustic wooden table inside a cozy vintage art café.
+
+Subject and appearance:
+A young woman with long, voluminous, naturally wavy dark brown hair, soft curtain bangs, delicate facial features, expressive dark brown eyes, and a gentle, confident smile. She is looking directly into the camera. Her chin rests naturally on one hand, with her fingers gently touching her cheek. Her other hand rests on the wooden table.
+
+Clothing and accessories:
+She wears an oversized charcoal grey textured vintage blazer over a cream-colored patterned button-up shirt. Elegant silver dangling earrings, multiple delicate silver rings, and subtle layered jewelry. Natural makeup with soft rosy lips and realistic skin texture.
+
+Environment:
+A beautiful vintage art studio café with warm wooden furniture, large windows on the right side, soft natural daylight entering the room, wooden bookshelves filled with books, indoor green plants, framed paintings and artwork leaning against the walls, and a glowing warm table lamp in the background. The atmosphere feels artistic, peaceful, intimate, and cozy.
+
+Foreground details:
+On the wooden table, place a handmade ceramic coffee cup filled with coffee in front of the woman. On the right side of the table, place a beautiful vintage silver and black analog film camera with a prominent lens. Keep all objects naturally positioned and realistic.
+
+Photography and composition:
+Vertical 9:16 portrait composition, medium-wide framing, eye-level camera angle, subject positioned in the center, with the upper body clearly visible. Professional editorial lifestyle photography, shot on a full-frame DSLR camera with a 50mm portrait lens, f/1.8 aperture, shallow depth of field, beautifully blurred background, sharp focus on the woman's eyes and face.
+
+Lighting and color grading:
+Soft natural window lighting, warm ambient indoor lighting, gentle shadows, earthy brown and beige tones, muted greens, rich charcoal grey, subtle film-inspired color grading, natural skin tones, realistic highlights and shadows.
+
+Quality and style:
+Photorealistic, extremely detailed, authentic candid photography, premium fashion magazine editorial aesthetic, realistic hair strands, natural facial proportions, detailed fabric textures, realistic hands and fingers, beautiful cinematic depth of field.
+
+Important restrictions:
+No text, no captions, no Gemini logo, no watermark, no AI branding, no borders, no artificial beauty filters, no cartoon effects, no illustration, no distorted facial features, no extra fingers, no duplicate objects. The final image must look like a real professional photograph.
+```
+
+</details>
+
+By [@Ziha_ai](https://x.com/Ziha_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1155.md) (CC-BY-4.0) · [Original post](https://x.com/Ziha_ai/status/2132356742059323426) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Five flash portraits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg" alt="Five flash portraits" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A candid 35mm film direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward in a cozy, lived-in apartment room.
+
+MAN: A man in his twenties with a defined jawline, almond-shaped light brown eyes, straight thick brows, a straight nose, and natural lips. Messy, layered, textured short-to-medium hair in soft dark brown, with loose strands and flyaways frozen mid-motion by the flash. He leans in from the left side of the frame, head tilted slightly upward as he looks affectionately at the puppy he is holding, wearing a warm, subtle, natural half-smile. Small silver stud earrings. He wears a vintage cream-white athletic tracksuit jacket with dark green and navy striped collar and shoulder piping, unzipped slightly at the neck. His upper body is cropped at the chest, with both arms raised toward the upper right to lift the puppy.
+
+DOG: A chubby brown-and-tan brindle puppy with a pale cream belly, held up high in the upper right of the frame by the man's hands. The man's hands support the puppy under its chest and front legs, while one of the puppy's front paws playfully rests against the man's chin. Its floppy-tipped ears are perked up and its bright eyes look toward the camera, mouth open in a happy pant with a pink tongue visible. Dense, individual fur strands and muzzle hairs catch the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest, engraved with the word "INU" in recessed letters.
+
+COMPOSITION: The man sits on the left side of the frame in profile/three-quarter view looking up at the puppy, while the held puppy occupies the upper right, creating a candid, natural moment of interaction. Behind them is a warm off-white ceiling corner with simple crown molding, a glimpse of an open closet doorway with books on the left, and a framed vintage poster on the wall in the dim background. Subtle wide-angle distortion along the ceiling edges. Deep focus keeps both the man and the puppy sharp.
+
+LIGHTING: A single hard, direct on-camera flash positioned slightly to the right of the lens, freezing their movement and casting a soft-edged dark shadow behind them onto the wall to the left. Crisp specular highlights on the puppy's wet nose, the man's skin, and the metal tag. Natural flash falloff darkens the room corners and background edges.
+
+SKIN & FILM TEXTURE: Ultra-realistic bare skin with visible pores, subtle freckles, natural flush on cheeks, and authentic imperfections—no retouching or AI smoothing. 90s point-and-shoot 35mm film aesthetic with subtle Kodak Portra 400 grain, warm skin highlights, slightly cool-green shadows, muted contrast, and a genuine spontaneous snapshot feel.
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no watermark, no text other than "INU" on the tag.
+```
+
+</details>
+
+By [@Satori_btc](https://x.com/Satori_btc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1167.md) (CC-BY-4.0) · [Original post](https://x.com/Satori_btc/status/2132432422084243486) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Ask for realism, style switching and humour
 
@@ -1089,6 +1432,196 @@ OUTPUT: 4:5 vertical composition, ultra-photorealistic, authentic analog film ae
 
 By [@claire44](https://x.com/claire44) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1064.md) (CC-BY-4.0) · [Original post](https://x.com/claire44/status/2132208376822014241) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Windblown portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg" alt="Windblown portrait" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Strictly preserve appearance 1:1 — face, features, proportions, skin texture. Cinematic effect. Straight long hair, makeup: glowing skin, contouring, lips in a dusty rose shade. Camera almost close to the face, 85mm, shallow depth of field. Hair styled in a multi-layered cascade, ends turned inward, hair chaotically flying across the face and partially covering one eye. She stands in profile, hands hidden behind her back, looking at the camera. She is wearing a shortened black woolen jacket with accent shoulders and a black sequined pencil skirt. Gaze tender, lively, not posing. Cute half-smile. Focus only on the eyes and lip line, the rest dissolves in soft grain. Background white studio. Atmosphere strange, intimate and cinematic. Hard directional light, glossy fashion photography. Canon EOS R5, 85mm, F/2.0, ISO 100, Ultra HD, editorial retouch, realistic skin, no AI artifacts. Aspect ratio 4:5.
+```
+
+</details>
+
+By [@oye_samia](https://x.com/oye_samia) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1152.md) (CC-BY-4.0) · [Original post](https://x.com/oye_samia/status/2132422852947349514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Warm room selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg" alt="Warm room selfie" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic vertical smartphone selfie photograph, close-up portrait, authentic lifestyle photography, mixed warm indoor living-room lighting, realistic skin texture, long wavy blonde hair, subtle consumer-camera processing.",
+  "aspect_ratio": "9:16 vertical or 3:4 portrait",
+  "orientation": "Portrait",
+  "reference_instructions": {
+    "primary_goal": "Recreate the reference photograph as closely as possible, preserving the original facial appearance, hairstyle, expression, clothing, glasses, camera angle, living-room environment, lighting and color grading.",
+    "preservation": "Maintain all visual characteristics of the reference photograph without introducing artificial beauty-filter effects or altered proportions."
+  },
+  "subject": {
+    "description": "Young adult woman with fair skin, long wavy blonde hair with darker roots, wearing large black glasses, smiling while taking a close-up selfie in a modern living room.",
+    "face": {
+      "shape": "Oval face with soft jawline and high cheekbones.",
+      "eyes": "Blue eyes visible behind glasses, defined with mascara and natural lashes, looking toward the camera.",
+      "eyebrows": "Full, arched light-brown eyebrows with natural definition.",
+      "nose": "Straight nose with a softly rounded tip.",
+      "lips": "Full lips with glossy pink-nude finish, smiling to show upper white teeth.",
+      "expression": "Bright, genuine smile with slightly squinted eyes and open mouth showing teeth, direct engagement with camera.",
+      "skin": "Fair complexion with realistic pores, subtle natural texture, soft indoor highlights on cheeks and forehead.",
+      "cheeks": "Natural warm flush and light contour.",
+      "facial_details": "Natural facial asymmetry, realistic skin texture, soft lighting on face.",
+      "critical_requirement": "Preserve the original facial proportions, smiling expression, blue eyes and natural complexion without exaggerated features or heavy filtering."
+    },
+    "makeup": {
+      "style": "Natural glam with emphasis on eyes and glossy lips.",
+      "foundation": "Light-to-medium coverage with natural skin finish preserving realistic texture.",
+      "eyebrows": "Defined light-brown eyebrows.",
+      "eyeshadow": "Minimal neutral tones.",
+      "eyelashes": "Defined dark lashes with mascara.",
+      "eyeliner": "Subtle or none visible.",
+      "blush": "Soft natural blush.",
+      "highlighter": "Soft luminous highlights on cheekbones.",
+      "lip_makeup": "Glossy pink-nude lip product.",
+      "overall_finish": "Fresh, polished natural appearance with realistic cosmetic texture."
+    },
+    "hair": {
+      "primary_color": "Blonde with darker roots.",
+      "secondary_colors": ["Ash-blonde highlights", "Warm honey strands", "Soft platinum tones"],
+      "root_color": "Darker brown roots visible at the scalp.",
+      "length": "Very long hair extending past the shoulders and chest.",
+      "texture": "Thick, wavy hair with loose beachy waves and soft bends.",
+      "hairstyle": "Half-up style with a white scrunchie on the left side, loose wavy strands cascading over shoulders and chest.",
+      "parting": "Slightly off-center natural part.",
+      "placement": "Hair frames the face and falls freely over the shoulders.",
+      "volume": "Naturally abundant with irregular layered waves.",
+      "details": "Individually visible strands, natural flyaways, subtle texture and realistic light reflections.",
+      "shine": "Soft indoor highlights following individual waves.",
+      "critical_requirement": "Preserve the exact original long wavy blonde half-up hairstyle with scrunchie and volume."
+    },
+    "physique": {
+      "body_type": "Feminine physique with visible upper chest and shoulders.",
+      "shoulders": "Naturally rounded shoulders with relaxed positioning.",
+      "arms": "One arm partially visible holding the phone, other hand resting on chest.",
+      "skin_finish": "Fair natural complexion with subtle indoor reflections.",
+      "preservation": "Maintain the original body proportions and natural anatomical presentation visible in frame."
+    }
+  },
+  "clothing": {
+    "top": {
+      "type": "Black long-sleeve zip-up top.",
+      "color": "Solid black.",
+      "construction": "Fitted long sleeves, round neckline with silver zipper partially open at the chest.",
+      "fabric": "Stretchy matte fabric with natural tension.",
+      "fit": "Close-fitting coverage.",
+      "details": "Small silver zipper pull visible, no logos or text."
+    },
+    "global_clothing_instruction": "Preserve the exact original black zip-up top construction, color, fit and partial zipper placement."
+  },
+  "accessories": {
+    "glasses": "Large black rectangular eyeglasses with thick frames, text visible on the temple arm.",
+    "jewelry": "Multiple silver rings on the right hand, long white manicured nails.",
+    "tattoo": "Small dark script or line tattoo on the inner right wrist.",
+    "other": "White fabric scrunchie in hair."
+  },
+  "pose": {
+    "body_position": "Close-up selfie pose, upper body angled slightly toward the camera.",
+    "head_position": "Head tilted slightly to the side.",
+    "gaze": "Looking toward the camera with a smile.",
+    "arms": {
+      "details": "One arm extended holding the phone (partially out of frame), right hand resting on upper chest and hair with fingers spread."
+    },
+    "overall_feeling": "Casual confident indoor living-room selfie with natural body language."
+  },
+  "environment": {
+    "location": "Modern living room interior.",
+    "background_details": "Beige textured sofa with brown and beige pillows, large black-and-white framed wall art showing a street scene with a car, warm lamp light on the right, carpeted floor, doorway visible in background.",
+    "atmosphere": "Cozy evening indoor atmosphere with mixed warm artificial lighting from a lamp and ambient light.",
+    "critical_requirement": "Preserve the original living-room background elements, wall art, sofa, lighting and framing."
+  },
+  "composition": {
+    "aspect_ratio": "Native vertical portrait.",
+    "framing": "Tight close-up vertical selfie showing head, shoulders and upper chest.",
+    "subject_placement": "Woman positioned centrally and slightly left, occupying most of the frame.",
+    "camera_angle": "Slightly low handheld smartphone angle typical of selfie.",
+    "camera_distance": "Very close distance, arm’s length.",
+    "perspective": "Authentic smartphone perspective with mild wide-angle characteristics.",
+    "foreground": "Face, hair, glasses and upper chest.",
+    "background": "Living room sofa, wall art and lamp.",
+    "depth_of_field": "Natural smartphone depth of field keeping the subject sharp with slightly softer background.",
+    "orientation": "Authentic vertical handheld portrait composition.",
+    "critical_requirement": "Preserve the original vertical close-up framing, angle, subject scale and background."
+  }
+}
+```
+
+</details>
+
+By [@krovsax](https://x.com/krovsax) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1153.md) (CC-BY-4.0) · [Original post](https://x.com/krovsax/status/2132419151901626616) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Levitation grid
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg" alt="Levitation grid" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, ai picks topics INPUT = [ SUBJECT / SETTING_CONTEXT / FLOAT_HEIGHT / METHOD / GRAVITY_TELL ]
+
+Run LEVITATION_SUPPORT_AND_ERASE:
+PREMISE            := a person or object genuinely appears to FLOAT, unsupported, in a real photograph
+METHOD             := choose ONE and honor its physics —
+  SUPPORT_ERASE    := the subject rests on a CONCEALED SUPPORT — an apple box, a stool, a pole behind the
+                      hip — that is composited out afterward; the subject's WEIGHT SETTLES ONTO IT, so the
+                      body reads as SUPPORTED, not falling; the ERASED support's ground shadow is replaced
+                      convincingly
+  HIDDEN_FRAME_SIT := the subject reclines on a hidden platform (a plank on two supports) shot so the
+                      supports sit outside the frame or behind the body; the pose is a genuine LYING or
+                      SITTING pose, relaxed and weight-bearing, merely oriented to read as floating
+  JUMP_FREEZE      := a real JUMP frozen at its APEX — but honored as a jump: the hair and clothing LIFTED
+                      by the upward motion, the face showing effort, the body in a natural leap shape, a
+                      motion-blur-free freeze
+GRAVITY_TRUTH      := the tell that sells it — CLOTHING AND HAIR must OBEY THE POSE'S REAL GRAVITY: a
+                      supported recline lets hair fall toward the platform; a true float would have
+                      everything hang DOWNWARD, so if selling weightlessness, fabric and hair hang toward the
+                      true floor while the body reads as unsupported
+SHADOW_LOGIC       := a floating subject still casts a shadow ONTO THE GROUND BELOW at the correct offset
+                      for its height, OR the concept explicitly removes ground contact — but the shadow is
+                      handled deliberately, never simply forgotten
+BODY_STATE         := the body must NOT look like it is falling (flailing, tense, wind-struck) unless a fall
+                      is intended — a serene float means a settled, supported-looking body
+CONTEXT_DNA        := infer a setting whose floor and light make the shadow and the impossibility read
+CAPTURE_DNA        := 35–50mm equiv at f/8, deep DOF, controlled light, tripod for the erase methods
+FOCAL_ANCHOR       := the subject sharp; the gap beneath them undeniable
+LIGHT_LOGIC        := consistent key, a real shadow on the ground below at the right offset
+IMPERFECTION       := a slightly imperfect erase, a natural fabric fold, a real expression, environmental
+                      clutter left in
+DEPTH & FRAME      := clear space beneath the subject; vertical 4:5 or 3:2
+MOOD               := serene, uncanny, quietly magical
+
+Render: one honest frame where a real support method and honest gravity make the float convincing.
+
+Forbidden — objects: a visible support left in frame that should have been erased
+Forbidden — look:    a floating body that reads as falling, hair and clothing defying the pose's gravity, NO
+                     ground shadow where one is required, a stiff frozen jump with no lift in hair or fabric,
+                     an obviously composited cut-out subject
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1151.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2132572333877624971) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare twilight portraits at the author’s stated per-image cost
 
 <img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="Compare twilight portraits at the author’s stated per-image cost" width="420">
@@ -1127,6 +1660,89 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 </details>
 
 By [@simonecanciello](https://x.com/simonecanciello) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-twilight-portraits-at-the-authors-stated-per-image-cost-c093.md) (CC-BY-4.0) · [Original post](https://x.com/simonecanciello/status/2130379137022075200) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Luxury fine-dining lifestyle portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg" alt="Luxury fine-dining lifestyle portrait" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-photorealistic luxury lifestyle photograph of a naturally beautiful young woman sitting at an elegant fine-dining restaurant. She has long, silky dark-brown hair, expressive eyes, flawless natural makeup and a sophisticated, confident expression.
+
+She is wearing a fitted white short-sleeve top, delicate gold necklace, elegant gold wristwatch, pearl-and-gold bracelet and minimal gold rings. Her hair falls naturally over her shoulders.
+
+She sits gracefully at a beautifully arranged dining table, facing the camera, with both hands gently raised near her hair. In front of her is an exquisite gourmet dish featuring beautifully plated steak, vegetables, artistic garnishing and rich sauce, served on a large elegant ceramic plate. Crystal glassware and polished cutlery complete the table setting.
+
+Environment: An opulent European fine-dining restaurant featuring ornate golden ceiling decorations, marble columns, antique mirrors, dark wooden windows, warm ambient lighting and a beautifully illuminated bar in the background.
+
+Photography: Luxury editorial lifestyle photography, eye-level composition, medium portrait framing, realistic skin texture, natural facial features, warm golden lighting, rich interior details, professional DSLR photography, 50mm portrait lens, shallow depth of field, sophisticated color grading, high dynamic range, extremely detailed, 8K photorealism.
+
+Important: Natural human proportions, realistic hands and fingers, elegant relaxed pose, authentic restaurant atmosphere, no artificial beauty filters, no cartoon effects, no text, no watermark.
+```
+
+</details>
+
+By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1160.md) (CC-BY-4.0) · [Original post](https://x.com/aniyaintel/status/2132338596644610056) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Six portrait models
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg" alt="Six portrait models" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.
+```
+
+</details>
+
+By [@franknolanX](https://x.com/franknolanX) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1168.md) (CC-BY-4.0) · [Original post](https://x.com/franknolanX/status/2132374080049549356) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four fashion frames
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg" alt="Four fashion frames" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a highly realistic 4-grid Pinterest-style fashion collage featuring the same girl in all four photographs.
+
+Outfit & appearance:
+
+Extremely baggy, oversized, full-length wide-leg blue denim jeans with natural folds.
+Black chunky oversized knit cardigan.
+Clean white sneakers.
+Long, voluminous, wavy burgundy hair (rich dark wine-red shade).
+Delicate silver heart-shaped pendant and minimal rings.
+Elegant black Zara handbag.
+
+Four-panel composition:
+
+Full-body standing street-style shot outside a beautiful minimalist café, showing the extremely baggy jeans and white sneakers.
+Cozy café close-up with the girl sitting at a table, a takeaway coffee cup and a small, cute chocolate-brown cake with cream decoration.
+A detailed aesthetic close-up highlighting burgundy hair, black cardigan, heart pendant and rings.
+Casual sitting pose near the café window, showing the oversized jeans, sneakers and handbag.
+
+Photography style: Authentic Pinterest fashion photography, candid poses, warm beige café surroundings, soft natural daylight, muted brown and black tones, subtle vintage film grain, realistic skin and fabric textures.
+
+Keep the same person, outfit and hair colour consistent in every panel. Make the jeans genuinely oversized and extra baggy, not slim or straight-fit.
+
+Ultra-photorealistic, editorial quality, 4K details, clean four-grid layout, no artificial-looking effects or unnecessary decorations.
+```
+
+</details>
+
+By [@Naiknelofar788](https://x.com/Naiknelofar788) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1159.md) (CC-BY-4.0) · [Original post](https://x.com/Naiknelofar788/status/2132348363786080692) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Four workflow layouts
 
@@ -2094,6 +2710,75 @@ Low-key fine-art portrait of a woman in her seventies with a long silver braid o
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#silver-braid-window-light) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Office lighting
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg" alt="Office lighting" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic vertical smartphone selfie photograph, close-up to medium shot, authentic lifestyle photography, bright cool office fluorescent lighting mixed with natural daylight from windows, realistic skin texture, long wavy highlighted hair.",
+  "aspect_ratio": "9:16 vertical or 3:4 portrait",
+  "orientation": "Portrait",
+  "subject": {
+    "description": "Attractive woman in her mid-to-late 30s with tanned skin, long wavy blonde hair with caramel and darker highlights, puckering her lips in a kissy selfie pose inside a modern office.",
+    "face": {
+      "shape": "Oval face with defined cheekbones and soft jawline.",
+      "eyes": "Brown eyes with heavy mascara, long lashes, defined eyebrows, looking toward the camera.",
+      "eyebrows": "Well-defined, arched, filled-in eyebrows.",
+      "nose": "Straight nose with a refined tip.",
+      "lips": "Full lips pushed forward in a pronounced duck-face / kissy pose, glossy nude-pink lipstick.",
+      "expression": "Playful pouty kissy face, direct eye contact with the camera.",
+      "skin": "Tanned complexion with realistic texture, subtle shine on forehead and cheeks from office lighting.",
+      "facial_details": "Natural facial features, light makeup contour, realistic skin pores."
+    },
+    "hair": {
+      "primary_color": "Blonde with caramel highlights and darker roots.",
+      "length": "Long hair past the shoulders.",
+      "texture": "Thick, wavy with loose soft waves and volume.",
+      "hairstyle": "Loose wavy hair framing the face and falling over both shoulders.",
+      "details": "Individual strands visible, natural movement, soft highlights."
+    },
+    "physique": {
+      "body_type": "Curvy feminine figure.",
+      "visible_features": "Pronounced cleavage visible through open shirt, slim waist, hand on hip."
+    }
+  },
+  "clothing": {
+    "top": "White long-sleeve button-down shirt, sleeves rolled up to the elbows, top several buttons undone showing deep cleavage, slightly fitted.",
+    "bottom": "High-waisted fitted brown/tan pencil skirt.",
+    "details": "White shirt fabric with natural wrinkles, visible buttons."
+  },
+  "accessories": {
+    "jewelry": "Large gold hoop earrings, thin gold bracelet on left wrist, ring on left ring finger.",
+    "nails": "Long manicured nails with light polish."
+  },
+  "pose": {
+    "body_position": "Selfie pose, body slightly angled, one arm extended forward holding the phone (partially visible), other hand placed on the hip.",
+    "head_position": "Head tilted slightly, lips puckered forward.",
+    "gaze": "Looking directly into the camera.",
+    "overall_feeling": "Confident, playful office selfie."
+  },
+  "environment": {
+    "location": "Modern office conference room.",
+    "background_details": "Glass walls and partitions, white conference table, black mesh office chairs, gray patterned carpet, fluorescent ceiling panels, bright overhead lighting, doorway and office furniture visible in the background.",
+    "atmosphere": "Bright corporate office interior with cool white fluorescent lighting and some natural light from windows."
+  },
+  "composition": {
+    "framing": "Vertical close-to-medium selfie showing from the waist up, face and upper body dominant.",
+    "camera_angle": "Slightly low handheld smartphone angle typical of selfie.",
+    "depth_of_field": "Subject sharp, background slightly softer but still recognizable as office.",
+    "style": "Authentic smartphone photo, realistic lighting, no heavy beauty filters."
+  }
+}
+```
+
+</details>
+
+By [@krovsax](https://x.com/krovsax) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1157.md) (CC-BY-4.0) · [Original post](https://x.com/krovsax/status/2132426165230903619) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Golden hour portrait in a sunflower field
 
 <img src="https://banana3.pro/prompts/sunflower-field-golden-hour-portrait.webp" alt="Golden hour portrait in a sunflower field" width="420">
@@ -2186,7 +2871,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | A barista pours coffee by hand | @Peter05704721 (hx23840) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/06-hands-complex-interaction.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/barista-hand-pour.md) |
 | Modernist Escher Impossible Courtyard | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/22-escher-courtyard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-22-escher-courtyard.md) |
 | Pencil refraction in a glass of water | Google DeepMind | Photography & portraits case - see the original for the full prompt. | [Original post](https://lh3.googleusercontent.com/VtBn_ZJCFKUooDL_eiz4smh6A0Xi704_P-QV-jszSSeWzEV83xWLOwLvObG4IhYjoin89b8aBlBKAYLQ-sZDiTcj081VYklzwF1uKTJL68e8SfD0wQ=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/pencil-refraction.md) |
-| "Korean clean girl" lifestyle portrait at a home desk | [@dedeyuanzhang](https://x.com/dedeyuanzhang) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/dedeyuanzhang/status/2130509032591102235) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-86) |
+| "Korean clean girl" lifestyle portrait at a home desk | [@dedeyuanzhang](https://x.com/dedeyuanzhang) | Photography & portraits case using hex-lock - see the original for the full prompt. | [Original post](https://x.com/dedeyuanzhang/status/2130509032591102235) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-86) |
 | Snowy Forbidden City fashion portrait (long structured Chinese prompt) | [@0xbawan](https://x.com/0xbawan) | Photography & portraits case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/0xbawan/status/2130481639793033574) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-98) |
 | A close-up selfie in late sunlight | @kaanakz | Photography & portraits case using mask - see the original for the full prompt. | [Original post](https://x.com/kaanakz/status/2130415468095955172) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/sunlit-closeup.md) |
 | Plasmolysis in red onion cells | Google DeepMind | Photography & portraits case using layers - see the original for the full prompt. | [Original post](https://lh3.googleusercontent.com/HkOC0fyNOlfOEwirrEJS_WQCLyIj4Yvj1X_fkZ8tvGbxXUx8gtWlicZ6Gh1WGMgzJKGnqeAKQlSv9K8iR4LAercTyGZQFAjCkcCEMb_J3OqyaLasVQ=w2880-rw-lo) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-onion-cells.md) |
@@ -2198,7 +2883,6 @@ _These sources do not license prompt text for redistribution, so we only list th
 | A Macau skincare snapshot | @pichalabs | Photography & portraits case using mask - see the original for the full prompt. | [Original post](https://x.com/pichalabs/status/2130351666561999063) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/macau-skincare-snapshot.md) |
 | Rain-slicked street portrait with inflated bubble lettering | Google Cloud | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#image-generation) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-street-bubble-type.md) |
 | A candlelit steakhouse date | @ItsGoharr | Photography & portraits case using upscale - see the original for the full prompt. | [Original post](https://x.com/ItsGoharr/status/2130436880030384323) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/steakhouse-date.md) |
-| Luxury fine-dining lifestyle portrait | [@aniyaintel](https://x.com/aniyaintel) | Photography & portraits case using 8k - see the original for the full prompt. | [Original post](https://x.com/aniyaintel/status/2132338596644610056) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0060) |
 | Candid candlelit Paris bistro portrait | @zvx_exe | Photography & portraits case using upscale - see the original for the full prompt. | [Original post](https://x.com/zvx_exe/status/2130447580077469972) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/paris-candlelit-dinner-portrait.md) |
 | Salt Flat Doorway to the Ocean | @halshin (hal-shin) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/16-surreal-ocean-door-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-16-surreal-ocean-door.md) |
 | Nano Banana 3 直出。这个脱衣影子照片不用再用什么 skill，直接让 nano banana 自己去分辨有哪些衣服，甚至它连什么小蕾丝都给你勾出来了，真的不要太懂… | [@ichardrv](https://x.com/ichardrv) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/ichardrv/status/2130541463637561538) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/ichardrv-nano-banana-3-561538.md) |

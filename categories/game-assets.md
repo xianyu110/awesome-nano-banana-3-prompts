@@ -261,6 +261,21 @@ By [@vonzoxo](https://x.com/vonzoxo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 By [@makeryinc](https://x.com/makeryinc) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-710.md) (CC-BY-4.0) · [Original post](https://x.com/makeryinc/status/2131618364045074517) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Eight-second blink loop
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif" alt="Eight-second blink loop" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+将这张原画拆分为适合 Live2D 动画制作的独立透明 PNG 图层，包括头发、五官、瞳孔、眼睑、嘴巴、身体、服饰、饰品和背景。补全遮挡区域，保持原画风格、尺寸及坐标一致。
+```
+
+</details>
+
+By [@TqMiracle18260](https://x.com/TqMiracle18260) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1104.md) (CC-BY-4.0) · [Original post](https://x.com/TqMiracle18260/status/2132358980676579839) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Parameterized Fantasy RPG Character Status Screen UI Template
 
 <img src="../images/67fc9903ee.webp" alt="Parameterized Fantasy RPG Character Status Screen UI Template" width="420">

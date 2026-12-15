@@ -504,6 +504,21 @@ n=6
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-840.md) (CC-BY-4.0) · [原帖](https://x.com/DeepBlueX0/status/2131629480842256480) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Rainy price signs
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg" alt="Rainy price signs" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+中国老城区雨夜24小时便利店街角实拍照片，35mm手机随手夜拍纪实质感，自然暗光与轻微高感噪点，无滤镜无电影调色，无水印，画面比例3:2横图。细雨淋湿的便利店落地玻璃橱窗与玻璃门外侧挂满密集水珠与雨痕，透过带雨滴的玻璃同时呈现室内暖黄色灯光下的饮料零食货架、热气微升的关东煮保温槽，以及玻璃表层清晰叠加的室外红蓝霓虹灯牌双层反光。玻璃门内侧齐眼高度用透明胶带贴着一张A4白纸手写黑色记号笔促销价签，纸面略带受潮褶皱，文字清晰完整无遮挡，从上到下共8行工整简体中文与数字：第一行「雨夜特惠」，第二行「关东煮 8元」，第三行「热豆浆 4.5元」，第四行「饭团 6元」，第五行「茶叶蛋 2元」，第六行「烤肠 3.5元」，第七行「透明雨伞 15元」，第八行「扫码自取」。门边放着湿漉漉的塑料伞桶，门外雨水浸湿的深灰柏油人行道与路面映出拉长的红蓝霓虹倒影与水洼波纹，街头一两位撑着雨伞的行人只露模糊背影走过，严禁出现任何正面或特写人脸，镜头略微倾斜如路人冒雨随手举手机抓拍。
+```
+
+</details>
+
+作者 [@huemix777](https://x.com/huemix777) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1162.md) (CC-BY-4.0) · [原帖](https://x.com/huemix777/status/2132305041709031799) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Kawaii red panda sticker
 
 <img src="../images/a2a628300e.webp" alt="Kawaii red panda sticker" width="420">
@@ -663,7 +678,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Semi-transparent glass flask with vapour | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-6) |
 | Mascot die-cut sticker with exact banner text | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-7) |
 | Flow 画布上的火焰与烟雾 | 数字生命卡兹克 | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E8%BF%98%E6%9C%89%E4%B8%80%E4%B8%AA%E6%88%91%E8%A7%89%E5%BE%97%E7%89%B9%E5%88%AB%E6%9C%89%E4%BB%A3%E8%A1%A8%E6%80%A7%E7%9A%84%EF%BC%8C%E6%98%AF%E7%81%AB%E7%84%B0) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/transparent-flame-study.md) |
-| Frizzy curly hair as a transparent PNG (hair-strand test) | [@DustinRing](https://x.com/DustinRing) | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://x.com/DustinRing/status/2130447312493355142) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-9) |
+| 透明底棕红卷发人像（发丝细节） | [@DustinRing](https://x.com/DustinRing) | 透明 PNG 与贴纸案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/DustinRing/status/2130447312493355142) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-9) |
 | 挥手的动漫人物贴纸 | @sweetmo24993389 | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://x.com/sweetmo24993389/status/2130526574248423906) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/waving-anime-character-sticker.md) |
 | 镶嵌宝石的机械蝴蝶 | 数字生命卡兹克 | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E8%BF%98%E6%9C%89%E8%BF%99%E7%A7%8D%E9%95%82%E7%A9%BA%E9%9D%9E%E5%B8%B8%E5%A4%9A) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/mechanical-butterfly.md) |
 | 鎏金黑曜石星象秘匣 | 数字生命卡兹克 | 透明 PNG 与贴纸案例，涉及 透明，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E8%99%9A%E5%B9%BB%E5%BC%95%E6%93%8E%205%20%E9%A1%B6%E7%BA%A7%203A%20%E6%B8%B8%E6%88%8F%E9%AB%98%E5%AE%9A%E6%A6%82%E5%BF%B5%E6%B8%B2%E6%9F%93%EF%BC%8C) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/obsidian-star-chest.md) |
