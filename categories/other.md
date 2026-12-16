@@ -52,6 +52,23 @@ Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın
 
 By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/check-hands-holding-two-cups-while-pouring-a-third-c102.md) (CC-BY-4.0) · [Original post](https://x.com/ozansihay/status/2130335900798222386) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Holiday taco night
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg" alt="Holiday taco night" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Santa Claus, a mischievous Christmas elf, a cheerful snowman and Rudolph the Red-Nosed Reindeer sitting at a rustic wooden table enjoying Taco Tuesday. Santa has salsa dripping onto his white beard, the elf is enthusiastically munching on a taco, and Rudolph's glowing red nose illuminates his plate. The table is overflowing with delicious tacos, guacamole, salsa, tortilla chips and lime wedges. A festive Mexican cantina decorated with colorful Christmas lights, candy canes, wreaths and a beautifully decorated Christmas tree. Hilarious facial expressions, joyful holiday atmosphere, vibrant colors, polished 3D cartoon animation style, warm cinematic lighting, ultra-detailed 8K, vertical 9:16.
+```
+
+</details>
+
+By [@JasonHeatony7](https://x.com/JasonHeatony7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1317.md) (CC-BY-4.0) · [Original post](https://x.com/JasonHeatony7/status/2132762447224205371) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Seven shots from one reference
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c6818f61-007561.gif" alt="Seven shots from one reference" width="420">
@@ -261,6 +278,21 @@ Create a very beautiful sword for a knight
 
 By [@Picsart](https://x.com/Picsart) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/follow-five-prompts-in-a-picsart-forge-demo-u070.md) (CC-BY-4.0) · [Original post](https://x.com/Picsart/status/2130405579319599363) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Maze wall crossings
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif" alt="Maze wall crossings" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+trace the one correct path from start to goal with a thick red line, never crossing a wall.
+```
+
+</details>
+
+By [@rutinelabo](https://x.com/rutinelabo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1301.md) (CC-BY-4.0) · [Original post](https://x.com/rutinelabo/status/2132830561018495221) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Minimal desert dune phone wallpaper
 
 <img src="https://banana3.pro/prompts/minimal-dune-phone-wallpaper.webp" alt="Minimal desert dune phone wallpaper" width="420">
@@ -320,6 +352,31 @@ half a potato in a glass beaker of water on pitch black, harsh left light, an up
 </details>
 
 By [@argofowl](https://x.com/argofowl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [Original post](https://x.com/argofowl/status/2130490543255998889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Café film grain
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg" alt="Café film grain" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+一张真实自然、未修图的35毫米胶片抓拍人像，主角是一位二十岁出头的年轻东亚女性，坐在温馨洒满阳光的街角咖啡馆靠窗木桌旁。
+
+她留着自然散落、略显凌乱的黑褐色长发，耳边和额头有随性散落的碎发在窗外自然光下泛着柔和光泽。她表情放松自然，带着淡淡温和的眼神看向镜头，姿态松弛不紧绷。
+
+皮肤完全保留天然质感：清晰可见的毛孔、自然的肤色深浅、轻微的眼下真实阴影与细小泪沟，脸上带有微小的自然痣痕，没有任何磨皮、平滑或美颜滤镜痕迹，极具呼吸感。
+
+身穿一件随性简单的米白色棉麻吊带背心，细肩带，穿着松弛生活化。双手自然搭在略带磨损的木质桌面上，握着一只手工陶瓷咖啡杯。
+
+光线为右侧大窗户透进来的柔和方向性自然日光，带有自然的明暗光影层次。背景是带有生活气息、柔焦虚化的咖啡馆内部：木质窗框、陈列咖啡器具的置物架、温暖柔和的室内氛围。
+
+35毫米胶片相机拍摄（柯达 Portra 400 胶片质感），50mm f/1.8镜头，中近景构图，颗粒感细腻，色调温润，自然景深与柔和阴影，纪实随拍质感，完全非摆拍的真实生活摄影。
+```
+
+</details>
+
+By [@Baizhou_AI](https://x.com/Baizhou_AI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1323.md) (CC-BY-4.0) · [Original post](https://x.com/Baizhou_AI/status/2132847705135395277) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Minimalist red maple leaf with negative space
 
@@ -500,6 +557,40 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 </details>
 
 By [@everaldoSRN](https://x.com/everaldoSRN) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-945.md) (CC-BY-4.0) · [Original post](https://x.com/everaldoSRN/status/2131766029743423620) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Tavern toast
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg" alt="Tavern toast" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+ファンタジーRPG風酒場。
+テーブルには肉料理などいっぱい。
+木製ジョッキを手に完敗のポーズ
+ジョッキからビールの水滴が飛び散る。
+
+茶褐色のダークエルフ　銀髪ウルフカット
+冒険者職業としてのシーフ
+皮のジャケット、鎖骨とウエストがみえるショートタンクトップ
+
+ご機嫌な表情　目はぱっちり　酔っ払い演出としての紅潮。
+口を大きく開けてしゃべってる
+できあがった酔っ払い。
+カメラはテーブルのちょっと上。
+消失点は右上２０％
+・キャラデザは現代の日本のアニメキャラより。・日本のゲームイラスト風の繊細なグラデーション塗り
+・アニメライティング
+・背景はデジタル水彩画:1.2
+・画用紙テクスチャ
+・テキスト、吹き出し無し
+・アスペクト比３：４
+```
+
+</details>
+
+By [@wotanecopaw](https://x.com/wotanecopaw) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1305.md) (CC-BY-4.0) · [Original post](https://x.com/wotanecopaw/status/2132615344057725176) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Futuristic city inside a glass bottle (thinking levels)
 

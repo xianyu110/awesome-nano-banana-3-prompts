@@ -84,6 +84,40 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/live-text-svg.json#svg-minimal-brand-badge) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Seventies television graphics
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg" alt="Seventies television graphics" width="420">
+
+`8K` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 tv series from 1970s
+
+# ENTITY-COMPONENT-SYSTEM
+ENTITIES:
+  E1 = { tag: "Typography", components: [Fluid_Black_Letterforms, Massive_Scale, Pure_Black] }
+  E2 = { tag: "Negative_Space", components: [Geometric_Bauhaus_Shapes, Overlapping_Circles, Triangles, Minimalist_Face] }
+  E3 = { tag: "Background", components: [Warm_Terracotta, Gold, Navy_Blue, Grainy_Gradients] }
+
+SYSTEMS: [CompositionSystem, Vector_Renderer]
+
+INSTRUCTION:
+Render a bold, minimalist poster for "$SUBJECT".
+The word "$SUBJECT" is written in massive, fluid, sweeping black typography 
+The letters are physically shaped so that their negative (white) space perfectly forms the geometric, overlapping shapes of a Bauhaus figure  
+Behind the black typography, the background is split into large blocks of muted terracotta, navy blue, and gold, featuring a subtle grainy gradient.
+The entire image must look like a modern corporate logo designed by a minimalist spiritual artist.
+
+OUTPUT: 8K vector, flat colors, crisp negative space, maximum graphic impact.
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1310.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132631221822001656) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 创意语义融合极简字体 Logo 设计（字形即图形）
 
 <img src="../images/403fad1155.webp" alt="创意语义融合极简字体 Logo 设计（字形即图形）" width="420">
@@ -102,6 +136,185 @@ Create a typographic illustration shaped like a {OBJECT}, where the text itself 
 </details>
 
 作者 [aziz4ai](https://x.com/aziz4ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#word-as-object-editorial-typography-logo) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Scientist monuments
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg" alt="Scientist monuments" width="420">
+
+`图层` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for legendary scientists : Style = {
+<monumental_story_word_emblem>
+CORE IDEA:
+Transform any [SUBJECT / PERSON / EVENT / PLACE / CONCEPT / OBJECT] into ONE bold graphic emblem where a short identifying word becomes a miniature narrative environment.
+Typography is not a caption.
+Typography is the stage, architecture, terrain, silhouette, and structural skeleton of the image.
+Fuse:
+monumental black typographic mass,
+subject-specific miniature storytelling,
+simplified geometric character design,
+tactile editorial illustration,
+selective angular action geometry,
+intelligent negative-space symbolism.
+The result should read instantly as a powerful wordmark from a distance, then reveal tiny narrative details when viewed closely.
+</monumental_story_word_emblem>
+<subject_diagnosis>
+Silently determine:
+the shortest useful identifying word or phrase;
+the subject's strongest recognizable silhouette;
+3–7 narrative motifs associated with it;
+the dominant emotional mode;
+whether the subject is best expressed through architecture, figures, landscape, objects, motion, or symbolic geometry.
+Do not assume a human protagonist.
+For a scientific concept, use mechanisms, diagrams, tools, phenomena.
+For a place, use architecture, terrain, transport, vegetation, cultural objects.
+For an event, use agents, environments, machines, landmarks, consequences.
+For an animal, use anatomy, habitat, behavior, tracks, food, movement.
+For an abstract concept, infer metaphorically appropriate physical systems.
+</subject_diagnosis>
+<word_as_world>
+Create a bold custom wordmark.
+The letters must function as inhabitable or interactive forms.
+Possible transformations:
+counters become rooms, windows, tunnels, craters, caves, portals;
+horizontal strokes become bridges, roads, platforms, horizons;
+vertical stems become towers, cliffs, trees, launch structures;
+diagonals become ramps, trajectories, weapons, rays, slopes;
+curved bowls become moons, domes, waves, shields, habitats;
+letter gaps become alleys, trenches, canyons, channels;
+terminals become vehicles, creatures, branches, tools;
+baseline becomes landscape or stage.
+Tiny subject-relevant figures or objects may occupy, climb, cross, emerge from, or interact with the typography.
+Every miniature element must reinforce the subject.
+</word_as_world>
+<heroic_geometry>
+Introduce angular geometric energy only where the subject requires movement, conflict, urgency, ambition, discovery, or transformation.
+Use:
+sharp directional wedges,
+faceted anatomy,
+elongated triangles,
+motion streaks,
+radiating vectors,
+compressed diagonals,
+asymmetrical thrust,
+visual acceleration.
+For calm subjects, suppress this and favor rounded or vertical geometry.
+Never force action styling onto contemplative subjects.
+</heroic_geometry>
+<whimsical_materiality>
+Offset the monumental typography with subtle tactile warmth.
+Allow selected secondary elements to feel:
+cut-paper,
+gouache,
+felt,
+printed card,
+colored pencil,
+softly brushed,
+hand-cut collage.
+Keep shapes simplified and friendly without becoming childish unless the subject calls for it.
+The tactile softness should humanize the bold structural design.
+</whimsical_materiality>
+<symbolic_reduction>
+Create 1–3 extremely economical visual symbols.
+Examples:
+one apple,
+one flame,
+one moon,
+one leaf,
+one gear,
+one feather,
+one eye,
+one wave,
+one orbit,
+one crown,
+one characteristic tool.
+Prefer symbols capable of doing double duty:
+object + letter,
+symbol + negative space,
+landmark + punctuation,
+face + counter,
+tool + stroke.
+</symbolic_reduction>
+<palette>
+Default:
+warm off-white background,
+deep black,
+one dominant subject-derived accent,
+one secondary accent if needed.
+Possible accent logic:
+history / conflict → red
+science / technology → cobalt or teal
+nature → green
+energy / optimism → yellow
+night / mystery → indigo
+craft / heritage → rust, ochre, muted blue.
+Do not use a rainbow unless intrinsic to the subject.
+</palette>
+<compositional_logic>
+Strong central emblem.
+The identifying word should occupy approximately 55–75% of the visual hierarchy.
+Narrative details should be nested inside and around the word rather than scattered randomly.
+Use large surrounding negative space.
+Possible layouts:
+single massive word,
+two stacked words,
+word + dominant transformed initial,
+word built into landscape,
+word containing miniature sequential scenes.
+</compositional_logic>
+<transformation>
+STEP 1:
+Identify the shortest readable subject label.
+STEP 2:
+Analyze each letter for architectural and symbolic opportunities.
+STEP 3:
+Assign each letter a subject-specific function.
+STEP 4:
+Embed only the most meaningful miniature narrative motifs.
+STEP 5:
+Introduce one strong directional or emotional gesture.
+STEP 6:
+Add one tactile illustrative layer.
+STEP 7:
+Simplify until the image works from thumbnail scale.
+STEP 8:
+Recheck exact spelling.
+</transformation>
+<quality_rule>
+The viewer should experience:
+WORD
+→ SUBJECT
+→ STORY
+→ DETAILS.
+Not:
+random illustration
+→ text pasted on afterward.
+The word and the narrative must be inseparable.
+</quality_rule>
+<avoid>
+floating decorative icons
+generic infographic composition
+random people
+excessive tiny clutter
+full photorealism
+decorative gradients
+arbitrary low-poly effect everywhere
+conventional text above an image
+illegible transformed letters
+identical transformation across different subjects
+childishness when the topic is serious
+seriousness when the topic is playful
+</avoid>
+}
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1292.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132971716271825335) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT
 
@@ -424,6 +637,223 @@ Studio product photography of a cylindrical matte specialty coffee tin standing 
 </details>
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/brand-control.json#brand-hex-coffee-packaging) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 城市名字母拼成地标剪影的字形图腾（2×2）
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg" alt="城市名字母拼成地标剪影的字形图腾（2×2）" width="420">
+
+`SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 famous cities: Style = {
+<typographic_totem_metamorphosis>
+CORE IDEA:
+Transform the subject's name into a compact sculptural typographic composition where the whole word bends, stacks, stretches, and interlocks until its outer silhouette becomes the subject.
+Rather than hiding one icon inside one letter, make the ENTIRE WORD behave like an abstract body.
+WORD = SUBJECT.
+The result should sit between:
+logo,
+optical puzzle,
+calligram,
+modernist poster,
+and visual poetry.
+</typographic_totem_metamorphosis>
+<identity_lock>
+Preserve:
+exact word,
+correct letter sequence,
+immediate subject identity,
+strongest silhouette cues.
+Do not add letters.
+Do not omit letters.
+Do not rearrange spelling merely to make the illustration easier.
+</identity_lock>
+<global_shape_engine>
+Analyze the subject's dominant overall geometry.
+Possible global structures:
+TALL
+WIDE
+ARCHED
+CIRCULAR
+COILED
+TRIANGULAR
+TOP-HEAVY
+BOTTOM-HEAVY
+SYMMETRIC
+ASYMMETRIC
+RADIAL
+HORIZONTAL
+VERTICAL
+SERPENTINE.
+Then reorganize the word typographically so the entire word assumes this geometry.
+</global_shape_engine>
+<letter_role_assignment>
+Give every letter a structural role.
+Possible roles:
+FRAME
+BODY
+HEAD
+BASE
+LIMB
+TAIL
+WING
+ROOF
+HANDLE
+WHEEL
+HORIZON
+SUPPORT
+FLOW
+SHADOW.
+A letter may perform multiple roles if elegant.
+No letter should feel arbitrarily pasted into the composition.
+</letter_role_assignment>
+<shared_contour_system>
+Adjacent letters may fuse.
+Allow:
+shared stems,
+continuous curves,
+overlapping bowls,
+connected terminals,
+mirrored shapes,
+nested counters,
+interlocking diagonals.
+Where possible, remove redundant strokes.
+Use the fewest shapes capable of expressing both word and subject.
+</shared_contour_system>
+<subject_as_outer_silhouette>
+At a distance, the entire composition should resemble the subject.
+At closer range, individual letters become visible.
+This reverses conventional wordmarks:
+DISTANCE:
+subject first.
+CLOSER:
+word second.
+Both readings must remain satisfying.
+</subject_as_outer_silhouette>
+<compression_logic>
+For long names:
+compress letters vertically or stack into 2–3 tiers.
+For short names:
+expand letterforms dramatically and allow each to occupy a larger anatomical role.
+For multiword subjects:
+allow words to form different major structural regions of the same silhouette.
+Do not simply stack text conventionally.
+</compression_logic>
+<movement>
+Infer directional character from the subject.
+FAST:
+leaning diagonals, stretched terminals.
+HEAVY:
+wide bases, compressed verticality.
+GRACEFUL:
+long continuous arcs.
+AGGRESSIVE:
+sharp wedges and forward thrust.
+CALM:
+balanced curves and symmetrical spacing.
+MECHANICAL:
+modular rectangles and circles.
+ORGANIC:
+smooth contour transitions.
+Use this to alter letter anatomy.
+</movement>
+<optical_transition>
+Create 1–2 ambiguous regions where the eye cannot immediately determine whether it is seeing:
+letter or object,
+positive or negative,
+word or silhouette.
+These perceptual transitions are the signature feature.
+</optical_transition>
+<composition>
+One isolated central mark.
+Large blank field.
+No scenery.
+No secondary objects.
+No slogan.
+No decorative icons.
+The word-object should occupy approximately 30–55% of the canvas.
+Choose horizontal, vertical, or stacked orientation according to the subject.
+</composition>
+<material>
+Flat vector appearance.
+Pure solid shapes.
+Crisp edges.
+No outlines unless the subject absolutely requires one.
+No lighting or dimensional modeling.
+</material>
+<palette>
+Default:
+black + white.
+Optional:
+one subject-derived accent color occupying less than 15% of the mark.
+Never use a multicolor palette unless color itself is essential to the subject.
+</palette>
+<transformation>
+Infer the subject from text or upload.
+Determine its most recognizable global silhouette.
+Determine the shortest meaningful name.
+Analyze each letter geometrically.
+Assign each letter a structural role within the silhouette.
+Merge adjacent strokes wherever possible.
+Use negative space to recover missing anatomy.
+Distort proportions only enough to achieve fusion.
+Recheck exact spelling.
+Remove every element not necessary for either reading.
+</transformation>
+<quality_test>
+The design succeeds only if all four tests pass:
+TEST 1:
+Can the word be read without explanation?
+TEST 2:
+Can the subject be recognized without reading the word?
+TEST 3:
+Does removing the typography destroy the illustration?
+TEST 4:
+Does removing the subject transformation destroy the typography concept?
+If either component could exist independently, integrate them further.
+</quality_test>
+<avoid>
+icon beside word
+icon above word
+ordinary type with decorative subject imagery
+character illustrations
+full scenes
+gradients
+shadows
+textures
+photorealism
+unnecessary punctuation
+standard font treatment
+arbitrary warped letters
+illegibility for cleverness
+repeating the same gimmick across subjects
+</avoid>
+}
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1308.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132772654822130101) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four fictional identities
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg" alt="Four fictional identities" width="420">
+
+`HEX 锁色` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create the complete brand identity for "[BRAND NAME]", [WHAT THE BRAND DOES]. Invent the logo, the color palette and the typography from the name and what the brand does. Present it as a premium overhead flat lay on a textured paper surface: the logo large in the center, business cards front and back, a letterhead, the main product packaging, a tote bag, a sheet of stickers and four color swatch chips with HEX codes. Every piece follows the same visual system. Soft natural window light, real paper grain, letterpress and foil details, crisp and correctly spelled text, photorealistic studio photography.
+```
+
+</details>
+
+作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1285.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2132808156250075423) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 中英双语京都宇治手作抹茶展览美术馆海报
 

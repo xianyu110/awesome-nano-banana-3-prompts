@@ -423,6 +423,23 @@ Photorealistic candid smartphone selfie of a fictional 25-year-old adult Japanes
 
 作者 [@Live_life_style](https://x.com/Live_life_style) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-838.md) (CC-BY-4.0) · [原帖](https://x.com/Live_life_style/status/2131561021110448430) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Repeated mask evaluation
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg" alt="Repeated mask evaluation" width="420">
+
+`蒙版`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a segmentation mask of the skin lesion in this dermoscopy image. The lesion area must be pure white (RGB 255,255,255) and everything else pure black (RGB 0,0,0). Keep exactly the same image size, framing, position and scale as the input image. No text, no borders, no other elements.
+```
+
+</details>
+
+作者 [@nagabu](https://github.com/nagabu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1264.md) (CC-BY-4.0) · [原帖](https://github.com/nagabu/nb3-dermoscopy-segmentation) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Transfer an illustration style to horseback riders
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="Transfer an illustration style to horseback riders" width="420">
@@ -607,6 +624,63 @@ This photo is very boring and plain. Enhance it! Increase the contrast, boost th
 </details>
 
 作者 [op7418](https://x.com/op7418) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#auto-photo-color-contrast-retouch) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Emerald studio
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg" alt="Emerald studio" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extraordinary, ultra-photorealistic 8K luxury fashion editorial portrait that looks like a real international high-fashion campaign photographed by a world-class fashion photographer.
+
+### 1. BACKGROUND — SIGNATURE EMERALD
+A perfectly controlled, seamless deep emerald-green studio background with subtle tonal depth. Rich forest-green architectural atmosphere, elegant directional studio lighting and a matching dark-green reflective floor. Minimalist, sophisticated and visually powerful.
+
+ABSOLUTELY NO FLOWERS, PLANTS, LEAVES, WALL DECORATIONS OR UNNECESSARY PROPS.
+
+### 2. OUTFIT — MODERN DESIGNER LUXURY
+A stunning light sage-green designer suit with an oversized structured blazer, beautifully tailored wide-leg trousers and a premium open neckline. Luxurious fabric, sophisticated construction, natural folds and impeccable proportions.
+
+Complete the look with premium white leather sneakers, a refined silver wristwatch, a distinctive silver necklace and minimal jewellery.
+
+### 3. POSE — ICONIC SIGNATURE MOMENT
+Forget ordinary sitting poses.
+
+The model sits diagonally in a sophisticated black leather designer armchair, leaning slightly forward with effortless confidence. One leg extends naturally towards the camera while the other remains relaxed. One hand rests elegantly on the chair arm, while the other gently adjusts the sunglasses.
+
+Shoulders relaxed, posture balanced, head slightly tilted and eyes directed confidently towards the camera.
+
+The pose must feel spontaneous, powerful, modern and effortlessly expensive — like an exclusive editorial photograph.
+
+### 4. FACE & REALISM
+Preserve the reference subject's original facial identity if a reference photograph is supplied. Maintain natural facial proportions, authentic skin texture, realistic eyes, natural hair detail and genuine expression.
+
+No artificial beauty filters, plastic skin, exaggerated muscles or unnecessary facial modifications.
+
+### 5. CAMERA & LIGHTING
+Professional medium-format fashion photography, 85mm portrait lens, carefully composed low-angle perspective, cinematic studio lighting, beautifully controlled highlights, realistic shadows and natural depth.
+
+Every detail must look photographically authentic, from skin pores to individual fabric fibres.
+
+### 6. COLOUR GRADING
+Deep emerald, soft sage green, subtle neutral highlights and rich cinematic shadows. Sophisticated colour separation without oversaturation.
+
+### 7. FINAL QUALITY
+Ultra-photorealistic 8K detail, premium international fashion-magazine aesthetic, exceptional composition, realistic anatomy, natural hands, impeccable tailoring, professional retouching and breathtaking photographic clarity.
+
+### STRICT NEGATIVE PROMPT
+No flowers, no plants, no decorative objects, no orange tones, no extra fingers, no distorted anatomy, no artificial skin, no cartoon appearance, no excessive sharpening, no blurry face, no awkward posture, no cheap-looking clothing, no fake-looking accessories.
+
+FINAL VISION: A timeless modern fashion icon. A visually striking emerald-green luxury campaign that looks captured by an elite international fashion photography team — never like an ordinary AI-generated portrait.
+```
+
+</details>
+
+作者 [@AaqibVx](https://x.com/AaqibVx) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1314.md) (CC-BY-4.0) · [原帖](https://x.com/AaqibVx/status/2132737147686064252) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅
 

@@ -21,6 +21,50 @@ Decompose this image into 5 separate full-canvas registered layers, keeping ever
 
 By [@Druchiii](https://github.com/Druchiii) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1097.md) (CC-BY-4.0) · [Original post](https://github.com/Druchiii/one-image-alive) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Five swatch diagram
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg" alt="Five swatch diagram" width="420">
+
+`hex-lock` `svg` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Clean educational infographic on a pure white background, centered horizontal layout with five large equal-sized color swatches arranged side-by-side. The swatches represent different shades of red. From left to right:
+
+Swatch 1: dark red, labeled underneath:
+
+Red
+#CC0000
+
+Swatch 2: deep red, labeled underneath:
+
+Red
+#E60000
+
+Swatch 3: pure red, exact color #FF0000, positioned in the center and subtly emphasized with a thin black outline, labeled underneath:
+
+Red
+#FF0000
+
+Swatch 4: bright red, labeled underneath:
+
+Red
+#FF1A1A
+
+Swatch 5: light red, labeled underneath:
+
+Red
+#FF3333
+
+Professional infographic design, flat color swatches, perfect color accuracy, modern sans-serif typography, clear readable text, precise alignment, ample spacing, educational poster style. The visual should demonstrate that all five colors are casually called "red" while the hexadecimal color codes identify specific shades. Minimalist, clean, high-resolution, vector graphic appearance, no gradients, no shadows, no extra decorations.
+```
+
+</details>
+
+By [@RockGrokAI](https://x.com/RockGrokAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1289.md) (CC-BY-4.0) · [Original post](https://x.com/RockGrokAI/status/2132924577097400723) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map
 
 <img src="../images/e20a92109f.webp" alt="Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map" width="420">
@@ -455,6 +499,21 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-41) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Map pin to isometric art
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg" alt="Map pin to isometric art" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+把这个地点的地标画成等距视角插画，只保留建筑，参考游戏《主题公园》的风格。
+```
+
+</details>
+
+By [@laobaishare](https://x.com/laobaishare) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1274.md) (CC-BY-4.0) · [Original post](https://x.com/laobaishare/status/2132838105262805439) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Chair fabric picker with a difference map
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg" alt="Chair fabric picker with a difference map" width="420">
@@ -672,6 +731,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
 | AXIOM 黑金模块化音频插件界面 | [@AmirMushich](https://x.com/AmirMushich) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2131041604844585457) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e3a881f/README.md) |
 | Individual corn kernels in a segmentation map | 数字生命卡兹克 | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
+| 丛林考古遗址像素场景 | [@javilopen](https://x.com/javilopen) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130978833486499879) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2ed3ad16/README.md) |
 | The Espresso Ratio Cheat-Sheet | @halshin (hal-shin) | Infographics, UI & diagrams case using layers, svg - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |
 | Kyoto in 48 Hours — Illustrated Map | @halshin (hal-shin) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-34-infographic-kyoto-map.md) |
 | Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | Infographics, UI & diagrams case - see the original for the full prompt. | [Original post](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |

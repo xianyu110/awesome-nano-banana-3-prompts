@@ -23,6 +23,351 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 作者 [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-floating-island-multilang) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Car window selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg" alt="Car window selfie" width="420">
+
+`8K` `HEX 锁色` `图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "task": "Generate an extremely photorealistic smartphone selfie following the exact physical appearance, facial geometry, expression, composition, lighting and photographic characteristics described below.",
+  "image_format": {
+    "orientation": "portrait",
+    "aspect_ratio": "4:5",
+    "width": 736,
+    "height": 920,
+    "photography_type": "casual front-facing smartphone selfie",
+    "realism": "authentic unretouched social media photography"
+  },
+  "subject": {
+    "gender": "female",
+    "age_appearance": "young adult woman, approximately 23-26 years old",
+    "overall_appearance": "naturally attractive woman with delicate yet defined facial features, almond-shaped eyes, prominent cheekbones and exceptionally full glossy lips",
+    "body_type": "slender feminine build",
+    "shoulders": "slim, naturally sloping, bare shoulders",
+    "neck": "long, slender and elegant neck with subtle natural tendon definition",
+    "skin": {
+      "tone": "light-medium warm beige",
+      "undertone": "neutral golden olive",
+      "complexion": "naturally smooth with subtle realistic skin texture",
+      "finish": "slightly dewy with natural reflective highlights",
+      "cheeks": "soft warm peach and muted rosy coloration",
+      "imperfections": "very subtle natural pores, slight tonal variation and a tiny dark beauty mark on the lower cheek on the right side of the image",
+      "retouching": "minimal, no artificial porcelain skin"
+    }
+  },
+  "facial_geometry": {
+    "face_shape": "elongated oval face with a subtle heart-shaped structure",
+    "forehead": "moderately broad, smooth and softly rounded, partially framed by dark hair",
+    "cheekbones": "high, naturally prominent cheekbones with soft rounded volume",
+    "midface": "balanced and slightly compact midface with gentle natural cheek fullness",
+    "jawline": "slender, softly defined jawline gradually tapering toward the chin",
+    "chin": "small, softly rounded and slightly pointed",
+    "facial_symmetry": "natural human asymmetry, not mathematically symmetrical",
+    "facial_proportions": "delicate upper facial structure, defined cheekbones, narrow lower face and disproportionately full lips without exaggerated artificial proportions"
+  },
+  "eyes": {
+    "shape": "elongated almond-shaped eyes",
+    "size": "medium, horizontally extended rather than vertically large",
+    "color": "warm medium brown with subtle hazel reflections",
+    "outer_corners": "slightly lifted and naturally tapered",
+    "inner_corners": "softly pointed",
+    "upper_eyelids": "slightly hooded with subtle natural eyelid creases",
+    "lower_eyelids": "smooth and gently curved",
+    "openness": "relaxed, partially lowered eyelids creating a slightly sleepy expression",
+    "gaze": "looking directly toward the smartphone camera",
+    "eyeliner": "thin dark brown-black eyeliner extending into a short delicate wing at the outer corners",
+    "eyelashes": "dark, naturally separated upper eyelashes with subtle mascara",
+    "eyeshadow": "minimal neutral beige-brown eyeshadow",
+    "catchlights": "small irregular natural daylight reflections",
+    "asymmetry": "the eye on the left side of the image appears slightly smaller and more shadowed because of the head angle and surrounding hair"
+  },
+  "eyebrows": {
+    "color": "dark brown, nearly black",
+    "thickness": "medium-full natural eyebrows",
+    "shape": "mostly straight inner sections transitioning into a soft arch and tapered outer ends",
+    "texture": "individual natural eyebrow hairs visible",
+    "styling": "lightly groomed, not sharply outlined",
+    "position": "relatively close to the eyes",
+    "finish": "natural matte appearance"
+  },
+  "nose": {
+    "size": "small to medium, proportionate to the face",
+    "bridge": "slender, smooth and gently defined",
+    "tip": "softly rounded and slightly upturned",
+    "nostrils": "small, naturally visible from the slightly low camera angle",
+    "alar_width": "relatively narrow with soft natural contours",
+    "highlight": "subtle daylight reflection across the nose bridge and tip",
+    "contouring": "minimal natural shading, no exaggerated makeup contour"
+  },
+  "mouth_and_lips": {
+    "lip_volume": "very full, naturally plump lips with pronounced three-dimensional volume",
+    "upper_lip": "thick upper lip with a softly defined Cupid's bow and rounded central lobes",
+    "lower_lip": "particularly full, rounded and slightly protruding lower lip",
+    "mouth_width": "medium, proportionate to the narrow lower face",
+    "lip_color": "warm muted coral pink with a soft peach undertone",
+    "lip_finish": "high-shine translucent lip gloss with realistic wet reflections",
+    "lip_texture": "subtle natural lip lines beneath the gloss",
+    "expression": "mouth open in a relaxed, playful rounded expression",
+    "mouth_opening": "irregular vertical oval opening, dark interior visible",
+    "tongue_position": "tongue partially visible inside the open mouth, gently curled upward and toward the right side of the image, touching the inner lower lip without extending far outside the mouth",
+    "teeth_visibility": "a small portion of the upper front teeth visible inside the mouth",
+    "mouth_corners": "relaxed, not smiling",
+    "important_details": "preserve the asymmetrical mouth opening, glossy coral coloration and natural lip fullness"
+  },
+  "hair": {
+    "color": "very dark espresso brown, almost black near the roots, with subtle warm brown highlights toward the ends",
+    "length": "long hair extending below the shoulders and beyond the bottom of the frame",
+    "texture": "mostly straight with gentle natural bends and slightly tousled strands",
+    "density": "thick and naturally voluminous",
+    "parting": "slightly off-center part positioned toward the right side of the image",
+    "root_volume": "noticeably lifted roots with a soft irregular silhouette",
+    "left_side_of_image": "a thick section of dark hair falls diagonally beside the forehead, partially obscuring the outer eyebrow and framing the cheek before extending over the shoulder",
+    "right_side_of_image": "hair sweeps away from the forehead, exposing part of the ear before falling loosely around the neck and shoulder",
+    "ends": "slightly uneven, naturally layered ends",
+    "flyaways": "small realistic flyaway hairs visible against the car window and roof",
+    "shine": "subtle natural hair shine, not excessively glossy",
+    "styling": "casual, loose, slightly messy, not professionally styled"
+  },
+  "makeup": {
+    "style": "soft natural glam",
+    "foundation": "lightweight warm beige base allowing realistic skin texture to remain visible",
+    "blush": "soft peachy pink blush concentrated on the cheekbones",
+    "highlighter": "subtle luminous highlights on the upper cheeks and nose",
+    "bronzer": "very light warm shading around the outer cheeks",
+    "eye_makeup": "minimal neutral eyeshadow with delicate winged eyeliner",
+    "lip_makeup": "generous glossy coral-pink lip gloss",
+    "overall_finish": "natural, fresh and slightly dewy, without heavy cosmetic definition"
+  },
+  "clothing": {
+    "garment": "brown halter-neck top",
+    "color": "warm chocolate brown with a slightly reddish undertone",
+    "material": "soft leather-like or suede-like fabric with a subtle matte texture",
+    "neckline": "deep V-shaped halter neckline",
+    "straps": "wide brown fabric straps rising diagonally from the lower corners of the image toward the neck",
+    "stitching": "fine visible light brown decorative zigzag stitching along the inner edges of the straps",
+    "shoulder_coverage": "both shoulders uncovered",
+    "visible_area": "only the upper portion of the garment is visible at the bottom of the photograph",
+    "branding": "no visible logos"
+  },
+  "accessories": {
+    "earring": {
+      "type": "single visible thin silver hoop earring",
+      "shape": "elongated circular oval hoop",
+      "size": "medium, approximately 3-4 centimeters in apparent diameter",
+      "position": "visible on the ear on the right side of the image",
+      "material": "polished silver-colored metal",
+      "reflection": "subtle realistic metallic daylight reflections"
+    },
+    "necklace": {
+      "chain": "very thin delicate metallic chain",
+      "color": "muted pale gold or silver-gold metallic tone",
+      "length": "medium length, descending naturally into the V-shaped neckline",
+      "pendant": "small rounded heart-shaped pendant",
+      "pendant_color": "muted reflective blue-green silver",
+      "pendant_border": "thin polished silver metallic outline",
+      "pendant_details": "very subtle indistinct engraved markings",
+      "position": "near the bottom center of the image, slightly to the left of the vertical centerline"
+    }
+  },
+  "pose": {
+    "body_position": "seated inside a car, upper body facing approximately toward the camera",
+    "head_tilt": "head tilted approximately 12-15 degrees toward the left side of the image",
+    "head_rotation": "very slight three-quarter rotation while maintaining a predominantly frontal view",
+    "chin_position": "slightly raised",
+    "neck_position": "extended naturally upward",
+    "shoulders": "relaxed and slightly asymmetrical",
+    "facial_expression": "relaxed eyes combined with a playful open-mouth expression",
+    "hands": "completely outside the frame",
+    "pose_quality": "spontaneous casual selfie rather than a professional modeling pose"
+  },
+  "camera": {
+    "device": "ordinary modern smartphone front-facing camera",
+    "equivalent_focal_length": "approximately 26-28mm",
+    "camera_distance": "approximately 35-45 centimeters from the face",
+    "camera_angle": "slightly below eye level, looking gently upward toward the face",
+    "perspective": "subtle close-range smartphone perspective with natural facial depth",
+    "focus": "primarily on the eyes, lips and central facial features",
+    "depth_of_field": "moderate smartphone depth of field, background remains recognizable",
+    "lens_distortion": "very subtle natural wide-angle perspective",
+    "flash": false,
+    "portrait_mode": false,
+    "professional_camera_look": false
+  },
+  "composition": {
+    "framing": "tight portrait close-up from the top of the hair to the upper chest",
+    "subject_scale": "the subject occupies almost the entire photograph",
+    "headroom": "minimal, with the highest hair strands touching or slightly cropped by the upper edge",
+    "face_position": "slightly left of the horizontal center",
+    "shoulders": "extending beyond both lateral edges of the image",
+    "hair_coverage": "dark hair fills much of both sides of the portrait",
+    "normalized_landmark_positions": {
+      "top_of_hair": [0.48, 0.01],
+      "forehead_center": [0.52, 0.19],
+      "left_eye_center": [0.40, 0.27],
+      "right_eye_center": [0.61, 0.32],
+      "nose_tip": [0.43, 0.38],
+      "mouth_center": [0.42, 0.48],
+      "chin_center": [0.43, 0.62],
+      "visible_hoop_earring": [0.68, 0.57],
+      "heart_pendant": [0.49, 0.96]
+    },
+    "landmark_coordinate_system": "normalized image coordinates, x measured from left to right and y measured from top to bottom",
+    "composition_style": "slightly imperfect, intimate, tightly cropped smartphone selfie"
+  },
+  "environment": {
+    "location": "interior of a passenger car during daylight",
+    "background": {
+      "roof": "dark desaturated blue-gray car ceiling filling the upper background",
+      "left_side": "light gray curved interior car pillar and door trim",
+      "right_side": "small bright section of car window with indistinct outdoor greenery",
+      "seat": "dark charcoal blue-gray fabric car seat with subtle perforated upholstery texture",
+      "visibility": "most of the background is obscured by the subject's head and hair",
+      "details": "ordinary realistic vehicle interior without identifiable branding"
+    },
+    "background_focus": "slightly soft but not artificially blurred",
+    "environmental_colors": "muted cool gray, charcoal and desaturated blue-green tones"
+  },
+  "lighting": {
+    "type": "natural indirect daylight entering through car windows",
+    "direction": "diffused ambient daylight with stronger illumination across the front and right side of the face in the image",
+    "intensity": "moderate, soft and naturally uneven",
+    "color_temperature": "neutral daylight with a slight cool green-gray environmental cast",
+    "facial_highlights": "soft reflective highlights on the forehead, nose bridge, nose tip, upper cheeks and glossy lips",
+    "shadows": "gentle shadows around the eye sockets, beneath the nose, under the chin and along the hair-covered side of the face",
+    "skin_exposure": "slightly brighter than the surrounding car interior",
+    "hair_exposure": "dark with subtle visible strand detail",
+    "window_exposure": "small bright, partially overexposed area",
+    "contrast": "moderate and slightly muted",
+    "studio_lighting": false,
+    "ring_light": false,
+    "artificial_glow": false
+  },
+  "color_palette": {
+    "skin_base": "#C7AD91",
+    "skin_highlights": "#D9C6AA",
+    "skin_shadows": "#A58D76",
+    "cheek_blush": "#BD8878",
+    "lip_base": "#D78179",
+    "lip_highlights": "#F0ACA0",
+    "hair_roots": "#211F1B",
+    "hair_midtones": "#39332B",
+    "hair_highlights": "#625244",
+    "halter_top": "#754B3C",
+    "car_roof": "#485557",
+    "car_seat": "#303B40",
+    "car_trim": "#87918E",
+    "metallic_jewelry": "#C3C7C4",
+    "overall_grading": "muted natural colors, warm skin against a cool gray-green background, restrained saturation and soft contrast"
+  },
+  "photographic_quality": {
+    "resolution_appearance": "ordinary compressed social media photograph",
+    "sharpness": "moderate, slightly soft smartphone detail",
+    "skin_detail": "realistic but mildly softened by smartphone processing",
+    "noise": "subtle digital noise in darker areas",
+    "compression": "light social media image compression",
+    "dynamic_range": "natural consumer smartphone dynamic range",
+    "white_balance": "slightly cool-neutral with warm skin tones",
+    "saturation": "moderate to slightly muted",
+    "contrast": "soft natural contrast",
+    "black_levels": "slightly lifted dark tones while preserving deep brown hair",
+    "editing": "minimal automatic smartphone processing",
+    "aesthetic": "authentic spontaneous social media selfie, not editorial photography",
+    "imperfections": "subtle softness, uneven natural lighting, flyaway hairs and realistic facial asymmetry"
+  },
+  "negative_prompt": [
+    "different facial structure",
+    "round face",
+    "square jaw",
+    "wide lower face",
+    "oversized forehead",
+    "large round eyes",
+    "blue eyes",
+    "bright green eyes",
+    "excessively lifted eyebrows",
+    "heavy eyebrow makeup",
+    "thick dramatic eyeliner",
+    "oversized false eyelashes",
+    "wide nose",
+    "exaggerated button nose",
+    "thin lips",
+    "matte lipstick",
+    "bright red lipstick",
+    "closed mouth",
+    "broad smile",
+    "fully exposed teeth",
+    "tongue sticking far outside the mouth",
+    "exaggerated facial expression",
+    "perfect facial symmetry",
+    "artificial facial proportions",
+    "short hair",
+    "blonde hair",
+    "curly hair",
+    "perfectly styled hair",
+    "wet hair",
+    "different clothing",
+    "black top",
+    "different jewelry",
+    "large statement earrings",
+    "missing heart pendant",
+    "studio background",
+    "bedroom background",
+    "outdoor portrait",
+    "luxury fashion editorial",
+    "professional DSLR photography",
+    "cinematic lighting",
+    "dramatic shadows",
+    "golden hour lighting",
+    "direct sunlight",
+    "camera flash",
+    "ring light reflections",
+    "extreme background blur",
+    "artificial bokeh",
+    "oversaturated colors",
+    "orange skin",
+    "excessive HDR",
+    "overly sharp image",
+    "hyper-detailed 8K rendering",
+    "plastic skin",
+    "waxy skin",
+    "airbrushed skin",
+    "beauty filter",
+    "uncanny valley",
+    "CGI",
+    "3D rendering",
+    "digital illustration",
+    "anime",
+    "doll-like appearance",
+    "AI-generated aesthetic",
+    "watermark",
+    "text overlay",
+    "visible smartphone",
+    "visible hands"
+  ],
+  "generation_priorities": {
+    "facial_geometry": "maximum priority",
+    "eye_shape_and_expression": "maximum priority",
+    "lip_shape_and_mouth_position": "maximum priority",
+    "head_tilt_and_camera_perspective": "maximum priority",
+    "composition_and_facial_landmarks": "maximum priority",
+    "hair_shape_and_color": "very high priority",
+    "skin_tone_and_makeup": "very high priority",
+    "clothing_and_accessories": "high priority",
+    "lighting_and_color_grading": "very high priority",
+    "smartphone_image_authenticity": "maximum priority"
+  },
+  "final_instruction": "Generate one single photorealistic portrait photograph. Follow the specified facial geometry, normalized landmark positions, almond-shaped brown eyes, softly tapered jawline, full glossy coral-pink lips, partially open mouth with curled tongue, head inclination, dark tousled hair, brown halter-neck top, silver hoop earring and heart-shaped necklace. Preserve the intimate close-range smartphone perspective, muted warm skin tones, cool gray car interior and slightly compressed social media image quality. Do not beautify, reinterpret, stylize or improve the composition. The final result must resemble a genuine spontaneous smartphone selfie taken inside a car, not a professionally produced or AI-generated portrait."
+}
+```
+
+</details>
+
+作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1319.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132926259818648046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 赛博朋克机能风动漫黑客少女全套角色设定表
 
 <img src="../images/f065a0bf30.webp" alt="赛博朋克机能风动漫黑客少女全套角色设定表" width="420">
@@ -275,6 +620,105 @@ Costume design (Costume Design)
 
 作者 [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#complete-character-concept-design-bible) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Christmas cat selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg" alt="Christmas cat selfie" width="420">
+
+`多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extremely realistic, spontaneous Christmas smartphone selfie in vertical 9:16 format, resembling an authentic photograph casually captured on an iPhone.
+
+REFERENCE IMAGES IDENTITY PRESERVATION
+
+Image 1 MALE CHARACTER REFERENCE (your own photo)
+
+Use Image 1 exclusively as the identity reference for the man.
+
+Preserve his recognizable facial identity, face shape, eyes, nose, hairstyle, facial hair, skin tone and natural body proportions.
+
+He is wearing a red Santa Christmas hat with fluffy white trim and a simple black casual T-shirt.
+
+Do not copy the original studio background, pose, framing or lighting. Naturally adapt his appearance to the new environment and selfie composition.
+
+Image 2 CAT CHARACTER REFERENCE (your own cat photo)
+
+Use Image 2 exclusively as the identity reference for the cat.
+
+Preserve its distinctive coat colors and markings, eye color, ears and natural body proportions.
+
+The cat must remain recognizable as the same animal from the reference.
+
+Do not copy its original sitting pose, studio background or lighting. Freely create a new dynamic jumping pose.
+
+SCENE CHRISTMAS AT HOME
+
+An ordinary cozy living room decorated for Christmas.
+
+A large natural-looking Christmas tree stands in the background, decorated with warm glowing fairy lights, colorful baubles and traditional Christmas ornaments.
+
+A household curtain hangs near the Christmas tree.
+
+The man is casually taking a selfie at home, holding his smartphone at arm's length. He is looking directly into the front-facing camera with a relaxed, natural expression.
+
+Medium close-up, framed from the chest up. His face and upper torso occupy the foreground.
+
+UNEXPECTED EVENT  THE CAT JUMPS
+
+At the precise moment the photograph is captured, the cat unexpectedly jumps from the curtain toward the Christmas tree.
+
+The cat is caught in the middle of a natural, energetic horizontal leap.
+
+Its body is stretched out in mid-air, front paws reaching forward, hind legs extended backward and tail raised for balance.
+
+The cat is clearly visible in the background, above and slightly behind the man's head. Its entire body is visible.
+
+The curtain is slightly displaced by the cat's push-off. A few Christmas tree branches are beginning to move as the cat approaches.
+
+The action must look spontaneous and physically believable, like a real cat suddenly deciding to jump onto the Christmas tree.
+
+CRITICAL UNSTAGED CANDID SNAPSHOT
+
+This is NOT a staged photograph.
+
+The man is completely unaware of the cat's actions. He is simply taking an ordinary selfie and has no idea that his cat is jumping behind him.
+
+The cat acts independently and is not posing for the camera.
+
+The man and cat are not interacting, coordinating or deliberately participating in the same scene.
+
+The photographer did not prepare the scene, direct the cat or wait for the jump.
+
+The funny moment is captured purely by coincidence.
+
+The image should resemble a random, lucky frame from a series of everyday Christmas selfies.
+
+AUTHENTIC IPHONE PHOTOGRAPHY
+
+Realistic front-facing iPhone camera perspective, natural smartphone wide-angle distortion, ordinary indoor household lighting, authentic smartphone exposure, natural skin texture, realistic fur detail, subtle computational photography and believable motion blur caused by the cat's sudden movement.
+
+Slightly imperfect spontaneous framing is desirable. The photograph should feel casual, unplanned and completely believable.
+
+No professional lighting, no studio setup, no cinematic color grading, no advertising aesthetics, no artificial posing.
+
+COMPOSITION
+
+Vertical 9:16 smartphone photograph.
+
+The man is the primary foreground subject, framed from the chest up.
+
+The cat is a secondary background event, fully visible in mid-air above and behind the man.
+
+The Christmas tree and curtain are recognizable environmental elements.
+```
+
+</details>
+
+作者 [@AmsterFlow](https://x.com/AmsterFlow) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1296.md) (CC-BY-4.0) · [原帖](https://x.com/AmsterFlow/status/2132810753056882920) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）
 
 <img src="../images/5123b9df8a.webp" alt="多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）" width="420">
@@ -386,6 +830,35 @@ Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using th
 
 作者 [M. Asif](https://x.com/meAsifAi) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#24-panel-photorealistic-film-character-consistency-bible) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Film crossovers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg" alt="Film crossovers" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, Ai picks different movies and crossovers
+Create an ultra-photorealistic candid smartphone photograph of a physical Blu-ray movie case for a fictional cinematic crossover.
+Original movie: [MOVIE OR FRANCHISE]
+Unexpected crossover: [CHARACTER OR CULTURAL REFERENCE]
+Movie title: [PARODY TITLE]
+Tagline: [OPTIONAL COMEDIC TAGLINE]
+Faithfully recreate the original movie's cinematic atmosphere, typography, color grading, costume design and promotional composition, while seamlessly integrating the unexpected crossover character into its universe.
+Treat the ridiculous premise with absolute cinematic seriousness.
+The Blu-ray case is being held in someone's hand inside a nostalgic video rental store. Include realistic plastic reflections, subtle surface wear, authentic-looking packaging details, a barcode and a humorous fictional rental sticker.
+Add subtle visual Easter eggs related to both cultural references.
+The result should feel like a genuine, commercially released movie discovered in an alternate reality — not a conventional meme, digital mockup or obvious Photoshop composition.
+Prioritize visual authenticity, recognizable cultural references and intelligent comedic incongruity.
+Vertical composition, 4:5 aspect ratio.
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1309.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132830283892236357) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Clay cactus character
 
 <img src="https://banana3.pro/prompts/clay-cactus-character.webp" alt="Clay cactus character" width="420">
@@ -480,11 +953,15 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 东京复古喫茶店的奶油苏打人像 | [@halukik_0520](https://x.com/halukik_0520) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/halukik_0520/status/2130448042172289220) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-85b2bb91/README.md) |
 | 海滩上与白马的俯拍自拍 | [@filipugc](https://x.com/filipugc) | 角色与多图一致性案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/filipugc/status/2131189401749459095) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-16b99e3a/README.md) |
 | nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi… | [@rya_nooo](https://x.com/rya_nooo) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/rya_nooo/status/2130543604292805104) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rya-nooo-nano-banana-3-805104.md) |
+| 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 角色终极机甲进化双人海报 | @edizkan_ | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
+| Black werewolf crouching on white ground | [@asakouhinomu](https://x.com/asakouhinomu) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/asakouhinomu/status/2132069104798531863) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/black-werewolf-crouching-on-white-ground.md) |
 | 俯拍自拍的黑色上衣与白底豹纹裤换色 | [@filipugc](https://x.com/filipugc) | 角色与多图一致性案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/filipugc/status/2131895813878198724) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10619b76/README.md) |
 | 将镜头绕微缩模型旋转 180° 看背面 | @halshin (hal-shin) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
+| 提基灯笼照亮的火山墓园 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130975461794517094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-733450e1/README.md) |
 | 五帧电影感日落人像组图 | [@harboriis](https://x.com/harboriis) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
+| 夜色下的威尼斯图书馆 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130979978086916595) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cf18c29e/README.md) |
 | Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |
 | 拉丝铝外壳的桌面音频设备 | [@AmirMushich](https://x.com/AmirMushich) | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2131041600805433465) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae2c58c8/README.md) |
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |

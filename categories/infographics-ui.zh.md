@@ -21,6 +21,50 @@ Decompose this image into 5 separate full-canvas registered layers, keeping ever
 
 作者 [@Druchiii](https://github.com/Druchiii) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1097.md) (CC-BY-4.0) · [原帖](https://github.com/Druchiii/one-image-alive) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Five swatch diagram
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg" alt="Five swatch diagram" width="420">
+
+`HEX 锁色` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Clean educational infographic on a pure white background, centered horizontal layout with five large equal-sized color swatches arranged side-by-side. The swatches represent different shades of red. From left to right:
+
+Swatch 1: dark red, labeled underneath:
+
+Red
+#CC0000
+
+Swatch 2: deep red, labeled underneath:
+
+Red
+#E60000
+
+Swatch 3: pure red, exact color #FF0000, positioned in the center and subtly emphasized with a thin black outline, labeled underneath:
+
+Red
+#FF0000
+
+Swatch 4: bright red, labeled underneath:
+
+Red
+#FF1A1A
+
+Swatch 5: light red, labeled underneath:
+
+Red
+#FF3333
+
+Professional infographic design, flat color swatches, perfect color accuracy, modern sans-serif typography, clear readable text, precise alignment, ample spacing, educational poster style. The visual should demonstrate that all five colors are casually called "red" while the hexadecimal color codes identify specific shades. Minimalist, clean, high-resolution, vector graphic appearance, no gradients, no shadows, no extra decorations.
+```
+
+</details>
+
+作者 [@RockGrokAI](https://x.com/RockGrokAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1289.md) (CC-BY-4.0) · [原帖](https://x.com/RockGrokAI/status/2132924577097400723) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 复古地图长出立体高架路：微缩移轴城市旅行海报
 
 <img src="../images/e20a92109f.webp" alt="复古地图长出立体高架路：微缩移轴城市旅行海报" width="420">
@@ -455,6 +499,21 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-41) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Map pin to isometric art
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg" alt="Map pin to isometric art" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+把这个地点的地标画成等距视角插画，只保留建筑，参考游戏《主题公园》的风格。
+```
+
+</details>
+
+作者 [@laobaishare](https://x.com/laobaishare) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1274.md) (CC-BY-4.0) · [原帖](https://x.com/laobaishare/status/2132838105262805439) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Chair fabric picker with a difference map
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg" alt="Chair fabric picker with a difference map" width="420">
@@ -672,6 +731,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 法拉利车手领奖台香槟庆祝 | [@harboriis](https://x.com/harboriis) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130917343127638468) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e502724/README.md) |
 | AXIOM 黑金模块化音频插件界面 | [@AmirMushich](https://x.com/AmirMushich) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2131041604844585457) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7e3a881f/README.md) |
 | 逐颗玉米粒的实例分割 | 数字生命卡兹克 | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw#:~:text=%E6%AF%94%E5%A6%82%E4%BD%A0%E6%89%94%E8%BF%9B%E5%8E%BB%E4%B8%80%E5%BC%A0%E7%8E%89%E7%B1%B3%E7%9A%84%E7%85%A7%E7%89%87) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/corn-instance-masks.md) |
+| 丛林考古遗址像素场景 | [@javilopen](https://x.com/javilopen) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130978833486499879) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2ed3ad16/README.md) |
 | 意式咖啡与牛奶的配比速查图 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 图层, SVG，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/33-infographic-coffee-ratios-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-33-infographic-coffee-ratios.md) |
 | 京都 48 小时手绘旅行地图 | @halshin (hal-shin) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/34-infographic-kyoto-map-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-34-infographic-kyoto-map.md) |
 | Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |

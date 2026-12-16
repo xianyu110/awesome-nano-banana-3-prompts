@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/cases-783-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-819-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
-_共 783 个案例 · 469 个含完整提示词 · 16 个来源 · 更新于 2026-12-16_
+_共 819 个案例 · 498 个含完整提示词 · 16 个来源 · 更新于 2026-12-16_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -27,18 +27,18 @@ _共 783 个案例 · 469 个含完整提示词 · 16 个来源 · 更新于 202
 |---|---|
 | [🧩 图层拆分](categories/layers.zh.md) | 84 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 49 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 95 |
-| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 103 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 43 |
-| [🖼️ 海报与版式](categories/posters.zh.md) | 38 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 99 |
+| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 105 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 50 |
+| [🖼️ 海报与版式](categories/posters.zh.md) | 40 |
 | [🛍️ 产品与电商](categories/product.zh.md) | 36 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 60 |
-| [📷 摄影与人像](categories/photography.zh.md) | 127 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 63 |
+| [📷 摄影与人像](categories/photography.zh.md) | 137 |
 | [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 36 |
-| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 22 |
-| [💬 漫画与分镜](categories/comics.zh.md) | 37 |
+| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 25 |
+| [💬 漫画与分镜](categories/comics.zh.md) | 38 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 8 |
-| [✨ 更多案例](categories/other.zh.md) | 45 |
+| [✨ 更多案例](categories/other.zh.md) | 49 |
 
 ## 精选案例
 
@@ -868,6 +868,298 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/live-text-svg.json#svg-minimal-brand-badge) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Dim restaurant light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg" alt="Dim restaurant light" width="420">
+
+`8K` `HEX 锁色` `多图参考` `超分`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "image_type": "Authentic candid smartphone photograph",
+  "aspect_ratio": "735:991",
+  "orientation": "portrait",
+  "subject": {
+    "gender": "female",
+    "apparent_age": "23-27 years old",
+    "appearance": "Natural-looking young adult woman with soft, feminine facial features",
+    "face": {
+      "shape": "Soft oval face with subtly rounded cheeks and a gently tapered jawline",
+      "skin_tone": "Light-medium warm beige complexion with peach undertones",
+      "skin_texture": "Natural human skin with subtle imperfections, slight unevenness and visible natural texture",
+      "cheeks": "Soft, moderately full cheeks with noticeable warm reddish-pink blush",
+      "forehead": "Mostly concealed by thick bangs",
+      "chin": "Small, softly rounded chin",
+      "nose": "Medium-small natural nose with a softly rounded tip and a straight, delicate bridge",
+      "eyes": {
+        "color": "Dark brown",
+        "shape": "Medium-sized, softly almond-shaped eyes",
+        "direction": "Looking upward and toward the left side of the image, away from the camera",
+        "eyelashes": "Subtle dark eyelashes without dramatic extensions",
+        "makeup": "Minimal natural eye makeup"
+      },
+      "eyebrows": "Natural dark brown eyebrows, partially hidden beneath the bangs",
+      "lips": {
+        "shape": "Naturally full lips with a slightly fuller lower lip",
+        "color": "Muted warm rose",
+        "finish": "Natural satin finish",
+        "position": "Mouth open in a playful, spontaneous expression",
+        "teeth": "Upper teeth partially visible",
+        "tongue": "Slightly visible inside the open mouth"
+      },
+      "expression": "Playful, cheerful, slightly mischievous and spontaneous, as if reacting to someone sitting nearby",
+      "symmetry": "Natural facial asymmetry, not artificially perfected"
+    },
+    "hair": {
+      "color": "Deep chocolate brown with subtle warm brown highlights",
+      "length": "Long, extending below the shoulders toward the chest",
+      "texture": "Naturally thick, soft and slightly wavy",
+      "bangs": "Full, thick, slightly rounded blunt bangs covering the forehead and reaching the eyebrows",
+      "parting": "No clearly visible central parting",
+      "volume": "Natural moderate volume, especially around the crown",
+      "placement": "Most of the long hair falls over the shoulder on the right side of the image",
+      "ends": "Loose, softly curled and slightly irregular ends",
+      "finish": "Natural hair texture with subtle flyaway strands, not professionally styled"
+    },
+    "body": {
+      "build": "Feminine figure with a relatively slender waist and naturally full bust",
+      "shoulders": "Soft, gently rounded bare shoulders",
+      "arms": "Natural slender arms with realistic proportions",
+      "neck": "Medium-length feminine neck",
+      "proportions": "Realistic adult female anatomy with natural curves",
+      "skin_finish": "Warm natural skin without artificial gloss or excessive smoothing"
+    },
+    "clothing": {
+      "garment": "Fitted black halter-neck evening dress",
+      "color": "Deep matte black",
+      "neckline": "Low, softly curved sweetheart-style neckline",
+      "straps": "Wide black halter strap rising diagonally toward the neck",
+      "fit": "Close-fitting around the torso and waist",
+      "fabric": "Soft matte black fabric with subtle natural folds",
+      "details": "Minimalist dress without patterns, logos, decorations or visible fasteners"
+    },
+    "accessories": {
+      "bracelet": "Thin dark red string bracelet around the wrist on the left side of the image",
+      "jewelry": "No prominent visible jewelry"
+    }
+  },
+  "pose": {
+    "position": "Seated casually in a dark upholstered restaurant chair",
+    "torso": "Mostly facing the camera with a slight natural rotation",
+    "head": "Slightly tilted toward the right side of the image",
+    "gaze": "Looking diagonally upward toward the left side of the frame",
+    "left_side_of_image_arm": "Hanging naturally downward beside the chair, with the wrist near the bottom edge",
+    "right_side_of_image_arm": "Extended diagonally outward toward the right edge of the frame, partially cropped",
+    "shoulders": "Relaxed and slightly asymmetrical",
+    "posture": "Casual, relaxed and spontaneous rather than professionally posed",
+    "expression_timing": "Captured mid-reaction with an open-mouth smile"
+  },
+  "environment": {
+    "location": "Dimly lit upscale restaurant with eclectic contemporary interior design",
+    "atmosphere": "Intimate, warm, slightly dark evening dining atmosphere",
+    "background": {
+      "right_wall": {
+        "position": "Occupying approximately the right 45 percent of the background",
+        "material": "Dark brown and charcoal textured rectangular wall tiles",
+        "pattern": "Horizontal rows of narrow vertically grooved rectangular tiles",
+        "lighting": "Very dim with deep natural shadows"
+      },
+      "left_background": {
+        "position": "Behind the subject on the left side of the image",
+        "feature": "Large decorative anthropomorphic sculpture",
+        "sculpture_head": "Pale cream-colored sculpted human head with simplified facial features",
+        "sculpture_body": "Broad decorative torso covered in intricate hanging vertical strands of beads, shells and metallic ornaments",
+        "sculpture_colors": "Cream, bronze, dark brown, silver and muted gold",
+        "sculpture_lighting": "Strong warm spotlight causing significant overexposure on the head and shoulders",
+        "base": "Dark wooden counter or partition with a narrow reflective upper edge"
+      },
+      "upper_left_background": {
+        "feature": "Large curved decorative wall or ceiling panel",
+        "pattern": "Irregular abstract geometric shapes",
+        "colors": "Muted terracotta, warm tan, dark charcoal and brown",
+        "lights": "Two small bright warm-white ceiling spotlights visible near the top edge"
+      },
+      "additional_details": "A partially visible out-of-focus restaurant guest at the far left edge behind the decorative sculpture"
+    },
+    "chair": {
+      "material": "Dark brown or black leather upholstery",
+      "shape": "Rounded traditional restaurant chair back",
+      "details": "Small metallic nailhead studs along the curved outer edges",
+      "position": "Visible behind the woman's lower torso and arms"
+    },
+    "foreground": {
+      "table": "Warm medium-brown wooden restaurant table entering diagonally from the bottom-right corner",
+      "napkin": "Large folded white cloth napkin placed on a plate",
+      "plate": "Muted turquoise-blue ceramic plate with a warm beige or golden rim",
+      "cutlery": "Partially visible metallic restaurant cutlery near the right edge",
+      "small_object": "Partially cropped small reddish rectangular object with a metallic gray end near the bottom center",
+      "visibility": "Foreground objects are naturally cropped by the frame"
+    }
+  },
+  "composition": {
+    "framing": "Vertical medium portrait showing the subject from the top of the head to approximately the hips",
+    "subject_position": "Slightly right of center",
+    "head_center": {
+      "x_percent": 50,
+      "y_percent": 38
+    },
+    "top_of_head_y_percent": 26,
+    "torso_center": {
+      "x_percent": 48,
+      "y_percent": 72
+    },
+    "sculpture_center": {
+      "x_percent": 20,
+      "y_percent": 36
+    },
+    "negative_space": "Large dark textured wall above and to the right of the subject",
+    "foreground_table_position": "Bottom-right corner, entering the frame diagonally",
+    "camera_angle": "Approximately eye-level from a seated person across the restaurant table",
+    "perspective": "Natural close-range smartphone perspective",
+    "crop": "The extended arm is cut off by the right edge, and the lower body is cropped by the bottom edge",
+    "balance": "Asymmetrical, imperfect everyday photographic composition",
+    "depth_of_field": "Relatively deep smartphone depth of field, with recognizable background details and no artificial portrait-mode blur"
+  },
+  "lighting": {
+    "type": "Existing indoor restaurant lighting only",
+    "primary_light": "Warm overhead restaurant spotlights",
+    "color_temperature": "Approximately 2900-3300K",
+    "direction": "Primarily from above and the upper left",
+    "face_exposure": "Slightly underexposed with soft warm highlights on the cheeks, nose and forehead",
+    "body_exposure": "Warm highlights across the shoulders and upper chest with deep shadows on the black dress",
+    "background_exposure": "Strong contrast between the overexposed decorative sculpture and the dark textured wall",
+    "shadow_quality": "Natural, uneven indoor shadows",
+    "highlights": "Clipped white highlights on the sculpture and visible ceiling spotlights",
+    "flash": false,
+    "studio_lighting": false,
+    "rim_lighting": false
+  },
+  "camera": {
+    "device_style": "Older consumer smartphone rear camera",
+    "lens_equivalent": "Approximately 26-30mm full-frame equivalent",
+    "aperture_appearance": "Typical fixed smartphone aperture",
+    "shooting_distance": "Approximately 1-1.5 meters",
+    "resolution": {
+      "width": 735,
+      "height": 991
+    },
+    "focus": "Reasonably focused on the subject but slightly soft overall",
+    "sharpness": "Low to moderate natural smartphone sharpness",
+    "dynamic_range": "Limited, with clipped highlights and crushed dark shadows",
+    "noise": "Subtle low-light digital luminance and chromatic noise",
+    "compression": "Mild JPEG compression artifacts",
+    "motion": "Very slight natural softness consistent with a handheld indoor photograph",
+    "processing": "Basic consumer smartphone image processing without modern aggressive computational photography"
+  },
+  "color_grading": {
+    "white_balance": "Warm, slightly yellow-orange indoor white balance",
+    "dominant_colors": [
+      "#171411",
+      "#302820",
+      "#69482F",
+      "#A87959",
+      "#C89A7C",
+      "#F4E7D5"
+    ],
+    "skin_colors": "Warm peach, muted pink and light tan",
+    "black_levels": "Deep, slightly crushed blacks",
+    "contrast": "Moderately high natural indoor contrast",
+    "saturation": "Moderate, slightly muted",
+    "highlights": "Warm cream and yellowish white",
+    "shadows": "Dark brown and charcoal with subtle warm undertones",
+    "filter": "No obvious artistic filter",
+    "hdr": false
+  },
+  "photographic_style": {
+    "aesthetic": "Authentic casual social media photograph taken during dinner",
+    "era": "Late 2010s to early 2020s smartphone photography aesthetic",
+    "mood": "Playful, intimate, relaxed and unplanned",
+    "realism": "Indistinguishable from an ordinary personal smartphone photograph",
+    "retouching": "None",
+    "professional_quality": false,
+    "cinematic_quality": false,
+    "editorial_quality": false,
+    "imperfections": [
+      "Uneven exposure",
+      "Slightly soft facial details",
+      "Natural skin imperfections",
+      "Visible low-light digital noise",
+      "Overexposed background highlights",
+      "Deep shadow areas",
+      "Imperfect framing",
+      "Natural facial asymmetry",
+      "Subtle image compression"
+    ]
+  },
+  "generation_priorities": [
+    "Preserve the exact described facial geometry and natural proportions",
+    "Maintain thick dark brown bangs and long softly wavy hair",
+    "Reproduce the playful open-mouth expression and sideways upward gaze",
+    "Preserve the natural body proportions and black halter dress",
+    "Match the seated pose and asymmetrical arm placement",
+    "Maintain the exact relative placement of the decorative sculpture, dark wall and foreground table",
+    "Reproduce the warm uneven restaurant lighting",
+    "Prioritize authentic low-resolution smartphone realism over visual perfection",
+    "Do not beautify, modernize or artistically reinterpret the scene"
+  ],
+  "negative_prompt": [
+    "AI-generated appearance",
+    "Artificial beauty",
+    "Generic influencer face",
+    "Perfect facial symmetry",
+    "Altered facial proportions",
+    "Exaggerated body proportions",
+    "Plastic skin",
+    "Porcelain skin",
+    "Airbrushed skin",
+    "Heavy makeup",
+    "Glossy lips",
+    "Exaggerated eyelashes",
+    "Perfectly styled hair",
+    "Fashion editorial",
+    "Professional model pose",
+    "Studio photography",
+    "Studio lighting",
+    "Cinematic lighting",
+    "Softbox lighting",
+    "Ring light",
+    "Camera flash",
+    "DSLR photography",
+    "85mm portrait lens",
+    "Shallow depth of field",
+    "Artificial bokeh",
+    "HDR",
+    "4K",
+    "8K",
+    "Ultra-sharp details",
+    "Excessive clarity",
+    "Perfect exposure",
+    "Professional color grading",
+    "Teal and orange grading",
+    "Oversaturated colors",
+    "Film grain filter",
+    "Vintage film border",
+    "Looking directly at the camera",
+    "Closed mouth",
+    "Different hairstyle",
+    "Missing bangs",
+    "Different dress",
+    "Different background",
+    "Extra fingers",
+    "Deformed anatomy",
+    "Text",
+    "Watermark"
+  ]
+}
+```
+
+</details>
+
+作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1321.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132873805928259841) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### WPA 复古美国国家公园丝网印刷风景海报
 
 <img src="images/fa73d5fa5e.webp" alt="WPA 复古美国国家公园丝网印刷风景海报" width="420">
@@ -942,6 +1234,385 @@ Overall Feel: A sophisticated, immersive and visually rich collectible travel po
 </details>
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-729.md) (CC-BY-4.0) · [原帖](https://x.com/Goodmanprotocol/status/2131413068647469110) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Car window selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg" alt="Car window selfie" width="420">
+
+`8K` `HEX 锁色` `图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "task": "Generate an extremely photorealistic smartphone selfie following the exact physical appearance, facial geometry, expression, composition, lighting and photographic characteristics described below.",
+  "image_format": {
+    "orientation": "portrait",
+    "aspect_ratio": "4:5",
+    "width": 736,
+    "height": 920,
+    "photography_type": "casual front-facing smartphone selfie",
+    "realism": "authentic unretouched social media photography"
+  },
+  "subject": {
+    "gender": "female",
+    "age_appearance": "young adult woman, approximately 23-26 years old",
+    "overall_appearance": "naturally attractive woman with delicate yet defined facial features, almond-shaped eyes, prominent cheekbones and exceptionally full glossy lips",
+    "body_type": "slender feminine build",
+    "shoulders": "slim, naturally sloping, bare shoulders",
+    "neck": "long, slender and elegant neck with subtle natural tendon definition",
+    "skin": {
+      "tone": "light-medium warm beige",
+      "undertone": "neutral golden olive",
+      "complexion": "naturally smooth with subtle realistic skin texture",
+      "finish": "slightly dewy with natural reflective highlights",
+      "cheeks": "soft warm peach and muted rosy coloration",
+      "imperfections": "very subtle natural pores, slight tonal variation and a tiny dark beauty mark on the lower cheek on the right side of the image",
+      "retouching": "minimal, no artificial porcelain skin"
+    }
+  },
+  "facial_geometry": {
+    "face_shape": "elongated oval face with a subtle heart-shaped structure",
+    "forehead": "moderately broad, smooth and softly rounded, partially framed by dark hair",
+    "cheekbones": "high, naturally prominent cheekbones with soft rounded volume",
+    "midface": "balanced and slightly compact midface with gentle natural cheek fullness",
+    "jawline": "slender, softly defined jawline gradually tapering toward the chin",
+    "chin": "small, softly rounded and slightly pointed",
+    "facial_symmetry": "natural human asymmetry, not mathematically symmetrical",
+    "facial_proportions": "delicate upper facial structure, defined cheekbones, narrow lower face and disproportionately full lips without exaggerated artificial proportions"
+  },
+  "eyes": {
+    "shape": "elongated almond-shaped eyes",
+    "size": "medium, horizontally extended rather than vertically large",
+    "color": "warm medium brown with subtle hazel reflections",
+    "outer_corners": "slightly lifted and naturally tapered",
+    "inner_corners": "softly pointed",
+    "upper_eyelids": "slightly hooded with subtle natural eyelid creases",
+    "lower_eyelids": "smooth and gently curved",
+    "openness": "relaxed, partially lowered eyelids creating a slightly sleepy expression",
+    "gaze": "looking directly toward the smartphone camera",
+    "eyeliner": "thin dark brown-black eyeliner extending into a short delicate wing at the outer corners",
+    "eyelashes": "dark, naturally separated upper eyelashes with subtle mascara",
+    "eyeshadow": "minimal neutral beige-brown eyeshadow",
+    "catchlights": "small irregular natural daylight reflections",
+    "asymmetry": "the eye on the left side of the image appears slightly smaller and more shadowed because of the head angle and surrounding hair"
+  },
+  "eyebrows": {
+    "color": "dark brown, nearly black",
+    "thickness": "medium-full natural eyebrows",
+    "shape": "mostly straight inner sections transitioning into a soft arch and tapered outer ends",
+    "texture": "individual natural eyebrow hairs visible",
+    "styling": "lightly groomed, not sharply outlined",
+    "position": "relatively close to the eyes",
+    "finish": "natural matte appearance"
+  },
+  "nose": {
+    "size": "small to medium, proportionate to the face",
+    "bridge": "slender, smooth and gently defined",
+    "tip": "softly rounded and slightly upturned",
+    "nostrils": "small, naturally visible from the slightly low camera angle",
+    "alar_width": "relatively narrow with soft natural contours",
+    "highlight": "subtle daylight reflection across the nose bridge and tip",
+    "contouring": "minimal natural shading, no exaggerated makeup contour"
+  },
+  "mouth_and_lips": {
+    "lip_volume": "very full, naturally plump lips with pronounced three-dimensional volume",
+    "upper_lip": "thick upper lip with a softly defined Cupid's bow and rounded central lobes",
+    "lower_lip": "particularly full, rounded and slightly protruding lower lip",
+    "mouth_width": "medium, proportionate to the narrow lower face",
+    "lip_color": "warm muted coral pink with a soft peach undertone",
+    "lip_finish": "high-shine translucent lip gloss with realistic wet reflections",
+    "lip_texture": "subtle natural lip lines beneath the gloss",
+    "expression": "mouth open in a relaxed, playful rounded expression",
+    "mouth_opening": "irregular vertical oval opening, dark interior visible",
+    "tongue_position": "tongue partially visible inside the open mouth, gently curled upward and toward the right side of the image, touching the inner lower lip without extending far outside the mouth",
+    "teeth_visibility": "a small portion of the upper front teeth visible inside the mouth",
+    "mouth_corners": "relaxed, not smiling",
+    "important_details": "preserve the asymmetrical mouth opening, glossy coral coloration and natural lip fullness"
+  },
+  "hair": {
+    "color": "very dark espresso brown, almost black near the roots, with subtle warm brown highlights toward the ends",
+    "length": "long hair extending below the shoulders and beyond the bottom of the frame",
+    "texture": "mostly straight with gentle natural bends and slightly tousled strands",
+    "density": "thick and naturally voluminous",
+    "parting": "slightly off-center part positioned toward the right side of the image",
+    "root_volume": "noticeably lifted roots with a soft irregular silhouette",
+    "left_side_of_image": "a thick section of dark hair falls diagonally beside the forehead, partially obscuring the outer eyebrow and framing the cheek before extending over the shoulder",
+    "right_side_of_image": "hair sweeps away from the forehead, exposing part of the ear before falling loosely around the neck and shoulder",
+    "ends": "slightly uneven, naturally layered ends",
+    "flyaways": "small realistic flyaway hairs visible against the car window and roof",
+    "shine": "subtle natural hair shine, not excessively glossy",
+    "styling": "casual, loose, slightly messy, not professionally styled"
+  },
+  "makeup": {
+    "style": "soft natural glam",
+    "foundation": "lightweight warm beige base allowing realistic skin texture to remain visible",
+    "blush": "soft peachy pink blush concentrated on the cheekbones",
+    "highlighter": "subtle luminous highlights on the upper cheeks and nose",
+    "bronzer": "very light warm shading around the outer cheeks",
+    "eye_makeup": "minimal neutral eyeshadow with delicate winged eyeliner",
+    "lip_makeup": "generous glossy coral-pink lip gloss",
+    "overall_finish": "natural, fresh and slightly dewy, without heavy cosmetic definition"
+  },
+  "clothing": {
+    "garment": "brown halter-neck top",
+    "color": "warm chocolate brown with a slightly reddish undertone",
+    "material": "soft leather-like or suede-like fabric with a subtle matte texture",
+    "neckline": "deep V-shaped halter neckline",
+    "straps": "wide brown fabric straps rising diagonally from the lower corners of the image toward the neck",
+    "stitching": "fine visible light brown decorative zigzag stitching along the inner edges of the straps",
+    "shoulder_coverage": "both shoulders uncovered",
+    "visible_area": "only the upper portion of the garment is visible at the bottom of the photograph",
+    "branding": "no visible logos"
+  },
+  "accessories": {
+    "earring": {
+      "type": "single visible thin silver hoop earring",
+      "shape": "elongated circular oval hoop",
+      "size": "medium, approximately 3-4 centimeters in apparent diameter",
+      "position": "visible on the ear on the right side of the image",
+      "material": "polished silver-colored metal",
+      "reflection": "subtle realistic metallic daylight reflections"
+    },
+    "necklace": {
+      "chain": "very thin delicate metallic chain",
+      "color": "muted pale gold or silver-gold metallic tone",
+      "length": "medium length, descending naturally into the V-shaped neckline",
+      "pendant": "small rounded heart-shaped pendant",
+      "pendant_color": "muted reflective blue-green silver",
+      "pendant_border": "thin polished silver metallic outline",
+      "pendant_details": "very subtle indistinct engraved markings",
+      "position": "near the bottom center of the image, slightly to the left of the vertical centerline"
+    }
+  },
+  "pose": {
+    "body_position": "seated inside a car, upper body facing approximately toward the camera",
+    "head_tilt": "head tilted approximately 12-15 degrees toward the left side of the image",
+    "head_rotation": "very slight three-quarter rotation while maintaining a predominantly frontal view",
+    "chin_position": "slightly raised",
+    "neck_position": "extended naturally upward",
+    "shoulders": "relaxed and slightly asymmetrical",
+    "facial_expression": "relaxed eyes combined with a playful open-mouth expression",
+    "hands": "completely outside the frame",
+    "pose_quality": "spontaneous casual selfie rather than a professional modeling pose"
+  },
+  "camera": {
+    "device": "ordinary modern smartphone front-facing camera",
+    "equivalent_focal_length": "approximately 26-28mm",
+    "camera_distance": "approximately 35-45 centimeters from the face",
+    "camera_angle": "slightly below eye level, looking gently upward toward the face",
+    "perspective": "subtle close-range smartphone perspective with natural facial depth",
+    "focus": "primarily on the eyes, lips and central facial features",
+    "depth_of_field": "moderate smartphone depth of field, background remains recognizable",
+    "lens_distortion": "very subtle natural wide-angle perspective",
+    "flash": false,
+    "portrait_mode": false,
+    "professional_camera_look": false
+  },
+  "composition": {
+    "framing": "tight portrait close-up from the top of the hair to the upper chest",
+    "subject_scale": "the subject occupies almost the entire photograph",
+    "headroom": "minimal, with the highest hair strands touching or slightly cropped by the upper edge",
+    "face_position": "slightly left of the horizontal center",
+    "shoulders": "extending beyond both lateral edges of the image",
+    "hair_coverage": "dark hair fills much of both sides of the portrait",
+    "normalized_landmark_positions": {
+      "top_of_hair": [0.48, 0.01],
+      "forehead_center": [0.52, 0.19],
+      "left_eye_center": [0.40, 0.27],
+      "right_eye_center": [0.61, 0.32],
+      "nose_tip": [0.43, 0.38],
+      "mouth_center": [0.42, 0.48],
+      "chin_center": [0.43, 0.62],
+      "visible_hoop_earring": [0.68, 0.57],
+      "heart_pendant": [0.49, 0.96]
+    },
+    "landmark_coordinate_system": "normalized image coordinates, x measured from left to right and y measured from top to bottom",
+    "composition_style": "slightly imperfect, intimate, tightly cropped smartphone selfie"
+  },
+  "environment": {
+    "location": "interior of a passenger car during daylight",
+    "background": {
+      "roof": "dark desaturated blue-gray car ceiling filling the upper background",
+      "left_side": "light gray curved interior car pillar and door trim",
+      "right_side": "small bright section of car window with indistinct outdoor greenery",
+      "seat": "dark charcoal blue-gray fabric car seat with subtle perforated upholstery texture",
+      "visibility": "most of the background is obscured by the subject's head and hair",
+      "details": "ordinary realistic vehicle interior without identifiable branding"
+    },
+    "background_focus": "slightly soft but not artificially blurred",
+    "environmental_colors": "muted cool gray, charcoal and desaturated blue-green tones"
+  },
+  "lighting": {
+    "type": "natural indirect daylight entering through car windows",
+    "direction": "diffused ambient daylight with stronger illumination across the front and right side of the face in the image",
+    "intensity": "moderate, soft and naturally uneven",
+    "color_temperature": "neutral daylight with a slight cool green-gray environmental cast",
+    "facial_highlights": "soft reflective highlights on the forehead, nose bridge, nose tip, upper cheeks and glossy lips",
+    "shadows": "gentle shadows around the eye sockets, beneath the nose, under the chin and along the hair-covered side of the face",
+    "skin_exposure": "slightly brighter than the surrounding car interior",
+    "hair_exposure": "dark with subtle visible strand detail",
+    "window_exposure": "small bright, partially overexposed area",
+    "contrast": "moderate and slightly muted",
+    "studio_lighting": false,
+    "ring_light": false,
+    "artificial_glow": false
+  },
+  "color_palette": {
+    "skin_base": "#C7AD91",
+    "skin_highlights": "#D9C6AA",
+    "skin_shadows": "#A58D76",
+    "cheek_blush": "#BD8878",
+    "lip_base": "#D78179",
+    "lip_highlights": "#F0ACA0",
+    "hair_roots": "#211F1B",
+    "hair_midtones": "#39332B",
+    "hair_highlights": "#625244",
+    "halter_top": "#754B3C",
+    "car_roof": "#485557",
+    "car_seat": "#303B40",
+    "car_trim": "#87918E",
+    "metallic_jewelry": "#C3C7C4",
+    "overall_grading": "muted natural colors, warm skin against a cool gray-green background, restrained saturation and soft contrast"
+  },
+  "photographic_quality": {
+    "resolution_appearance": "ordinary compressed social media photograph",
+    "sharpness": "moderate, slightly soft smartphone detail",
+    "skin_detail": "realistic but mildly softened by smartphone processing",
+    "noise": "subtle digital noise in darker areas",
+    "compression": "light social media image compression",
+    "dynamic_range": "natural consumer smartphone dynamic range",
+    "white_balance": "slightly cool-neutral with warm skin tones",
+    "saturation": "moderate to slightly muted",
+    "contrast": "soft natural contrast",
+    "black_levels": "slightly lifted dark tones while preserving deep brown hair",
+    "editing": "minimal automatic smartphone processing",
+    "aesthetic": "authentic spontaneous social media selfie, not editorial photography",
+    "imperfections": "subtle softness, uneven natural lighting, flyaway hairs and realistic facial asymmetry"
+  },
+  "negative_prompt": [
+    "different facial structure",
+    "round face",
+    "square jaw",
+    "wide lower face",
+    "oversized forehead",
+    "large round eyes",
+    "blue eyes",
+    "bright green eyes",
+    "excessively lifted eyebrows",
+    "heavy eyebrow makeup",
+    "thick dramatic eyeliner",
+    "oversized false eyelashes",
+    "wide nose",
+    "exaggerated button nose",
+    "thin lips",
+    "matte lipstick",
+    "bright red lipstick",
+    "closed mouth",
+    "broad smile",
+    "fully exposed teeth",
+    "tongue sticking far outside the mouth",
+    "exaggerated facial expression",
+    "perfect facial symmetry",
+    "artificial facial proportions",
+    "short hair",
+    "blonde hair",
+    "curly hair",
+    "perfectly styled hair",
+    "wet hair",
+    "different clothing",
+    "black top",
+    "different jewelry",
+    "large statement earrings",
+    "missing heart pendant",
+    "studio background",
+    "bedroom background",
+    "outdoor portrait",
+    "luxury fashion editorial",
+    "professional DSLR photography",
+    "cinematic lighting",
+    "dramatic shadows",
+    "golden hour lighting",
+    "direct sunlight",
+    "camera flash",
+    "ring light reflections",
+    "extreme background blur",
+    "artificial bokeh",
+    "oversaturated colors",
+    "orange skin",
+    "excessive HDR",
+    "overly sharp image",
+    "hyper-detailed 8K rendering",
+    "plastic skin",
+    "waxy skin",
+    "airbrushed skin",
+    "beauty filter",
+    "uncanny valley",
+    "CGI",
+    "3D rendering",
+    "digital illustration",
+    "anime",
+    "doll-like appearance",
+    "AI-generated aesthetic",
+    "watermark",
+    "text overlay",
+    "visible smartphone",
+    "visible hands"
+  ],
+  "generation_priorities": {
+    "facial_geometry": "maximum priority",
+    "eye_shape_and_expression": "maximum priority",
+    "lip_shape_and_mouth_position": "maximum priority",
+    "head_tilt_and_camera_perspective": "maximum priority",
+    "composition_and_facial_landmarks": "maximum priority",
+    "hair_shape_and_color": "very high priority",
+    "skin_tone_and_makeup": "very high priority",
+    "clothing_and_accessories": "high priority",
+    "lighting_and_color_grading": "very high priority",
+    "smartphone_image_authenticity": "maximum priority"
+  },
+  "final_instruction": "Generate one single photorealistic portrait photograph. Follow the specified facial geometry, normalized landmark positions, almond-shaped brown eyes, softly tapered jawline, full glossy coral-pink lips, partially open mouth with curled tongue, head inclination, dark tousled hair, brown halter-neck top, silver hoop earring and heart-shaped necklace. Preserve the intimate close-range smartphone perspective, muted warm skin tones, cool gray car interior and slightly compressed social media image quality. Do not beautify, reinterpret, stylize or improve the composition. The final result must resemble a genuine spontaneous smartphone selfie taken inside a car, not a professionally produced or AI-generated portrait."
+}
+```
+
+</details>
+
+作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1319.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132926259818648046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Seventies television graphics
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg" alt="Seventies television graphics" width="420">
+
+`8K` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 tv series from 1970s
+
+# ENTITY-COMPONENT-SYSTEM
+ENTITIES:
+  E1 = { tag: "Typography", components: [Fluid_Black_Letterforms, Massive_Scale, Pure_Black] }
+  E2 = { tag: "Negative_Space", components: [Geometric_Bauhaus_Shapes, Overlapping_Circles, Triangles, Minimalist_Face] }
+  E3 = { tag: "Background", components: [Warm_Terracotta, Gold, Navy_Blue, Grainy_Gradients] }
+
+SYSTEMS: [CompositionSystem, Vector_Renderer]
+
+INSTRUCTION:
+Render a bold, minimalist poster for "$SUBJECT".
+The word "$SUBJECT" is written in massive, fluid, sweeping black typography 
+The letters are physically shaped so that their negative (white) space perfectly forms the geometric, overlapping shapes of a Bauhaus figure  
+Behind the black typography, the background is split into large blocks of muted terracotta, navy blue, and gold, featuring a subtle grainy gradient.
+The entire image must look like a modern corporate logo designed by a minimalist spiritual artist.
+
+OUTPUT: 8K vector, flat colors, crisp negative space, maximum graphic impact.
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1310.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132631221822001656) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 创意语义融合极简字体 Logo 设计（字形即图形）
 
@@ -1061,6 +1732,185 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Scientist monuments
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg" alt="Scientist monuments" width="420">
+
+`图层` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for legendary scientists : Style = {
+<monumental_story_word_emblem>
+CORE IDEA:
+Transform any [SUBJECT / PERSON / EVENT / PLACE / CONCEPT / OBJECT] into ONE bold graphic emblem where a short identifying word becomes a miniature narrative environment.
+Typography is not a caption.
+Typography is the stage, architecture, terrain, silhouette, and structural skeleton of the image.
+Fuse:
+monumental black typographic mass,
+subject-specific miniature storytelling,
+simplified geometric character design,
+tactile editorial illustration,
+selective angular action geometry,
+intelligent negative-space symbolism.
+The result should read instantly as a powerful wordmark from a distance, then reveal tiny narrative details when viewed closely.
+</monumental_story_word_emblem>
+<subject_diagnosis>
+Silently determine:
+the shortest useful identifying word or phrase;
+the subject's strongest recognizable silhouette;
+3–7 narrative motifs associated with it;
+the dominant emotional mode;
+whether the subject is best expressed through architecture, figures, landscape, objects, motion, or symbolic geometry.
+Do not assume a human protagonist.
+For a scientific concept, use mechanisms, diagrams, tools, phenomena.
+For a place, use architecture, terrain, transport, vegetation, cultural objects.
+For an event, use agents, environments, machines, landmarks, consequences.
+For an animal, use anatomy, habitat, behavior, tracks, food, movement.
+For an abstract concept, infer metaphorically appropriate physical systems.
+</subject_diagnosis>
+<word_as_world>
+Create a bold custom wordmark.
+The letters must function as inhabitable or interactive forms.
+Possible transformations:
+counters become rooms, windows, tunnels, craters, caves, portals;
+horizontal strokes become bridges, roads, platforms, horizons;
+vertical stems become towers, cliffs, trees, launch structures;
+diagonals become ramps, trajectories, weapons, rays, slopes;
+curved bowls become moons, domes, waves, shields, habitats;
+letter gaps become alleys, trenches, canyons, channels;
+terminals become vehicles, creatures, branches, tools;
+baseline becomes landscape or stage.
+Tiny subject-relevant figures or objects may occupy, climb, cross, emerge from, or interact with the typography.
+Every miniature element must reinforce the subject.
+</word_as_world>
+<heroic_geometry>
+Introduce angular geometric energy only where the subject requires movement, conflict, urgency, ambition, discovery, or transformation.
+Use:
+sharp directional wedges,
+faceted anatomy,
+elongated triangles,
+motion streaks,
+radiating vectors,
+compressed diagonals,
+asymmetrical thrust,
+visual acceleration.
+For calm subjects, suppress this and favor rounded or vertical geometry.
+Never force action styling onto contemplative subjects.
+</heroic_geometry>
+<whimsical_materiality>
+Offset the monumental typography with subtle tactile warmth.
+Allow selected secondary elements to feel:
+cut-paper,
+gouache,
+felt,
+printed card,
+colored pencil,
+softly brushed,
+hand-cut collage.
+Keep shapes simplified and friendly without becoming childish unless the subject calls for it.
+The tactile softness should humanize the bold structural design.
+</whimsical_materiality>
+<symbolic_reduction>
+Create 1–3 extremely economical visual symbols.
+Examples:
+one apple,
+one flame,
+one moon,
+one leaf,
+one gear,
+one feather,
+one eye,
+one wave,
+one orbit,
+one crown,
+one characteristic tool.
+Prefer symbols capable of doing double duty:
+object + letter,
+symbol + negative space,
+landmark + punctuation,
+face + counter,
+tool + stroke.
+</symbolic_reduction>
+<palette>
+Default:
+warm off-white background,
+deep black,
+one dominant subject-derived accent,
+one secondary accent if needed.
+Possible accent logic:
+history / conflict → red
+science / technology → cobalt or teal
+nature → green
+energy / optimism → yellow
+night / mystery → indigo
+craft / heritage → rust, ochre, muted blue.
+Do not use a rainbow unless intrinsic to the subject.
+</palette>
+<compositional_logic>
+Strong central emblem.
+The identifying word should occupy approximately 55–75% of the visual hierarchy.
+Narrative details should be nested inside and around the word rather than scattered randomly.
+Use large surrounding negative space.
+Possible layouts:
+single massive word,
+two stacked words,
+word + dominant transformed initial,
+word built into landscape,
+word containing miniature sequential scenes.
+</compositional_logic>
+<transformation>
+STEP 1:
+Identify the shortest readable subject label.
+STEP 2:
+Analyze each letter for architectural and symbolic opportunities.
+STEP 3:
+Assign each letter a subject-specific function.
+STEP 4:
+Embed only the most meaningful miniature narrative motifs.
+STEP 5:
+Introduce one strong directional or emotional gesture.
+STEP 6:
+Add one tactile illustrative layer.
+STEP 7:
+Simplify until the image works from thumbnail scale.
+STEP 8:
+Recheck exact spelling.
+</transformation>
+<quality_rule>
+The viewer should experience:
+WORD
+→ SUBJECT
+→ STORY
+→ DETAILS.
+Not:
+random illustration
+→ text pasted on afterward.
+The word and the narrative must be inseparable.
+</quality_rule>
+<avoid>
+floating decorative icons
+generic infographic composition
+random people
+excessive tiny clutter
+full photorealism
+decorative gradients
+arbitrary low-poly effect everywhere
+conventional text above an image
+illegible transformed letters
+identical transformation across different subjects
+childishness when the topic is serious
+seriousness when the topic is playful
+</avoid>
+}
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1292.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132971716271825335) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 复古棕褐双重曝光高定杂志时尚肖像
 
 <img src="images/a3c76442cd.webp" alt="复古棕褐双重曝光高定杂志时尚肖像" width="420">
@@ -1084,183 +1934,113 @@ Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazi
 
 作者 [Anaya_Ai12](https://x.com/Anaya_Ai12) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#double-exposure-editorial-fashion-portrait) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Relight a portrait with the cursor
+### White against dark upholstery
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg" alt="Relight a portrait with the cursor" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg" alt="White against dark upholstery" width="420">
 
-`深度/重打光` `图层` `透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Decompose this image into 5 separate full-canvas registered layers, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer). Return one image per layer, in this order: (1) the clean, fully inpainted studio background with the woman and all fabric removed; (2) only the long hair that falls behind her shoulders and back, completed where her body hid it, on a transparent background; (3) the woman herself with her face, the hair close to her head, neck, shoulders, both arms, the opaque black velvet gown with its silver crystal embroidery, stockinged legs and heels, with every sheer organza piece removed and everything behind it completed, on a transparent background; (4) only the sheer smoke-grey organza: both off-shoulder sleeves, the side drape and the trailing train, truly semi-transparent, on a transparent background; (5) only the long loose hair that falls in front of her body on the left side of the picture, with its fine flyaway strands, on a transparent background.
-```
-
-</details>
-
-作者 [@Druchiii](https://github.com/Druchiii) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1097.md) (CC-BY-4.0) · [原帖](https://github.com/Druchiii/one-image-alive) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT
-
-<img src="images/b3423c1cb2.webp" alt="精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT" width="420">
-
-`HEX 锁色` `SVG` `文字渲染` · 16:9 · 4K
-
-> 严格锁死 #F2F2F2 网格底、#B8D8BE 鼠尾草绿、#E91E63 警示粉、#FFF200 荧光黄与 #2D2926 炭棕细线，打造极客级高密度图解页。
+`HEX 锁色` `图层` `透明`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-[COLOR PALETTE - BLUEPRINT & POP LOGIC]
-- BACKGROUND: Professional grayish-white or faint blueprint grid texture (#F2F2F2).
-- SYSTEMIC BASE: Muted Teal/Sage Green (#B8D8BE) for major functional blocks and stable data zones.
-- HIGH-ALERT ACCENT: Vibrant Fluorescent Pink (#E91E63) strictly for "Pitfalls", "Critical Warnings", or the single most important "Winner" data point.
-- MARKER HIGHLIGHTS: Vivid Lemon Yellow (#FFF200) used as a translucent highlighter effect for keywords.
-- LINE ART: Ultra-fine Charcoal Brown (#2D2926) for technical grids, coordinates, and hair-lines.
-
-[LAYOUT & INFORMATION DENSITY]
-- INFORMATION AS COORDINATES: Every module must have a coordinate-style label (e.g., R-20, G-02, SEC-08).
-- THE "LAB MANUAL" AESTHETIC: Use a mix of microscopic details (technical drawings) and macroscopic data (large bold headers).
-- HIGH DENSITY: Pack 6-7 distinct modules per image. Minimize margins; every corner should contain metadata like tiny bar codes, time stamps, or technical parameters.
-- VISUAL CONTRAST: Use massive bold typography for primary headers, contrasted with tiny, ultra-crisp technical annotations (8pt look).
-
-[ILLUSTRATION & GRAPHIC ELEMENTS]
-1. TECHNICAL DIAGRAMS: Instead of cute icons, use exploded views, cross-sections with anchor points, and architectural skeletal lines.
-2. COORDINATE SYSTEMS: Use vertical/horizontal rulers with precise markers (e.g., 0.5mm, 1.8mm, 45°) to show quality levels.
-3. DATA BLOCKS: Use "Marker-over-Print" look—color blocks should be slightly offset from the text they highlight, creating a postmodern print feel.
-4. SYMBOLS: Include cross-hair targets, mathematical symbols (Σ, Δ, ∞), and directional arrows (X/Y axis).
-
-[SPECIFIC MODULE STRUCTURE - MUST HAVE 6-7]
-- [MOD 1: BRAND ARRAY] - Reference Figure 1's grid: A 4x4 or 3x3 matrix of options, with one "Best Choice" highlighted in Fluorescent Pink.
-- [MOD 2: SPECS SCALE] - A technical ruler or gauge showing "Standard" vs "Premium" with precise numerical increments.
-- [MOD 3: DEEP DIVE] - A technical sketch of the product with "zoom-in" callout circles showing internal components.
-- [MOD 4: SCENARIO GRID] - Comparison cards separated by fine 0.5pt hair-lines.
-- [MOD 5: WARNING ZONE] - A high-contrast Pink/Black area for "Pitfalls to Avoid".
-- [MOD 6: QUICK CHECK] - A small, dense summary table resembling a lab data sheet.
-- [MOD 7: STATUS BAR] - A vertical or horizontal stack of information blocks like Figure 2's class schedule.
-
-[TYPOGRAPHY]
-- Headers: Bold Brutalist Chinese characters, high impact.
-- Body: Professional sans-serif or crisp handwritten technical print.
-- Numbers: Large, highlighted with Yellow or Blue to stand out.
-
-[AVOID]
-- ❌ NO cute/cartoonish doodles.
-- ❌ NO soft pastels or generic textures.
-- ❌ NO empty white space.
-- ❌ NO flat vector stock icons.
+{
+  "prompt": {
+    "image_type": "Ultra-photorealistic candid smartphone selfie, authentic social media lifestyle photography, natural iPhone camera aesthetic.",
+    "aspect_ratio": "4:3",
+    "subject": {
+      "description": "An attractive adult woman in her mid-twenties sitting inside a modern luxury car, with warm olive-tan skin and naturally feminine facial features.",
+      "face": "Defined oval face, sculpted cheekbones, softly contoured jawline, straight delicate nose, almond-shaped dark brown eyes, thick precisely shaped dark eyebrows and full glossy nude-pink lips, slightly parted.",
+      "expression": "Confident, relaxed expression, looking directly toward the camera with a subtle head tilt.",
+      "makeup": "Flawless soft-glam makeup, warm bronzer, peach-toned blush, subtle cheekbone highlighter, long curled eyelashes, delicate black eyeliner, neutral eyeshadow and reflective lip gloss. Preserve realistic skin texture.",
+      "hair": "Long, voluminous espresso-brown hair, almost black, styled in a layered blowout with a slightly off-center part, lifted roots and soft waves flowing over both shoulders."
+    },
+    "outfit": {
+      "top": "Fitted pure white sleeveless top with a deep rounded neckline, subtle matching white decorative stitching around the neckline and smooth, opaque stretch fabric.",
+      "color": "#FFFFFF",
+      "accessories": "Small silver hoop earrings with delicate dangling diamond-like charms."
+    },
+    "pose": {
+      "body_position": "Seated inside the car with her upper body angled slightly toward the camera.",
+      "left_arm": "Extended forward toward the lower-left corner, holding the smartphone outside the frame.",
+      "right_arm": "Raised and bent behind her head, with her hand resting underneath her voluminous hair and elbow extending beyond the right edge.",
+      "head": "Slightly turned toward the left side of the frame while maintaining direct eye contact with the camera."
+    },
+    "environment": {
+      "location": "Interior of a modern luxury vehicle.",
+      "background": "Black leather seats, dark upholstered headrests, black rear seating area, panoramic glass roof, dark roof pillars and partially visible windows revealing a softly blurred daytime urban environment.",
+      "details": "Dark seatbelt running diagonally along the right side of the composition, realistic leather stitching and subtle reflections on the windows."
+    },
+    "lighting": {
+      "type": "Soft natural daylight entering through the car windows.",
+      "direction": "Diffused frontal and side illumination, gently highlighting her forehead, cheeks, nose and lips.",
+      "shadows": "Soft realistic facial shadows contrasted against the dark vehicle interior.",
+      "color_temperature": "Neutral daylight with subtle warm skin tones and cool blue-gray background tones."
+    },
+    "camera": {
+      "device": "iPhone front-facing camera",
+      "focal_length": "26mm equivalent",
+      "angle": "Eye-level handheld selfie perspective",
+      "framing": "Tight horizontal portrait from the upper chest to the top of the head, with both arms partially cropped.",
+      "composition": "Face positioned slightly right of center, hair filling the upper portion and dark car interior surrounding the subject.",
+      "depth_of_field": "Natural smartphone depth of field, moderately sharp background."
+    },
+    "rendering": {
+      "style": "Unfiltered realistic Instagram selfie",
+      "quality": "High-resolution photographic realism",
+      "texture": "Natural skin pores, individual hair strands, realistic fabric folds and subtle smartphone image compression.",
+      "color_grading": "Neutral contrast, rich dark tones, warm natural skin and clean white clothing."
+    },
+    "negative_prompt": "Text, watermarks, buttons, interface overlays, logos, black clothing, transparent fabric, plastic skin, excessive smoothing, artificial lighting, CGI, illustration, distorted anatomy, extra fingers, exaggerated facial features, excessive saturation, cinematic color grading, artificial background blur."
+  }
+}
 ```
 
 </details>
 
-作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#blueprint-pop-logic-hex-slide-system) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 夕阳下的火山黑沙滩巨浪（模型对照）
-
-<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="夕阳下的火山黑沙滩巨浪（模型对照）" width="420">
-
-`8K` `多图参考` `SVG`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A raw, candid handheld documentary photograph taken from the perspective of a
-commuter stepping out of a car during a bumper-to-bumper evening rush-hour
-traffic jam on a wet, elevated urban highway overpass in a modern Chinese city
-right after heavy rain. Wet asphalt glistens with smeared red brake lights from
-rows of ordinary sedans, SUVs, and taxis; damp weathered concrete guardrails and
-an authentic green Chinese highway overhead sign reading "机场高速 出口 2km" frame the
-midground. Dozens of ordinary commuters in damp raincoats and jackets have
-stepped out onto the wet highway, frozen in silent awe, staring upward and
-holding up smartphones—whose glowing tiny screens visibly capture the sky above.
-Dominating the entire upper sky, partially veiled behind drifting dark gray
-stratocumulus rain clouds and faded realistically through Earth's thick
-atmospheric blue haze, looms an incomprehensibly massive ringed gas giant
-planet. Subtle bands of turbulent atmospheric storms and razor-thin translucent
-icy rings arc across half the horizon, casting an eerie, cold, low-contrast
-eclipse-like twilight across the wet car roofs and puddles. Shot on a 24mm
-full-frame documentary lens, unpolished natural overcast lighting, subtle ISO
-grain, slight rainwater mist on lens edge, zero CGI gloss, looks like a leaked
-real-world news photograph from the end of history.
-```
-
-</details>
-
-作者 [@ZondarkAI](https://x.com/ZondarkAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-two-models-across-nine-visual-scenarios-c092.md) (CC-BY-4.0) · [原帖](https://x.com/ZondarkAI/status/2130381504899666001) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 分层 SaaS 产品发布等距视觉图
-
-<img src="images/b7411e4a58.webp" alt="分层 SaaS 产品发布等距视觉图" width="420">
-
-`HEX 锁色` `图层` `SVG` · 16:9 · 2K
-
-> 将深色模式 SaaS 主视觉拆分为渐变背景、悬浮 UI 卡片、玻璃质感徽章与标注层，可直接用于官网视差滚动动效。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate a modern dark-mode SaaS hero illustration structured into 4 distinct layers for web parallax animation. Layer 1 (Background): deep obsidian canvas (#0B0F19) with a soft radial indigo-cyan glow (#3B82F6 to #06B6D4) centered behind the scene. Layer 2 (Main UI Panel): sleek frosted-glass analytics dashboard card tilted slightly in isometric perspective showing clean revenue line chart and metric pills. Layer 3 (Floating Widgets): two smaller detached notification cards ('+42% Conversion', 'Live Sync Active') hovering in the foreground left and right. Layer 4 (Icon Accent): a luminous 3D glass lightning emblem in the upper right. Crisp vector-like edges, zero overlap clutter between layers.
-```
-
-</details>
-
-作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-saas-bento-hero) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Neuro-AI 混合认知系统科技手册信息图
-
-<img src="images/bdb61f3b52.webp" alt="Neuro-AI 混合认知系统科技手册信息图" width="420">
-
-`图层` `SVG` `文字渲染` · 1:1 · 4K
-
-> 深色科技底板上呈现人脑与 AI 神经电路融合主视觉，四周环绕模块化数据面板与电光蓝/紫罗兰精细科学标注。
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a premium square “neuro-AI hybrid system infographic” designed as a scientific cognitive engineering handbook page.
-
-Visual Direction:
-• 1:1 composition
-• dark neutral background with glowing neural network overlays
-• palette: electric blue, violet, soft white, silver
-• elegant scientific typography and modular panels
-• central ultra-detailed human brain + AI circuit fusion render
-
-Main Subject:
-A realistic human brain merging with AI neural networks and digital circuitry.
-
-Include callouts:
-• memory encoding system
-• AI augmentation layer
-• cognitive signal pathways
-• emotional response mapping
-• sensory integration nodes
-• neural data transfer system
-• learning adaptation loops
-
-Modules:
-• Brain Function Overview
-• AI Enhancement Layers
-• Signal Flow Diagram
-• Cognitive Performance Metrics
-• Human vs AI Comparison Chart
-• Neural Safety Protocols
-• Future Evolution Path
-
-Style:
-“neuroscience + AI engineering manual”, “high-end cognitive systems diagram”
-```
-
-</details>
-
-作者 [YaZoraiz](https://x.com/YaZoraiz) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#neuro-ai-hybrid-cognitive-system-infographic) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@filipugc](https://x.com/filipugc) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1322.md) (CC-BY-4.0) · [原帖](https://x.com/filipugc/status/2132759134261178465) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 最新收录
+
+### Eyes lead the turn
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif" alt="Eyes lead the turn" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+在原有 Live2D 风格动画基础上，进一步提升角色的立体感与生命感。
+
+加入侧头回眸、眼神先行、轻微挑眉、低头抬头、身体前倾、微笑露出虎牙、单眼 Wink 和自然收回视线等连贯动作。
+
+采用伪 3D 面部透视变形，独立控制五官深度、头颈肩联动、发丝及饰品的物理惯性，增加动态投影、呼吸起伏和镜头景深变化。
+
+严格避免纸片感、机械运动、五官变形及图层穿模。动作细腻克制，追求米哈游高品质动态立绘的观感。
+
+纯代码实现，保留原画细节，导出 8 秒、1080p、60fps 无缝循环 MP4。
+```
+
+</details>
+
+作者 [@TqMiracle18260](https://x.com/TqMiracle18260) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1207.md) (CC-BY-4.0) · [原帖](https://x.com/TqMiracle18260/status/2132664866100170904) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Holiday taco night
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg" alt="Holiday taco night" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Santa Claus, a mischievous Christmas elf, a cheerful snowman and Rudolph the Red-Nosed Reindeer sitting at a rustic wooden table enjoying Taco Tuesday. Santa has salsa dripping onto his white beard, the elf is enthusiastically munching on a taco, and Rudolph's glowing red nose illuminates his plate. The table is overflowing with delicious tacos, guacamole, salsa, tortilla chips and lime wedges. A festive Mexican cantina decorated with colorful Christmas lights, candy canes, wreaths and a beautifully decorated Christmas tree. Hilarious facial expressions, joyful holiday atmosphere, vibrant colors, polished 3D cartoon animation style, warm cinematic lighting, ultra-detailed 8K, vertical 9:16.
+```
+
+</details>
+
+作者 [@JasonHeatony7](https://x.com/JasonHeatony7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1317.md) (CC-BY-4.0) · [原帖](https://x.com/JasonHeatony7/status/2132762447224205371) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Office lighting
 
@@ -1331,6 +2111,69 @@ Style:
 
 作者 [@krovsax](https://x.com/krovsax) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1157.md) (CC-BY-4.0) · [原帖](https://x.com/krovsax/status/2132426165230903619) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Tavern toast
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg" alt="Tavern toast" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+ファンタジーRPG風酒場。
+テーブルには肉料理などいっぱい。
+木製ジョッキを手に完敗のポーズ
+ジョッキからビールの水滴が飛び散る。
+
+茶褐色のダークエルフ　銀髪ウルフカット
+冒険者職業としてのシーフ
+皮のジャケット、鎖骨とウエストがみえるショートタンクトップ
+
+ご機嫌な表情　目はぱっちり　酔っ払い演出としての紅潮。
+口を大きく開けてしゃべってる
+できあがった酔っ払い。
+カメラはテーブルのちょっと上。
+消失点は右上２０％
+・キャラデザは現代の日本のアニメキャラより。・日本のゲームイラスト風の繊細なグラデーション塗り
+・アニメライティング
+・背景はデジタル水彩画:1.2
+・画用紙テクスチャ
+・テキスト、吹き出し無し
+・アスペクト比３：４
+```
+
+</details>
+
+作者 [@wotanecopaw](https://x.com/wotanecopaw) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1305.md) (CC-BY-4.0) · [原帖](https://x.com/wotanecopaw/status/2132615344057725176) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Film crossovers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg" alt="Film crossovers" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, Ai picks different movies and crossovers
+Create an ultra-photorealistic candid smartphone photograph of a physical Blu-ray movie case for a fictional cinematic crossover.
+Original movie: [MOVIE OR FRANCHISE]
+Unexpected crossover: [CHARACTER OR CULTURAL REFERENCE]
+Movie title: [PARODY TITLE]
+Tagline: [OPTIONAL COMEDIC TAGLINE]
+Faithfully recreate the original movie's cinematic atmosphere, typography, color grading, costume design and promotional composition, while seamlessly integrating the unexpected crossover character into its universe.
+Treat the ridiculous premise with absolute cinematic seriousness.
+The Blu-ray case is being held in someone's hand inside a nostalgic video rental store. Include realistic plastic reflections, subtle surface wear, authentic-looking packaging details, a barcode and a humorous fictional rental sticker.
+Add subtle visual Easter eggs related to both cultural references.
+The result should feel like a genuine, commercially released movie discovered in an alternate reality — not a conventional meme, digital mockup or obvious Photoshop composition.
+Prioritize visual authenticity, recognizable cultural references and intelligent comedic incongruity.
+Vertical composition, 4:5 aspect ratio.
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1309.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132830283892236357) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Four-view texturing
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif" alt="Four-view texturing" width="420">
@@ -1387,320 +2230,142 @@ No text, no captions, no Gemini logo, no watermark, no AI branding, no borders, 
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1155.md) (CC-BY-4.0) · [原帖](https://x.com/Ziha_ai/status/2132356742059323426) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Storefront reconstruction
+### Five swatch diagram
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif" alt="Storefront reconstruction" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg" alt="Five swatch diagram" width="420">
 
-`透明`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a detailed 16:9 landscape illustration of a Japanese restaurant storefront open at night. The background features wooden lattice sliding doors, a light-gray exterior wall with fine texture, and warm light coming from inside. Above the entrance hangs a horizontal wooden sign with the exact text “SKYEVAL”. In the left foreground, a red paper lantern partially obscures the left side of the sign. A dark-blue Japanese noren curtain with separate lower panels hangs across the entrance and hides part of the sliding doors. In the lower-right foreground, a small potted maple tree partially obscures the curtain. Make the object boundaries and depth relationships easy to distinguish. Do not add any other signs or text.
-
-Separate this image into five independent image files: 
-
-① the complete storefront background, including the reconstructed exterior wall, wooden lattice sliding doors, and interior lighting, with the other four foreground objects removed; 
-② the complete wooden “SKYEVAL” sign, including the letters and wood grain hidden by the lantern; 
-③ the red paper lantern; 
-④ the complete dark-blue noren curtain, including the fabric and lower panels hidden by the potted tree; and 
-⑤ the small maple tree with its pot. 
-
-Files 2 through 5 must each have a transparent background. Keep all five files at the original canvas size, with every object in its original position and at its original scale, so stacking them in order reproduces the source image as closely as possible. Output the five files separately.
-```
-
-</details>
-
-作者 [@SKYEVAL_AI](https://x.com/SKYEVAL_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1131.md) (CC-BY-4.0) · [原帖](https://x.com/SKYEVAL_AI/status/2132392652805189703) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Pinterest 风咖啡馆四宫格穿搭拼图
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg" alt="Pinterest 风咖啡馆四宫格穿搭拼图" width="420">
-
-`多图参考`
+`HEX 锁色` `SVG` `文字渲染`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create a highly realistic 4-grid Pinterest-style fashion collage featuring the same girl in all four photographs.
+Clean educational infographic on a pure white background, centered horizontal layout with five large equal-sized color swatches arranged side-by-side. The swatches represent different shades of red. From left to right:
 
-Outfit & appearance:
+Swatch 1: dark red, labeled underneath:
 
-Extremely baggy, oversized, full-length wide-leg blue denim jeans with natural folds.
-Black chunky oversized knit cardigan.
-Clean white sneakers.
-Long, voluminous, wavy burgundy hair (rich dark wine-red shade).
-Delicate silver heart-shaped pendant and minimal rings.
-Elegant black Zara handbag.
+Red
+#CC0000
 
-Four-panel composition:
+Swatch 2: deep red, labeled underneath:
 
-Full-body standing street-style shot outside a beautiful minimalist café, showing the extremely baggy jeans and white sneakers.
-Cozy café close-up with the girl sitting at a table, a takeaway coffee cup and a small, cute chocolate-brown cake with cream decoration.
-A detailed aesthetic close-up highlighting burgundy hair, black cardigan, heart pendant and rings.
-Casual sitting pose near the café window, showing the oversized jeans, sneakers and handbag.
+Red
+#E60000
 
-Photography style: Authentic Pinterest fashion photography, candid poses, warm beige café surroundings, soft natural daylight, muted brown and black tones, subtle vintage film grain, realistic skin and fabric textures.
+Swatch 3: pure red, exact color #FF0000, positioned in the center and subtly emphasized with a thin black outline, labeled underneath:
 
-Keep the same person, outfit and hair colour consistent in every panel. Make the jeans genuinely oversized and extra baggy, not slim or straight-fit.
+Red
+#FF0000
 
-Ultra-photorealistic, editorial quality, 4K details, clean four-grid layout, no artificial-looking effects or unnecessary decorations.
+Swatch 4: bright red, labeled underneath:
+
+Red
+#FF1A1A
+
+Swatch 5: light red, labeled underneath:
+
+Red
+#FF3333
+
+Professional infographic design, flat color swatches, perfect color accuracy, modern sans-serif typography, clear readable text, precise alignment, ample spacing, educational poster style. The visual should demonstrate that all five colors are casually called "red" while the hexadecimal color codes identify specific shades. Minimalist, clean, high-resolution, vector graphic appearance, no gradients, no shadows, no extra decorations.
 ```
 
 </details>
 
-作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1159.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2132348363786080692) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@RockGrokAI](https://x.com/RockGrokAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1289.md) (CC-BY-4.0) · [原帖](https://x.com/RockGrokAI/status/2132924577097400723) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### 粉裙女子与黑猫的古典肖像
+### Cereal campaign variants
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg" alt="粉裙女子与黑猫的古典肖像" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg" alt="Cereal campaign variants" width="420">
 
-`多图参考`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.
-```
-
-</details>
-
-作者 [@franknolanX](https://x.com/franknolanX) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1168.md) (CC-BY-4.0) · [原帖](https://x.com/franknolanX/status/2132374080049549356) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### 符合重力与阴影的悬浮照片（2×2）
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg" alt="符合重力与阴影的悬浮照片（2×2）" width="420">
-
-`多图参考`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-2x2 grid, ai picks topics INPUT = [ SUBJECT / SETTING_CONTEXT / FLOAT_HEIGHT / METHOD / GRAVITY_TELL ]
-
-Run LEVITATION_SUPPORT_AND_ERASE:
-PREMISE            := a person or object genuinely appears to FLOAT, unsupported, in a real photograph
-METHOD             := choose ONE and honor its physics —
-  SUPPORT_ERASE    := the subject rests on a CONCEALED SUPPORT — an apple box, a stool, a pole behind the
-                      hip — that is composited out afterward; the subject's WEIGHT SETTLES ONTO IT, so the
-                      body reads as SUPPORTED, not falling; the ERASED support's ground shadow is replaced
-                      convincingly
-  HIDDEN_FRAME_SIT := the subject reclines on a hidden platform (a plank on two supports) shot so the
-                      supports sit outside the frame or behind the body; the pose is a genuine LYING or
-                      SITTING pose, relaxed and weight-bearing, merely oriented to read as floating
-  JUMP_FREEZE      := a real JUMP frozen at its APEX — but honored as a jump: the hair and clothing LIFTED
-                      by the upward motion, the face showing effort, the body in a natural leap shape, a
-                      motion-blur-free freeze
-GRAVITY_TRUTH      := the tell that sells it — CLOTHING AND HAIR must OBEY THE POSE'S REAL GRAVITY: a
-                      supported recline lets hair fall toward the platform; a true float would have
-                      everything hang DOWNWARD, so if selling weightlessness, fabric and hair hang toward the
-                      true floor while the body reads as unsupported
-SHADOW_LOGIC       := a floating subject still casts a shadow ONTO THE GROUND BELOW at the correct offset
-                      for its height, OR the concept explicitly removes ground contact — but the shadow is
-                      handled deliberately, never simply forgotten
-BODY_STATE         := the body must NOT look like it is falling (flailing, tense, wind-struck) unless a fall
-                      is intended — a serene float means a settled, supported-looking body
-CONTEXT_DNA        := infer a setting whose floor and light make the shadow and the impossibility read
-CAPTURE_DNA        := 35–50mm equiv at f/8, deep DOF, controlled light, tripod for the erase methods
-FOCAL_ANCHOR       := the subject sharp; the gap beneath them undeniable
-LIGHT_LOGIC        := consistent key, a real shadow on the ground below at the right offset
-IMPERFECTION       := a slightly imperfect erase, a natural fabric fold, a real expression, environmental
-                      clutter left in
-DEPTH & FRAME      := clear space beneath the subject; vertical 4:5 or 3:2
-MOOD               := serene, uncanny, quietly magical
-
-Render: one honest frame where a real support method and honest gravity make the float convincing.
-
-Forbidden — objects: a visible support left in frame that should have been erased
-Forbidden — look:    a floating body that reads as falling, hair and clothing defying the pose's gravity, NO
-                     ground shadow where one is required, a stiff frozen jump with no lift in hair or fabric,
-                     an obviously composited cut-out subject
-```
-
-</details>
-
-作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1151.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132572333877624971) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Crimson shirt
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg" alt="Crimson shirt" width="420">
-
-`8K`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create an ultra-realistic, vibrant editorial portrait of a handsome young man with dark messy hair, a well-groomed beard and glasses. He is wearing a saturated crimson red button-up shirt with a mandarin collar, slightly unbuttoned at the neckline, and a classic Casio rectangular digital wristwatch with an electric cobalt blue resin strap.
-
-He is standing and leaning his shoulder casually against a wall, one hand running through his messy hair, the other hand tucked in his pocket with the wristwatch clearly visible. His head is tilted slightly, and he looks straight into the camera with a confident, calm, slightly playful expression and a subtle smirk.
-
-Capture a medium waist-up portrait from a slightly low camera angle. Position the subject slightly off-center to the left, leaving generous negative space on the right side of the frame.
-
-The background is a rich textured teal wall with a hard diagonal beam of warm golden sunlight cutting across it, casting a crisp natural shadow of his head and shoulders on the wall. Use directional golden-hour light from the left, warmly illuminating his face, hand and shirt, with soft shadow falloff on the other side. Bold complementary color contrast between the red shirt and the teal wall, rich saturated colors, cinematic color grading, subtle analog film grain, authentic skin pores, natural facial imperfections, realistic hair strands, candid editorial photography, 50mm portrait lens, shallow depth of field, photorealistic, 8K resolution, vertical 3:4 aspect ratio.
-
-Use the uploaded reference image to preserve the exact facial identity, facial proportions, hairstyle, beard and glasses only. The pose, clothing color, background, lighting and composition should follow this prompt instead of the reference.
-
-Negative prompt: Plastic skin, excessive retouching, artificial facial features, CGI, glossy skin, exaggerated muscles, distorted hands, extra fingers, black and white, desaturated colors, dull colors, flat lighting, excessive sharpness, oversaturated skin tone, watermark.
-```
-
-</details>
-
-作者 [@Fujimoto_hina](https://x.com/Fujimoto_hina) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1158.md) (CC-BY-4.0) · [原帖](https://x.com/Fujimoto_hina/status/2132402041624687005) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Rainy price signs
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg" alt="Rainy price signs" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-中国老城区雨夜24小时便利店街角实拍照片，35mm手机随手夜拍纪实质感，自然暗光与轻微高感噪点，无滤镜无电影调色，无水印，画面比例3:2横图。细雨淋湿的便利店落地玻璃橱窗与玻璃门外侧挂满密集水珠与雨痕，透过带雨滴的玻璃同时呈现室内暖黄色灯光下的饮料零食货架、热气微升的关东煮保温槽，以及玻璃表层清晰叠加的室外红蓝霓虹灯牌双层反光。玻璃门内侧齐眼高度用透明胶带贴着一张A4白纸手写黑色记号笔促销价签，纸面略带受潮褶皱，文字清晰完整无遮挡，从上到下共8行工整简体中文与数字：第一行「雨夜特惠」，第二行「关东煮 8元」，第三行「热豆浆 4.5元」，第四行「饭团 6元」，第五行「茶叶蛋 2元」，第六行「烤肠 3.5元」，第七行「透明雨伞 15元」，第八行「扫码自取」。门边放着湿漉漉的塑料伞桶，门外雨水浸湿的深灰柏油人行道与路面映出拉长的红蓝霓虹倒影与水洼波纹，街头一两位撑着雨伞的行人只露模糊背影走过，严禁出现任何正面或特写人脸，镜头略微倾斜如路人冒雨随手举手机抓拍。
-```
-
-</details>
-
-作者 [@huemix777](https://x.com/huemix777) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1162.md) (CC-BY-4.0) · [原帖](https://x.com/huemix777/status/2132305041709031799) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Warm room selfie
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg" alt="Warm room selfie" width="420">
-
-`图层`
+`HEX 锁色` `文字渲染`
 
 <details>
 <summary><b>📋 提示词</b></summary>
 
 ```text
 {
-  "image_type": "Ultra-photorealistic vertical smartphone selfie photograph, close-up portrait, authentic lifestyle photography, mixed warm indoor living-room lighting, realistic skin texture, long wavy blonde hair, subtle consumer-camera processing.",
-  "aspect_ratio": "9:16 vertical or 3:4 portrait",
-  "orientation": "Portrait",
-  "reference_instructions": {
-    "primary_goal": "Recreate the reference photograph as closely as possible, preserving the original facial appearance, hairstyle, expression, clothing, glasses, camera angle, living-room environment, lighting and color grading.",
-    "preservation": "Maintain all visual characteristics of the reference photograph without introducing artificial beauty-filter effects or altered proportions."
-  },
-  "subject": {
-    "description": "Young adult woman with fair skin, long wavy blonde hair with darker roots, wearing large black glasses, smiling while taking a close-up selfie in a modern living room.",
-    "face": {
-      "shape": "Oval face with soft jawline and high cheekbones.",
-      "eyes": "Blue eyes visible behind glasses, defined with mascara and natural lashes, looking toward the camera.",
-      "eyebrows": "Full, arched light-brown eyebrows with natural definition.",
-      "nose": "Straight nose with a softly rounded tip.",
-      "lips": "Full lips with glossy pink-nude finish, smiling to show upper white teeth.",
-      "expression": "Bright, genuine smile with slightly squinted eyes and open mouth showing teeth, direct engagement with camera.",
-      "skin": "Fair complexion with realistic pores, subtle natural texture, soft indoor highlights on cheeks and forehead.",
-      "cheeks": "Natural warm flush and light contour.",
-      "facial_details": "Natural facial asymmetry, realistic skin texture, soft lighting on face.",
-      "critical_requirement": "Preserve the original facial proportions, smiling expression, blue eyes and natural complexion without exaggerated features or heavy filtering."
-    },
-    "makeup": {
-      "style": "Natural glam with emphasis on eyes and glossy lips.",
-      "foundation": "Light-to-medium coverage with natural skin finish preserving realistic texture.",
-      "eyebrows": "Defined light-brown eyebrows.",
-      "eyeshadow": "Minimal neutral tones.",
-      "eyelashes": "Defined dark lashes with mascara.",
-      "eyeliner": "Subtle or none visible.",
-      "blush": "Soft natural blush.",
-      "highlighter": "Soft luminous highlights on cheekbones.",
-      "lip_makeup": "Glossy pink-nude lip product.",
-      "overall_finish": "Fresh, polished natural appearance with realistic cosmetic texture."
-    },
-    "hair": {
-      "primary_color": "Blonde with darker roots.",
-      "secondary_colors": ["Ash-blonde highlights", "Warm honey strands", "Soft platinum tones"],
-      "root_color": "Darker brown roots visible at the scalp.",
-      "length": "Very long hair extending past the shoulders and chest.",
-      "texture": "Thick, wavy hair with loose beachy waves and soft bends.",
-      "hairstyle": "Half-up style with a white scrunchie on the left side, loose wavy strands cascading over shoulders and chest.",
-      "parting": "Slightly off-center natural part.",
-      "placement": "Hair frames the face and falls freely over the shoulders.",
-      "volume": "Naturally abundant with irregular layered waves.",
-      "details": "Individually visible strands, natural flyaways, subtle texture and realistic light reflections.",
-      "shine": "Soft indoor highlights following individual waves.",
-      "critical_requirement": "Preserve the exact original long wavy blonde half-up hairstyle with scrunchie and volume."
-    },
-    "physique": {
-      "body_type": "Feminine physique with visible upper chest and shoulders.",
-      "shoulders": "Naturally rounded shoulders with relaxed positioning.",
-      "arms": "One arm partially visible holding the phone, other hand resting on chest.",
-      "skin_finish": "Fair natural complexion with subtle indoor reflections.",
-      "preservation": "Maintain the original body proportions and natural anatomical presentation visible in frame."
+  "task": "Advertising image for Shenanigans oat cereal",
+  "brand": {
+    "name": "Shenanigans",
+    "product": "oat breakfast cereal",
+    "mood": "playful, mischievous, energetic, kind",
+    "audience": "kids 7-15 and nostalgic adults 25-40",
+    "palette": {
+      "sunny_yellow": "#FFC93C",
+      "berry_pink": "#FF4F8B",
+      "turquoise": "#2EC4B6",
+      "lime": "#9BE15D",
+      "oat_cream": "#F6E7C8"
     }
   },
-  "clothing": {
-    "top": {
-      "type": "Black long-sleeve zip-up top.",
-      "color": "Solid black.",
-      "construction": "Fitted long sleeves, round neckline with silver zipper partially open at the chest.",
-      "fabric": "Stretchy matte fabric with natural tension.",
-      "fit": "Close-fitting coverage.",
-      "details": "Small silver zipper pull visible, no logos or text."
-    },
-    "global_clothing_instruction": "Preserve the exact original black zip-up top construction, color, fit and partial zipper placement."
+  "mascot": "original white, fluffy, joyful cartoon rabbit with a berry-pink scarf and turquoise sneakers, printed on the front of the box",
+  "scene": "a cereal box standing upright, with a bowl of cereal and milk in front of it, slightly to the side",
+  "composition": "low-angle product hero shot: the camera sits low, below the top edge of the box, looking slightly up at it; box and bowl fill the lower two thirds of the frame; top third completely empty for a headline added later",
+  "background": "plain seamless studio backdrop in a single solid color from the palette; no kitchen, no window, no table props",
+  "lighting": "bright, soft studio lighting with gentle shadows",
+  "style": "photorealistic commercial product photography, sharp focus on the box",
+  "text": {
+    "allowed": "only the exact brand name SHENANIGANS on the box, all uppercase letters",
+    "forbidden": [
+      "slogans",
+      "headlines",
+      "badges",
+      "nutrition labels",
+      "health claims"
+    ]
   },
-  "accessories": {
-    "glasses": "Large black rectangular eyeglasses with thick frames, text visible on the temple arm.",
-    "jewelry": "Multiple silver rings on the right hand, long white manicured nails.",
-    "tattoo": "Small dark script or line tattoo on the inner right wrist.",
-    "other": "White fabric scrunchie in hair."
-  },
-  "pose": {
-    "body_position": "Close-up selfie pose, upper body angled slightly toward the camera.",
-    "head_position": "Head tilted slightly to the side.",
-    "gaze": "Looking toward the camera with a smile.",
-    "arms": {
-      "details": "One arm extended holding the phone (partially out of frame), right hand resting on upper chest and hair with fingers spread."
-    },
-    "overall_feeling": "Casual confident indoor living-room selfie with natural body language."
-  },
-  "environment": {
-    "location": "Modern living room interior.",
-    "background_details": "Beige textured sofa with brown and beige pillows, large black-and-white framed wall art showing a street scene with a car, warm lamp light on the right, carpeted floor, doorway visible in background.",
-    "atmosphere": "Cozy evening indoor atmosphere with mixed warm artificial lighting from a lamp and ambient light.",
-    "critical_requirement": "Preserve the original living-room background elements, wall art, sofa, lighting and framing."
-  },
-  "composition": {
-    "aspect_ratio": "Native vertical portrait.",
-    "framing": "Tight close-up vertical selfie showing head, shoulders and upper chest.",
-    "subject_placement": "Woman positioned centrally and slightly left, occupying most of the frame.",
-    "camera_angle": "Slightly low handheld smartphone angle typical of selfie.",
-    "camera_distance": "Very close distance, arm’s length.",
-    "perspective": "Authentic smartphone perspective with mild wide-angle characteristics.",
-    "foreground": "Face, hair, glasses and upper chest.",
-    "background": "Living room sofa, wall art and lamp.",
-    "depth_of_field": "Natural smartphone depth of field keeping the subject sharp with slightly softer background.",
-    "orientation": "Authentic vertical handheld portrait composition.",
-    "critical_requirement": "Preserve the original vertical close-up framing, angle, subject scale and background."
-  }
+  "avoid": [
+    "people",
+    "hands",
+    "realistic children's faces",
+    "fruit",
+    "extra props",
+    "cluttered composition",
+    "stock-photo families",
+    "dark moody tones",
+    "resemblance to existing cereal brands or mascots"
+  ]
 }
 ```
 
 </details>
 
-作者 [@krovsax](https://x.com/krovsax) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1153.md) (CC-BY-4.0) · [原帖](https://x.com/krovsax/status/2132419151901626616) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@SerhiyTo](https://github.com/SerhiyTo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1307.md) (CC-BY-4.0) · [原帖](https://github.com/SerhiyTo/genai-lab) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Edo street grain
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg" alt="Edo street grain" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an image of a lonely samurai in a crowded 17th-century Edo street, traditional Japanese architecture and clothing.
+
+Vintage analog photo, faded colors, heavy grain, blur, low resolution, imperfect exposure.
+```
+
+</details>
+
+作者 [@deweytn](https://x.com/deweytn) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1293.md) (CC-BY-4.0) · [原帖](https://x.com/deweytn/status/2132959205149528348) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 分类导航
 
 - [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 84 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 49 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 95 个案例 →
-- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 103 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 43 个案例 →
-- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 38 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 99 个案例 →
+- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 105 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 50 个案例 →
+- [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 40 个案例 →
 - [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 36 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 60 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 127 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 63 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 137 个案例 →
 - [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 36 个案例 →
-- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 22 个案例 →
-- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 37 个案例 →
+- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 25 个案例 →
+- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 38 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 8 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 45 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 49 个案例 →
 
 ## 来源与致谢
 
@@ -1710,15 +2375,15 @@ Negative prompt: Plastic skin, excessive retouching, artificial facial features,
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 166 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 41 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 195 / 0 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 45 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 42 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 43 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 44 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 46 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | 仅链接 | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | 仅链接 | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | 全文 | 0 |

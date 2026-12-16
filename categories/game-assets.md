@@ -246,6 +246,30 @@ By [@javilopen](https://x.com/javilopen) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 By [@vonzoxo](https://x.com/vonzoxo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-691.md) (CC-BY-4.0) · [Original post](https://x.com/vonzoxo/status/2131402320407839045) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### The Corridor
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif" alt="The Corridor" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create another background for the same game, different location. Use reference for precise orthographic
+composition and hand-inked gritty Korean noir graphic novel art style only. Replace the entire wall with a
+tiny Korean late night street noodle diner, warm amber lanterns hanging in row, a long open window and counter
+with wooden stools and steam, empty narrow kitchen with pots and pans behind it, hand-painted menu boards,
+wood slats, green curtains. Strong yellow amber lights. No people. Atmospheric dark inky shadows, pools of
+illumination, grime, fine scratchy black pen line work and printed texture. A flat perpendicular elevation
+drawing, all horizontal lines exactly parallel. Only a side wall from baseboard exactly at the very bottom
+edge to the pipes overhead at the top edge. NO floor NO ceiling NO depth perspective. Architectural height
+3.6m x width 9m. No characters, no people, no figures, no foreground, no UI. No border. Fill the entire
+panorama.
+```
+
+</details>
+
+By [@joeychilson](https://x.com/joeychilson) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1230.md) (CC-BY-4.0) · [Original post](https://x.com/joeychilson/status/2132712416098029935) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Seamless 12-second loop
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8e7a1ad5-074517.gif" alt="Seamless 12-second loop" width="420">
@@ -351,6 +375,29 @@ frame-by-frame animation, square aspect ratio.
 
 By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-81) (Apache-2.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Eyes lead the turn
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif" alt="Eyes lead the turn" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+在原有 Live2D 风格动画基础上，进一步提升角色的立体感与生命感。
+
+加入侧头回眸、眼神先行、轻微挑眉、低头抬头、身体前倾、微笑露出虎牙、单眼 Wink 和自然收回视线等连贯动作。
+
+采用伪 3D 面部透视变形，独立控制五官深度、头颈肩联动、发丝及饰品的物理惯性，增加动态投影、呼吸起伏和镜头景深变化。
+
+严格避免纸片感、机械运动、五官变形及图层穿模。动作细腻克制，追求米哈游高品质动态立绘的观感。
+
+纯代码实现，保留原画细节，导出 8 秒、1080p、60fps 无缝循环 MP4。
+```
+
+</details>
+
+By [@TqMiracle18260](https://x.com/TqMiracle18260) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1207.md) (CC-BY-4.0) · [Original post](https://x.com/TqMiracle18260/status/2132664866100170904) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Convert a map pin into an isometric landmark
 
 <img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
@@ -401,3 +448,4 @@ _These sources do not license prompt text for redistribution, so we only list th
 |---|---|---|---|
 | SNES-style pixel village brought to life as a game | [@lucianlamp](https://x.com/lucianlamp) | Game assets & Live2D case - see the original for the full prompt. | [Original post](https://x.com/lucianlamp/status/2132212525165064536) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/snes-pixel-village-game-engine.md) |
 | Pokémon HG/SS-style overworld tileset / sprite sheet | [u/Reasonable_Tea_1229 (image); prompt by commenter u/maxneuds](https://www.reddit.com/user/Reasonable_Tea_1229) | Game assets & Live2D case - see the original for the full prompt. | [Original post](https://www.reddit.com/r/GeminiAI/comments/1yg3ixx/nano_banana_3_seems_great/) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-70) |
+| Hand-Drawn Pixel Game Town with Library and Cafe | [@Cayden970207](https://x.com/Cayden970207) | Game assets & Live2D case - see the original for the full prompt. | [Original post](https://x.com/Cayden970207/status/2132920340397560053) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/hand-drawn-pixel-game-town-with-library-and-cafe.md) |

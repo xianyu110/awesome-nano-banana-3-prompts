@@ -254,6 +254,65 @@ New Chinese-style minimalist illustration, hierarchical composition of dark wall
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#new-chinese-ink-wash-minimalist-courtyard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Cereal campaign variants
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg" alt="Cereal campaign variants" width="420">
+
+`HEX 锁色` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "task": "Advertising image for Shenanigans oat cereal",
+  "brand": {
+    "name": "Shenanigans",
+    "product": "oat breakfast cereal",
+    "mood": "playful, mischievous, energetic, kind",
+    "audience": "kids 7-15 and nostalgic adults 25-40",
+    "palette": {
+      "sunny_yellow": "#FFC93C",
+      "berry_pink": "#FF4F8B",
+      "turquoise": "#2EC4B6",
+      "lime": "#9BE15D",
+      "oat_cream": "#F6E7C8"
+    }
+  },
+  "mascot": "original white, fluffy, joyful cartoon rabbit with a berry-pink scarf and turquoise sneakers, printed on the front of the box",
+  "scene": "a cereal box standing upright, with a bowl of cereal and milk in front of it, slightly to the side",
+  "composition": "low-angle product hero shot: the camera sits low, below the top edge of the box, looking slightly up at it; box and bowl fill the lower two thirds of the frame; top third completely empty for a headline added later",
+  "background": "plain seamless studio backdrop in a single solid color from the palette; no kitchen, no window, no table props",
+  "lighting": "bright, soft studio lighting with gentle shadows",
+  "style": "photorealistic commercial product photography, sharp focus on the box",
+  "text": {
+    "allowed": "only the exact brand name SHENANIGANS on the box, all uppercase letters",
+    "forbidden": [
+      "slogans",
+      "headlines",
+      "badges",
+      "nutrition labels",
+      "health claims"
+    ]
+  },
+  "avoid": [
+    "people",
+    "hands",
+    "realistic children's faces",
+    "fruit",
+    "extra props",
+    "cluttered composition",
+    "stock-photo families",
+    "dark moody tones",
+    "resemblance to existing cereal brands or mascots"
+  ]
+}
+```
+
+</details>
+
+作者 [@SerhiyTo](https://github.com/SerhiyTo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1307.md) (CC-BY-4.0) · [原帖](https://github.com/SerhiyTo/genai-lab) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Neon courier
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/2f2e0a20-654226.jpg" alt="Neon courier" width="420">
@@ -662,6 +721,79 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#dewy-dragonfly-macro) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 晨露微距昆虫摄影 JSON 模板（2×2）
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg" alt="晨露微距昆虫摄影 JSON 模板（2×2）" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 stunning macro shots of different creatures: {
+  "meta": { "schema": "macro_v2", "inference_mode": "resolve_all_auto" },
+  "scene_brief": "A jumping spider on a dew-covered leaf, staring into the lens, early morning.",
+  "intent": {
+    "use_case": { "choose_from": ["science publication", "fine art", "nature magazine", "stock"] },
+    "mood": "auto",
+    "era_or_trend": "auto"
+  },
+  "subject": {
+    "type": "auto",
+    "species_or_material": "auto",
+    "key_detail": { "value": "auto", "hint": "compound eyes, hairs, scales, pollen grains, crystal structure" },
+    "pose_or_state": "auto",
+    "size_real_world_mm": "auto"
+  },
+  "micro_environment": {
+    "perch_or_surface": "auto",
+    "moisture": { "value": "auto", "hint": "dew droplets refracting the scene" },
+    "background": { "value": "auto", "hint": "smooth color wash from distant foliage or sky" },
+    "background_color": "auto"
+  },
+  "light": {
+    "setup": { "choose_from": ["natural diffuse morning light", "diffused twin flash", "backlit sun"] },
+    "diffusion": { "value": "auto", "hint": "large diffuser to avoid harsh specular dots" },
+    "translucency": { "value": "auto", "hint": "backlight through petals and wings" }
+  },
+  "capture": {
+    "camera": { "value": "auto", "hint": "Olympus OM-1 or Canon EOS R5" },
+    "lens": { "choose_from": ["100mm macro 1:1", "Laowa 2.5-5x ultra macro", "MP-E 65mm"] },
+    "magnification": { "value": "auto", "hint": "1:1 to 5:1" },
+    "aperture": { "value": "auto", "hint": "f/8-f/11 single shot, or wide with focus stack" },
+    "focus_stacking": { "value": "auto", "hint": "20-80 frames for full subject depth" },
+    "focus_point": { "value": "eyes or key detail", "lock": true }
+  },
+  "composition": {
+    "framing": "auto",
+    "angle": { "value": "auto", "hint": "parallel to subject plane to maximize sharpness" },
+    "negative_space": "auto",
+    "aspect_ratio": "auto"
+  },
+  "finish": {
+    "color_grade": "auto",
+    "sharpening": "fine detail, no halos",
+    "background_smoothness": "auto",
+    "cleanup": { "value": "auto", "hint": "remove stray dust only" }
+  },
+  "realism_anchors": {
+    "imperfections": "pollen specks, a torn leaf edge, slight asymmetry in droplets",
+    "optical_artifacts": "razor-thin focal plane falloff, droplet refractions, slight chromatic fringing",
+    "human_traces": "none"
+  },
+  "coherence_rules": [
+    "At 1:1+ magnification depth of field is under 1 mm: without stacking only one plane is sharp.",
+    "Diffraction softens images beyond f/16 at high magnification.",
+    "Dew implies early morning, cool temperature and still air.",
+    "Anatomy must match the real species: leg count, eye arrangement."
+  ],
+  "avoid": ["auto", "wrong insect anatomy", "cartoon-like eyes", "everything in focus at 5:1 without stacking", "harsh flash dots"]
+}
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1311.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132934218867183826) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 博物馆级科普与航天档案高精度视觉批量流水线直存 GCS
 
