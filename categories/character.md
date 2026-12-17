@@ -757,6 +757,23 @@ Bind up to 14 brand art-direction references (warm editorial portrait lighting, 
 
 By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-14ref-editorial-trio-campaign) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Keep a character’s identity in a 1970s portrait
+
+<img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait" width="420">
+
+`multi-ref` · 🖼️ ref
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform my attached character into an ultra-realistic 1970s-style photograph. Dress him in authentic 70s fashion (brown corduroy blazer, vintage floral shirt, flared trousers) with a realistic cat sitting naturally alongside him. Preserve my character's exact facial features, hairstyle, glasses, and identity. Use a cozy vintage 1970s interior, warm natural lighting, realistic skin pores, individual hair and fur strands, detailed fabric textures, natural shadows, and authentic 35mm film photography. Make every detail look like a real photograph, not AI-generated. Ultra photorealistic.
+```
+
+</details>
+
+By [@SahilPanhotra](https://x.com/SahilPanhotra) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/keep-a-characters-identity-in-a-1970s-portrait-u209.md) (CC-BY-4.0) · [Original post](https://x.com/SahilPanhotra/status/2130349850973933890) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare four models using one identity reference
 
 <img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="Compare four models using one identity reference" width="420">
@@ -889,23 +906,6 @@ Generate @ image2 as a character reference sheet, matching the exact layout, pos
 
 By [@brestho](https://x.com/brestho) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-794.md) (CC-BY-4.0) · [Original post](https://x.com/brestho/status/2131395665515151542) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Keep a character’s identity in a 1970s portrait
-
-<img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait" width="420">
-
-🖼️ ref
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Transform my attached character into an ultra-realistic 1970s-style photograph. Dress him in authentic 70s fashion (brown corduroy blazer, vintage floral shirt, flared trousers) with a realistic cat sitting naturally alongside him. Preserve my character's exact facial features, hairstyle, glasses, and identity. Use a cozy vintage 1970s interior, warm natural lighting, realistic skin pores, individual hair and fur strands, detailed fabric textures, natural shadows, and authentic 35mm film photography. Make every detail look like a real photograph, not AI-generated. Ultra photorealistic.
-```
-
-</details>
-
-By [@SahilPanhotra](https://x.com/SahilPanhotra) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/keep-a-characters-identity-in-a-1970s-portrait-u209.md) (CC-BY-4.0) · [Original post](https://x.com/SahilPanhotra/status/2130349850973933890) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 3-panel noir comic from a character image
 
 <img src="../images/a6f41fbcbc.webp" alt="3-panel noir comic from a character image" width="420">
@@ -944,6 +944,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 
 | Case | Author | About | Links |
 |---|---|---|---|
+| 日光下的像素风按摩浴池 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130983838427791651) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9af917d1/README.md) |
 | Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
 | 角色插画的水彩风转换 | [@munou_ac](https://x.com/munou_ac) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/munou_ac/status/2130619323387613452) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-954b72fe/README.md) |
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
@@ -952,15 +953,20 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Kingdom Hearts character model sheets for Roxas, Xion and Lea | [@tttbone95](https://x.com/tttbone95) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/tttbone95/status/2132569548616339787) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kingdom-hearts-character-model-sheets.md) |
 | 东京复古喫茶店的奶油苏打人像 | [@halukik_0520](https://x.com/halukik_0520) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/halukik_0520/status/2130448042172289220) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-85b2bb91/README.md) |
 | 海滩上与白马的俯拍自拍 | [@filipugc](https://x.com/filipugc) | Characters & multi-reference consistency case using hex-lock, layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/filipugc/status/2131189401749459095) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-16b99e3a/README.md) |
+| 北方小城的清晨早餐摊（模型对照） | [@xxuln1](https://x.com/xxuln1) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/xxuln1/status/2130486265703465150) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-65b59273/README.md) |
 | nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi… | [@rya_nooo](https://x.com/rya_nooo) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/rya_nooo/status/2130543604292805104) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rya-nooo-nano-banana-3-805104.md) |
 | 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | Characters & multi-reference consistency case using layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
+| 曼哈顿上空的蓝鲸（模型对照） | [@0xileri](https://x.com/0xileri) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/0xileri/status/2132122231438458925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0a2a0ab7/README.md) |
 | Character final-form mech evolution poster | @edizkan_ | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | Black werewolf crouching on white ground | [@asakouhinomu](https://x.com/asakouhinomu) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/asakouhinomu/status/2132069104798531863) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/black-werewolf-crouching-on-white-ground.md) |
 | 俯拍自拍的黑色上衣与白底豹纹裤换色 | [@filipugc](https://x.com/filipugc) | Characters & multi-reference consistency case using hex-lock, layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/filipugc/status/2131895813878198724) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10619b76/README.md) |
+| 夜色中的像素风按摩浴池 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130983581275029829) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ff8826ce/README.md) |
 | 180° Back-Side Camera Orbit of Existing Diorama | @halshin (hal-shin) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
 | 提基灯笼照亮的火山墓园 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130975461794517094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-733450e1/README.md) |
+| 镜面房间里的碎蓝椅（模型对照） | [@argofowl](https://x.com/argofowl) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/argofowl/status/2130490559324442892) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a4d24bc0/README.md) |
 | Five-frame cinematic sunset portrait series | [@harboriis](https://x.com/harboriis) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
+| 八十年代街机厅里的小狗装角色 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130982004640342094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8571f043/README.md) |
 | 夜色下的威尼斯图书馆 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130979978086916595) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cf18c29e/README.md) |
 | Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |
 | 拉丝铝外壳的桌面音频设备 | [@AmirMushich](https://x.com/AmirMushich) | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/AmirMushich/status/2131041600805433465) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae2c58c8/README.md) |

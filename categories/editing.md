@@ -1279,6 +1279,21 @@ Use local object selection to isolate ONLY the outer workwear jacket worn by the
 
 By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#local-selection-jacket-fabric-texture-swap) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Sunlit sunscreen still
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif" alt="Sunlit sunscreen still" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Sunscreen lotion tube on a warm stone countertop bathed in warm golden hour sunlight filtering through sheer linen curtains, soft aesthetic shadows, cozy morning vibe, editorial product photo.
+```
+
+</details>
+
+By [@tripleaforai](https://x.com/tripleaforai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1382.md) (CC-BY-4.0) · [Original post](https://x.com/tripleaforai/status/2132906588696650006) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Edit: restore and colorize an old photo
 
 <img src="https://banana3.pro/showcase/oldphoto-restored.webp" alt="Edit: restore and colorize an old photo" width="420">
@@ -1719,7 +1734,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | The Road to Shu in an illustrated poetry textbook | @meishengsimon | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/meishengsimon/status/2130271172717593072) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/the-road-to-shu.md) |
 | The solo developer starter pack | @EmmaHotakainen | Precision editing & masks case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/EmmaHotakainen/status/2130423873846084029) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/solo-dev-starter-pack.md) |
 | Eye-level photo → high-angle bird's-eye view (Chinese prompt) | [@hchunchun4](https://x.com/hchunchun4) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/hchunchun4/status/2130540862476288484) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-41) |
-| Click-to-edit: recolor the coin, then two edits in one pass | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | Precision editing & masks case using mask - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
+| Click-to-edit: recolor the coin, then two edits in one pass | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
 | Editorial keyboard photo, then "change the lamp shade to brushed brass" | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask, text-render - see the original for the full prompt (needs a reference image). | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-40) |
 | Ballad of the Long Song with small-print reading questions | @ysoke145 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/ysoke145/status/2130225506180325425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ballad-of-long-song.md) |
 | Dark-Mode SaaS Analytics Dashboard | @halshin (hal-shin) | Precision editing & masks case using text-render - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/15-fintech-ui-dashboard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-15-fintech-ui-dashboard.md) |

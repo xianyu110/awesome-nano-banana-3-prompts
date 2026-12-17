@@ -36,6 +36,31 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 
 作者 [@kawainao3](https://x.com/kawainao3) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-938.md) (CC-BY-4.0) · [原帖](https://x.com/kawainao3/status/2131690097598951617) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 新闻话题漫画讽刺场景
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg" alt="新闻话题漫画讽刺场景" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+do this for a topic in the news LOCK   :: webcomic caricature | wobbly thick ink | cel shade + grain
+       :: huge bagged eyes, tiny pupils, big head/small body
+       :: value structure locked, hue = f(habitat)
+FREE   :: setting, cast, props, angle, ALL text  ← 100% derived from topic
+CHAIN  :: topic → habitat → inhabitant → ritual[+REPEAT]
+       :: ritual → wreckage → gags → angle
+TEXT   :: diegetic only — printed on screens/notes/labels/spines/shirts
+ANGLE  :: maximize visibility of wreckage + one punchline object
+BAN    :: reusable slots, template geometry, floating text,
+          generic props, anything that survives a topic swap
+t      :: "____________"          ← the only thing you ever write
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1393.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2133019278836113455) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Swap a comic character
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
@@ -102,7 +127,6 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 小熊猫设计师盲盒公仔 | @halshin (hal-shin) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/21-red-panda-vinyl-toy-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-21-red-panda-vinyl-toy.md) |
 | 客厅中的增强现实游戏 | @RyanSael | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/RyanSael/status/2130528680447218051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/an-augmented-reality-game-inside-a-living-room.md) |
 | 土卫六的轨道环电梯 | @halshin (hal-shin) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/19-titan-orbital-elevator-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-19-titan-orbital-elevator.md) |
-| 新闻话题漫画讽刺场景 | [@Gdgtify](https://x.com/Gdgtify) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2133019278836113455) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0075) |
 | 背光下的多层剪纸立体画 | @halshin (hal-shin) | 漫画与分镜案例，涉及 图层，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/17-papercut-shadowbox-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-17-papercut-shadowbox.md) |
 | 四幅负空间剪影插画 | @Gdgtify | 漫画与分镜案例，涉及 SVG，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2130524590753648762) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-negative-space-editorial-silhouettes.md) |
 | 九宫格黏土定格动画循环帧 | @halshin (hal-shin) | 漫画与分镜案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/35-stopmotion-sprite-grid-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-35-stopmotion-sprite-grid.md) |

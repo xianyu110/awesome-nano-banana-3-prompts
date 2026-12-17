@@ -892,6 +892,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
+| Car rendered from a three-pose reference sheet | [@asakouhinomu](https://x.com/asakouhinomu) | 产品与电商案例，完整提示词见原文。 | [原帖](https://x.com/asakouhinomu/status/2132068963035353446) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/three-pose-reference-generation.md) |
 | 窗光里的陶土色面霜罐 | @Peter05704721 (hx23840) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/04-ecommerce-packaging-logo-lock.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/terra-skincare-jar.md) |
 | 镜子前的书桌静物 | @Peter05704721 (hx23840) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/07-strict-spatial-logic-reflection.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/mirror-on-a-desk.md) |
 | 把餐巾纸草图变成写实工业产品渲染图 | @halshin (hal-shin) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/37-sketch-to-render-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-37-sketch-to-render.md) |

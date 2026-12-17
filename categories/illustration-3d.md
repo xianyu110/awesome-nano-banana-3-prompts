@@ -274,6 +274,21 @@ Miniature diorama of a tiny mountain train station in winter, built on a round w
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#winter-train-station-diorama) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### One hairstyle, three views
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif" alt="One hairstyle, three views" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+This is a grey mannequin head from the front, the side and the back. Draw one haircut on it, the same haircut in all three views: [YOUR HAIRCUT]. Flat anime colours, one shadow tone, thin even dark lines for the locks. The hair has its real volume: it stands off the skull, and may hang over the forehead and the ears. Keep the head's size and place and all three views exactly where they are. Leave the face, the ears, the neck and the shoulders grey as they are. White background.
+```
+
+</details>
+
+By [@AlpaguYavuz](https://x.com/AlpaguYavuz) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1361.md) (CC-BY-4.0) · [Original post](https://x.com/AlpaguYavuz/status/2133295540083282253) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Isometric cozy reading room
 
 <img src="https://banana3.pro/prompts/isometric-reading-nook.webp" alt="Isometric cozy reading room" width="420">

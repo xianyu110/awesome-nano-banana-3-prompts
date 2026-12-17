@@ -1279,6 +1279,21 @@ Use local object selection to isolate ONLY the outer workwear jacket worn by the
 
 作者 [OpenDesign Lab](https://open-design.ai) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#local-selection-jacket-fabric-texture-swap) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Sunlit sunscreen still
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif" alt="Sunlit sunscreen still" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Sunscreen lotion tube on a warm stone countertop bathed in warm golden hour sunlight filtering through sheer linen curtains, soft aesthetic shadows, cozy morning vibe, editorial product photo.
+```
+
+</details>
+
+作者 [@tripleaforai](https://x.com/tripleaforai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1382.md) (CC-BY-4.0) · [原帖](https://x.com/tripleaforai/status/2132906588696650006) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Edit: restore and colorize an old photo
 
 <img src="https://banana3.pro/showcase/oldphoto-restored.webp" alt="Edit: restore and colorize an old photo" width="420">
@@ -1719,7 +1734,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 《蜀道难》长诗排版 | @meishengsimon | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/meishengsimon/status/2130271172717593072) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/the-road-to-shu.md) |
 | 独立开发者装备图鉴 | @EmmaHotakainen | 精准编辑与蒙版案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/EmmaHotakainen/status/2130423873846084029) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/solo-dev-starter-pack.md) |
 | 沙发上的抱狗人像俯拍 | [@hchunchun4](https://x.com/hchunchun4) | 精准编辑与蒙版案例，涉及 蒙版, 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/hchunchun4/status/2130540862476288484) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-41) |
-| Click-to-edit: recolor the coin, then two edits in one pass | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | 精准编辑与蒙版案例，涉及 蒙版，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
+| 九尾猫的皮夹克与亮粉色金币 | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | 精准编辑与蒙版案例，涉及 蒙版, 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/ApeXCrypto22/status/2130540193509757178) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-42) |
 | Editorial keyboard photo, then "change the lamp shade to brushed brass" | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 精准编辑与蒙版案例，涉及 蒙版, 文字渲染，完整提示词见原文（需要参考图）。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-40) |
 | 《长歌行》与小字号阅读题 | @ysoke145 | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/ysoke145/status/2130225506180325425) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/ballad-of-long-song.md) |
 | 深色模式的金融 SaaS 数据看板 | @halshin (hal-shin) | 精准编辑与蒙版案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/15-fintech-ui-dashboard-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-15-fintech-ui-dashboard.md) |

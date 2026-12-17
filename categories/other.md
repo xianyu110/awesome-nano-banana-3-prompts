@@ -35,6 +35,86 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motio
 
 By [@aChow_hz](https://x.com/aChow_hz) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1071.md) (CC-BY-4.0) · [Original post](https://x.com/aChow_hz/status/2132133194778497434) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Annotated outfit sheet
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg" alt="Annotated outfit sheet" width="420">
+
+`text-render` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+PROMPT｜灰蓝学院风·角色穿搭分解图
+
+生成比例：3:4竖版
+摄影风格：真人超写实、日系学院风、服装平铺摄影、杂志剪贴排版
+生成一张真人摄影质感的学院风角色穿搭分解图。以成年东亚女性的全身照为主图，在左侧排布服装单品，在右侧放置表情变体和随身物件。整张图使用米灰色纸纹背景、手绘黑色箭头和简洁的中文标注。
+核心主题：一位深棕长发的成年女性站在画面中央，身穿灰蓝色长袖衬衫、藏蓝格纹领结、黑色百褶短裙和及膝长袜。她一手拢起马尾，神情安静地看向镜头。左侧从上到下陈列拆开的服装与鞋袜，右上角是同一人物的微笑与若有所思两种神态，右下角摆放深棕皮包、书本、水杯和随身小物。
+一、人物面容与发型
+
+小巧的鹅蛋脸，深棕色杏眼，眉形自然平缓。眼下及双颊带淡粉色，双唇轻合，唇色为低饱和玫瑰粉。中央全身照保持平静神态，右侧两张变体沿用同一人物的五官与妆容。
+
+深黑棕长发扎成马尾，细碎齐刘海垂至眉际，两侧留少量鬓发。主图中马尾被手指轻轻牵向画面左侧，右上方的表情照里自然垂向脑后或肩侧。
+
+二、肌肤与人物体态
+
+肌肤呈自然浅米色，面颊保留柔和血色与轻微纹理。人物肩线放松，重心落在一条腿上，另一条腿略向画面左侧打开。双脚稳定落地，裙摆和袜口随站姿形成轻微高低差。
+
+三、服装设计｜灰蓝衬衫与藏蓝格纹领结
+
+穿浅灰蓝色长袖翻领衬衫，前襟为同色小纽扣，领口系深藏蓝色格纹大蝴蝶结。衬衫束入高腰黑色百褶短裙，腰头平整，宽褶向下展开。搭配黑色罗纹及膝袜和圆头黑色漆皮便鞋。
+
+左侧单品区从上到下呈现衬衫与领结、黑色百褶裙、白色基础内搭、黑色长袜与系带皮鞋。白色文胸平铺在衬衫下半部前方，白色内裤单独平铺在裙装下方，腰头点一枚黑色小蝴蝶结。袜子与鞋在底部成对摆放，保留皮面反光与罗纹细节。
+
+四、人物姿势｜拢马尾、微笑与托掌
+
+中央主图采用正面全身站姿。画面左侧的手抬至肩边，从中段轻拢马尾，另一条手臂自然垂在裙侧。下巴微收，双眼直视镜头，双脚一近一远地错开放置。
+
+右上方安排两张同一人物的变体。左边是偏侧身的肩部近景，露齿浅笑。右边保留头部至裙摆，人物微微侧首，一只手抬到肩旁、掌心朝上，若有所思地看向镜头。
+
+五、场景设定｜米灰纸底与随身物件
+
+整体使用带细纤维纹理的暖米灰纸面，所有照片与物品以裁切干净的剪贴形式排布。右侧中部放深巧克力棕色复古皮包，保留双提手、金属搭扣、小贴纸与侧面的米色小熊挂件。旁边散放一本合起的浅色书、一支粉白色护唇膏和一张小型拍立得照片。
+
+右下角再展示一个同款皮包的近景，前方放摊开的书、银色保温杯和粉绿色小支装用品。物品之间保留独立轮廓与浅淡接触影。
+
+六、摄影构图与光影
+
+采用3:4竖版三栏式拼贴。中央全身像贯穿画面，左栏单品由上至下排列，右栏上半部放两张表情照，下半部放包袋与随身物件。主图完整保留发顶和鞋底，次要图块略小，留出空隙让手绘箭头连接相应位置。
+
+使用统一的正前偏侧柔光，保留衬衫折痕、百褶裙的明暗条带、棕皮包的柔亮反射和杯身的金属高光。剪贴边缘干净，阴影轻薄，让不同图块自然落在同一张纸上。
+
+七、画面风格与负面限制
+
+以米灰、灰蓝、藏蓝、黑色与深棕色为主。使用少量黑色手绘箭头，在表情区附近排入「3. 若有所思」，底部居中用醒目的黑色手写体写「全景式角色穿搭分解图」。保持文字清晰，箭头避开人脸和关键单品。
+
+避免表情变体换脸、服装款式漂移、主图裁脚、单品错位重叠、手脚畸形、书包搭扣扭曲、影子方向混乱、背景变成实体房间和大面积文字乱码。
+
+Photorealistic adult East Asian woman, collegiate outfit breakdown board, beige textured paper, full-body central cutout, dark ponytail with wispy bangs, gray-blue button-up shirt, navy plaid bow, black pleated mini skirt, black ribbed knee socks, patent loafers, separate garment flat lays, matching smile and thoughtful expression panels, brown leather satchel, teddy bear charm, books and personal accessories, hand-drawn black arrows, Chinese editorial captions, soft studio lighting, 3:4 vertical composition.
+```
+
+</details>
+
+By [@Rakel076](https://x.com/Rakel076) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1390.md) (CC-BY-4.0) · [Original post](https://x.com/Rakel076/status/2133140147319324682) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Compare two models on a potato still life
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg" alt="Compare two models on a potato still life" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom
+```
+
+</details>
+
+By [@argofowl](https://x.com/argofowl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [Original post](https://x.com/argofowl/status/2130490543255998889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Check hands holding two cups while pouring a third
 
 <img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="Check hands holding two cups while pouring a third" width="420">
@@ -338,21 +418,6 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#nebula-desktop-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Compare two models on a potato still life
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg" alt="Compare two models on a potato still life" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom
-```
-
-</details>
-
-By [@argofowl](https://x.com/argofowl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [Original post](https://x.com/argofowl/status/2130490543255998889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Café film grain
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg" alt="Café film grain" width="420">
@@ -468,6 +533,21 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 By [@Solivagant7777](https://x.com/Solivagant7777) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-249-test-hand-poses-and-mirrors-across-two-models.md) (CC-BY-4.0) · [Original post](https://x.com/Solivagant7777/status/2130707394565116224) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Five pixel-art runs
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg" alt="Five pixel-art runs" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+ドット絵,8-bit風,色数256色,アニメ調,ゴスなカジュアル服を着た10代後半の女性,控え目なゴスメイク,ポーターの秋田犬と楽しそうに晴れた丘を走っている
+```
+
+</details>
+
+By [@auriga_channel](https://x.com/auriga_channel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1403.md) (CC-BY-4.0) · [Original post](https://x.com/auriga_channel/status/2133195785173090581) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Toy material test
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg" alt="Toy material test" width="420">
@@ -542,6 +622,21 @@ Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like col
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#aurora-gradient-phone-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Mist over a cedar bath
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg" alt="Mist over a cedar bath" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+9:16 candid: woman, long dark brown hair loosely pinned up, thick cream waffle robe, seated on the weathered cedar rim of a steaming open-air mountain bath, mid-laugh, tea cup in hand. Misty pine gorge, soft overcast light, 50mm f/2. Real skin pores, clean, no grain.
+```
+
+</details>
+
+By [@nansolooo](https://x.com/nansolooo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1420.md) (CC-BY-4.0) · [Original post](https://x.com/nansolooo/status/2133247392577376364) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Salvador in 1926
 
@@ -660,5 +755,5 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Pixel study-room scene with depth and occlusion | [@Cayden970207](https://x.com/Cayden970207) | More cases case - see the original for the full prompt. | [Original post](https://x.com/Cayden970207/status/2132164349829738788) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pixel-study-room-nano-banana-3.md) |
 | NEW Nano Banana3のお試し | [@shimadauro](https://x.com/shimadauro) | More cases case - see the original for the full prompt. | [Original post](https://x.com/shimadauro/status/2130495146332745820) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/shimadauro-nano-banana-3-745820.md) |
 | Official Nano Banana 3 intro reel | [@NanoBanana](https://x.com/NanoBanana) | More cases case - see the original for the full prompt. | [Original post](https://x.com/NanoBanana/status/2130347878157889653) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nanobanana-nano-banana-3-intro-2130347878157889653.md) |
-| Search-query graphic from a YouTube video | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | More cases case using search-grounding - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |
+| Search-query graphic from a YouTube video | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | More cases case using search-grounding - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |
 | Reply showcase: made with Nano Banana 3 | [@kapilv3rma](https://x.com/kapilv3rma) | More cases case - see the original for the full prompt. | [Original post](https://x.com/kapilv3rma/status/2130368188387053933) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kapilv3rma-nano-banana-3-reply-2130368188387053933.md) |

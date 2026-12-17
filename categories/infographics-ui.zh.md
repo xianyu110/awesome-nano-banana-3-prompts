@@ -544,6 +544,21 @@ output パス名 ( color , normal , depth , segments )
 
 作者 [@tea_story_hoshi](https://x.com/tea_story_hoshi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-385-request-four-render-passes-in-pixverse-canvas.md) (CC-BY-4.0) · [原帖](https://x.com/tea_story_hoshi/status/2130799901579813060) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Nine expressions, seven outfits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif" alt="Nine expressions, seven outfits" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Edit the attached illustration. Output the SAME canvas: identical framing, identical position and scale of the character, identical art style and colors, so that it overlays the original pixel-perfectly.
+```
+
+</details>
+
+作者 [@AI_swwww](https://x.com/AI_swwww) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1331.md) (CC-BY-4.0) · [原帖](https://x.com/AI_swwww/status/2133306292429369768) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Generate an Avala Tower image from a map link
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg" alt="Generate an Avala Tower image from a map link" width="420">
@@ -713,6 +728,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
 | 奶油蒜香蘑菇意面分步食谱信息图 | [@egeberkina](https://x.com/egeberkina) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
+| 阿拉斯加洞穴中的外星飞船 | [@javilopen](https://x.com/javilopen) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130980999810916693) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e8d7d529/README.md) |
 | 施工至观景台的东京塔 | [@Preda2005](https://x.com/Preda2005) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Preda2005/status/2130798600330649670) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e59e2436/README.md) |
 | 大语言模型如何预测下一个词元 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |
 | 联网查资料做“可可豆到巧克力”流程图 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 信息图、UI 与图解案例，涉及 8K, 搜索增强, 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#grounded-infographic) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0024) |
@@ -738,5 +754,6 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Jet engine cutaway (3D + engineering knowledge) | neshath | 信息图、UI 与图解案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
 | 低成本多轮家装搭建（1K 连续加软装后终版升 4K） | @roosnewsletter | 信息图、UI 与图解案例，涉及 超分，完整提示词见原文。 | [原帖](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
 | 带引线标注的放射式世界地图信息图 | [@Gdgtify](https://x.com/Gdgtify) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131140398840234369) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046) |
+| 音乐厅木质弧形吊顶声学反射写实剖面图 | [@Google](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#concert-hall) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0083) |
 | 金色圣诞挂球里的灰猫 | [@googlejapan](https://x.com/googlejapan) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/googlejapan/status/2131252639505547443) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4ba06132/README.md) |
 | 《蜀道难》古诗教材页 | [@Miku_010603](https://x.com/Miku_010603) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Miku_010603/status/2130301582290161976) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0033) |

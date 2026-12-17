@@ -36,6 +36,31 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 By [@kawainao3](https://x.com/kawainao3) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-938.md) (CC-BY-4.0) · [Original post](https://x.com/kawainao3/status/2131690097598951617) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### News-topic webcomic caricature scene
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg" alt="News-topic webcomic caricature scene" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+do this for a topic in the news LOCK   :: webcomic caricature | wobbly thick ink | cel shade + grain
+       :: huge bagged eyes, tiny pupils, big head/small body
+       :: value structure locked, hue = f(habitat)
+FREE   :: setting, cast, props, angle, ALL text  ← 100% derived from topic
+CHAIN  :: topic → habitat → inhabitant → ritual[+REPEAT]
+       :: ritual → wreckage → gags → angle
+TEXT   :: diegetic only — printed on screens/notes/labels/spines/shirts
+ANGLE  :: maximize visibility of wreckage + one punchline object
+BAN    :: reusable slots, template geometry, floating text,
+          generic props, anything that survives a topic swap
+t      :: "____________"          ← the only thing you ever write
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1393.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2133019278836113455) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Swap a comic character
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
@@ -102,7 +127,6 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Designer Blind-Box Vinyl Toy | @halshin (hal-shin) | Comics & storyboards case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/21-red-panda-vinyl-toy-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-21-red-panda-vinyl-toy.md) |
 | An augmented-reality game inside a living room | @RyanSael | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/RyanSael/status/2130528680447218051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/an-augmented-reality-game-inside-a-living-room.md) |
 | Titan Orbital Ring Elevator | @halshin (hal-shin) | Comics & storyboards case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/19-titan-orbital-elevator-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-19-titan-orbital-elevator.md) |
-| News-topic webcomic caricature scene | [@Gdgtify](https://x.com/Gdgtify) | Comics & storyboards case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2133019278836113455) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0075) |
 | Backlit Layered Paper-Cut Shadowbox | @halshin (hal-shin) | Comics & storyboards case using layers - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/17-papercut-shadowbox-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-17-papercut-shadowbox.md) |
 | Four negative-space editorial silhouettes | @Gdgtify | Comics & storyboards case using svg - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2130524590753648762) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-negative-space-editorial-silhouettes.md) |
 | 9-Frame Claymation Loop (3×3 Sprite Sheet) | @halshin (hal-shin) | Comics & storyboards case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/35-stopmotion-sprite-grid-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-35-stopmotion-sprite-grid.md) |
