@@ -164,6 +164,23 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 作者 [saniaspeaks_](https://x.com/saniaspeaks_) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#monochrome-luxury-facial-aesthetics-dashboard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Golf fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="Golf fashion editorial" width="420">
+
+`8K` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+</details>
+
+作者 [@aniyaintel](https://x.com/aniyaintel) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md) (CC-BY-4.0) · [原帖](https://x.com/aniyaintel/status/2133465864813019551) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片
 
 <img src="../images/5995da2b6b.webp" alt="暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片" width="420">
@@ -967,6 +984,35 @@ Place the website UI from the second uploaded photo accurately onto the computer
 
 作者 [Tanzim](https://x.com/tanzim31) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#website-screen-mockup-and-desk-environment-replacement) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Black suit in monochrome
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg" alt="Black suit in monochrome" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Ultra-realistic black-and-white cinematic full-body fashion editorial portrait of a handsome young man, using the uploaded reference image for exact facial identity, facial structure, hairstyle, beard and skin texture.
+
+Pose: Sitting confidently in a luxurious dark leather armchair, one leg crossed over the other, right elbow resting on the chair arm with right hand gently touching his temple. Left arm relaxed on the opposite armrest. Serious, confident expression with an intense gaze slightly towards the side.
+
+Outfit: Elegant oversized black tailored overcoat over a traditional black kurta, matching loose-fit black trousers, polished black leather Chelsea boots and a sophisticated silver wristwatch.
+
+Environment: Minimalist photography studio with a textured grey wall, dramatic sunlight entering through a large grid-patterned window, casting sharp geometric shadows across the wall and floor.
+
+Photography: Full-body composition, entire chair and both feet completely visible, subject centered, eye-level camera angle, 85mm portrait lens, shallow depth of field, dramatic chiaroscuro lighting, rich black tones, detailed fabric textures, subtle film grain, luxury men's fashion magazine aesthetic.
+
+Quality: Photorealistic, 8K, fine-art monochrome photography, professional fashion campaign, vertical 3:4 aspect ratio.
+
+Negative prompt: Cropped feet, cropped chair, extra fingers, distorted hands, altered face, artificial skin, blurry details, text, watermark, logos.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1519.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2133640338371985774) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 精准锁脸 2 寸蓝底职业证件照精修（自动换正装）
 
 <img src="../images/e1e5ecf718.webp" alt="精准锁脸 2 寸蓝底职业证件照精修（自动换正装）" width="420">
@@ -1293,6 +1339,43 @@ Sunscreen lotion tube on a warm stone countertop bathed in warm golden hour sunl
 </details>
 
 作者 [@tripleaforai](https://x.com/tripleaforai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1382.md) (CC-BY-4.0) · [原帖](https://x.com/tripleaforai/status/2132906588696650006) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Gadgets as buildings
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg" alt="Gadgets as buildings" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 everyday objects <base_topology>
+OBJECT: Over-ear studio headphones (brushed aluminum arms, matte black cups, memory-foam padding).
+SCALE MULTIPLIER: 800x size.
+</base_topology>
+
+<urban_conversion>
+MATERIAL SWAP: reimagine features as  urban elements
+(e.g - Ear Cups -> Twin circular harbor basins with stepped promenades.
+- Headband -> Elevated transit viaduct + hanging sky-garden.
+- Foam Padding -> Terraced residential blocks with warm window lights.
+- Pivot Joints -> Rotary ferry terminals + control towers.
+- Audio Cables (optional) -> Suspended pedestrian bridges / light rail lines.) 
+
+AI INFERENCE: Add realistic port infrastructure (cranes, docks, service roads) that respects the original $ object silhouette.
+</urban_conversion>
+
+<environment> inferred from subject. 
+(e.g The "Headphone Harbor" floats just offshore from a futuristic coastal megacity at golden hour.
+Tiny ferries and cargo boats move in and out of each ear-cup basin.
+Commuter trains streak across the headband-viaduct.
+Fog rolls in from the sea, catching sun rays between the cup-basin towers.)
+Cinematic, wide-angle, photorealistic render.
+</environment>
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1481.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2133504979914612839) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edit: restore and colorize an old photo
 
@@ -1725,6 +1808,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 |---|---|---|---|
 | 杰森角色设定海报 | @craftian_keskin | 精准编辑与蒙版案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/craftian_keskin/status/2130381902729331107) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/jason-character-sheet.md) |
 | Google AI: Nano Banana 3 as a precision editing workflow | [@GoogleAI](https://x.com/GoogleAI) | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/GoogleAI/status/2130347339936088108) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googleai-nano-banana-3-workflow-2130347339936088108.md) |
+| Restored and Colorized 1990s Mugshot Portrait | [@ankarareport](https://x.com/ankarareport) | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/ankarareport/status/2133536056448262589) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/restored-1990s-mugshot-portrait-nano-banana-3.md) |
 | 去 AI 味真实手机抓拍人像（结构化标签 + 明确瑕疵指令） | @sloosh_ai | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://sloosh.ai/blog/nano-banana-3-prompting-guide) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#sloosh-candid-phone-kitchen-portrait) |
 | 咖啡从种子到杯子的图解 | @Peter05704721 (hx23840) | 精准编辑与蒙版案例，涉及 SVG，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/09-search-grounded-infographic.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/seed-to-cup-coffee.md) |
 | 砂锅粥圆桌改为垂直俯拍 | [@maobao_ai](https://x.com/maobao_ai) | 精准编辑与蒙版案例，涉及 蒙版, 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/maobao_ai/status/2130512358292509051) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-38) |

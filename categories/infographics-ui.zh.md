@@ -367,6 +367,23 @@ Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo
 
 作者 [@riddi0908](https://x.com/riddi0908) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/extract-pose-depth-clothes-and-background-c017.md) (CC-BY-4.0) · [原帖](https://x.com/riddi0908/status/2130465534869410204) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Nine expressions, seven outfits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif" alt="Nine expressions, seven outfits" width="420">
+
+`HEX 锁色`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Edit the attached illustration. Output the SAME canvas: identical framing, identical position and scale of the character, identical art style and colors, so that it overlays the original pixel-perfectly.
+```
+
+</details>
+
+作者 [@AI_swwww](https://x.com/AI_swwww) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1331.md) (CC-BY-4.0) · [原帖](https://x.com/AI_swwww/status/2133306292429369768) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 涂鸦生成深度图再变成风景
 
 <img src="https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg" alt="涂鸦生成深度图再变成风景" width="420">
@@ -544,21 +561,6 @@ output パス名 ( color , normal , depth , segments )
 
 作者 [@tea_story_hoshi](https://x.com/tea_story_hoshi) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-385-request-four-render-passes-in-pixverse-canvas.md) (CC-BY-4.0) · [原帖](https://x.com/tea_story_hoshi/status/2130799901579813060) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Nine expressions, seven outfits
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif" alt="Nine expressions, seven outfits" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Edit the attached illustration. Output the SAME canvas: identical framing, identical position and scale of the character, identical art style and colors, so that it overlays the original pixel-perfectly.
-```
-
-</details>
-
-作者 [@AI_swwww](https://x.com/AI_swwww) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1331.md) (CC-BY-4.0) · [原帖](https://x.com/AI_swwww/status/2133306292429369768) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Generate an Avala Tower image from a map link
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg" alt="Generate an Avala Tower image from a map link" width="420">
@@ -727,7 +729,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
-| 奶油蒜香蘑菇意面分步食谱信息图 | [@egeberkina](https://x.com/egeberkina) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
+| 奶油蒜香蘑菇意面分步食谱信息图 | [@egeberkina](https://x.com/egeberkina) | 信息图、UI 与图解案例，涉及 SVG，完整提示词见原文。 | [原帖](https://x.com/egeberkina/status/2130686860368150661) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0040) |
 | 阿拉斯加洞穴中的外星飞船 | [@javilopen](https://x.com/javilopen) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130980999810916693) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e8d7d529/README.md) |
 | 施工至观景台的东京塔 | [@Preda2005](https://x.com/Preda2005) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Preda2005/status/2130798600330649670) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e59e2436/README.md) |
 | 大语言模型如何预测下一个词元 | @halshin (hal-shin) | 信息图、UI 与图解案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/32-infographic-llm-token-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-32-infographic-llm-token.md) |

@@ -214,6 +214,26 @@ Separa este paisaje con Nano Banana 3 en cinco capas para un juego 2D. De atrás
 
 By [@dbanegasl](https://github.com/dbanegasl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1096.md) (CC-BY-4.0) · [Original post](https://github.com/dbanegasl/banegasdev-viento-de-papel) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Underwater shop UI kit
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif" alt="Underwater shop UI kit" width="420">
+
+`hex-lock`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Tideglass, an original premium marine fantasy RPG UI kit sprite source sheet, 4:3 landscape. Luxurious polished painterly volume with sharply inked cel-shaded shadows and enamel gradient highlights, light from upper left, antique sculpted gold, deep midnight navy and luminous cyan turquoise enamel, pearly cream seashells, subtle art nouveau wave scrolls. STRAIGHT FRONT VIEW. Flat uniform bright pure chromakey green #00FF00 background. No green inside art. No shadow on background. Six separate objects with wide empty green gutters all around. No overlaps, nothing cut off, no writing, no letters, no numbers, no diagrams.
+TOP HALF: a single horizontally centered large wide dark navy opaque filled rectangular dialog panel with straight fine polished double gold rails and four ornate corner caps of pearl gold sculpted curling sea foam. ONLY corners embellished. All four sides perfectly straight and uniform all the way between corners for nine-slice. Panel interior completely blank solid midnight blue, smooth subtle gradient only. No motifs, no texture, no symbols, no highlights in center, NO ornament in middle of sides.
+MIDDLE ROW: one long horizontal pill-shaped rectangular bright turquoise enamel fantasy action button with gold trim. Only its left and right ends have ornate gold filigree and elegant sculpted white pearls. Entire center 65% should be PERFECTLY horizontally uniform from left to right, including straight horizontal gold rails and vertical teal gradient fill, no glare spot, no decoration. Next to button on right is a separate square inventory slot, empty dark blue center, beveled gold rim and rounded chamfer corners.
+BOTTOM ROW: three large separate item icons evenly spaced on green, no frames, high detail. Left luminous giant pearl in an open scallop shell, middle rose-pink spiral conch shell, right a nautical golden compass with red and blue needle.
+```
+
+</details>
+
+By [@ulgerang](https://github.com/ulgerang) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1433.md) (CC-BY-4.0) · [Original post](https://github.com/Eulji-Lab/ui-material-forge) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Point-and-click adventure game background
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg" alt="Point-and-click adventure game background" width="420">
@@ -230,6 +250,21 @@ A background in the style of a classic point-and-click adventure game like India
 </details>
 
 By [@javilopen](https://x.com/javilopen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-395-point-and-click-adventure-game-background.md) (CC-BY-4.0) · [Original post](https://x.com/javilopen/status/2130805762167644368) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Bug cast for Game Planet
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif" alt="Bug cast for Game Planet" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Tıkır adında küçük, tombul bir retro robot, tam boy, karşıdan, tam ortada. Kafası eski tüplü bir televizyon; ekranında hamurdan iki yuvarlak göz ve küçük bir gülümseme. Tepesinde ucu sarı toplu tek anten. Mavi gövde, kırmızı kollar, kısa kalın bacaklar, göğsünde kırmızı düğmeli küçük bir oyun kolu. Düz, simsiyah arka plan, yumuşak tek gölge. Yazı, harf, rakam olmasın. Oyun hamurundan stop motion sahne; parmak izi dokusu, canlı kırmızı, sarı, mavi, düz stüdyo ışığı.
+```
+
+</details>
+
+By [@keremkilic5-eng](https://github.com/keremkilic5-eng) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1438.md) (CC-BY-4.0) · [Original post](https://github.com/keremkilic5-eng/proje) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Webcam tracking in WebGL2
 

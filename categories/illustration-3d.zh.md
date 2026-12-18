@@ -4,6 +4,23 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
+### Phoenix from text alone
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg" alt="Phoenix from text alone" width="420">
+
+`8K`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Tightly cropped 9:16 3D volumetric particle art of an ascending mythical phoenix made purely of dense glowing stardust. Sleek S-curved, legless, eyeless silhouette right of center; raised head crowned by a blazing orange flare. Massive left wing reaches the top-left edge, densely packed with deep sapphire blue and fiery amber-gold sparks; right wing exits top-right in heavy orange bokeh. Thick swirling blue-and-gold stardust ribbons fill the bottom half with dramatic foreground bokeh. Pitch-black top fading to midnight navy bottom, 8K light bloom, no solid feathers, no text.
+```
+
+</details>
+
+作者 [@chinagt1](https://x.com/chinagt1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1547.md) (CC-BY-4.0) · [原帖](https://x.com/chinagt1/status/2133551098048975021) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Vintage holiday card
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg" alt="Vintage holiday card" width="420">

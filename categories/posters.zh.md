@@ -254,6 +254,23 @@ New Chinese-style minimalist illustration, hierarchical composition of dark wall
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#new-chinese-ink-wash-minimalist-courtyard) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 金色水珠微距美妆人像
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="金色水珠微距美妆人像" width="420">
+
+`8K` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
+```
+
+</details>
+
+作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Cereal campaign variants
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg" alt="Cereal campaign variants" width="420">
@@ -717,23 +734,6 @@ Retro Swiss-style concert poster for a fictional jazz night. Large bold sans-ser
 
 作者 [@boss_leo_liu](https://x.com/boss_leo_liu) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1389.md) (CC-BY-4.0) · [原帖](https://x.com/boss_leo_liu/status/2133176572861718625) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Dew on skin
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="Dew on skin" width="420">
-
-`8K`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
-```
-
-</details>
-
-作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Social ad banner for plant delivery
 
 <img src="https://banana3.pro/prompts/plant-delivery-ad-banner.webp" alt="Social ad banner for plant delivery" width="420">
@@ -971,6 +971,21 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 </details>
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1311.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132934218867183826) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Nine views for a vertical ad
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif" alt="Nine views for a vertical ad" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Vertical 9:16 photo collage arranged in a seamless 3x3 grid (9 distinct close-up portrait panels of the EXACT same 23-year-old European woman with natural slightly damp dark brown hair loosely swept back, subtle freckles, realistic unretouched skin pores, natural pink lips, wearing a simple white ribbed cotton tank top). Every panel shows a different candid head angle and authentic micro-expression: (1) direct eye contact, (2) right profile, (3) left profile, (4) 3/4 left with slight smile, (5) 3/4 right mid-sentence, (6) looking down with eyes up, (7) slight chin-up, (8) looking down naturally, (9) warm upward side gaze. Shot on iPhone 16 Pro in soft diffused morning bathroom daylight against a warm matte off-white plaster wall — raw casting polaroid realism, ZERO studio gloss, ZERO text, ZERO watermarks.
+```
+
+</details>
+
+作者 [@lufei130](https://x.com/lufei130) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1512.md) (CC-BY-4.0) · [原帖](https://x.com/lufei130/status/2133506929133576477) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 博物馆级科普与航天档案高精度视觉批量流水线直存 GCS
 

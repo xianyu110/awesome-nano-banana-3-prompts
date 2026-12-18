@@ -4,6 +4,30 @@
 
 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
 
+### Four machine breakdowns
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg" alt="Four machine breakdowns" width="420">
+
+`8K` `多图参考` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 highly complex machines: A top-down deconstruction where the full makeup of [SUBJECT] is broken into its component parts, each laid out at a size proportional to its true share of the whole, the complete breakdown forming the silhouette of [SHAPE] ::5
+Composition Logic: AI_INFER every real constituent of [SUBJECT] — major and trace — sized so visual area matches its actual proportion, dominant parts large and minor parts tiny, the quantities reading as an honest recipe ::5
+Composition: Proportional area layout, largest components anchoring, trace elements as specks, clean silhouette edge, generous margin ::3
+Material Physics: Real accurate appearance per component, consistent matte finish, soft shadows ::2
+Illumination: Flat overhead softbox, no glare ::2
+Typography: Tiny percentage labels beside each component ::2
+Render Stack: Proportional-breakdown flat-lay, ingredient deconstruction, composition-by-share collection, 8k ::1
+Negative: [equal-sized parts, wrong proportions, missing components, broken silhouette, overlap, tilt, hands] ::-1
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1548.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2133541721619468514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 广角直闪抓拍·跃起的虎斑猫
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="420">
@@ -268,6 +292,21 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 
 作者 [@yuuu_lazylife](https://x.com/yuuu_lazylife) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-949.md) (CC-BY-4.0) · [原帖](https://x.com/yuuu_lazylife/status/2131694470395813957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### One-sided sunset light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg" alt="One-sided sunset light" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+golden hour, low sun on one side of his face
+```
+
+</details>
+
+作者 [@mentuur_x](https://x.com/mentuur_x) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1482.md) (CC-BY-4.0) · [原帖](https://x.com/mentuur_x/status/2133472269779312722) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Count seven Turkish coffee cups and check their positions
 
 <img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions" width="420">
@@ -327,6 +366,21 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 </details>
 
 作者 [@aidaoboro](https://x.com/aidaoboro) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1139.md) (CC-BY-4.0) · [原帖](https://x.com/aidaoboro/status/2132445509595902308) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Rural walk home
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg" alt="Rural walk home" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+日本のアニメ調の女子高生二人が田舎の道を楽しそうに帰っているワンシーン
+```
+
+</details>
+
+作者 [@qoo_kantoku](https://x.com/qoo_kantoku) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1539.md) (CC-BY-4.0) · [原帖](https://x.com/qoo_kantoku/status/2133596411673620630) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Chang’an in 626
 
@@ -472,6 +526,21 @@ We need more time to deliberate on this issue.
 </details>
 
 作者 [@educate_ko](https://x.com/educate_ko) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-411-visualize-an-abstract-english-sentence.md) (CC-BY-4.0) · [原帖](https://x.com/educate_ko/status/2130812312722534403) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Burger cross section
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg" alt="Burger cross section" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Hamburger cut in half, black background, close up
+```
+
+</details>
+
+作者 [@Rakel076](https://x.com/Rakel076) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1533.md) (CC-BY-4.0) · [原帖](https://x.com/Rakel076/status/2133502506151854530) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Turquoise glass frog on white
 
@@ -686,6 +755,21 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 </details>
 
 作者 [@wotanecopaw](https://x.com/wotanecopaw) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1305.md) (CC-BY-4.0) · [原帖](https://x.com/wotanecopaw/status/2132615344057725176) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Preserving line quality
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg" alt="Preserving line quality" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付のキャラクターシートのデザイン、描画タッチ、線の質感、デフォルメ比率をそのまま維持すること
+```
+
+</details>
+
+作者 [@nobtan_x25](https://x.com/nobtan_x25) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1528.md) (CC-BY-4.0) · [原帖](https://x.com/nobtan_x25/status/2133589655283183693) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Futuristic city inside a glass bottle (thinking levels)
 

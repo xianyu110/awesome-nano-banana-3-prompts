@@ -453,6 +453,33 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Monochrome shoe sketch
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg" alt="Monochrome shoe sketch" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspired by modern streetwear footwear.
+
+Composition: Display two sneakers together on a clean, pure-white background. Show one shoe from a three-quarter side angle, highlighting its layered sole, curved panels, stitching, mesh textures, and oversized silhouette. Position the second shoe from a top-down perspective, showcasing its tongue, laces, toe box, and inner design.
+
+Art Style: Intricate monochrome pen-and-ink line art, delicate technical outlines, fine detailing, realistic stitching patterns, dotted mesh textures, and beautifully illustrated overlapping materials.
+
+Details: Include expressive shoelaces, layered geometric panels, textured fabric, sculpted soles, and subtle brand-inspired design elements.
+
+Aesthetic: Minimalist luxury sneaker catalogue meets an architectural fashion sketchbook. Clean white background, crisp black outlines, no colors, no gradients, no shadows, no background objects.
+
+Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustration, elegant, symmetrical balance, professional product illustration
+```
+
+</details>
+
+作者 [@Airijinpei](https://x.com/Airijinpei) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [原帖](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Split a character and create replacement outfits
 
 <img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">

@@ -164,6 +164,23 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 By [saniaspeaks_](https://x.com/saniaspeaks_) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#monochrome-luxury-facial-aesthetics-dashboard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Golf fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="Golf fashion editorial" width="420">
+
+`8k` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+</details>
+
+By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md) (CC-BY-4.0) · [Original post](https://x.com/aniyaintel/status/2133465864813019551) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign
 
 <img src="../images/5995da2b6b.webp" alt="Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign" width="420">
@@ -967,6 +984,35 @@ Place the website UI from the second uploaded photo accurately onto the computer
 
 By [Tanzim](https://x.com/tanzim31) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#website-screen-mockup-and-desk-environment-replacement) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Black suit in monochrome
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg" alt="Black suit in monochrome" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-realistic black-and-white cinematic full-body fashion editorial portrait of a handsome young man, using the uploaded reference image for exact facial identity, facial structure, hairstyle, beard and skin texture.
+
+Pose: Sitting confidently in a luxurious dark leather armchair, one leg crossed over the other, right elbow resting on the chair arm with right hand gently touching his temple. Left arm relaxed on the opposite armrest. Serious, confident expression with an intense gaze slightly towards the side.
+
+Outfit: Elegant oversized black tailored overcoat over a traditional black kurta, matching loose-fit black trousers, polished black leather Chelsea boots and a sophisticated silver wristwatch.
+
+Environment: Minimalist photography studio with a textured grey wall, dramatic sunlight entering through a large grid-patterned window, casting sharp geometric shadows across the wall and floor.
+
+Photography: Full-body composition, entire chair and both feet completely visible, subject centered, eye-level camera angle, 85mm portrait lens, shallow depth of field, dramatic chiaroscuro lighting, rich black tones, detailed fabric textures, subtle film grain, luxury men's fashion magazine aesthetic.
+
+Quality: Photorealistic, 8K, fine-art monochrome photography, professional fashion campaign, vertical 3:4 aspect ratio.
+
+Negative prompt: Cropped feet, cropped chair, extra fingers, distorted hands, altered face, artificial skin, blurry details, text, watermark, logos.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1519.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133640338371985774) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Studio 2-Inch Professional ID Portrait With Formal Attire Swap
 
 <img src="../images/e1e5ecf718.webp" alt="Studio 2-Inch Professional ID Portrait With Formal Attire Swap" width="420">
@@ -1293,6 +1339,43 @@ Sunscreen lotion tube on a warm stone countertop bathed in warm golden hour sunl
 </details>
 
 By [@tripleaforai](https://x.com/tripleaforai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1382.md) (CC-BY-4.0) · [Original post](https://x.com/tripleaforai/status/2132906588696650006) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Gadgets as buildings
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg" alt="Gadgets as buildings" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 everyday objects <base_topology>
+OBJECT: Over-ear studio headphones (brushed aluminum arms, matte black cups, memory-foam padding).
+SCALE MULTIPLIER: 800x size.
+</base_topology>
+
+<urban_conversion>
+MATERIAL SWAP: reimagine features as  urban elements
+(e.g - Ear Cups -> Twin circular harbor basins with stepped promenades.
+- Headband -> Elevated transit viaduct + hanging sky-garden.
+- Foam Padding -> Terraced residential blocks with warm window lights.
+- Pivot Joints -> Rotary ferry terminals + control towers.
+- Audio Cables (optional) -> Suspended pedestrian bridges / light rail lines.) 
+
+AI INFERENCE: Add realistic port infrastructure (cranes, docks, service roads) that respects the original $ object silhouette.
+</urban_conversion>
+
+<environment> inferred from subject. 
+(e.g The "Headphone Harbor" floats just offshore from a futuristic coastal megacity at golden hour.
+Tiny ferries and cargo boats move in and out of each ear-cup basin.
+Commuter trains streak across the headband-viaduct.
+Fog rolls in from the sea, catching sun rays between the cup-basin towers.)
+Cinematic, wide-angle, photorealistic render.
+</environment>
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1481.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2133504979914612839) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edit: restore and colorize an old photo
 
@@ -1725,6 +1808,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 |---|---|---|---|
 | Jason character design sheet | @craftian_keskin | Precision editing & masks case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/craftian_keskin/status/2130381902729331107) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/jason-character-sheet.md) |
 | Google AI: Nano Banana 3 as a precision editing workflow | [@GoogleAI](https://x.com/GoogleAI) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/GoogleAI/status/2130347339936088108) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googleai-nano-banana-3-workflow-2130347339936088108.md) |
+| Restored and Colorized 1990s Mugshot Portrait | [@ankarareport](https://x.com/ankarareport) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/ankarareport/status/2133536056448262589) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/restored-1990s-mugshot-portrait-nano-banana-3.md) |
 | Anti-Plastic Candid Phone Snapshot (Structured Field Labels) | @sloosh_ai | Precision editing & masks case - see the original for the full prompt. | [Original post](https://sloosh.ai/blog/nano-banana-3-prompting-guide) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#sloosh-candid-phone-kitchen-portrait) |
 | Coffee from seed to cup | @Peter05704721 (hx23840) | Precision editing & masks case using svg - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/09-search-grounded-infographic.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/seed-to-cup-coffee.md) |
 | Flat shot → 90° overhead camera move | [@maobao_ai](https://x.com/maobao_ai) | Precision editing & masks case using mask, multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/maobao_ai/status/2130512358292509051) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-38) |

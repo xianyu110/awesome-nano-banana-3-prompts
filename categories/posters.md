@@ -254,6 +254,23 @@ New Chinese-style minimalist illustration, hierarchical composition of dark wall
 
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#new-chinese-ink-wash-minimalist-courtyard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Dew on skin
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="Dew on skin" width="420">
+
+`8k` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
+```
+
+</details>
+
+By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Cereal campaign variants
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg" alt="Cereal campaign variants" width="420">
@@ -717,23 +734,6 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 By [@boss_leo_liu](https://x.com/boss_leo_liu) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1389.md) (CC-BY-4.0) · [Original post](https://x.com/boss_leo_liu/status/2133176572861718625) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Dew on skin
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/fc7cfb3d-978786.jpg" alt="Dew on skin" width="420">
-
-`8k`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into the camera, wet glowing skin covered in fine crystal water droplets, hyperrealistic skin texture with visible pores and peach fuzz, golden hour sunlight streaming through a window from the side, warm rim light on damp hair strands, shallow depth of field, luxury skincare campaign photography, shot on a 100mm macro lens, ultra detailed, raw and unretouched, 8K.
-```
-
-</details>
-
-By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-932.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2131662628673978786) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Social ad banner for plant delivery
 
 <img src="https://banana3.pro/prompts/plant-delivery-ad-banner.webp" alt="Social ad banner for plant delivery" width="420">
@@ -971,6 +971,21 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 </details>
 
 By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1311.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2132934218867183826) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Nine views for a vertical ad
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif" alt="Nine views for a vertical ad" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Vertical 9:16 photo collage arranged in a seamless 3x3 grid (9 distinct close-up portrait panels of the EXACT same 23-year-old European woman with natural slightly damp dark brown hair loosely swept back, subtle freckles, realistic unretouched skin pores, natural pink lips, wearing a simple white ribbed cotton tank top). Every panel shows a different candid head angle and authentic micro-expression: (1) direct eye contact, (2) right profile, (3) left profile, (4) 3/4 left with slight smile, (5) 3/4 right mid-sentence, (6) looking down with eyes up, (7) slight chin-up, (8) looking down naturally, (9) warm upward side gaze. Shot on iPhone 16 Pro in soft diffused morning bathroom daylight against a warm matte off-white plaster wall — raw casting polaroid realism, ZERO studio gloss, ZERO text, ZERO watermarks.
+```
+
+</details>
+
+By [@lufei130](https://x.com/lufei130) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1512.md) (CC-BY-4.0) · [Original post](https://x.com/lufei130/status/2133506929133576477) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Archival Science & Space Documentary Macro Plate Batch
 

@@ -620,6 +620,138 @@ Costume design (Costume Design)
 
 作者 [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#complete-character-concept-design-bible) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Headlines as mascots
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg" alt="Headlines as mascots" width="420">
+
+`文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 hot button topics in the news this week
+
+Hybrid Style  = {
+<soft_eyed_symbol_mascot>
+CORE IDEA:
+Transform the subject into an emotionally magnetic mascot or creature-like figure with enormous expressive focal features, then compress the rest of its identity into minimal symbolic geometry.
+MEDIUM:
+Painterly character design × tactile creature illustration × minimalist emblem construction × editorial mascot art.
+CHARACTER_LOGIC:
+The subject should feel instantly alive through:
+oversized eyes or equivalent focal feature,
+tiny simplified mouth / mark / aperture,
+restrained expression,
+exaggerated head-to-body relationship,
+soft vulnerable posture.
+MATERIAL:
+Depending on subject:
+soft fur,
+wispy fiber,
+brushed paper,
+feather-like texture,
+chalky paint,
+velvety surface,
+or another tactile analogue.
+SYMBOLIC_GEOMETRY:
+One or two simplified graphic shapes should encode the subject’s conceptual identity.
+COLOR:
+Mostly pale neutrals or soft whites with one localized vivid accent family.
+</soft_eyed_symbol_mascot>
+<transformation>
+Convert the subject into a highly simplified mascot, creature, object-character, or anthropomorphic form.
+Enlarge the most emotionally expressive feature dramatically.
+Reduce secondary features to tiny marks, clean shapes, and minimal proportions.
+Preserve tactile surface richness around the focal area while simplifying the rest of the form.
+Reinterpret complex structure as soft organic texture:
+fur,
+fibers,
+wisps,
+feathers,
+brushed strands,
+powdery edges,
+or delicate surface bloom.
+Infer one conceptual symbol from the subject and integrate it into:
+the silhouette,
+ear / horn / limb shape,
+eye reflection,
+body marking,
+negative space,
+accessory,
+or posture.
+Convert hard mechanical or architectural subjects into softened creature-like equivalents without losing their recognizable identity.
+Keep the background almost empty so expression and silhouette dominate.
+Use tiny asymmetries and subtle imperfections to prevent the subject from feeling sterile.
+</transformation>
+<emotion_rules>
+Aim for curiosity, vulnerability, wonder, melancholy, innocence, surprise, or another subject-appropriate emotional state.
+Avoid broad cartoon comedy unless the subject clearly calls for it.
+The emotional read should happen immediately through the focal feature.
+The conceptual read should happen second through the integrated symbol.
+</emotion_rules>
+<color_rules>
+Use a pale or neutral dominant body/background system.
+Restrict vivid color to:
+eyes,
+blush,
+ears,
+emblem,
+accent mark,
+or one conceptually important area.
+Keep the vivid color concentrated rather than evenly spread.
+</color_rules>
+<finish>
+Premium emotionally expressive mascot art.
+Cute without becoming generic.
+Soft, tactile, minimal, symbolic, and highly memorable.
+Works for animals, people, objects, machines, places, concepts, and abstract subjects.
+</finish>
+<avoid>
+Avoid generic chibi proportions.
+Avoid glossy plastic toy rendering.
+Avoid busy backgrounds.
+Avoid excessive facial features.
+Avoid random decorative symbols.
+Avoid making every subject look like the same animal.
+</avoid> }
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1545.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2133599854744223767) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Hazy lens test
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg" alt="Hazy lens test" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Subject: A young woman using exact facial identity, facial geometry, hair and makeup provided in reference image. She stands facing the camera with a relaxed posture, a subtle shift of weight to one hip (one leg straight, other leg with knee bent and pointing away from camera), arms rest naturally at her sides, and a gentle faint smile.
+
+Wardrobe and accessories: Top layer consisting of a fitted pale-blue long-sleeved button-front shirt with a pointed collar with white t-shirt as base layer; a small rust-red neck scarf around throat; a charcoal-gray wool box-pleat skirt running to mid-thighs; white crew socks; and tall black leather boots with multiple straps and silver-tone buckles. Only first two shirt buttons are unbuttoned, sleeves rolled till elbow and shirt is untucked, overlapping on skirt. A structured black leather shoulder bag hangs at her right side.
+
+Setting: Exterior entrance of a classical stone building. Behind her is an ornate black wrought-iron gate with symmetrical scrollwork and vertical bars. Gray stone steps fill the lower background, with a pale cream stone column or wall framing the left edge.
+
+Composition: Vertical portrait. Torso fashion-street-style photography, natural standing perspective, medium-shot framing subject from head to only top part pf boots. Very little negative space above her head. Place the subject slightly right of center, with the gate’s repeating ironwork visible behind her and the pale stone architectural edge on the left. Keep her face and outfit clearly visible; the lower boots are partially cropped at mid-calf by the bottom frame edge.
+
+Camera technicals: 135mm lens at f/1.8, eye-level. Extremely shallow depth of field with strong background compression. Heavily blurred background (strong vertical lines of gate and visual structure), an out-of-focus foreground element at the frame edge. Creamy circular bokeh. Crisp focus on face. Keep the subject’s face, shirt, scarf, skirt, and bag in clear view.
+
+Lens condition: uncleaned vintage lens with fingerprint oil and greasy smudges producing streaky smudge haze, highlights blooming into soft milky veils, halation and smear streaks around light sources, greasy soft-edged bokeh, overall soft focus with slight optical diffusion, 1/2 black pro-mist effect, residue veil lowering global contrast. Subject remains the clear focal plane.
+
+Lighting: Bright natural daylight from the upper left side of frame, creating soft facial illumination and meaningful shadows on the pleats of her skirt, legs, and steps. Slightly hazy, low-contrast rendering with mild highlight bloom; retain natural skin texture and readable clothing detail.
+
+Color grade: Fujifilm Pro 400H cool pastel film look — cyan-blue shadow tint, desaturated gray-blue ambient, neutral-cool white highlights (no yellow cast), milky faded lifted blacks, low contrast, tungsten-balanced daylight blue cast. Subtle fine film grain throughout. Hazy analog street snapshot, Korean airport nostalgia.
+```
+
+</details>
+
+作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1513.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2133624507185103352) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Christmas cat selfie
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg" alt="Christmas cat selfie" width="420">
@@ -792,6 +924,33 @@ Tight close-up of him sitting alone at a kitchen table after midnight, looking s
 
 作者 [@ozansihay](https://x.com/ozansihay) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-four-models-using-one-identity-reference-c101.md) (CC-BY-4.0) · [原帖](https://x.com/ozansihay/status/2130337478460469424) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Ballet in a worn room
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg" alt="Ballet in a worn room" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A slender ballerina woman created using same facial identity, facial geoy, hair and makeup from reference image. Her new hair style is pulled into a tight, neat bun. She sits low on a dark wooden herringbone parquet floor. She wears a pale icy-blue ballet leotard with delicate floral lace embroidery across the bodice and a matching classical stiff tulle tutu in soft powder-blue that spreads outward in a perfect circular fan of layered, translucent pleats around her. Her expression is serene and contemplative, eyes softly lowered, lips neutral.
+
+Her pose is elegant and grounded: one arm rises high above her head with a graceful, extended hand and refined fingers, while the other arm bends so her hand rests delicately near her cheek and neck, fingers poised. Her torso twists slightly, one knee tucked beneath the tutu on the left side, creating a low, sculptural silhouette. Other leg is in contrapposto, extending slightly straight behind her.
+
+The setting is a dim, atmospheric interior with distressed blue-gray walls showing aged plaster texture and subtle molding. An ornate vintage wooden armchair with light upholstery sits out of focus in the background. The floor is dark herringbone wood with visible grain.
+
+Shot from a high angle above eye-level on a Sony AR7v full-frame camera with a 50 mm prime lens at a wide aperture, producing shallow depth of field that keeps the ballerina and tutu razor-sharp while softening the background. The vertical composition places her centrally, with the tutu occupying the lower half of the frame.
+
+Natural cool  lighting is soft and directional, gently modeling her arms, face, and the translucent layers of the tutu while leaving the background in deeper shadow. Subtle rim light traces the raised arm.
+
+Aesthetic is fine-art ballet photography: cool desaturated grading with blue-gray dominance, muted contrast, realistic skin texture, delicate fabric translucency, and a quiet, ethereal, slightly melancholic mood. Photorealistic detail throughout, natural filmic rendering, no artificial sharpness, no CGI/3D.
+```
+
+</details>
+
+作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1518.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2133354491311190264) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Office group photo from up to 14 reference images
 
 <img src="../images/bcb982926f.webp" alt="Office group photo from up to 14 reference images" width="420">
@@ -876,6 +1035,21 @@ Vertical composition, 4:5 aspect ratio.
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1309.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132830283892236357) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Christmas haircut reveal
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif" alt="Christmas haircut reveal" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left side: LILY, a 5-year-old girl, freckles, big hazel eyes, copper-red hair in two long braids tied with green velvet ribbons, green pajamas with tiny white snowflakes, fuzzy red socks; front and side view. Middle: the same LILY after cutting her own hair: short choppy hair spiked into a tall cone like a little Christmas tree, a small gold star clip on top and silver tinsel around it; full body and a face close-up. Right side: her MOM, early 30s, copper-red hair in a low ponytail, burgundy knit sweater, grey sweatpants; front view, side view and two face close-ups: shocked with hands over her mouth, teary loving smile.
+```
+
+</details>
+
+作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1491.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2133652837045330318) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Clay cactus character
 
 <img src="https://banana3.pro/prompts/clay-cactus-character.webp" alt="Clay cactus character" width="420">
@@ -923,6 +1097,21 @@ Make a 3 panel comic in a gritty, noir art style with high-contrast black and wh
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#6-sequential-art-comic-panel-storyboard) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-55) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Talking holiday cast
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif" alt="Talking holiday cast" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left half: MIA, early 20s, wavy brown hair in a loose bun, forest-green knit sweater, calm warm smile; full body front view, side view and a face close-up. Right half: CLAIRE, her older sister, early 30s, sharp blonde bob, red Christmas sweater with a snowflake pattern, one eyebrow raised in a judgy smirk; full body front view, side view and a face close-up.
+```
+
+</details>
+
+作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1495.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2133573703090815156) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 多参考图显式标注的人物 + 商品实拍模板
 
 `多图参考`
@@ -945,6 +1134,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 案例 | 作者 | 简介 | 链接 |
 |---|---|---|---|
 | 日光下的像素风按摩浴池 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130983838427791651) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9af917d1/README.md) |
+| 橡木桌上的土豆与黄铜镜 | [@argofowl](https://x.com/argofowl) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/argofowl/status/2130490547102212158) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4bde712c/README.md) |
 | 六张参考图拼出整套穿搭 | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
 | 角色插画的水彩风转换 | [@munou_ac](https://x.com/munou_ac) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/munou_ac/status/2130619323387613452) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-954b72fe/README.md) |
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
@@ -958,6 +1148,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 曼哈顿上空的蓝鲸（模型对照） | [@0xileri](https://x.com/0xileri) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/0xileri/status/2132122231438458925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0a2a0ab7/README.md) |
+| 月光试衣间里的飞蛾裁缝 | [@Diplomeme](https://x.com/Diplomeme) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Diplomeme/status/2131321772717006900) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8a1f1845/README.md) |
 | 角色终极机甲进化双人海报 | @edizkan_ | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | Black werewolf crouching on white ground | [@asakouhinomu](https://x.com/asakouhinomu) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/asakouhinomu/status/2132069104798531863) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/black-werewolf-crouching-on-white-ground.md) |
 | 俯拍自拍的黑色上衣与白底豹纹裤换色 | [@filipugc](https://x.com/filipugc) | 角色与多图一致性案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/filipugc/status/2131895813878198724) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10619b76/README.md) |
@@ -974,4 +1165,5 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 黑发人像改为小腿黑工纹身 | [@RockGrokAI](https://x.com/RockGrokAI) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
 | 8K 九宫格品牌识别系统 | [@azed_ai](https://x.com/azed_ai) | 角色与多图一致性案例，涉及 8K, 多图参考, SVG，完整提示词见原文。 | [原帖](https://x.com/azed_ai/status/2130711561324945765) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037) |
 | 《尖帽子的魔法工房》旧城双页漫画 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504052832096673) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56b80c8b/README.md) |
+| 凌晨两点的土豆与红色按钮 | [@argofowl](https://x.com/argofowl) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/argofowl/status/2130490555352432713) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-088e2484/README.md) |
 | 三联 Y2K 风时尚写真拼图 | [@john_my07](https://x.com/john_my07) | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

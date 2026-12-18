@@ -4,6 +4,30 @@
 
 🍌 **Try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts).
 
+### Four machine breakdowns
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg" alt="Four machine breakdowns" width="420">
+
+`8k` `multi-ref` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 highly complex machines: A top-down deconstruction where the full makeup of [SUBJECT] is broken into its component parts, each laid out at a size proportional to its true share of the whole, the complete breakdown forming the silhouette of [SHAPE] ::5
+Composition Logic: AI_INFER every real constituent of [SUBJECT] — major and trace — sized so visual area matches its actual proportion, dominant parts large and minor parts tiny, the quantities reading as an honest recipe ::5
+Composition: Proportional area layout, largest components anchoring, trace elements as specks, clean silhouette edge, generous margin ::3
+Material Physics: Real accurate appearance per component, consistent matte finish, soft shadows ::2
+Illumination: Flat overhead softbox, no glare ::2
+Typography: Tiny percentage labels beside each component ::2
+Render Stack: Proportional-breakdown flat-lay, ingredient deconstruction, composition-by-share collection, 8k ::1
+Negative: [equal-sized parts, wrong proportions, missing components, broken silhouette, overlap, tilt, hands] ::-1
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1548.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2133541721619468514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Flash and a flying cat
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="Flash and a flying cat" width="420">
@@ -268,6 +292,21 @@ By [@Juntaohello](https://x.com/Juntaohello) · Source [EvoLinkAI/Awesome-Nano-B
 
 By [@yuuu_lazylife](https://x.com/yuuu_lazylife) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-949.md) (CC-BY-4.0) · [Original post](https://x.com/yuuu_lazylife/status/2131694470395813957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### One-sided sunset light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg" alt="One-sided sunset light" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+golden hour, low sun on one side of his face
+```
+
+</details>
+
+By [@mentuur_x](https://x.com/mentuur_x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1482.md) (CC-BY-4.0) · [Original post](https://x.com/mentuur_x/status/2133472269779312722) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Count seven Turkish coffee cups and check their positions
 
 <img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions" width="420">
@@ -327,6 +366,21 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 </details>
 
 By [@aidaoboro](https://x.com/aidaoboro) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1139.md) (CC-BY-4.0) · [Original post](https://x.com/aidaoboro/status/2132445509595902308) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Rural walk home
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg" alt="Rural walk home" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+日本のアニメ調の女子高生二人が田舎の道を楽しそうに帰っているワンシーン
+```
+
+</details>
+
+By [@qoo_kantoku](https://x.com/qoo_kantoku) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1539.md) (CC-BY-4.0) · [Original post](https://x.com/qoo_kantoku/status/2133596411673620630) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Chang’an in 626
 
@@ -472,6 +526,21 @@ We need more time to deliberate on this issue.
 </details>
 
 By [@educate_ko](https://x.com/educate_ko) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-411-visualize-an-abstract-english-sentence.md) (CC-BY-4.0) · [Original post](https://x.com/educate_ko/status/2130812312722534403) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Burger cross section
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg" alt="Burger cross section" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Hamburger cut in half, black background, close up
+```
+
+</details>
+
+By [@Rakel076](https://x.com/Rakel076) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1533.md) (CC-BY-4.0) · [Original post](https://x.com/Rakel076/status/2133502506151854530) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Turquoise glass frog on white
 
@@ -686,6 +755,21 @@ By [@everaldoSRN](https://x.com/everaldoSRN) · Source [EvoLinkAI/Awesome-Nano-B
 </details>
 
 By [@wotanecopaw](https://x.com/wotanecopaw) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1305.md) (CC-BY-4.0) · [Original post](https://x.com/wotanecopaw/status/2132615344057725176) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Preserving line quality
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg" alt="Preserving line quality" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+添付のキャラクターシートのデザイン、描画タッチ、線の質感、デフォルメ比率をそのまま維持すること
+```
+
+</details>
+
+By [@nobtan_x25](https://x.com/nobtan_x25) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1528.md) (CC-BY-4.0) · [Original post](https://x.com/nobtan_x25/status/2133589655283183693) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Futuristic city inside a glass bottle (thinking levels)
 

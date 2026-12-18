@@ -1,6 +1,6 @@
 {
- "added": 30,
- "total": 849,
+ "added": 38,
+ "total": 887,
  "sources": {
   "magiccodelab": {
    "status": "ok",
@@ -20,11 +20,11 @@
   },
   "evolinkai": {
    "status": "ok",
-   "parsed": 213
+   "parsed": 246
   },
   "raphaelai": {
    "status": "ok",
-   "parsed": 245
+   "parsed": 274
   },
   "plykitai": {
    "status": "ok",
@@ -44,7 +44,7 @@
   },
   "beatapi": {
    "status": "ok",
-   "parsed": 157
+   "parsed": 151
   },
   "freebeatfit": {
    "status": "ok",
@@ -52,7 +52,7 @@
   },
   "evalcases": {
    "status": "ok",
-   "parsed": 54
+   "parsed": 56
   },
   "kibovrwa": {
    "status": "ok",
