@@ -122,6 +122,23 @@ Photorealistic adult East Asian woman, collegiate outfit breakdown board, beige 
 
 By [@Rakel076](https://x.com/Rakel076) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1390.md) (CC-BY-4.0) · [Original post](https://x.com/Rakel076/status/2133140147319324682) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A 45-degree lean
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="A 45-degree lean" width="420">
+
+`layers`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2133839181575291290) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare two models on a potato still life
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg" alt="Compare two models on a potato still life" width="420">
@@ -138,6 +155,23 @@ half a potato in a glass beaker of water on pitch black, harsh left light, an up
 </details>
 
 By [@argofowl](https://x.com/argofowl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-490-compare-two-models-on-a-potato-still-life.md) (CC-BY-4.0) · [Original post](https://x.com/argofowl/status/2130490543255998889) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### History from coordinates
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg" alt="History from coordinates" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
+```
+
+</details>
+
+By [@albertocardenas](https://x.com/albertocardenas) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md) (CC-BY-4.0) · [Original post](https://x.com/albertocardenas/status/2131468368284709149) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Check hands holding two cups while pouring a third
 
@@ -382,6 +416,21 @@ By [@aidaoboro](https://x.com/aidaoboro) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 By [@qoo_kantoku](https://x.com/qoo_kantoku) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1539.md) (CC-BY-4.0) · [Original post](https://x.com/qoo_kantoku/status/2133596411673620630) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Slide film by the pool
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg" alt="Slide film by the pool" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Wide cinemascope shot from a low angle at the edge of a sunlit hotel outdoor swimming pool in the afternoon: four Korean women in their early twenties with fair skin and slender, long-limbed model figures hit a synchronized choreography pose in a diagonal line along the pool's edge, arms snapping up together, hips cocked, one turning her head to the lens with a sly smile. Natural dance anatomy, elbows and knees bending naturally. Coordinated Y2K stage styling in baby blue, silver and white: cropped halter tops, low-rise pleated mini skirts, sheer iridescent cover-up shirts, rhinestone belts, tinted rimless sunglasses, butterfly clips, platform sandals. Turquoise water throws dancing caustic reflections onto their skin; striped loungers, a diving board, pastel tiles, palm shadows and a white modernist hotel behind. Bright sun from camera left as a three-quarter key on their faces, the white pool deck bouncing fill. Palette of 60% turquoise and aqua, 30% sun-bleached white and pastel, 10% hot pink and silver. The image has the emulsion character of Super 8 Kodak Ektachrome reversal film: pronounced organic grain across the whole image, rich saturated slide-film color with deep blues and warm skin, contrasty tones, slightly soft focus. Shot through a heavy diffusion filter like a 1980s music video: bright highlights, skin and the white walls bloom softly into a gentle white glow, giving the whole picture a soft, dreamy sheen. The scene fills the whole wide picture edge to edge. A Super 8 film image from a high-budget Y2K-era K-pop music video, rule of thirds.
+```
+
+</details>
+
+By [@ChordRacer](https://github.com/ChordRacer) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1583.md) (CC-BY-4.0) · [Original post](https://github.com/ChordRacer/kpop-mv-director-skills) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Chang’an in 626
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0c92c50f-154307.jpg" alt="Chang’an in 626" width="420">
@@ -512,6 +561,33 @@ A minimalist composition featuring a single, delicate red maple leaf positioned 
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#5-minimalist-negative-space-design) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-54) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Gold on cracked plaster
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif" alt="Gold on cracked plaster" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Mixed-media relief still life, tall 9:16 vertical, extreme macro crop on a luxurious texture-art panel. Full bleed, no text, no frame, no border.
+
+BACKGROUND split by a soft diagonal: left half crushed gold-leaf mosaic in hammered platelets with dark craquelure cracks, glossy and metallic. Right half thick white-grey gesso plaster cracked into overlapping shards, matte.
+
+PINE: a frosted spruce bough sweeps diagonally across the frame, needle sprays dense and heavy with thick crystalline sugar frost, tips dusted with gold, cropped by the edges.
+
+BAUBLES: four satin gold spheres and two silver glitter spheres nestle among the needles.
+
+SQUIRREL: a needle-felted grey squirrel sits lower right on the bough, paws gripping a needle cluster, a huge plumed silver-grey tail curling behind, carved fur grooves, glossy black bead eye, cream muzzle.
+
+LIGHT: soft light from the upper left, glossy highlights on metal, grey shadows in the plaster cracks.
+
+PALETTE: molten gold, silver, ivory, pale grey.
+```
+
+</details>
+
+By [@churvikv](https://x.com/churvikv) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1645.md) (CC-BY-4.0) · [Original post](https://x.com/churvikv/status/2133880209501806894) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Visualize an abstract English sentence
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg" alt="Visualize an abstract English sentence" width="420">
@@ -631,21 +707,6 @@ Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
 </details>
 
 By [@doodlestein](https://x.com/doodlestein) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1082.md) (CC-BY-4.0) · [Original post](https://x.com/doodlestein/status/2131894050793853298) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### History from coordinates
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg" alt="History from coordinates" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
-```
-
-</details>
-
-By [@albertocardenas](https://x.com/albertocardenas) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md) (CC-BY-4.0) · [Original post](https://x.com/albertocardenas/status/2131468368284709149) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Switch off one lantern
 
@@ -770,6 +831,72 @@ By [@wotanecopaw](https://x.com/wotanecopaw) · Source [EvoLinkAI/Awesome-Nano-B
 </details>
 
 By [@nobtan_x25](https://x.com/nobtan_x25) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1528.md) (CC-BY-4.0) · [Original post](https://x.com/nobtan_x25/status/2133589655283183693) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Flash on nail gems
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg" alt="Flash on nail gems" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+主体： 一位明确成年的25岁东亚女性，真实自然的精致鹅蛋脸，面部骨骼比例协调，柔和下颌线，饱满但不过分夸张的面颊，细直自然的鼻梁，微圆鼻尖，深棕色杏眼，清晰自然的睫毛，略微湿润的眼眸。皮肤白皙偏冷粉调，保留真实毛孔、细微肤色差异、自然鼻尖高光和眼下淡淡阴影。嘴唇为自然饱满的豆沙玫瑰粉色，轻微水光感，唇纹清晰，不做夸张丰唇。
+
+发型： 深巧克力棕色长直发，带少量自然弯曲，发根蓬松，头顶有轻微凌乱感。大量细长、真实且不规则的发丝从额头垂落，斜向穿过眉毛、眼睛、鼻梁和脸颊，部分发丝轻轻搭在嘴唇附近。头发自然散落在双肩与胸前，不使用刻意整齐的刘海，不出现假发质感。
+
+服装： 低饱和浅摩卡灰褐色柔软针织短袖上衣，细腻弹力棉质面料，领口略宽，一侧自然滑落至肩头，露出肩部与锁骨上方少量肌肤。衣服有真实织物纹理、轻微褶皱和自然贴合感，不添加复杂装饰。
+
+动作： 人物身体略微前倾，靠近手机镜头。手部抬至脸部，修长手指自然弯曲，轻轻遮住嘴唇、鼻尖或托住面颊，手指姿态符合真实人体结构。指甲为中等偏长的椭圆杏仁形，半透明裸粉色底色，细窄乳白色法式指尖，分布少量银色细钻和微小反光饰品，指甲与手指保持真实比例。
+
+表情： 深夜独处时略带倦意的慵懒表情，眼皮自然放松，目光轻微迷离，可直视镜头、低眸、侧望或半眯眼。嘴唇自然放松，面部不刻意摆拍，不做夸张笑容。
+
+场景： 普通现代卧室或私人起居室，深灰米色墙面，局部可见模糊家具轮廓，夜晚室内环境光非常微弱。画面只出现一名成年女性，无其他人物、无杂物、无文字。
+
+光线： 手机近距离直闪摄影，冷白闪光直接照亮脸部、手指、美甲和肩膀。脸部局部高光略强，鼻尖、眼眶和指甲水钻出现真实反射，面部与颈部存在自然明暗过渡。背景保持明显暗沉，色彩以冷灰、摩卡棕、深棕黑为主，不使用影棚柔光或强烈电影轮廓光。
+
+镜头： 9:16竖版，手机前置自拍视觉，约24–28mm等效广角，近距离拍摄，轻微透视感，面部占据画面主要面积，头发或手部可自然延伸至画面边缘。构图略有不完美的随手抓拍感，人物脸部与美甲是视觉焦点，背景轻微虚化。
+
+风格： 超写实真人摄影，深夜手机闪光直出，真实RAW照片质感，微弱数字噪点，轻微颗粒，低饱和冷灰色调，非商业精修，真实发丝层次，真实手部骨骼结构，真实皮肤与织物细节，生活感、亲密感、慵懒感。
+
+负面约束： 禁止动漫、CGI、3D渲染、塑料皮肤、过度磨皮、过度美白、夸张大眼、畸形五官、异常手指、多余手指、手指融合、指甲数量错误、发丝融入皮肤、假发质感、夸张笑容、影棚布光、过度锐化、复杂背景、其他人物、拼图、边框、文字、Logo、水印。
+```
+
+</details>
+
+By [@Rakel076](https://x.com/Rakel076) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1624.md) (CC-BY-4.0) · [Original post](https://x.com/Rakel076/status/2133864918738723196) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Oak panels on unfinished stairs
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg" alt="Oak panels on unfinished stairs" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+基于图2（楼梯毛坯施工现场实拍图）进行超高清、真实现场实拍质感的室内装修效果改造，木饰面材质严格采用图1的浅米色橡木竖纹板样板：
+
+1. 左侧楼梯护墙板排版与纹路：
+将图2左侧楼梯下方原本带红字的基层板区域，整体替换为图1同款浅米色木纹饰面板。按1.2米×2.4米规格板材满高1.2米铺装，中间不设横向拼缝；板材拼接采用顺应楼梯坡度的斜向拼缝排版（在底部平转斜折角处设一道斜缝，斜段中上部设一道自然板缝），底边按踏步级差整齐切割收口；板材表面的木纹方向必须保持严格竖向直纹（自上而下顺直延伸），完整保留图1的浅橡木色与细腻竖向木纹毛孔质感。
+
+2. 转角包覆与弧形收口：
+将原图护墙板顶部外露的深色金属凹槽折边以及楼梯顶端右侧的竖向转角柱面，全部包覆铺贴同款浅米色竖纹木饰面。护墙板所有外阳角、平段与斜段的顶部收边及转折交界处，统一采用圆润流畅的同色弧形木质线条进行收口。
+
+3. 饰面以上墙面：
+将护墙板以上的所有裸露水泥灰墙面、右上方黄色保温棉区域、顶部横梁侧面以及二层平台墙面，全部涂饰为干净平整的哑光白色乳胶漆墙面。
+
+4. 地面与楼梯踏步：
+将底部沙土地面以及全部裸露水泥楼梯踏步、踢面，更换为整齐铺贴的浅灰色哑光仿水磨石地砖，带有细腻真实的碎石颗粒斑点与精致细砖缝；底部平台采用大规格方砖通铺，每级踏步分块排版自然，踏步前端边缘带有细微防滑拉槽纹理。
+
+5. 右侧楼梯栏杆扶手：
+将楼梯右侧原本带红白漆痕的临时钢管护栏，替换为全新安装的米白色烤漆不锈钢楼梯栏杆扶手。采用顺滑的哑光米白圆管面管，搭配纤细竖向立柱（立柱底端带圆形金属法兰底座，稳固固定在踏步右侧边缘）以及顺着楼梯坡度平行延伸的简洁横向细圆管护栏。
+
+6. 现场保留与高清实拍质感：
+完全保持图2的拍摄机位、楼梯透视比例、右侧窗户、上方蓝色塑料桶及整体自然采光方向不变。呈现像手机现场实拍一样的高清锐利画质：右侧窗户进来的自然日光在仿水磨石踏步上投射出栏杆的细腻阴影，木纹毛孔、水磨石颗粒与砖缝、米白不锈钢轻微缎面反光及哑光白墙漆质感均真实自然，无任何3D渲染感或CG塑料感。
+```
+
+</details>
+
+By [@yuzheng132323](https://x.com/yuzheng132323) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1594.md) (CC-BY-4.0) · [Original post](https://x.com/yuzheng132323/status/2133699007729811888) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Futuristic city inside a glass bottle (thinking levels)
 

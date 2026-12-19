@@ -899,6 +899,21 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#dewy-dragonfly-macro) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Amber studio light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg" alt="Amber studio light" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Young woman portrait in warm amber studio light, honey-toned glowing skin, freckles, green eyes, soft shadows, beige seamless background, calm confident expression, hyperrealistic skin detail, 85mm lens, magazine quality --ar 4:5
+```
+
+</details>
+
+作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1623.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2133865041342710183) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 晨露微距昆虫摄影 JSON 模板（2×2）
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg" alt="晨露微距昆虫摄影 JSON 模板（2×2）" width="420">

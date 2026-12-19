@@ -924,6 +924,31 @@ Tight close-up of him sitting alone at a kitchen table after midnight, looking s
 
 作者 [@ozansihay](https://x.com/ozansihay) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-four-models-using-one-identity-reference-c101.md) (CC-BY-4.0) · [原帖](https://x.com/ozansihay/status/2130337478460469424) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Seated beach pose
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg" alt="Seated beach pose" width="420">
+
+`图层`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an ultra-realistic photograph of a beautiful 25-year-old woman using the uploaded reference image. Preserve her exact facial identity, fair skin, blue-grey eyes, rosy lips, and medium-brown hair styled in a loose, messy low bun with gentle windblown strands.
+
+She is wearing a pastel sky-blue fitted athletic tank top layered over a navy sports bra, high-waisted navy athletic shorts, a delicate gold necklace, and a black smartwatch.
+
+She is sitting sideways on the sandy beach with both legs extended diagonally across the sand, slightly separated from each other. She supports herself with one hand behind her while turning her upper body and looking back over her shoulder toward the camera with a confident smile. Her other hand rests naturally on her thigh.
+
+Both bare feet are fully visible at the lower side of the composition, resting naturally against the sand with relaxed toes. Neither foot overlaps the other.
+
+Capture her entire body from a slightly elevated three-quarter side angle. Textured beige sand, subtle footprints, realistic skin texture, detailed hair strands, natural fabric wrinkles, soft diffused daylight, authentic smartphone photography, realistic proportions, vertical 3:4 aspect ratio. No cropped feet or limbs.
+```
+
+</details>
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1651.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2133918086462083287) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Ballet in a worn room
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg" alt="Ballet in a worn room" width="420">
@@ -1140,6 +1165,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
+| 午饭后围坐沙发喝茶 | [@Faeiz4Ai](https://x.com/Faeiz4Ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Faeiz4Ai/status/2131723571831447781) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f075c89/README.md) |
 | Kingdom Hearts character model sheets for Roxas, Xion and Lea | [@tttbone95](https://x.com/tttbone95) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/tttbone95/status/2132569548616339787) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kingdom-hearts-character-model-sheets.md) |
 | 东京复古喫茶店的奶油苏打人像 | [@halukik_0520](https://x.com/halukik_0520) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/halukik_0520/status/2130448042172289220) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-85b2bb91/README.md) |
 | 海滩上与白马的俯拍自拍 | [@filipugc](https://x.com/filipugc) | 角色与多图一致性案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/filipugc/status/2131189401749459095) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-16b99e3a/README.md) |
@@ -1148,6 +1174,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 曼哈顿上空的蓝鲸（模型对照） | [@0xileri](https://x.com/0xileri) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/0xileri/status/2132122231438458925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0a2a0ab7/README.md) |
+| 停在麦当劳停车场的企业号星舰 | [@michaelrabone](https://x.com/michaelrabone) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/michaelrabone/status/2132838120299315574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4a77691/README.md) |
 | 月光试衣间里的飞蛾裁缝 | [@Diplomeme](https://x.com/Diplomeme) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Diplomeme/status/2131321772717006900) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8a1f1845/README.md) |
 | 角色终极机甲进化双人海报 | @edizkan_ | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | Black werewolf crouching on white ground | [@asakouhinomu](https://x.com/asakouhinomu) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/asakouhinomu/status/2132069104798531863) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/black-werewolf-crouching-on-white-ground.md) |
@@ -1156,6 +1183,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 将镜头绕微缩模型旋转 180° 看背面 | @halshin (hal-shin) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
 | 提基灯笼照亮的火山墓园 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130975461794517094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-733450e1/README.md) |
 | 镜面房间里的碎蓝椅（模型对照） | [@argofowl](https://x.com/argofowl) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/argofowl/status/2130490559324442892) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a4d24bc0/README.md) |
+| Nano Banana3で生成したプロレス技のイラスト置いときます。 | [@PINE_CONE0225](https://x.com/PINE_CONE0225) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/PINE_CONE0225/status/2130462252696519023) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pine-cone0225-nano-banana-3-519023.md) |
 | 五帧电影感日落人像组图 | [@harboriis](https://x.com/harboriis) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
 | 八十年代街机厅里的小狗装角色 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130982004640342094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8571f043/README.md) |
 | 夜色下的威尼斯图书馆 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130979978086916595) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cf18c29e/README.md) |

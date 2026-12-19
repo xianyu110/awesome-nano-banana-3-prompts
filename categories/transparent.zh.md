@@ -504,6 +504,28 @@ n=6
 
 作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-840.md) (CC-BY-4.0) · [原帖](https://x.com/DeepBlueX0/status/2131629480842256480) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Animated pet stickers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif" alt="Animated pet stickers" width="420">
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+添付した写真をもとに、温かみのある手描きのメッセージスタンプ 4 種を、純白背景の 2 列× 2 行に十分な余白をあけて均等配置で生成して（背景装飾・落ち影・メッセージ以外の文字やロゴは不可）。
+■ キャラクター・目の表現
+元の画像の毛色・模様・耳・顔立ちを忠実に反映し、頭が大きく手足が短い丸みのあるコンパクトなシルエットにミニマルにデフォルメする。目は元の写真に近い自然な動物本来の構造・配置・目つきを維持する（アニメ風の大きな瞳、過剰なハイライト、長いまつ毛、強調された二重や白目は禁止）。
+■ 線画・塗り・陰影
+ダークブラウンやチャコールグレーの滑らかな曲線で、輪郭線は最小限に抑える。毛並みの細線、ハッチング、シワ、関節の補助線は描かない。彩度をやや抑えた温かみのあるマットなベタ塗りを主体に、同系色の2〜3段階の柔らかな陰影（頬や顎の下、お腹、手足の付け根に淡い影、頭頂部や背中に明るい色面）を加える。影の境界は線で囲まず手描き風にぼかし、強いコントラストや光沢は避ける。
+■ 内容・ポーズ・文字
+挨拶・感謝・返事・共感・応援・喜び・驚き・気遣いなどから、日常会話で使いやすい短い日本語の一言を毎回ランダムに4種類（重複なし）選ぶ。
+言葉の意味と感情に合わせ、 4 種すべて異なる表情・ポーズ・耳や尻尾の動きを描き、必要に応じて小さな漫画的演出を加える。文字はイラストのタッチと統一した丸みのある柔らかな手書き文字とし、ポーズに合わせて大きさや配置を調整する。
+```
+
+</details>
+
+作者 [@googlejapan](https://x.com/googlejapan) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1616.md) (CC-BY-4.0) · [原帖](https://x.com/googlejapan/status/2133804456743420173) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Rainy price signs
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg" alt="Rainy price signs" width="420">

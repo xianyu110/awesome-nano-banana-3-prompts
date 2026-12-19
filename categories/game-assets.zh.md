@@ -214,6 +214,27 @@ Separa este paisaje con Nano Banana 3 en cinco capas para un juego 2D. De atrás
 
 作者 [@dbanegasl](https://github.com/dbanegasl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1096.md) (CC-BY-4.0) · [原帖](https://github.com/dbanegasl/banegasdev-viento-de-papel) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 27 prompts and a wind chime demo
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif" alt="27 prompts and a wind chime demo" width="420">
+
+`透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+请编辑第一张附件中的立绘局部，用于 Live2D 分层。保持这张裁片的画幅比例、原位置、大小和四周留白，不重新居中、不镜像、不放大铺满。若有第二张图，只用它辨认部位和遮挡。
+
+只取【画面侧、部件名、起止位置】。以【两个能复核的边界特征】确认目标，保留其间所有原有线条、留空和渐变。只在【被哪片遮住的边】延续【需要露出的长度或范围】，隐藏边不新加描边。去除【容易混入的邻件】。
+
+保留原图可见部分的线宽、颜色和光向，只补必要的隐藏边。只输出这一个部件，其他区域透明，优先 RGBA PNG。若无法输出透明通道，则用与目标颜色明显不同的均匀纯色底，不画棋盘格、文字、位置标记或阴影背景。
+```
+
+</details>
+
+作者 [@Suciko](https://github.com/Suciko) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1552.md) (CC-BY-4.0) · [原帖](https://github.com/Suciko/live2d-motion-workflow) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Underwater shop UI kit
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif" alt="Underwater shop UI kit" width="420">

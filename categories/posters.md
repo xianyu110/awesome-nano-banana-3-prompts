@@ -899,6 +899,21 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#dewy-dragonfly-macro) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Amber studio light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg" alt="Amber studio light" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Young woman portrait in warm amber studio light, honey-toned glowing skin, freckles, green eyes, soft shadows, beige seamless background, calm confident expression, hyperrealistic skin detail, 85mm lens, magazine quality --ar 4:5
+```
+
+</details>
+
+By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1623.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2133865041342710183) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Macro creature grid
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg" alt="Macro creature grid" width="420">

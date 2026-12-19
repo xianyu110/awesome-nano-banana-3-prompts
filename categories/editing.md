@@ -984,6 +984,37 @@ Place the website UI from the second uploaded photo accurately onto the computer
 
 By [Tanzim](https://x.com/tanzim31) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#website-screen-mockup-and-desk-environment-replacement) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Royal purple editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg" alt="Royal purple editorial" width="420">
+
+`8k`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an 8K ultra-photorealistic cinematic fashion portrait of the SAME PERSON from the reference image. Preserve the exact facial identity, facial structure, hairstyle, beard, skin tone, and natural skin texture. Do not beautify or modify the face.
+
+Outfit: A luxurious deep-purple tailored overcoat with rich velvet-like fabric texture, matching purple formal shirt slightly unbuttoned at the collar, and matching purple tailored trousers. Black premium sunglasses, elegant silver chain necklace, and luxury metallic wristwatch.
+
+Pose: Standing confidently with one hand inside the trouser pocket and the other hand firmly holding the coat's lapel. Slightly leaning towards the camera. Head tilted slightly downward, looking directly through sunglasses with a calm, powerful expression.
+
+Environment: An exclusive purple-themed luxury interior with elegant architectural details, warm golden decorative lighting, a sophisticated metallic horse sculpture in the background, and a luxurious marble counter.
+
+Lighting: Dramatic cinematic violet lighting, soft overhead spotlight, subtle golden highlights, realistic shadows, beautiful purple reflections on the clothing, and shallow depth of field.
+
+Camera: Full-body luxury fashion photography, slightly low camera angle, 85mm portrait lens, professional editorial composition.
+
+Quality: 8K UHD, hyper-realistic facial details, realistic hands, premium fabric textures, cinematic colour grading, luxury magazine aesthetic.
+
+Important: Maintain the original person's exact identity. No face alteration, no extra fingers, no distorted hands, no additional people, no text, no watermark.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133982443141251157) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Black suit in monochrome
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg" alt="Black suit in monochrome" width="420">
@@ -1218,6 +1249,21 @@ Place this exact sneaker on a rain-wet city sidewalk at night, colorful shop-sig
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-sneaker-night-street) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Orange suit under marble
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg" alt="Orange suit under marble" width="420">
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+photorealistic portrait of one adult man in a burnt-orange suit under a marble archway, golden light, editorial fashion, no jewellery.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1601.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2133912795267625193) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Full-Body Street-Style OOTD Outfit & Accessories Transfer
 
@@ -1826,6 +1872,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Night Mooring by Maple Bridge with an ink landscape | @lingo24 | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/lingo24/status/2130208158769660191) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/maple-bridge.md) |
 | Mask-bounded keyboard swap vs. a "keep" clause | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | Precision editing & masks case using mask - see the original for the full prompt. | [Original post](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-39) |
 | Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | Precision editing & masks case using text-render - see the original for the full prompt. | [Original post](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
+| 腕表换钛灰表壳与 04:20 指针 | [@kimmonismus](https://x.com/kimmonismus) | Precision editing & masks case using hex-lock - see the original for the full prompt. | [Original post](https://x.com/kimmonismus/status/2130349132070125705) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md) |
 | Seattle Sasquatch logo, two-turn chat edit | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Precision editing & masks case using mask, svg, text-render - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-28) |
 | High-CTR Tech YouTube Thumbnail | @halshin (hal-shin) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/03-youtube-thumbnail-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-03-youtube-thumbnail.md) |
 | Shanghai skyline in a photo and a miniature painting | @jixinzi | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/jixinzi/status/2130537025724142051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |

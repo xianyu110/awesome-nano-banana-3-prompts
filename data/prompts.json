@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-18",
- "count": 887,
+ "updated_at": "2026-12-19",
+ "count": 920,
  "sources": [
   {
    "id": "magiccodelab",
@@ -156,7 +156,7 @@
   },
   "evalcases": {
    "full": 0,
-   "link-only": 48
+   "link-only": 50
   },
   "xianzhi2023": {
    "full": 75,
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 246,
+   "full": 270,
    "link-only": 0
   },
   "magiccodelab": {
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 59
+   "link-only": 66
   },
   "neshath": {
    "full": 0,
@@ -7415,6 +7415,8 @@
    "keys": [
     "fp:1e32f8d52f6d7499",
     "src:https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/four-negative-space-editorial-silhouettes.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5631a959/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f4ff14b3/README.md",
     "x:2130524590753648762"
    ],
    "mode": "link-only",
@@ -7440,7 +7442,16 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5631a959/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f4ff14b3/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -22730,6 +22741,7 @@
    "added_at": "2026-12-11",
    "keys": [
     "fp:6ba757f4eef9fe3d",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-46e51886/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0039",
     "x:2130639669029413253"
    ],
@@ -22749,12 +22761,19 @@
    "title_zh": "雨夜油纸伞下的古装人像",
    "original_url": "https://x.com/Goodmanprotocol/status/2130639669029413253",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-46e51886/README.md"
+    }
+   ],
    "image": null
   },
   {
@@ -24706,6 +24725,8 @@
     "fp:078887f6ce635cfa",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1479.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-825.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-467861d2/README.md",
+    "x:2131246077324005687",
     "x:2131468368284709149",
     "x:2133599673596231706"
    ],
@@ -24722,18 +24743,25 @@
     "url": "https://x.com/albertocardenas"
    },
    "title": "History from coordinates",
-   "title_zh": null,
+   "title_zh": "公元 33 年的耶路撒冷受难场景",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/albertocardenas/status/2131468368284709149",
    "category": "other",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-12",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/183084bf-709149.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-467861d2/README.md"
+    }
+   ]
   },
   {
    "id": "cd427e9a00",
@@ -27037,6 +27065,7 @@
    "keys": [
     "fp:ee7cdd38fc5ee7d6",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1091.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8e30678e/README.md",
     "x:2132170853156868172"
    ],
    "mode": "full",
@@ -27052,18 +27081,25 @@
     "url": "https://x.com/Goodmanprotocol"
    },
    "title": "Fisheye ski shot",
-   "title_zh": null,
+   "title_zh": "阿尔卑斯雪道鱼眼滑雪人像",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Goodmanprotocol/status/2132170853156868172",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-14",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8e30678e/README.md"
+    }
+   ]
   },
   {
    "id": "69daf28e8b",
@@ -30999,6 +31035,10 @@
     "fp:54fb762ea46c6b9e",
     "fp:c8239f993f815701",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1410.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1e35294f/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5fd25b61/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a339e093/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b756874d/README.md",
     "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/brand-embossed-foil-mockups-nano-banana-3.md",
     "x:2133324405975449865"
    ],
@@ -31015,12 +31055,13 @@
     "url": "https://x.com/AmirMushich"
    },
    "title": "Foil-stamped logo macro",
-   "title_zh": null,
+   "title_zh": "酒红压纹上的金色双 C 徽章",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/AmirMushich/status/2133324405975449865",
    "category": "svg-typography",
    "capabilities": [
+    "hex-lock",
     "layers",
     "text-render"
    ],
@@ -31033,6 +31074,22 @@
     {
      "source": "evalcases",
      "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/brand-embossed-foil-mockups-nano-banana-3.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1e35294f/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5fd25b61/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a339e093/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b756874d/README.md"
     }
    ]
   },
@@ -32645,6 +32702,1147 @@
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg",
+   "also_in": []
+  },
+  {
+   "id": "1314ba0629",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:079f14318f23be28",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1599.md",
+    "x:2133928016560734330"
+   ],
+   "mode": "full",
+   "prompt": "style lock: semirealism. \nA beautiful stunning female alien-human hybrid, 50% human and 50% Anura (webbed appendages, small fins, slick or slimy greenish-teal skin, dressed in a very stylish flowing opaque brightly colored outfit (not revealing of her chest or below the waist), pictured at a spaceport on her home world (a clean stylish place on a very wet swampy world, fair weather, green sky with a few clouds and two suns from a binary star (one bluish and one yellowish).",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1599.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Alaryn_Heart",
+    "url": "https://x.com/Alaryn_Heart"
+   },
+   "title": "An alien diplomat",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Alaryn_Heart/status/2133928016560734330",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg",
+   "also_in": []
+  },
+  {
+   "id": "15fad36c71",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:62aca85b9d7e5bfa",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f075c89/README.md",
+    "x:2131723571831447781"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f075c89/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@Faeiz4Ai",
+    "url": "https://x.com/Faeiz4Ai"
+   },
+   "title": "午饭后围坐沙发喝茶",
+   "title_zh": "午饭后围坐沙发喝茶",
+   "original_url": "https://x.com/Faeiz4Ai/status/2131723571831447781",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "2c242ccc50",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:3e17b521bac63a28",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f31eeca/README.md",
+    "x:2132777709101277624"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f31eeca/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@michaelrabone",
+    "url": "https://x.com/michaelrabone"
+   },
+   "title": "《敦刻尔克》浮世绘复古海报",
+   "title_zh": "《敦刻尔克》浮世绘复古海报",
+   "original_url": "https://x.com/michaelrabone/status/2132777709101277624",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "3015b5615c",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:53aff460548eb682",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1664.md",
+    "x:2133973599451267549"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, sitting gracefully against a textured stone wall inside a dimly illuminated Mediterranean villa. The atmosphere evokes mysterious femininity, sensual elegance, romantic solitude, and the timeless sophistication of luxury European couture editorials. The image must resemble an authentic analog photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous sun-kissed caramel-olive skin, sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full rose-brown lips. Her makeup features subtle bronze eyeshadow, delicate eyeliner, warm terracotta blush, and glossy nude lipstick. Her eyes are gently closed, with her chin raised toward the sunlight, conveying peaceful introspection. Preserve realistic skin pores and natural anatomical contours.\n\nHair: Her thick, glossy dark espresso-brown hair is gathered into an effortlessly romantic messy low bun. Delicate loose curls and softly tousled tendrils frame her cheeks, temples, and neck.\n\nOutfit and Accessories: She wears an exquisite deep burgundy velvet gown featuring a dramatically open back, softly draped off-the-shoulder sleeves, and luxurious flowing fabric gathered around her waist and legs. Rich wine-red reflections emphasize the velvet’s intricate texture and sculptural folds. Oversized textured gold hoop earrings, stacked sculptural gold bangles, and a delicate gold anklet complete her regal appearance.\n\nPose and Composition: Captured from a rear three-quarter angle, she sits against the wall with one knee elegantly raised beneath the flowing gown. Her head tilts backward, shoulders relaxed, and one arm rests naturally across her lap. The composition emphasizes her graceful silhouette and cascading velvet drapery.\n\nEnvironment and Photography: Warm textured sandstone walls, dramatic foliage shadows, and a secluded architectural setting. Intense directional golden-hour sunlight creates luminous bronze highlights, deep chocolate shadows, and rich burgundy reflections. Cinematic chiaroscuro, subtle 35mm film grain, realistic velvet textures, and atmospheric depth. Shot on Kodak Portra 800 with an 85mm portrait lens at f/1.8. Vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1664.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Villa stone wall",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133973599451267549",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg",
+   "also_in": []
+  },
+  {
+   "id": "3c5f5db34f",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:c3518abe2f63cbde",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1601.md",
+    "x:2133912795267625193"
+   ],
+   "mode": "full",
+   "prompt": "photorealistic portrait of one adult man in a burnt-orange suit under a marble archway, golden light, editorial fashion, no jewellery.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1601.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@createwithabs",
+    "url": "https://x.com/createwithabs"
+   },
+   "title": "Orange suit under marble",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/createwithabs/status/2133912795267625193",
+   "category": "editing",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg",
+   "also_in": []
+  },
+  {
+   "id": "410c21e2d1",
+   "added_at": "2026-12-19",
+   "keys": [
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-195352.md",
+    "x:2130556663946195352"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-195352.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@AiPrison",
+    "url": "https://x.com/AiPrison"
+   },
+   "title": "Nano Banana 3 雑居房的な感じ https://t.co/jYhsYjRxrc",
+   "title_zh": null,
+   "original_url": "https://x.com/AiPrison/status/2130556663946195352",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "4e0697eb08",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:a87e1a71268e2153",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1639.md",
+    "x:2133904973305905217"
+   ],
+   "mode": "full",
+   "prompt": "Camera, lighting and aesthetics: \nFull-body vertical fashion photograph captured using 85–200mm telephoto lens at eye level, creating a shallow depth of field and heavy background bokeh. Soft, diffused overcast natural daylight with even, flattering illumination and no harsh shadows. High-resolution editorial royal photojournalism aesthetic with crisp focus on the subject, rich color saturation, and striking contrast between the deep fuchsia ensemble and the muted autumn backdrop. Noticeable negative space (clearance) between mid-ground where subject is located, and foreground where camera is located.\n\nSetting: \nAn outdoor paved stone courtyard during autumn. In the blurred background are trees with green, golden, and rust-colored foliage, a pitched terracotta roof, and a crowd of spectators gathered behind dark barriers on the left. A partial figure wearing a blue checkered suit is barely visible at the far right edge of frame.\n\nSubject and attire: \nA female supermodel is created from exact facial identity, facial geometry, hair and makeup provided in reference image. She wears a figure-hugging outfit consisting of a tailored, deep fuchsia wool-crepe skirt suit featuring a collarless round neckline, long sleeves, fitted bodice with six dark tonal front buttons, subtle horizontal chest seaming, and a pleated peplum flared waist. Paired with a matching coloured above-knee box-pleated A-line skirt with natural flow, opaque matte black opaque tights, and black suede pointy-toe stiletto pumps with long hesls. She carries a small, structured glossy black rectangular clutch.\n\nSubject's pose:\n- Head, hair & body pose:\nThe subject faces the camera and is walking forward from a lower mid-ground position, along a pavement with her torso facing camera, shoulders squared to the lens. While her head is turned toward the viewer's right in a bright, open-mouthed smile with crinkled eyes.\n\n- Left arm and hand pose: \nHer left arm is raised with the elbow bent outward to the viewer's right. Her left hand is lifted beside her temple with fingers gently curved and relaxed in a graceful hair-adjusting gesture, prominently displaying a dark gemstone engagement ring.\n\n- Right arm and hand pose: \nHer right arm extends downward along her side with a slight natural bend at the elbow. Her right hand holds a small black leather clutch by its top/side against her upper thigh, fingers lightly curled around the edge.\n\n- Left leg and foot pose: \nHer left leg (viewer's right) is bent at the knee and crosses slightly medially behind the right calf in mid-stride, with the black pump lifted slightly off the ground.\n\n- Right leg and foot pose: \nHer right leg (viewer's left) is straight and weight-bearing, immediately in front of left leg, strutting forward on the paved walkway with the foot planted firmly and pointing toward the camera.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1639.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@asheem01",
+    "url": "https://x.com/asheem01"
+   },
+   "title": "Front-facing suit pose",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/asheem01/status/2133904973305905217",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg",
+   "also_in": []
+  },
+  {
+   "id": "548f8a3267",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:dbbe5d272020f732",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1646.md",
+    "x:2133927633041924427"
+   ],
+   "mode": "full",
+   "prompt": "Generate a brand-new photorealistic 9:16 vertical social media photograph from text only. Do not use or recreate any reference photograph or real person's identity.\n\nThe subject is a fictional 25-year-old adult Japanese woman enjoying a playful moment inside her apartment.\n\nShe has long, dark brown straight hair and thin, slightly messy see-through bangs. Several loose hair strands naturally cross her forehead and frame her cheeks.\n\nHer eyes are comfortably closed, while her soft rose-pink glossy lips are gently puckered into a playful kissing expression. Preserve realistic lip anatomy, fine vertical texture, natural highlights, and believable facial muscle movement.\n\nHer facial structure is softly rounded and naturally proportioned, with realistic cheek volume, subtle skin pores, and warm skin undertones.\n\nShe wears an ivory-white thin-strap camisole with delicate lace edging. Maintain realistic fabric folds, stitching, gravity, and natural contact with the body.\n\nCompose the photograph as a close-range upper-body smartphone selfie. Position the camera slightly above her eye level, making her face the primary subject.\n\nUse relatively direct frontal illumination with soft edges and natural reflections on her nose and lips.\n\nKeep the background a subtly darkened Japanese home interior, preserving a believable sense of everyday life.\n\nPrioritize realistic smartphone photography over studio portrait aesthetics. Include slight photographic noise, natural hair irregularities, and realistic skin detail.\n\nDo not include exaggerated facial proportions, artificial skin smoothing, text, application controls, or watermarks.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1646.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Live_life_style",
+    "url": "https://x.com/Live_life_style"
+   },
+   "title": "Four phone portraits",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Live_life_style/status/2133927633041924427",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg",
+   "also_in": []
+  },
+  {
+   "id": "550e56312c",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:1e1080dfb3fdde18",
+    "fp:b26fb28724f00957",
+    "fp:e30391f611d81137",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4409ed78/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-dffe0ff2/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md",
+    "x:2131008548499009836"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@Maercihh",
+    "url": "https://x.com/Maercihh"
+   },
+   "title": "微缩裁缝与报纸丝绸礼服",
+   "title_zh": "微缩裁缝与报纸丝绸礼服",
+   "original_url": "https://x.com/Maercihh/status/2131008548499009836",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "text-render",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "56d03d5c16",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:3c60fc26c7279646",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1583.md"
+   ],
+   "mode": "full",
+   "prompt": "Wide cinemascope shot from a low angle at the edge of a sunlit hotel outdoor swimming pool in the afternoon: four Korean women in their early twenties with fair skin and slender, long-limbed model figures hit a synchronized choreography pose in a diagonal line along the pool's edge, arms snapping up together, hips cocked, one turning her head to the lens with a sly smile. Natural dance anatomy, elbows and knees bending naturally. Coordinated Y2K stage styling in baby blue, silver and white: cropped halter tops, low-rise pleated mini skirts, sheer iridescent cover-up shirts, rhinestone belts, tinted rimless sunglasses, butterfly clips, platform sandals. Turquoise water throws dancing caustic reflections onto their skin; striped loungers, a diving board, pastel tiles, palm shadows and a white modernist hotel behind. Bright sun from camera left as a three-quarter key on their faces, the white pool deck bouncing fill. Palette of 60% turquoise and aqua, 30% sun-bleached white and pastel, 10% hot pink and silver. The image has the emulsion character of Super 8 Kodak Ektachrome reversal film: pronounced organic grain across the whole image, rich saturated slide-film color with deep blues and warm skin, contrasty tones, slightly soft focus. Shot through a heavy diffusion filter like a 1980s music video: bright highlights, skin and the white walls bloom softly into a gentle white glow, giving the whole picture a soft, dreamy sheen. The scene fills the whole wide picture edge to edge. A Super 8 film image from a high-budget Y2K-era K-pop music video, rule of thirds.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1583.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@ChordRacer",
+    "url": "https://github.com/ChordRacer"
+   },
+   "title": "Slide film by the pool",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/ChordRacer/kpop-mv-director-skills",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg",
+   "also_in": []
+  },
+  {
+   "id": "5de27e32e7",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:6d8bdcf646dc7d06",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4a77691/README.md",
+    "x:2132838120299315574"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4a77691/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@michaelrabone",
+    "url": "https://x.com/michaelrabone"
+   },
+   "title": "停在麦当劳停车场的企业号星舰",
+   "title_zh": "停在麦当劳停车场的企业号星舰",
+   "original_url": "https://x.com/michaelrabone/status/2132838120299315574",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "66f11dac8c",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:be3eadbd3b62afed",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md",
+    "x:2133839181575291290"
+   ],
+   "mode": "full",
+   "prompt": "A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "title": "A 45-degree lean",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/pictsbyai/status/2133839181575291290",
+   "category": "other",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg",
+   "also_in": []
+  },
+  {
+   "id": "6d7f8afdf7",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:1095a151db4437bf",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1616.md",
+    "x:2133804456743420173"
+   ],
+   "mode": "full",
+   "prompt": "添付した写真をもとに、温かみのある手描きのメッセージスタンプ 4 種を、純白背景の 2 列× 2 行に十分な余白をあけて均等配置で生成して（背景装飾・落ち影・メッセージ以外の文字やロゴは不可）。\n■ キャラクター・目の表現\n元の画像の毛色・模様・耳・顔立ちを忠実に反映し、頭が大きく手足が短い丸みのあるコンパクトなシルエットにミニマルにデフォルメする。目は元の写真に近い自然な動物本来の構造・配置・目つきを維持する（アニメ風の大きな瞳、過剰なハイライト、長いまつ毛、強調された二重や白目は禁止）。\n■ 線画・塗り・陰影\nダークブラウンやチャコールグレーの滑らかな曲線で、輪郭線は最小限に抑える。毛並みの細線、ハッチング、シワ、関節の補助線は描かない。彩度をやや抑えた温かみのあるマットなベタ塗りを主体に、同系色の2〜3段階の柔らかな陰影（頬や顎の下、お腹、手足の付け根に淡い影、頭頂部や背中に明るい色面）を加える。影の境界は線で囲まず手描き風にぼかし、強いコントラストや光沢は避ける。\n■ 内容・ポーズ・文字\n挨拶・感謝・返事・共感・応援・喜び・驚き・気遣いなどから、日常会話で使いやすい短い日本語の一言を毎回ランダムに4種類（重複なし）選ぶ。\n言葉の意味と感情に合わせ、 4 種すべて異なる表情・ポーズ・耳や尻尾の動きを描き、必要に応じて小さな漫画的演出を加える。文字はイラストのタッチと統一した丸みのある柔らかな手書き文字とし、ポーズに合わせて大きさや配置を調整する。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1616.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@googlejapan",
+    "url": "https://x.com/googlejapan"
+   },
+   "title": "Animated pet stickers",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/googlejapan/status/2133804456743420173",
+   "category": "transparent",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif",
+   "also_in": []
+  },
+  {
+   "id": "74529f7b9f",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:b62d434a954e4f8a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1623.md",
+    "x:2133865041342710183"
+   ],
+   "mode": "full",
+   "prompt": "Young woman portrait in warm amber studio light, honey-toned glowing skin, freckles, green eyes, soft shadows, beige seamless background, calm confident expression, hyperrealistic skin detail, 85mm lens, magazine quality --ar 4:5",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1623.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Ozayrr_irl",
+    "url": "https://x.com/Ozayrr_irl"
+   },
+   "title": "Amber studio light",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Ozayrr_irl/status/2133865041342710183",
+   "category": "posters",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg",
+   "also_in": []
+  },
+  {
+   "id": "7f49d527e8",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:1556895425242271",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1604.md",
+    "x:2133782839925800975"
+   ],
+   "mode": "full",
+   "prompt": "Transform [YOUR SELFIE] into a dramatic editorial portrait on a deep charcoal-black backdrop. Keep my exact face, likeness and identity unchanged — do not alter features, age, skin tone or proportions. Single directional light carving the cheekbones, moody low-key mood, strong jaw angle, intense gaze. Rich shadow detail, realistic skin, fine-art colour grade. Slightly turned three-quarter pose. 4:5 portrait.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1604.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@iamsoulAI",
+    "url": "https://x.com/iamsoulAI"
+   },
+   "title": "Charcoal studio portrait",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/iamsoulAI/status/2133782839925800975",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg",
+   "also_in": []
+  },
+  {
+   "id": "81b7b2a137",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:b45ca7482698de2c",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1651.md",
+    "x:2133918086462083287"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic photograph of a beautiful 25-year-old woman using the uploaded reference image. Preserve her exact facial identity, fair skin, blue-grey eyes, rosy lips, and medium-brown hair styled in a loose, messy low bun with gentle windblown strands.\n\nShe is wearing a pastel sky-blue fitted athletic tank top layered over a navy sports bra, high-waisted navy athletic shorts, a delicate gold necklace, and a black smartwatch.\n\nShe is sitting sideways on the sandy beach with both legs extended diagonally across the sand, slightly separated from each other. She supports herself with one hand behind her while turning her upper body and looking back over her shoulder toward the camera with a confident smile. Her other hand rests naturally on her thigh.\n\nBoth bare feet are fully visible at the lower side of the composition, resting naturally against the sand with relaxed toes. Neither foot overlaps the other.\n\nCapture her entire body from a slightly elevated three-quarter side angle. Textured beige sand, subtle footprints, realistic skin texture, detailed hair strands, natural fabric wrinkles, soft diffused daylight, authentic smartphone photography, realistic proportions, vertical 3:4 aspect ratio. No cropped feet or limbs.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1651.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Just_sharon7",
+    "url": "https://x.com/Just_sharon7"
+   },
+   "title": "Seated beach pose",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Just_sharon7/status/2133918086462083287",
+   "category": "character",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg",
+   "also_in": []
+  },
+  {
+   "id": "8fe4821d9f",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:55e5e993400843e4",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1552.md"
+   ],
+   "mode": "full",
+   "prompt": "请编辑第一张附件中的立绘局部，用于 Live2D 分层。保持这张裁片的画幅比例、原位置、大小和四周留白，不重新居中、不镜像、不放大铺满。若有第二张图，只用它辨认部位和遮挡。\n\n只取【画面侧、部件名、起止位置】。以【两个能复核的边界特征】确认目标，保留其间所有原有线条、留空和渐变。只在【被哪片遮住的边】延续【需要露出的长度或范围】，隐藏边不新加描边。去除【容易混入的邻件】。\n\n保留原图可见部分的线宽、颜色和光向，只补必要的隐藏边。只输出这一个部件，其他区域透明，优先 RGBA PNG。若无法输出透明通道，则用与目标颜色明显不同的均匀纯色底，不画棋盘格、文字、位置标记或阴影背景。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1552.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Suciko",
+    "url": "https://github.com/Suciko"
+   },
+   "title": "27 prompts and a wind chime demo",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/Suciko/live2d-motion-workflow",
+   "category": "game-assets",
+   "capabilities": [
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif",
+   "also_in": []
+  },
+  {
+   "id": "99dc0e6e15",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:9e754436f6ff85d7",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1660.md",
+    "x:2133952725155225723"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic fine-art beauty portrait of a beautiful adult woman in her mid-twenties, captured against a deeply shadowed studio background. The atmosphere evokes mysterious femininity, romantic vulnerability, timeless elegance, and the haunting sophistication of classical Romantic paintings. The image must resemble an authentic analog photograph with delicate painterly softness, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm golden-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, and naturally full muted crimson-rose lips. Her makeup features subtle smoky eyeshadow, warm terracotta blush, and soft berry lipstick. Her eyes remain partially concealed beneath cascading strands of hair, creating an enigmatic, introspective expression. Preserve realistic skin pores and natural facial asymmetry.\n\nHair: Her extraordinarily long, thick espresso-brown hair cascades across her shoulders in magnificent, voluminous, naturally tousled waves. Rich chestnut and bronze highlights, sweeping layers, and delicate windblown strands obscure her eyes and frame her lips, creating an effortlessly mysterious appearance.\n\nOutfit and Accessories: She wears an exquisite champagne-ivory silk organza gown featuring a softly draped off-the-shoulder neckline, voluminous translucent sleeves, and delicate overlapping fabric folds. The luxurious material catches the warm illumination with subtle golden reflections. Elegant pearl drop earrings provide understated vintage refinement.\n\nPose and Composition: Capture an intimate three-quarter portrait, her head turned gently sideways and chin slightly lowered. Her shoulders remain relaxed, with her arms loosely crossed beneath the flowing organza fabric. Her cascading hair dominates the composition.\n\nLighting and Photography: Dramatic low-key chiaroscuro lighting, warm directional amber illumination, deep chocolate-black shadows, muted sepia undertones, luminous bronze highlights, and delicate atmospheric haze. Realistic silk textures, organic 35mm film grain, soft lens bloom, and painterly depth. Shot on Kodak Portra 800 with an 85mm portrait lens at f/1.8. Renaissance-inspired luxury beauty editorial, vertical 9:16 composition. No text, logos, watermarks, artificial skin smoothing, or excessive retouching.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1660.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Portrait in deep shadow",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133952725155225723",
+   "category": "photography",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg",
+   "also_in": []
+  },
+  {
+   "id": "9df9974754",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:5a53cc85d0d7bef5",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1650.md",
+    "x:2133967006575853684"
+   ],
+   "mode": "full",
+   "prompt": "Ultra-realistic full-body portrait of a beautiful 23-year-old blonde woman with soft, bouncy waves, feathered curtain bangs, glowing fair complexion, captivating hazel eyes, delicate eyeliner, rosy cheeks and glossy pink lips. She wears an elegant pastel pink off-shoulder knee-length knit dress with thin straps, long loose sleeves, matching pastel pink velvet choker, minimalist silver necklace, baby-pink manicure and pedicure, and oversized pastel pink gaming headphones.\n\nShe sits comfortably on a pastel pink upholstered sofa, leaning slightly toward the camera, closing one eye and blowing a playful kiss. Her legs extend naturally forward at a slight diagonal, with both bare feet comfortably resting side by side on a soft cream-colored ottoman, completely visible.\n\nCozy gaming bedroom, hanging ivy, pastel pink cushions, lavender LED lighting and gentle frontal illumination. Full-length head-to-toe framing, both feet entirely within the composition, balanced perspective, realistic anatomy, natural fabric folds, 4K, vertical 9:16.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1650.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Just_sharon7",
+    "url": "https://x.com/Just_sharon7"
+   },
+   "title": "Pink gaming headset",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Just_sharon7/status/2133967006575853684",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg",
+   "also_in": []
+  },
+  {
+   "id": "9eb2fcdfdb",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:773e323c79884b30",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1658.md",
+    "x:2133964568628265024"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic fantasy fashion portrait of a beautiful adult woman in her mid-twenties, embodying an enchanting royal dancer inside a dimly illuminated ancient Arabian palace. The atmosphere evokes mysterious femininity, regal sensuality, exotic elegance, and the timeless sophistication of Middle Eastern-inspired fantasy couture. The image must resemble an authentic luxury fashion photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm golden-ivory skin, sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-nude lips, and mesmerizing almond-shaped hazel-green eyes. Her makeup features dramatic black winged eyeliner, smoky bronze eyeshadow, softly defined brows, and muted glossy lipstick. Her expression is intense, enigmatic, and quietly captivating as she gazes directly toward the camera.\n\nHair: Her thick honey-blonde hair features rich caramel highlights, styled into a romantic loose updo with delicate cascading curls framing her cheeks and neck.\n\nOutfit and Accessories: She wears an exquisite deep burgundy royal dance ensemble featuring a fitted velvet blouse adorned with intricate antique-gold embroidery, ruby gemstones, miniature golden coins, and cascading metallic chains. A matching low-waisted chiffon skirt features an elaborate jeweled hip belt and dangling ornamental pendants. A luxurious translucent burgundy veil with heavily embroidered golden borders drapes gracefully over her head. An ornate forehead pendant, elaborate gold chandelier earrings, decorative armlets, and stacked golden bangles complete her regal appearance.\n\nPose and Composition: Capture her from a graceful three-quarter angle in an expressive dance pose, one arm curved elegantly above her head while the other extends toward the camera with delicately positioned fingers. Her torso turns naturally, creating a dynamic, sculptural silhouette.\n\nEnvironment and Photography: A mysterious palace interior featuring carved architectural screens, flowing burgundy drapery, and glowing antique lanterns. Dramatic amber candlelight, deep chocolate shadows, shimmering gold reflections, realistic skin pores, intricate textile textures, and subtle analog film grain. Shot with an 85mm portrait lens at f/1.8. Luxury Arabian fantasy couture aesthetic, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1658.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Palace dancer",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133964568628265024",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg",
+   "also_in": []
+  },
+  {
+   "id": "a28e210433",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:81d60477585f134b",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1645.md",
+    "x:2133880209501806894"
+   ],
+   "mode": "full",
+   "prompt": "Mixed-media relief still life, tall 9:16 vertical, extreme macro crop on a luxurious texture-art panel. Full bleed, no text, no frame, no border.\n\nBACKGROUND split by a soft diagonal: left half crushed gold-leaf mosaic in hammered platelets with dark craquelure cracks, glossy and metallic. Right half thick white-grey gesso plaster cracked into overlapping shards, matte.\n\nPINE: a frosted spruce bough sweeps diagonally across the frame, needle sprays dense and heavy with thick crystalline sugar frost, tips dusted with gold, cropped by the edges.\n\nBAUBLES: four satin gold spheres and two silver glitter spheres nestle among the needles.\n\nSQUIRREL: a needle-felted grey squirrel sits lower right on the bough, paws gripping a needle cluster, a huge plumed silver-grey tail curling behind, carved fur grooves, glossy black bead eye, cream muzzle.\n\nLIGHT: soft light from the upper left, glossy highlights on metal, grey shadows in the plaster cracks.\n\nPALETTE: molten gold, silver, ivory, pale grey.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1645.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@churvikv",
+    "url": "https://x.com/churvikv"
+   },
+   "title": "Gold on cracked plaster",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/churvikv/status/2133880209501806894",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif",
+   "also_in": []
+  },
+  {
+   "id": "b2ae8ec394",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:41bace4bf979a63e",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1644.md",
+    "x:2133885634943291635"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic, high-end fashion editorial photograph of a stylish young man leaning casually against a modern grey vertical-slatted wall in a minimalist indoor corridor.\n\nSubject & Appearance: A handsome young man with voluminous, textured dark-brown hair, a neatly trimmed full beard, sharp facial features and a confident, relaxed expression. Preserve the exact facial identity and natural proportions of the uploaded reference photo.\n\nOutfit:\n\n- Oversized cream/beige sweatshirt with sleeves slightly rolled up.\n- Light blue denim shirt layered underneath.\n- Loose-fit, baggy blue cargo jeans with large side pockets.\n- White Adidas-style chunky sneakers with subtle dark stripes.\n- Dark navy backpack worn over one shoulder.\n\nPose: Full-body fashion pose, casually leaning his right shoulder against the wall, one hand holding the backpack strap near his chest, the other hand resting inside his jeans pocket. Legs crossed naturally at the ankles. Head slightly tilted, looking directly into the camera with effortless confidence.\n\nEnvironment: Contemporary minimalist hallway with vertical grey wooden wall panels, a large full-length mirror behind the subject showing his natural reflection, neutral beige flooring and soft architectural lighting.\n\nPhotography: Luxury streetwear campaign, professional fashion photography, natural body proportions, realistic fabric textures, soft diffused indoor lighting, subtle shadows, shallow depth of field, balanced neutral colour grading, crisp facial details, sophisticated editorial composition.\n\nCamera: Full-body vertical portrait, eye-level perspective, 50mm fashion photography lens, photorealistic, 8K detail, premium magazine aesthetic.\n\nAspect Ratio: 4:5 portrait.\n\nNegative Prompt: Distorted face, altered identity, extra fingers, extra limbs, unnatural legs, incorrect reflection, duplicate person, floating objects, distorted clothing, artificial skin, cartoon appearance, text, watermark, logos.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1644.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@iamsoulAI",
+    "url": "https://x.com/iamsoulAI"
+   },
+   "title": "Portrait by a slatted wall",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/iamsoulAI/status/2133885634943291635",
+   "category": "photography",
+   "capabilities": [
+    "8k",
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg",
+   "also_in": []
+  },
+  {
+   "id": "bab2735630",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:c8fbbe4f84f511e9",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md",
+    "x:2133982443141251157"
+   ],
+   "mode": "full",
+   "prompt": "Create an 8K ultra-photorealistic cinematic fashion portrait of the SAME PERSON from the reference image. Preserve the exact facial identity, facial structure, hairstyle, beard, skin tone, and natural skin texture. Do not beautify or modify the face.\n\nOutfit: A luxurious deep-purple tailored overcoat with rich velvet-like fabric texture, matching purple formal shirt slightly unbuttoned at the collar, and matching purple tailored trousers. Black premium sunglasses, elegant silver chain necklace, and luxury metallic wristwatch.\n\nPose: Standing confidently with one hand inside the trouser pocket and the other hand firmly holding the coat's lapel. Slightly leaning towards the camera. Head tilted slightly downward, looking directly through sunglasses with a calm, powerful expression.\n\nEnvironment: An exclusive purple-themed luxury interior with elegant architectural details, warm golden decorative lighting, a sophisticated metallic horse sculpture in the background, and a luxurious marble counter.\n\nLighting: Dramatic cinematic violet lighting, soft overhead spotlight, subtle golden highlights, realistic shadows, beautiful purple reflections on the clothing, and shallow depth of field.\n\nCamera: Full-body luxury fashion photography, slightly low camera angle, 85mm portrait lens, professional editorial composition.\n\nQuality: 8K UHD, hyper-realistic facial details, realistic hands, premium fabric textures, cinematic colour grading, luxury magazine aesthetic.\n\nImportant: Maintain the original person's exact identity. No face alteration, no extra fingers, no distorted hands, no additional people, no text, no watermark.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@iamsoulAI",
+    "url": "https://x.com/iamsoulAI"
+   },
+   "title": "Royal purple editorial",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/iamsoulAI/status/2133982443141251157",
+   "category": "editing",
+   "capabilities": [
+    "8k"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg",
+   "also_in": []
+  },
+  {
+   "id": "bc9f162e35",
+   "added_at": "2026-12-19",
+   "keys": [
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pine-cone0225-nano-banana-3-519023.md",
+    "x:2130462252696519023"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pine-cone0225-nano-banana-3-519023.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@PINE_CONE0225",
+    "url": "https://x.com/PINE_CONE0225"
+   },
+   "title": "Nano Banana3で生成したプロレス技のイラスト置いときます。",
+   "title_zh": null,
+   "original_url": "https://x.com/PINE_CONE0225/status/2130462252696519023",
+   "category": "character",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "bd89094721",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:5ad336dd12d563e6",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1659.md",
+    "x:2133959499556020462"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic winter fashion portrait of a beautiful adult woman in her mid-twenties, posing gracefully on a snow-covered European city street during the Christmas season. The atmosphere evokes cozy femininity, romantic winter glamour, festive warmth, and the timeless sophistication of contemporary European fashion editorials. The image must resemble an authentic professional photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped hazel-green eyes. Her makeup features softly defined brows, delicate brown eyeliner, naturally flushed rosy cheeks, and glossy nude-pink lipstick. Her expression is cheerful and dreamy, with a gentle closed-lip smile as she gazes sideways.\n\nHair: Her extraordinarily long, thick chocolate-brown hair cascades toward her waist in magnificent, voluminous natural waves. Subtle caramel highlights, a relaxed center part, and softly tousled face-framing layers create effortless winter glamour. Tiny snowflakes rest delicately upon her hair.\n\nOutfit and Accessories: She wears an exquisite deep burgundy knitted off-the-shoulder sweater featuring a broad folded neckline, oversized long sleeves, and luxurious wool textures. A fitted black mini skirt with a delicate side slit and semi-sheer black tights complete her sophisticated winter ensemble. A structured black leather shoulder bag, delicate drop earrings, and a fine gold necklace with a miniature floral pendant add understated elegance.\n\nPose and Composition: She stands casually with one hand gently touching her hair while the other rests naturally beside her body. Her head tilts slightly sideways, creating a spontaneous, charming editorial portrait.\n\nEnvironment and Photography: Snow-covered Christmas trees adorned with warm golden fairy lights, elegant stone buildings, softly illuminated windows, and gently falling snowflakes. Warm festive bokeh contrasts beautifully with cool winter surroundings. Realistic skin pores, intricate knit textures, delicate cinematic shadows, and subtle analog film grain. Shot with an 85mm portrait lens at f/1.8. Romantic Christmas streetwear editorial, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1659.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Snowy Christmas street",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133959499556020462",
+   "category": "photography",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg",
+   "also_in": []
+  },
+  {
+   "id": "c4113c6bbe",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:3e06ca1b8fef696f",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1663.md",
+    "x:2133976080075866472"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic Christmas fashion portrait of a beautiful adult woman in her mid-twenties, sitting gracefully beside a magnificently decorated Christmas tree inside a luxurious candlelit apartment. The atmosphere evokes festive femininity, romantic winter glamour, intimate elegance, and the timeless sophistication of luxury holiday couture editorials. The image must resemble an authentic professional photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-peach skin, delicately sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full rose-nude lips. Her makeup features shimmering champagne eyeshadow, delicate eyeliner, soft peach blush, and glossy muted pink lipstick. Her expression is dreamy and contemplative as she gazes toward the illuminated Christmas tree.\n\nHair: Her thick, honey-blonde hair features beautiful caramel and champagne highlights, gathered into an effortlessly romantic messy high bun. Delicate curled tendrils fall naturally around her cheeks and neck.\n\nOutfit and Accessories: She wears an exquisite champagne-gold evening gown featuring intricate crystal embroidery, shimmering sequins, cascading beaded chains, delicate off-the-shoulder detailing, and a flowing skirt with a dramatic thigh-high slit. Sparkling crystal drop earrings and a delicate bracelet complete her glamorous festive appearance.\n\nPose and Composition: She sits sideways on a luxurious ivory faux-fur rug, her knees elegantly bent, with one elbow resting against her knee and her fingertips gently touching her cheek. Her glittering gown cascades naturally across the floor.\n\nEnvironment and Photography: A magnificent Christmas tree adorned with oversized burgundy velvet bows, golden ornaments, warm fairy lights, and crystal decorations. Elegant ivory gift boxes wrapped with dark-red satin ribbons, golden reindeer figurines, a decorative nutcracker, and a delicate champagne coupe surround her. Floor-length ivory curtains frame the intimate setting. Warm amber illumination, rich chocolate shadows, sparkling crystal reflections, dreamy golden bokeh, subtle analog film grain, and realistic skin textures. Shot with an 85mm portrait lens at f/1.8. Luxury Christmas editorial, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1663.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Candlelit Christmas tree",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133976080075866472",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg",
+   "also_in": []
+  },
+  {
+   "id": "c63eacd440",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:0f4b81bbcf056f37",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md",
+    "x:2130349132070125705"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@kimmonismus",
+    "url": "https://x.com/kimmonismus"
+   },
+   "title": "腕表换钛灰表壳与 04:20 指针",
+   "title_zh": "腕表换钛灰表壳与 04:20 指针",
+   "original_url": "https://x.com/kimmonismus/status/2130349132070125705",
+   "category": "editing",
+   "capabilities": [
+    "hex-lock"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "de792b9b21",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:5a9eea2692e4cc10",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1661.md",
+    "x:2133949951571025983"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic street-style portrait of a beautiful adult woman in her mid-twenties, posing playfully on an urban rooftop parking terrace at blue hour. The atmosphere evokes carefree femininity, rebellious glamour, youthful confidence, and the nostalgic sophistication of 1990s streetwear editorials. The image must resemble an authentic candid fashion photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-olive skin, sculpted cheekbones, an elegant oval face, a refined nose, naturally full glossy rose-brown lips, and expressive almond-shaped hazel-green eyes. Her makeup features softly defined brows, smoky brown eyeshadow, delicate winged eyeliner, sun-kissed blush, and glossy berry-nude lipstick. Her expression is genuinely joyful, with a radiant open smile revealing natural white teeth. Preserve realistic skin pores, faint freckles, and natural smile lines.\n\nHair: Her extraordinarily long, thick chestnut-brown hair cascades toward her hips in magnificent, voluminous, naturally tousled waves. Rich caramel highlights, feathered face-framing layers, and windblown strands create effortless rock-chic glamour.\n\nOutfit and Accessories: She wears an oversized crimson-red vintage leather racing jacket featuring contrasting ivory racing stripes, retro embroidered patches, and naturally distressed leather textures. The jacket drapes casually off one shoulder, revealing a fitted black scoop-neck crop top. Dark denim trousers, chunky silver hoop earrings, and layered silver chain necklaces complete her rebellious aesthetic.\n\nPose and Composition: Capture her from a three-quarter side angle, her torso turned away while her face looks back toward the camera. Her head tilts slightly backward as she laughs spontaneously, with cascading hair flowing around her shoulders.\n\nEnvironment and Photography: An urban rooftop parking terrace featuring concrete barriers, painted parking lines, illuminated streetlamps, distant buildings, and a muted blue twilight sky. Direct on-camera flash creates luminous skin highlights, glossy leather reflections, rich cinematic contrast, and nostalgic digital-camera grain. Authentic Y2K fashion photography, 35mm lens, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1661.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Rooftop at blue hour",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133949951571025983",
+   "category": "photography",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg",
+   "also_in": []
+  },
+  {
+   "id": "e11b657957",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:8cc7c7679ec9b556",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-59affead/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b54d2252/README.md",
+    "x:2130603421812105249"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-59affead/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@michaelrabone",
+    "url": "https://x.com/michaelrabone"
+   },
+   "title": "《怪形》与《八恶人》混搭电影海报 · 横版",
+   "title_zh": "《怪形》与《八恶人》混搭电影海报 · 横版",
+   "original_url": "https://x.com/michaelrabone/status/2130603421812105249",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "f4f0999100",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:3ca04417c6ede67e",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1662.md",
+    "x:2133947999294517289"
+   ],
+   "mode": "full",
+   "prompt": "Create an extraordinarily photorealistic cinematic lifestyle fashion portrait of a beautiful adult woman in her mid-twenties, reclining gracefully on a softly rumpled ivory bed inside a sunlit minimalist bedroom. The atmosphere evokes effortless femininity, romantic morning tranquility, natural beauty, and the understated sophistication of luxury sleepwear editorials. The image must resemble an authentic professional photograph, never CGI or digital artwork.\n\nWoman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped hazel-brown eyes. Her makeup features naturally defined brows, subtle brown eyeliner, delicate peach blush, and glossy muted pink lipstick. Her expression is dreamy, relaxed, and quietly captivating as she gazes directly toward the camera. Preserve realistic skin pores and natural facial asymmetry.\n\nHair: Her extraordinarily thick, glossy espresso-brown hair spreads across the pillows in magnificent, naturally tousled waves. Delicate face-framing strands and softly disheveled layers create an effortlessly romantic morning appearance.\n\nOutfit: She wears an exquisite black cotton sleepwear set decorated with miniature dusty-pink and ivory floral motifs. The cropped camisole features delicate spaghetti straps, scalloped black lace along the neckline, softly gathered fabric, and a subtle ruffled hem. Matching relaxed sleep shorts feature an elastic waistband, delicate floral patterns, and romantic lettuce-edge trimming.\n\nPose and Composition: She reclines diagonally across the bed, one arm gracefully curved above her head while the other extends naturally beside her body. Her shoulders remain relaxed, with her head subtly tilted. Capture her from head to mid-thigh from a slightly elevated overhead perspective.\n\nEnvironment and Photography: Luxurious ivory linen bedding, oversized white pillows, a rustic wooden bedside table, and understated neutral decor. Warm directional morning sunlight creates luminous golden highlights, organic fabric shadows, realistic textile textures, and subtle analog film grain. Shot on Kodak Portra 400 with a 50mm portrait lens at f/1.8. Romantic sleepwear editorial, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1662.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@punkhuri1",
+    "url": "https://x.com/punkhuri1"
+   },
+   "title": "Ivory linen in sunlight",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/punkhuri1/status/2133947999294517289",
+   "category": "photography",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg",
+   "also_in": []
+  },
+  {
+   "id": "fb8538a218",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:123ab56a7a16fbe8",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1624.md",
+    "x:2133864918738723196"
+   ],
+   "mode": "full",
+   "prompt": "主体： 一位明确成年的25岁东亚女性，真实自然的精致鹅蛋脸，面部骨骼比例协调，柔和下颌线，饱满但不过分夸张的面颊，细直自然的鼻梁，微圆鼻尖，深棕色杏眼，清晰自然的睫毛，略微湿润的眼眸。皮肤白皙偏冷粉调，保留真实毛孔、细微肤色差异、自然鼻尖高光和眼下淡淡阴影。嘴唇为自然饱满的豆沙玫瑰粉色，轻微水光感，唇纹清晰，不做夸张丰唇。\n\n发型： 深巧克力棕色长直发，带少量自然弯曲，发根蓬松，头顶有轻微凌乱感。大量细长、真实且不规则的发丝从额头垂落，斜向穿过眉毛、眼睛、鼻梁和脸颊，部分发丝轻轻搭在嘴唇附近。头发自然散落在双肩与胸前，不使用刻意整齐的刘海，不出现假发质感。\n\n服装： 低饱和浅摩卡灰褐色柔软针织短袖上衣，细腻弹力棉质面料，领口略宽，一侧自然滑落至肩头，露出肩部与锁骨上方少量肌肤。衣服有真实织物纹理、轻微褶皱和自然贴合感，不添加复杂装饰。\n\n动作： 人物身体略微前倾，靠近手机镜头。手部抬至脸部，修长手指自然弯曲，轻轻遮住嘴唇、鼻尖或托住面颊，手指姿态符合真实人体结构。指甲为中等偏长的椭圆杏仁形，半透明裸粉色底色，细窄乳白色法式指尖，分布少量银色细钻和微小反光饰品，指甲与手指保持真实比例。\n\n表情： 深夜独处时略带倦意的慵懒表情，眼皮自然放松，目光轻微迷离，可直视镜头、低眸、侧望或半眯眼。嘴唇自然放松，面部不刻意摆拍，不做夸张笑容。\n\n场景： 普通现代卧室或私人起居室，深灰米色墙面，局部可见模糊家具轮廓，夜晚室内环境光非常微弱。画面只出现一名成年女性，无其他人物、无杂物、无文字。\n\n光线： 手机近距离直闪摄影，冷白闪光直接照亮脸部、手指、美甲和肩膀。脸部局部高光略强，鼻尖、眼眶和指甲水钻出现真实反射，面部与颈部存在自然明暗过渡。背景保持明显暗沉，色彩以冷灰、摩卡棕、深棕黑为主，不使用影棚柔光或强烈电影轮廓光。\n\n镜头： 9:16竖版，手机前置自拍视觉，约24–28mm等效广角，近距离拍摄，轻微透视感，面部占据画面主要面积，头发或手部可自然延伸至画面边缘。构图略有不完美的随手抓拍感，人物脸部与美甲是视觉焦点，背景轻微虚化。\n\n风格： 超写实真人摄影，深夜手机闪光直出，真实RAW照片质感，微弱数字噪点，轻微颗粒，低饱和冷灰色调，非商业精修，真实发丝层次，真实手部骨骼结构，真实皮肤与织物细节，生活感、亲密感、慵懒感。\n\n负面约束： 禁止动漫、CGI、3D渲染、塑料皮肤、过度磨皮、过度美白、夸张大眼、畸形五官、异常手指、多余手指、手指融合、指甲数量错误、发丝融入皮肤、假发质感、夸张笑容、影棚布光、过度锐化、复杂背景、其他人物、拼图、边框、文字、Logo、水印。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1624.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Rakel076",
+    "url": "https://x.com/Rakel076"
+   },
+   "title": "Flash on nail gems",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/Rakel076/status/2133864918738723196",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg",
+   "also_in": []
+  },
+  {
+   "id": "fd362dc1c9",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:bbd497c85b347d16",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0740a3ff/README.md",
+    "x:2130676690930262091"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0740a3ff/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@AIwithkhan",
+    "url": "https://x.com/AIwithkhan"
+   },
+   "title": "巨型球拍白棚网球海报",
+   "title_zh": "巨型球拍白棚网球海报",
+   "original_url": "https://x.com/AIwithkhan/status/2130676690930262091",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "fddd786147",
+   "added_at": "2026-12-19",
+   "keys": [
+    "fp:c6c799ace52fdb0a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1594.md",
+    "x:2133699007729811888"
+   ],
+   "mode": "full",
+   "prompt": "基于图2（楼梯毛坯施工现场实拍图）进行超高清、真实现场实拍质感的室内装修效果改造，木饰面材质严格采用图1的浅米色橡木竖纹板样板：\n\n1. 左侧楼梯护墙板排版与纹路：\n将图2左侧楼梯下方原本带红字的基层板区域，整体替换为图1同款浅米色木纹饰面板。按1.2米×2.4米规格板材满高1.2米铺装，中间不设横向拼缝；板材拼接采用顺应楼梯坡度的斜向拼缝排版（在底部平转斜折角处设一道斜缝，斜段中上部设一道自然板缝），底边按踏步级差整齐切割收口；板材表面的木纹方向必须保持严格竖向直纹（自上而下顺直延伸），完整保留图1的浅橡木色与细腻竖向木纹毛孔质感。\n\n2. 转角包覆与弧形收口：\n将原图护墙板顶部外露的深色金属凹槽折边以及楼梯顶端右侧的竖向转角柱面，全部包覆铺贴同款浅米色竖纹木饰面。护墙板所有外阳角、平段与斜段的顶部收边及转折交界处，统一采用圆润流畅的同色弧形木质线条进行收口。\n\n3. 饰面以上墙面：\n将护墙板以上的所有裸露水泥灰墙面、右上方黄色保温棉区域、顶部横梁侧面以及二层平台墙面，全部涂饰为干净平整的哑光白色乳胶漆墙面。\n\n4. 地面与楼梯踏步：\n将底部沙土地面以及全部裸露水泥楼梯踏步、踢面，更换为整齐铺贴的浅灰色哑光仿水磨石地砖，带有细腻真实的碎石颗粒斑点与精致细砖缝；底部平台采用大规格方砖通铺，每级踏步分块排版自然，踏步前端边缘带有细微防滑拉槽纹理。\n\n5. 右侧楼梯栏杆扶手：\n将楼梯右侧原本带红白漆痕的临时钢管护栏，替换为全新安装的米白色烤漆不锈钢楼梯栏杆扶手。采用顺滑的哑光米白圆管面管，搭配纤细竖向立柱（立柱底端带圆形金属法兰底座，稳固固定在踏步右侧边缘）以及顺着楼梯坡度平行延伸的简洁横向细圆管护栏。\n\n6. 现场保留与高清实拍质感：\n完全保持图2的拍摄机位、楼梯透视比例、右侧窗户、上方蓝色塑料桶及整体自然采光方向不变。呈现像手机现场实拍一样的高清锐利画质：右侧窗户进来的自然日光在仿水磨石踏步上投射出栏杆的细腻阴影，木纹毛孔、水磨石颗粒与砖缝、米白不锈钢轻微缎面反光及哑光白墙漆质感均真实自然，无任何3D渲染感或CG塑料感。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1594.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@yuzheng132323",
+    "url": "https://x.com/yuzheng132323"
+   },
+   "title": "Oak panels on unfinished stairs",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/yuzheng132323/status/2133699007729811888",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg",
    "also_in": []
   }
  ]

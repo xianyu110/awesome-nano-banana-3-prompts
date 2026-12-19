@@ -372,6 +372,33 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#blueprint-pop-logic-hex-slide-system) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Foil-stamped logo macro
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg" alt="Foil-stamped logo macro" width="420">
+
+`hex-lock` `layers` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Brand: [CHANGE HERE]
+
+Full-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a tiny section of a vast, seamless, continuous luxury embossed and metallic-foil-stamped surface for the specified brand. The deeply pebbled matte artisanal surface extends endlessly past all four borders—every single corner and edge of the frame is 100% filled with continuous textured material and embossed patterns, with zero outer edges of the object, zero borders, and zero table or background visible anywhere.
+
+Camera Angle & Perspective (Critical): Shot from an intimate, very low 15-to-18-degree oblique grazing angle nearly parallel to the surface, positioned from the lower-left looking diagonally across and upward toward the upper-right with a bold diagonal camera tilt (Dutch angle)—never top-down or flat-lay. Because of this steep grazing perspective, the central circular medallion is strongly foreshortened into a large, sleek, tilted horizontal oval occupying the center of the frame.
+
+Centerpiece Logo & Luxury Craftsmanship: Outlined by a hairline, crisply raised metallic foil ring (champagne gold, liquid platinum, or burnished copper harmonizing with the brand), the foreshortened medallion frames the brand's unmistakable iconic emblem/logo rendered in crisp, elevated matte-enamel or fine metallic embossing with clean, delicate beveled edges and subtle pressed relief rising cleanly out of the pebbled surface. Strictly refined haute-luxury tactile craftsmanship (like bespoke archival cotton-rag embossing, fine pebbled leather-grain, and Swiss guilloché)—never chunky plastic, never thick glued-on badges, never harsh machine-cut edges.
+
+Brand-Relevant Surrounding Relief & Semantics: Flowing seamlessly across the entire continuous surface in all directions—and tightly cropped by all four edges of the frame—is an intricate editorial engraving built organically from the brand's authentic heritage, iconic objects, and architecture: fine parallel hot-stamped metallic foil lines, fluid multi-level blind-embossed contour waves, and delicate brand-specific motifs. A contrasting matte-textured accent layer in the brand's secondary signature color (rimmed with a fine metallic line) grazes the extreme upper-left edge; a heavily blurred, partially cropped circular heritage seal enters the extreme bottom-right corner bearing micro-embossed origin typography (the brand's founding city or country).
+
+Extreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm macro lens wide open at f/1.4 for a radically shallow, wafer-thin depth of field. Razor-sharp critical focus locks strictly onto the center of the raised brand emblem and the immediate pebbled micro-grain directly touching it. Beyond that tiny focal plane, the entire lower foreground and the entire upper third of the embossed surface plunge aggressively into heavy, creamy, dreamy optical blur, turning the distant fine metallic foil lines into glowing specular bokeh highlights. Warm directional studio raking light skims low across the surface from the side, casting delicate crisp micro-shadows behind the raised logo and igniting sparkling metallic glints in focus. Pure luxury analog macro photography, rich micro-contrast, fine natural film grain. Vertical 3:4 aspect ratio.
+```
+
+</details>
+
+By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1410.md) (CC-BY-4.0) · [Original post](https://x.com/AmirMushich/status/2133324405975449865) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Neuro-AI Hybrid Cognitive System Technical Handbook Infographic
 
 <img src="../images/bdb61f3b52.webp" alt="Neuro-AI Hybrid Cognitive System Technical Handbook Infographic" width="420">
@@ -931,33 +958,6 @@ Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sc
 
 By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-agent-glass-fragrance-kit) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Foil-stamped logo macro
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg" alt="Foil-stamped logo macro" width="420">
-
-`layers` `text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Brand: [CHANGE HERE]
-
-Full-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a tiny section of a vast, seamless, continuous luxury embossed and metallic-foil-stamped surface for the specified brand. The deeply pebbled matte artisanal surface extends endlessly past all four borders—every single corner and edge of the frame is 100% filled with continuous textured material and embossed patterns, with zero outer edges of the object, zero borders, and zero table or background visible anywhere.
-
-Camera Angle & Perspective (Critical): Shot from an intimate, very low 15-to-18-degree oblique grazing angle nearly parallel to the surface, positioned from the lower-left looking diagonally across and upward toward the upper-right with a bold diagonal camera tilt (Dutch angle)—never top-down or flat-lay. Because of this steep grazing perspective, the central circular medallion is strongly foreshortened into a large, sleek, tilted horizontal oval occupying the center of the frame.
-
-Centerpiece Logo & Luxury Craftsmanship: Outlined by a hairline, crisply raised metallic foil ring (champagne gold, liquid platinum, or burnished copper harmonizing with the brand), the foreshortened medallion frames the brand's unmistakable iconic emblem/logo rendered in crisp, elevated matte-enamel or fine metallic embossing with clean, delicate beveled edges and subtle pressed relief rising cleanly out of the pebbled surface. Strictly refined haute-luxury tactile craftsmanship (like bespoke archival cotton-rag embossing, fine pebbled leather-grain, and Swiss guilloché)—never chunky plastic, never thick glued-on badges, never harsh machine-cut edges.
-
-Brand-Relevant Surrounding Relief & Semantics: Flowing seamlessly across the entire continuous surface in all directions—and tightly cropped by all four edges of the frame—is an intricate editorial engraving built organically from the brand's authentic heritage, iconic objects, and architecture: fine parallel hot-stamped metallic foil lines, fluid multi-level blind-embossed contour waves, and delicate brand-specific motifs. A contrasting matte-textured accent layer in the brand's secondary signature color (rimmed with a fine metallic line) grazes the extreme upper-left edge; a heavily blurred, partially cropped circular heritage seal enters the extreme bottom-right corner bearing micro-embossed origin typography (the brand's founding city or country).
-
-Extreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm macro lens wide open at f/1.4 for a radically shallow, wafer-thin depth of field. Razor-sharp critical focus locks strictly onto the center of the raised brand emblem and the immediate pebbled micro-grain directly touching it. Beyond that tiny focal plane, the entire lower foreground and the entire upper third of the embossed surface plunge aggressively into heavy, creamy, dreamy optical blur, turning the distant fine metallic foil lines into glowing specular bokeh highlights. Warm directional studio raking light skims low across the surface from the side, casting delicate crisp micro-shadows behind the raised logo and igniting sparkling metallic glints in focus. Pure luxury analog macro photography, rich micro-contrast, fine natural film grain. Vertical 3:4 aspect ratio.
-```
-
-</details>
-
-By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1410.md) (CC-BY-4.0) · [Original post](https://x.com/AmirMushich/status/2133324405975449865) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Bilingual CN/EN AI Developer Summit Poster
 
 <img src="../images/bb71e8382f.webp" alt="Bilingual CN/EN AI Developer Summit Poster" width="420">
@@ -1460,6 +1460,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | MINI Cooper S「SMALL LOUD」汽车海报 | [@Just_sharon7](https://x.com/Just_sharon7) | Editable SVG, typography & HEX case using hex-lock, mask, multi-ref - see the original for the full prompt. | [Original post](https://x.com/Just_sharon7/status/2130750261769773226) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-bb71d5dc/README.md) |
 | 回到最初的蓝 | [@lemomo_ai](https://x.com/lemomo_ai) | Editable SVG, typography & HEX case using hex-lock, text-render - see the original for the full prompt. | [Original post](https://x.com/lemomo_ai/status/2130544286194385396) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f8b1f54d/README.md) |
 | Nano Banana 3 与 Gemini 4 Neon 做出的 VEIL & BLOOM 网站 | [@guanmo_ai](https://x.com/guanmo_ai) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/guanmo_ai/status/2130535411789275416) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/guanmo-ai-nano-banana-3-veil-bloom.md) |
+| 《敦刻尔克》浮世绘复古海报 | [@michaelrabone](https://x.com/michaelrabone) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/michaelrabone/status/2132777709101277624) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f31eeca/README.md) |
 | Creator test: Nano Banana 3 layers, masks, SVG, 8K | [@rpnickson](https://x.com/rpnickson) | Editable SVG, typography & HEX case using 8k, layers, mask - see the original for the full prompt. | [Original post](https://x.com/rpnickson/status/2130356596458860683) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rpnickson-nano-banana-3-testing-2130356596458860683.md) |
 | 云海中的超现实花园 | [@WoohooAndy](https://x.com/WoohooAndy) | Editable SVG, typography & HEX case using 8k, hex-lock - see the original for the full prompt. | [Original post](https://x.com/WoohooAndy/status/2130357064581226925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9b7906de/README.md) |
 | 什么叫 Nano Banana 3 可以直接编辑音频？？ | [@anion_ex](https://x.com/anion_ex) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/anion_ex/status/2130544415945216059) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/anion-ex-nano-banana-3-216059.md) |
@@ -1495,7 +1496,9 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Hidden word embedded in architecture | [@fofrAI](https://x.com/fofrAI) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/fofrAI/status/2131027783585239199) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0035) |
 | 伦敦塔桥复古旅游海报 | [@Naiknelofar788](https://x.com/Naiknelofar788) | Editable SVG, typography & HEX case using layers, svg, text-render - see the original for the full prompt. | [Original post](https://x.com/Naiknelofar788/status/2131260492417249537) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-201feda4/README.md) |
 | Nano Banana 3真能出透明底了，就是有点费硬盘 本来看到宣传直出透明背景还挺心动的，结果Reddit上有人导了张8K图直接飙到55MB，我还纳闷到底塞了啥…… 自己上Ge… | [@evanpunk2077](https://x.com/evanpunk2077) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/evanpunk2077/status/2130508987518861490) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/evanpunk2077-nano-banana-3-861490.md) |
+| 《怪形》与《八恶人》混搭电影海报 · 横版 | [@michaelrabone](https://x.com/michaelrabone) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/michaelrabone/status/2130603421812105249) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-59affead/README.md) |
 | 白色球鞋九宫格广告 | [@azed_ai](https://x.com/azed_ai) | Editable SVG, typography & HEX case using 8k, layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/azed_ai/status/2131387535943495824) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e81d3e2e/README.md) |
 | If you see me in public, it's AI | [@icreatelife](https://x.com/icreatelife) | Editable SVG, typography & HEX case using text-render - see the original for the full prompt. | [Original post](https://x.com/icreatelife/status/2130439650581868843) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/icreatelife-nano-banana-3-public-ai-2130439650581868843.md) |
 | Branch HEX flavor variants and a squeezed can | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | Editable SVG, typography & HEX case using hex-lock - see the original for the full prompt. | [Original post](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-18) |
 | Vintage editorial travel poster from a city name | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | Editable SVG, typography & HEX case using layers, mask, svg - see the original for the full prompt. | [Original post](https://x.com/Goodmanprotocol/status/2130931625492156466) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0042) |
+| 巨型球拍白棚网球海报 | [@AIwithkhan](https://x.com/AIwithkhan) | Editable SVG, typography & HEX case using hex-lock, text-render - see the original for the full prompt. | [Original post](https://x.com/AIwithkhan/status/2130676690930262091) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0740a3ff/README.md) |
