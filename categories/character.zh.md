@@ -12,7 +12,7 @@
 
 > 日落浮空岛奇幻世界观连续分镜海报，导出中英日三语对齐的可编辑文字层套图。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 `8K` `HEX 锁色` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -376,7 +376,7 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 > 日系赛璐璐概念原画风，纯白底板涵盖正侧背三视图、半透明赛博护目镜、机能装备特写、贴纸标识与霓虹青粉专属色卡。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -399,7 +399,7 @@ Highly polished cel shading, crisp lineart, soft glow effects, intricate clothin
 
 > 中性灰棚拍底板上严格对齐呈现正/侧/背全身三视图、面部高清特写与平静/浅笑/愤怒三表情，装备与五官跨视角 100% 锁定。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -418,7 +418,7 @@ Production-grade realistic character concept turnaround sheet for "WREN — DEEP
 
 > 生成帆布袋、徽章、笔记本与咖啡杯组成的完整品牌周边平拍图，4 个品牌色号在所有物料上高度统一。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -437,7 +437,7 @@ Overhead editorial flat-lay of a cohesive startup brand merchandise kit arranged
 
 > 将上传的实物商品按 2×4 网格精准顺时针旋转 8 个 45° 视角，严密锁定曲面商标、营养成分表、条形码与金属漆面反光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -454,7 +454,7 @@ Create a 360° product turnaround reference sheet of the exact physical object i
 
 `图层` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -503,7 +503,7 @@ Create a 360° product turnaround reference sheet of the exact physical object i
 
 > 以人物全身像为核心，环绕排布外衣内搭层级、面料纹理放大、多款微表情与敞开手提包内的美妆随身好物手写标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -544,7 +544,7 @@ Language: Chinese and English labels.
 
 > 一次绑定 12 张产品多角度、品牌色板与美术参考图，确保整套新品发布海报与陈列图零 Logo 漂移。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ Synthesize an editorial hero visual set inside a sunlit architectural pop-up fla
 
 > 3×2 宽屏分镜排布附带镜头景别与构图批注，从冷蓝月光空景递进至暖橙出炉面包，全程锁死面包师形象与厨房动线。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper 
 
 `多图参考` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -599,7 +599,7 @@ A studio portrait of this man against white, in profile looking right
 
 > 基于 1 张参考图自动拓展出完整的比例设定、正侧背三视图、常用表情库、动态姿势表与服装细节拆解。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -626,7 +626,7 @@ Costume design (Costume Design)
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -727,7 +727,7 @@ Avoid making every subject look like the same animal.
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -758,7 +758,7 @@ Color grade: Fujifilm Pro 400H cool pastel film look — cyan-blue shadow tint, 
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -859,7 +859,7 @@ The Christmas tree and curtain are recognizable environmental elements.
 
 > 一次性将模特、粉色跑车、全套服饰、手提包外星人挂件、肩头鹦鹉与戴耳机哈巴狗 5+ 独立元素精准融合在同一棚拍画面中。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -878,7 +878,7 @@ A model is posing and leaning against a pink bmw. She is wearing the following i
 
 > 传入人物实拍、暖黄石雕质感与青灰混凝土台阶多张参考图，产出同体系杂志级三联大片。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -895,7 +895,7 @@ Bind up to 14 brand art-direction references (warm editorial portrait lighting, 
 
 `多图参考` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -912,7 +912,7 @@ Transform my attached character into an ultra-realistic 1970s-style photograph. 
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -930,7 +930,7 @@ Tight close-up of him sitting alone at a kitchen table after midnight, looking s
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -955,7 +955,7 @@ Capture her entire body from a slightly elevated three-quarter side angle. Textu
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -982,7 +982,7 @@ Aesthetic is fine-art ballet photography: cool desaturated grading with blue-gra
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1001,7 +1001,7 @@ An office group photo of these people, they are making funny faces.
 
 > 基于参考角色同屏横向排列四阶成长外观，在死锁核心脸型与人设的基础上逐级升级装备华丽度与气场。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1020,7 +1020,7 @@ Game design illustration. Based on the reference image, create four versions of 
 
 > 从单张人像照片一键扩展出全套影视级人物锁定参考板，涵盖多角度头肩/全身三视图、五官与材质微距、服饰平铺、表情条与肤色色卡。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1037,7 +1037,7 @@ Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using th
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1064,7 +1064,7 @@ Vertical composition, 4:5 aspect ratio.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif" alt="Christmas haircut reveal" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1079,7 +1079,7 @@ Character sheet for a 3D animated family Christmas movie, warm stylized CGI with
 
 <img src="https://banana3.pro/prompts/clay-cactus-character.webp" alt="Clay cactus character" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1094,7 +1094,7 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/cc7e4129-151542.jpg" alt="Six-view reference sheet" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1111,7 +1111,7 @@ Generate @ image2 as a character reference sheet, matching the exact layout, pos
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1126,7 +1126,7 @@ Make a 3 panel comic in a gritty, noir art style with high-contrast black and wh
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif" alt="Talking holiday cast" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1141,7 +1141,7 @@ Character sheet for a 3D animated family Christmas movie, warm stylized CGI with
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

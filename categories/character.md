@@ -12,7 +12,7 @@
 
 > Generate consistent fantasy world-building sunset keyframes localized into EN/ZH/JA editable poster layers.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ By [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · Source [nexu-io/aw
 
 `8k` `hex-lock` `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -376,7 +376,7 @@ By [@chrisonss](https://x.com/chrisonss) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 > Assemble a polished cel-shaded turnaround (front, side, back) for "NEO // RIN" with translucent cyber visor, gadget close-ups, BYTE//NULL decals, and neon cyan/pink swatches.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -399,7 +399,7 @@ By [Kashberg_0](https://x.com/Kashberg_0) · Source [nexu-io/awesome-nano-banana
 
 > Generate a production-grade character bible featuring front, side, and back orthographic turnarounds, a close-up portrait, and three locked expressions on neutral studio gray.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -418,7 +418,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 > Generates a cohesive brand identity kit (tote bag, enamel pin, notebook, and coffee cup) sharing the exact same 4-color HEX palette.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -437,7 +437,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Rotate any uploaded physical SKU across eight exact 45° studio angles while locking curved label typography, nutrition tables, barcodes, and specular material finish.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -454,7 +454,7 @@ By [Simone Canc](https://x.com/simonecanciello) · Source [nexu-io/awesome-nano-
 
 `layers` `upscale`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -503,7 +503,7 @@ By [@alicehan_ai](https://x.com/alicehan_ai) · Source [EvoLinkAI/Awesome-Nano-B
 
 > Center a full-body character surrounded by zoomed clothing layers, fabric swatches, 3–4 facial expressions, and an open handbag flat-lay with handwritten material callouts.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -544,7 +544,7 @@ By [cheerselflin](https://x.com/cheerselflin) · Source [nexu-io/awesome-nano-ba
 
 > Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Direct a 6-beat short film on one annotated contact sheet—locking the baker's likeness, cool moonlight-vs-warm-oven color script, and camera progression from wide to close-up.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 `multi-ref` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -599,7 +599,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Expand a single character reference into a complete production sheet covering head-to-body ratio guides, front/side/back views, expressions, action poses, and costume callouts.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -626,7 +626,7 @@ By [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · Source [nexu-io/awesome-nano-bana
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -727,7 +727,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -758,7 +758,7 @@ By [@asheem01](https://x.com/asheem01) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -859,7 +859,7 @@ By [@AmsterFlow](https://x.com/AmsterFlow) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 > Bind 5+ independent reference items—model, car, outfit, handbag keychain, shoulder parrot, and pug with headphones—into one coherent studio scene without dropping details.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -878,7 +878,7 @@ By [MrDavids1](https://x.com/MrDavids1) · Source [nexu-io/awesome-nano-banana-3
 
 > Blend portrait, sculptural texture, and architectural references into one visually unified editorial campaign suite.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -895,7 +895,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 `multi-ref` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -912,7 +912,7 @@ By [@SahilPanhotra](https://x.com/SahilPanhotra) · Source [EvoLinkAI/Awesome-Na
 
 `hex-lock`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -930,7 +930,7 @@ By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -955,7 +955,7 @@ By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -982,7 +982,7 @@ By [@asheem01](https://x.com/asheem01) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1001,7 +1001,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Evolve an uploaded base hero across four side-by-side tiers—Beginner, Intermediate, Advanced, and Elite—escalating armor craft and aura while locking core identity.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1020,7 +1020,7 @@ By [KanaWorks_AI](https://x.com/KanaWorks_AI) · Source [nexu-io/awesome-nano-ba
 
 > Generate an identity-locked master production sheet from one portrait—combining head/body turnarounds, macro facial close-ups, outfit breakdown, expressions, and skin-tone swatches.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1037,7 +1037,7 @@ By [M. Asif](https://x.com/meAsifAi) · Source [nexu-io/awesome-nano-banana-3-pr
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1064,7 +1064,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif" alt="Christmas haircut reveal" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1079,7 +1079,7 @@ By [@AdventureGenAI](https://x.com/AdventureGenAI) · Source [EvoLinkAI/Awesome-
 
 <img src="https://banana3.pro/prompts/clay-cactus-character.webp" alt="Clay cactus character" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1094,7 +1094,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/cc7e4129-151542.jpg" alt="Six-view reference sheet" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1111,7 +1111,7 @@ By [@brestho](https://x.com/brestho) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1126,7 +1126,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif" alt="Talking holiday cast" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1141,7 +1141,7 @@ By [@AdventureGenAI](https://x.com/AdventureGenAI) · Source [EvoLinkAI/Awesome-
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

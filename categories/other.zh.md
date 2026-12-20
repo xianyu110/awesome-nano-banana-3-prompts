@@ -10,7 +10,7 @@
 
 `8K` `多图参考` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -34,7 +34,7 @@ Negative: [equal-sized parts, wrong proportions, missing components, broken silh
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -65,7 +65,7 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motio
 
 `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -128,7 +128,7 @@ Photorealistic adult East Asian woman, collegiate outfit breakdown board, beige 
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -145,7 +145,7 @@ A candid medium shot centers a young man leaning back at a 45-degree angle again
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -162,7 +162,7 @@ half a potato in a glass beaker of water on pitch black, harsh left light, an up
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -179,7 +179,7 @@ Create an image at 31.7785° N, 35.2296° E, April 3, 33 CE, 15:00 hours.
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -196,7 +196,7 @@ Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -211,7 +211,7 @@ Santa Claus, a mischievous Christmas elf, a cheerful snowman and Rudolph the Red
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c6818f61-007561.gif" alt="Seven shots from one reference" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -254,7 +254,7 @@ Gemini Nano Banana 3の画像生成・編集能力（特にキャラクター一
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130829856426561640/image-1.jpg" alt="Batch-generate varied images with one instruction" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -269,7 +269,7 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg" alt="Floating knitwear" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -284,7 +284,7 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg" alt="Maximalist raccoon" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -299,7 +299,7 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg" alt="Film haze" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -314,7 +314,7 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/30c5b3cb-813957.jpg" alt="Change only the pose" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -330,7 +330,7 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg" alt="One-sided sunset light" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -345,7 +345,7 @@ golden hour, low sun on one side of his face
 
 <img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -360,7 +360,7 @@ golden hour, low sun on one side of his face
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130832369225806081/image-1.jpg" alt="Use an open prompt to generate a parfait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -375,7 +375,7 @@ NanoBanana3の凄さを体感できるアウトプットを作成してくださ
 
 <img src="https://banana3.pro/prompts/botanical-pattern-desktop-wallpaper.webp" alt="Botanical pattern desktop wallpaper" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -390,7 +390,7 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg" alt="Blue bandana" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -405,7 +405,7 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg" alt="Rural walk home" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -420,7 +420,7 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg" alt="Slide film by the pool" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -435,7 +435,7 @@ Wide cinemascope shot from a low angle at the edge of a sunlit hotel outdoor swi
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0c92c50f-154307.jpg" alt="Chang’an in 626" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -450,7 +450,7 @@ Wide cinemascope shot from a low angle at the edge of a sunlit hotel outdoor swi
 
 <img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/u070.gif" alt="Follow five prompts in a Picsart forge demo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -465,7 +465,7 @@ Create a very beautiful sword for a knight
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif" alt="Maze wall crossings" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -480,7 +480,7 @@ trace the one correct path from start to goal with a thick red line, never cross
 
 <img src="https://banana3.pro/prompts/minimal-dune-phone-wallpaper.webp" alt="Minimal desert dune phone wallpaper" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -495,7 +495,7 @@ Minimal phone wallpaper of a single sweeping sand dune ridge at dawn, its sharp 
 
 <img src="https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg" alt="谷歌估值分析师屏幕" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -510,7 +510,7 @@ Make a screenshot of an investment banking analyst's computer showing a DCF valu
 
 <img src="https://banana3.pro/prompts/nebula-desktop-wallpaper.webp" alt="Nebula desktop wallpaper" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -525,7 +525,7 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg" alt="Café film grain" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -550,7 +550,7 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 <img src="../images/9c425a57ba.webp" alt="Minimalist red maple leaf with negative space" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -565,7 +565,7 @@ A minimalist composition featuring a single, delicate red maple leaf positioned 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif" alt="Gold on cracked plaster" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -592,7 +592,7 @@ PALETTE: molten gold, silver, ivory, pale grey.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg" alt="Visualize an abstract English sentence" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -607,7 +607,7 @@ We need more time to deliberate on this issue.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg" alt="Burger cross section" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -622,7 +622,7 @@ Hamburger cut in half, black background, close up
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130764726502400253/image-1.jpg" alt="Turquoise glass frog on white" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -637,7 +637,7 @@ A turquoise glass poison dart frog on a white background with ray traced path tr
 
 <img src="https://banana3.pro/prompts/studio-headshot-rust-blazer.webp" alt="Professional studio headshot" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -652,7 +652,7 @@ Studio headshot for a professional profile page. A Black woman in her forties wi
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/1a69a0d2-503387.gif" alt="Cat jump motion reference" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -667,7 +667,7 @@ Studio headshot for a professional profile page. A Black woman in her forties wi
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707394565116224/image-1.jpg" alt="Test hand poses and mirrors across two models" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -682,7 +682,7 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg" alt="Five pixel-art runs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -697,7 +697,7 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg" alt="Toy material test" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -712,7 +712,7 @@ Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03ae6f17-877016.gif" alt="Switch off one lantern" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -727,7 +727,7 @@ Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/aec74660-703117.jpg" alt="Curupira foot direction" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -742,7 +742,7 @@ desenhe o curupira, MANTENHA OS PÉS INVERTIDOS.
 
 <img src="https://banana3.pro/prompts/aurora-gradient-phone-wallpaper.webp" alt="Aurora gradient phone wallpaper" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -757,7 +757,7 @@ Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like col
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg" alt="Mist over a cedar bath" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -772,7 +772,7 @@ Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like col
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03b5c068-423620.jpg" alt="Salvador in 1926" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -787,7 +787,7 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg" alt="Tavern toast" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -821,7 +821,7 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg" alt="Preserving line quality" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -836,7 +836,7 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg" alt="Flash on nail gems" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -869,7 +869,7 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg" alt="Oak panels on unfinished stairs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -900,7 +900,7 @@ Create an image at 12° 58′ 27″ S, 38° 30′ 47″ W, April 3, 1926, 15:00 
 
 ### Futuristic city inside a glass bottle (thinking levels)
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -913,7 +913,7 @@ A futuristic city built inside a giant glass bottle floating in space
 
 ### Toy candy car blending two images
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -926,7 +926,7 @@ Create a cute toy candy car combining the style and elements of these two images
 
 ### How to bake macarons (interleaved text and images)
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -939,7 +939,7 @@ Show me how to bake macarons with images
 
 ### “This is fine” meme in papier-mâché
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

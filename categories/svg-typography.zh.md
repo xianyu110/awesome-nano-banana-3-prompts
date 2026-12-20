@@ -12,7 +12,7 @@
 
 > 生成三栏对比型矢量信息图，市场团队无需重新生图，直接编辑 SVG 文本节点即可秒切英文、中文、日文版本。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 > 让大号粗体无衬线城市名本身成为构图骨架，将当地地标建筑、桥梁、街车与文化符号自然穿插于字母内外。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -54,7 +54,7 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 > 直接输出带 `<g>` 模块分组与真实 `<text>` 节点的技术架构图，在 Figma 或代码编辑器中随时改节点名称，放大不失真。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ Generate a clean modern technical architecture diagram as a layered vector SVG w
 
 > 输出矢量品牌图标与可编辑品牌名、Slogan 组合，图标与文字分层存放，导入 Illustrator / Figma 即可微调字距。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -90,7 +90,7 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 `8K` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ OUTPUT: 8K vector, flat colors, crisp negative space, maximum graphic impact.
 
 > 让单词字母本身的笔画结构直接化身为语义图形，在纯净单色背景上输出高辨识度的现代平面字标。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -143,7 +143,7 @@ Create a typographic illustration shaped like a {OBJECT}, where the text itself 
 
 `图层` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -324,7 +324,7 @@ seriousness when the topic is playful
 
 > 严格锁死 #F2F2F2 网格底、#B8D8BE 鼠尾草绿、#E91E63 警示粉、#FFF200 荧光黄与 #2D2926 炭棕细线，打造极客级高密度图解页。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -378,7 +378,7 @@ seriousness when the topic is playful
 
 `HEX 锁色` `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -407,7 +407,7 @@ Extreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm m
 
 > 深色科技底板上呈现人脑与 AI 神经电路融合主视觉，四周环绕模块化数据面板与电光蓝/紫罗兰精细科学标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -457,7 +457,7 @@ Style:
 
 > 深墨黑高对比活动主海报，指定粗黑几何标题字体与前景霓虹粉手写装饰线条色号。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -476,7 +476,7 @@ Create a high-contrast matte obsidian (#111111) retail campaign poster pinning b
 
 > 以清晰的结论型主标题、结构化逻辑框架与克制深蓝灰配色呈现高管级战略汇报页，杜绝冗余装饰与虚构数据。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -502,7 +502,7 @@ Make sure to avoid any fabrication of data or content when providing examples. T
 
 > 严格锁定焦橙 #C84B1E、深孔雀蓝 #133C4B 与暖米纸 #F2E8D5 三色套印，配 70 年代波浪大字与网点插画。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -521,7 +521,7 @@ Design a vertical vintage two-tone screenprint event poster titled "CRATE DIGGER
 
 > 哈苏中画幅商业棚拍高奢植物调香水大片：厚底玻璃焦散光影、胡桃木瓶盖与天然洞石底座相互映衬，棉纸标签文字锐利无畸变。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -540,7 +540,7 @@ High-fashion commercial studio product photography of a luxury botanical perfume
 
 > 以深绯红、炭黑与米白高对比三色塑造锯齿手工剪纸剪影与不规则现代无衬线字形，极具戏剧张力与矢量扁平质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -559,7 +559,7 @@ A professional presentation slide background in the iconic graphic design style 
 
 > 采用深海蓝标题横幅、1–4 编号圆标、蓝橙双色极简机械矢量图与底部暖米色核心结论框，一图讲清复杂原理。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -578,7 +578,7 @@ Design a clean, publication-ready 1:1 flat vector explainer infographic titled "
 
 > 专业影棚测评创作者手持银色精华铝瓶，支持瓶身曲面文字贴合与可编辑 SVG 卖点叠加层。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -597,7 +597,7 @@ Photorealistic dark-studio product review frame of a smiling tech/skincare creat
 
 > 仅将编织鞋面与后跟稳定片精准改为品牌 HEX 色号，锁定鞋底光影不重绘，并在留白区以指定字体排布规格文案。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -616,7 +616,7 @@ Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper 
 
 > 3:4 国际建筑设计杂志封面：粗野派清水混凝土螺旋楼梯光影大片配合朱红色人物点缀，顶部粗黑无衬线刊头 MONOLITH 与左下瑞士网格导语印刷感极强。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -635,7 +635,7 @@ Award-winning international architectural design magazine cover in Swiss moderni
 
 > 以干净克制的扁平矢量线条、空气感淡蓝与奶油米色块，结合五大城市在地元素与杂志级留白衬线排版，直出可矢量化旅行海报。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -654,7 +654,7 @@ Premium minimalist flat-vector travel poster for Istanbul, Türkiye, 3:4 vertica
 
 > 将指定的品牌 HEX 色值与瑞士风格字体精准还原到磨砂铝制精品咖啡罐上，保证色差极低且文字清晰无乱码。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -671,7 +671,7 @@ Studio product photography of a cylindrical matte specialty coffee tin standing 
 
 `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -871,7 +871,7 @@ repeating the same gimmick across subjects
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -890,7 +890,7 @@ Create the complete brand identity for "[BRAND NAME]", [WHAT THE BRAND DOES]. In
 
 > 温润和纸纹理背景上融合英文衬线主标题、竖排宋体中文“宇治抹茶 · 秋季初摘”、朱红篆印“茶道”与黑乐茶碗静物摄影，中英文笔画工整零错字。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -909,7 +909,7 @@ Refined contemporary bilingual exhibition poster celebrating Japanese Uji matcha
 
 > 展示 Nano Banana 3 低错别字率的中文竖排排版能力，融合器物静物摄影、传统印章与留白美学。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -928,7 +928,7 @@ Modern neo-Chinese minimalist exhibition poster (3:4) celebrating artisanal oolo
 
 > 仅上传一枚品牌 Logo，一键推导生成 4A 级高密度品牌规范展示板，完整涵盖 HEX 色票、字体层级、UI 组件、图标库与全场景落地样机。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -947,7 +947,7 @@ Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4
 
 > 为琉璃质感高端香氛生成电商上架套图：透明底主图、桌面物理折射光影与可编辑 SVG 卖点卡。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -966,7 +966,7 @@ Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sc
 
 > 在瑞士新粗野主义网格中实现醒目中文大字与英文科技信息的清晰混排，适合技术大会与社区活动宣发。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -985,7 +985,7 @@ Contemporary Swiss neo-brutalist tech conference poster (3:4) with crisp Chinese
 
 > 致敬中世纪现代主义企业设计：严谨瑞士网格、蓝黑白高对比条纹母题、扁平几何图形与大面积高级留白。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1005,7 +1005,7 @@ Best for: Creative, iconic, and legendary "Think" vibes. Focuses on bold motifs 
 
 > 精准锁定人物真实五官，左侧完整保留半张写实肖像，右侧将竖排粗体字母作为剪切蒙版无缝透出另一半面部细节。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1024,7 +1024,7 @@ Transform the uploaded portrait into a modern editorial studio poster while stri
 
 > 严格按企业 VI 色板与指定衬线/无衬线字体搭配生成的 16:9 发布会封面，适合 Pitch Deck 与产品 Keynote。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1043,7 +1043,7 @@ Minimalist executive keynote title slide (16:9) with strict brand guidelines. Ba
 
 > 以 Plex 无衬线字体系、黑白灰阶与电光蓝点缀构建冷峻克制的科技企业幻灯片与精密数据可视化布局。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1063,7 +1063,7 @@ Best for: Technical, clean, and data-driven corporate presentations.
 
 > 将精致日文标题与暖调手冲咖啡纪实摄影结合，呈现日系独立出版物封面质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1080,7 +1080,7 @@ Independent Japanese lifestyle magazine cover (3:4) titled '珈琲時間' in ref
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1099,7 +1099,7 @@ Circular badge logo for a fictional small-batch coffee roaster called "EMBER ROA
 
 > 在手指捏持的无边框透明亚克力卡片表面精准蚀刻品牌 Logo、矢量联系图标与文字层级，边缘泛起蓝粉紫全息霓虹辉光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1118,7 +1118,7 @@ A photorealistic macro cyber-aesthetic photograph of a left hand holding a horiz
 
 > 将硬核科研论文（如戴森群构建论文）或复杂系统文档提炼为节点清晰、流向明确的可视化逻辑流程图。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1135,7 +1135,7 @@ The diagram illustrates the process of constructing a Dyson swarm based on the p
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1154,7 +1154,7 @@ Crest logo for a fictional amateur sports club named "HARBOR ROWING CLUB". A shi
 
 > 上传日常自拍即可锁定真实五官，并精准指定品牌 HEX 影棚底色，一键生成统一风格的团队官网与社交头像。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1173,7 +1173,7 @@ A professional, high-resolution executive studio profile photo maintaining the e
 
 > 以海军蓝、芥末黄与纯白三色勾勒粗朗几何线条与抽象圆形网络符号，留出充裕留白适配演示标题叠加。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1193,7 +1193,7 @@ Professional slides, charts, or structural layouts inspired by his logo work (li
 
 > 六格同屏呈现由透明飞溅海水精准塑形的标志性品牌 Logo，悬浮于碧海蓝天之上，水花折射与液滴物理质感极度逼真。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1212,7 +1212,7 @@ Create a premium 3x2 grid collage of iconic global brand logos recreated entirel
 
 > 构建 16:9 不对称 8 模块磨砂液态玻璃 Bento 信息图，将左侧写实主产品与右侧 7 块结构化数据卡片精密排版，高频英文与数值零错字。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1231,7 +1231,7 @@ Ultra-premium Apple liquid glass Bento grid product infographic about "AVOCADO �
 
 > 将上传物体或建筑精准转为无透视畸变的专业蓝图，同步呈现俯视平面、正立面与内部剖面精细白线制图。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1250,7 +1250,7 @@ Create a crisp orthographic engineering blueprint describing the uploaded object
 
 > 将平面标签按圆柱透视无缝包裹到磨砂玻璃瓶身，保留水珠折射与烫金压纹，且投影与光斑随瓶位动态跟随。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1269,7 +1269,7 @@ Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature
 
 > 纯黑与极简白双主题切换、超大 San Francisco 无衬线标题、一页一核心卖点与克制霓虹渐变，还原顶级发布会质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1292,7 +1292,7 @@ Use lots of white space, San Francisco font, black/white theme, apple gradient c
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1307,7 +1307,7 @@ Clean logo for a fictional software startup named "tidepath". On the left, a geo
 
 <img src="../images/331065e9e5.webp" alt="“The Daily Grind” coffee shop logo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1322,7 +1322,7 @@ Create a modern, minimalist logo for a coffee shop called 'The Daily Grind'. The
 
 <img src="https://banana3.pro/prompts/honey-crumb-bakery-logo.webp" alt="Bakery logo: Honey Crumb" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1339,7 +1339,7 @@ Logo design for a fictional neighborhood bakery named "Honey Crumb". A simple fl
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1354,7 +1354,7 @@ Take the first image of the woman with brown hair, blue eyes, and a neutral expr
 
 <img src="https://banana3.pro/showcase/product.webp" alt="Ceramic coffee dripper on travertine" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1373,7 +1373,7 @@ Minimal product photograph of a matte sage-green ceramic pour-over coffee drippe
 
 > 仅抠选画面中手持的原始图标并替换为上传的品牌标志，同时自然微调手指握持姿态与指尖反光，锁定暗调氛围底色不变。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1388,7 +1388,7 @@ Using the first uploaded photograph and the brand mark from the second image, re
 
 `HEX 锁色` `图层` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1403,7 +1403,7 @@ Design a clean 16:9 launch hero card structured for layered SVG export with live
 
 `HEX 锁色` `文字渲染` · 3:4 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1418,7 +1418,7 @@ Recolor ONLY the anodized matte aluminum bottle body to exact HEX #0F766E (deep 
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1433,7 +1433,7 @@ Commercial studio product photograph of an upright minimalist paperboard caniste
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

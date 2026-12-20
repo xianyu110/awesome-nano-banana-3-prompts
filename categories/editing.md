@@ -10,7 +10,7 @@
 
 `8k` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 > Blend a translucent close-up profile with a full-body studio stance using 100% facial reference lock, warm sepia grading, and a golden upper-right light leak.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -52,7 +52,7 @@ By [Anaya_Ai12](https://x.com/Anaya_Ai12) · Source [nexu-io/awesome-nano-banana
 
 > Moves a raw studio product shot onto a sunlit poolside stone table while keeping every millimeter of the original packaging label intact.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -71,7 +71,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Lock the subject's real portrait and superimpose a translucent 3D facial contour mesh, laser scan line, and five clinical skincare metric callouts.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -90,7 +90,7 @@ By [Samann_ai](https://x.com/Samann_ai) · Source [nexu-io/awesome-nano-banana-3
 
 > Combine warm golden altar candlelight with eerie glowing stone-pillar cracks and mirror-wet floor reflections in a parameterized dark-fantasy wide shot.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -109,7 +109,7 @@ By [nomen_machine](https://x.com/nomen_machine) · Source [nexu-io/awesome-nano-
 
 > Convert any long-form article into a structured multi-slide deck locked to warm cream paper (#F3F0E9), serif titles, crisp sans-serif body text, and unified illustration style.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -148,7 +148,7 @@ By [op7418](https://x.com/op7418) · Source [nexu-io/awesome-nano-banana-3-promp
 
 > Transform an uploaded portrait into a minimalist black-and-white cosmetic consultation dashboard complete with contour line art, proportion meters, and styling advice.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -189,7 +189,7 @@ By [saniaspeaks_](https://x.com/saniaspeaks_) · Source [nexu-io/awesome-nano-ba
 
 > Sculpt high-contrast luxury menswear portraits using a single directional key softbox and subtle shoulder rim light against a seamless dark charcoal backdrop.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -208,7 +208,7 @@ By [Johnn](https://x.com/john_my07) · Source [nexu-io/awesome-nano-banana-3-pro
 
 > Capture layered Z-depth atmospheric fog, low-angle sunrise flare peeking over mountain ridges, and mirror-calm terraced water reflecting pale dawn sky.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -227,7 +227,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 > Direct five-point studio lighting (45° softbox key, low fill, shoulder rim, rear flood, and metallic accent) on Kodak Portra 400 film stock for dark-cyclorama automotive lookbooks.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -246,7 +246,7 @@ By [Heisenberg](https://x.com/rovvmut_) · Source [nexu-io/awesome-nano-banana-3
 
 > Keep every real building, street, and pedestrian untouched while inserting a towering flat-graphic neon creature seamlessly occluded behind rooftop edges.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -276,7 +276,7 @@ By [AI_GIRL_DESIGN](https://x.com/AI_GIRL_DESIGN) · Source [nexu-io/awesome-nan
 
 `hex-lock` `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -293,7 +293,7 @@ By [@socialart_ai](https://x.com/socialart_ai) · Source [EvoLinkAI/Awesome-Nano
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -310,7 +310,7 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 `multi-ref` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -329,7 +329,7 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 > Repair severe creases, tears, water stains, and fading on century-old portraits while faithfully restoring natural skin texture, fabric weave, and 4K/8K photographic clarity.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -346,7 +346,7 @@ By [Nano Banana 2.1](https://x.com/NanoBanana) · Source [nexu-io/awesome-nano-b
 
 `8k` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -377,7 +377,7 @@ By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 > Changes a fashion model's jacket across iterative edits while preserving exact facial identity, hair strands, pose, and street background.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -396,7 +396,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > High-detail sci-fi editorial campaign adapted across 1:1, 9:16, and 16:9 formats with metallic reflections and locked HEX.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -415,7 +415,7 @@ By [NASA / OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome
 
 > Sculpt authentic skin tones, linen apron weave, and clay-dusted fingers using soft directional north-window daylight against a warm ochre pottery studio wall.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -432,7 +432,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 `mask`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -475,7 +475,7 @@ By [@Live_life_style](https://x.com/Live_life_style) · Source [EvoLinkAI/Awesom
 
 `mask`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -492,7 +492,7 @@ By [@nagabu](https://github.com/nagabu) · Source [EvoLinkAI/Awesome-Nano-Banana
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -509,7 +509,7 @@ By [@ttywisp](https://x.com/ttywisp) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Relight the armchair scene using inferred depth normals from overcast cool gray to warm golden-hour sidelight.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 `mask`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -597,7 +597,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -624,7 +624,7 @@ By [@Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [EvoLinkAI/Awesom
 
 > Swaps only the living room sofa's upholstery from linen to cognac leather while keeping rugs, lighting, plants, and perspective 100% locked.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -641,7 +641,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -660,7 +660,7 @@ By [@Kyujin_d](https://x.com/Kyujin_d) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 > Elevate flat, under-lit product or lifestyle shots by boosting contrast, tonal depth, and framing while removing distracting background clutter.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -677,7 +677,7 @@ By [op7418](https://x.com/op7418) · Source [nexu-io/awesome-nano-banana-3-promp
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -736,7 +736,7 @@ By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Keep the white retro speaker pixel-locked while replacing the studio sweep with a sunlit oak table living room.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -755,7 +755,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Lock the underlying portrait photograph and draw crisp red-pen editorial callouts highlighting exact facial zones for makeup or retouch refinement.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -774,7 +774,7 @@ By [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · Source [nexu-io/awesome-nano-bana
 
 > Light a dim late-night living room almost exclusively with the cool directional glow of a foreground smartphone screen reflecting off thin metal glasses.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -793,7 +793,7 @@ By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-ba
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -822,7 +822,7 @@ By [@Fujimoto_hina](https://x.com/Fujimoto_hina) · Source [EvoLinkAI/Awesome-Na
 
 > Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -841,7 +841,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Illuminate a knurled matte-black insulated bottle with cool mist backlighting, crisp specular water droplets, wet volcanic stone reflections, and blurred cycling gear behind.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -858,7 +858,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -928,7 +928,7 @@ By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Infuse candid outdoor lifestyle photography with muted Kodak Portra warmth, fine 35mm emulsion grain, subtle edge light leaks, and a classic corner date stamp.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -945,7 +945,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `upscale`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -964,7 +964,7 @@ By [@juan_torralbo_](https://x.com/juan_torralbo_) · Source [EvoLinkAI/Awesome-
 
 > Use heavy depth-layered forest fog and desaturated slate-blue lighting to frame a lone hiker silhouette wearing technical outdoor gear.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -983,7 +983,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1002,7 +1002,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Composite a live website screenshot accurately onto a desktop monitor while masking and replacing the room view and desk material to match the site's visual mood.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1019,7 +1019,7 @@ By [Tanzim](https://x.com/tanzim31) · Source [nexu-io/awesome-nano-banana-3-pro
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1052,7 +1052,7 @@ By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 > Preserve the uploaded person's exact facial likeness while cleanly replacing clothing with tailored business attire and a seamless studio blue backdrop.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1073,7 +1073,7 @@ By [songguoxiansen](https://x.com/songguoxiansen) · Source [nexu-io/awesome-nan
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1092,7 +1092,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Swap only the subject's outfit to match a second reference garment photo while locking identity, pose, lighting direction, and background.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1111,7 +1111,7 @@ By [skirano](https://x.com/skirano) · Source [nexu-io/awesome-nano-banana-3-pro
 
 > Select only the crimson vest and cuffs to restyle fabric texture while keeping face, hat, and firelight untouched.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1128,7 +1128,7 @@ By [David Revoy (CC BY 4.0)](https://www.peppercarrot.com) · Source [nexu-io/aw
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1147,7 +1147,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Keep 100% of an original candid product or lifestyle photo intact while layering playful white hand-drawn doodles that react directly to the subject's silhouette.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1162,7 +1162,7 @@ By [Oogie](https://x.com/oggii_0) · Source [nexu-io/awesome-nano-banana-3-promp
 
 <img src="https://banana3.pro/showcase/combine.webp" alt="Edit: combine a product and a room" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1181,7 +1181,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Isolate only the mid-century armchair in a sunlit plaster room to reupholster it in deep forest-green velvet with walnut legs while locking floor shadows and decor.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1200,7 +1200,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 > A 4-phase commercial framework that anchors palette, texture, and signature mood first, then injects any uploaded SKU cleanly into that unified brand world.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1224,7 +1224,7 @@ By [SRKDAN](https://x.com/SRKDAN) · Source [nexu-io/awesome-nano-banana-3-promp
 
 <img src="../images/33c6e79ced.webp" alt="Photosynthesis kids-cookbook infographic, then translated to Spanish" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1239,7 +1239,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://banana3.pro/showcase/sneaker-street.webp" alt="Edit: sneaker on a rainy night street" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1254,7 +1254,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg" alt="Orange suit under marble" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1273,7 +1273,7 @@ By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Na
 
 > Transfer every garment and accessory from a flat-lay board onto a reference person in a cohesive natural-light street-style full-body lookbook shot.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1288,7 +1288,7 @@ By [302.AI](https://medium.com/@302.AI) · Source [nexu-io/awesome-nano-banana-3
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/gallery.gif" alt="Change one price on a restaurant flyer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1307,7 +1307,7 @@ By [@kicdcry](https://x.com/kicdcry) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Cleanly bisect any everyday product or icon in mid-air and insert a vibrant graphic cartoon shockwave cloud bursting between the floating halves.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1326,7 +1326,7 @@ By [Arminn_Ai](https://x.com/Arminn_Ai) · Source [nexu-io/awesome-nano-banana-3
 
 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1341,7 +1341,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://banana3.pro/showcase/portrait.webp" alt="Potter laughing at the wheel" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1360,7 +1360,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1375,7 +1375,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif" alt="Sunlit sunscreen still" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1390,7 +1390,7 @@ By [@tripleaforai](https://x.com/tripleaforai) · Source [EvoLinkAI/Awesome-Nano
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg" alt="Gadgets as buildings" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1427,7 +1427,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://banana3.pro/showcase/oldphoto-restored.webp" alt="Edit: restore and colorize an old photo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1442,7 +1442,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/gallery.gif" alt="Swap the brand in a vertical film template" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1461,7 +1461,7 @@ By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-B
 
 > Apply bold anime character decals across a sports car's curved body panels with realistic clear-coat reflections in natural landmark daylight.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1476,7 +1476,7 @@ By [riddi0908](https://x.com/riddi0908) · Source [nexu-io/awesome-nano-banana-3
 
 <img src="https://banana3.pro/showcase/ec-serum-white.webp" alt="Edit: clean white-background product shot" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1495,7 +1495,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Achieves believable pores, stray hairs, and soft natural falloff on medium-format film without AI airbrushed gloss.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1510,7 +1510,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 <img src="https://banana3.pro/showcase/ec-coffee-bag-zh.webp" alt="Edit: translate a packaging label to Chinese" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1525,7 +1525,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130768603888939330/image-1.jpg" alt="Change a portrait to an Einstein-like expression" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1540,7 +1540,7 @@ By [@imzodev](https://x.com/imzodev) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130816183071019269/gallery.gif" alt="Replace one flower and one logo label" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1586,7 +1586,7 @@ By [@konmari_tweet](https://x.com/konmari_tweet) · Source [EvoLinkAI/Awesome-Na
 
 <img src="https://banana3.pro/showcase/ec-sweater-on-model.webp" alt="Edit: flat lay to on-model photo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1601,7 +1601,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/prompts/cobalt-suit-salt-flat-editorial.webp" alt="Fashion editorial on a salt flat" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1616,7 +1616,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/ec-dripper-holiday.webp" alt="Edit: holiday gift scene for a product" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1631,7 +1631,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/product-cafe.webp" alt="Edit: put a product into a café scene" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1646,7 +1646,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/bridge-clean.webp" alt="Edit: remove people and objects" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1665,7 +1665,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Turn any character or pet reference into soft short-pile polyester plushies stocked inside a bright Japanese game-center claw machine with zero text clutter.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1680,7 +1680,7 @@ By [googlejapan](https://x.com/googlejapan) · Source [nexu-io/awesome-nano-bana
 
 <img src="https://banana3.pro/showcase/interior-winter.webp" alt="Edit: turn a room into a winter evening" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1695,7 +1695,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/ec-serum-in-hand.webp" alt="Edit: product held in hand" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1710,7 +1710,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/model-swap.webp" alt="Edit: swap the model, keep the outfit" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1725,7 +1725,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/ec-sneaker-colorways.webp" alt="Edit: one product in four colorways" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1740,7 +1740,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `mask` `upscale` · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1755,7 +1755,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `mask`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1770,7 +1770,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `mask` · 3:4 · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1783,7 +1783,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 ### Colorize and restore a photograph
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1796,7 +1796,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Einstein infographic in Spanish, then translated to Japanese
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1809,7 +1809,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Toy fox figurine: three-turn conversational edit
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1822,7 +1822,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Single-object interior replacement with strict keep clause
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1835,7 +1835,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 ### 60s fashion editorial fusion
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

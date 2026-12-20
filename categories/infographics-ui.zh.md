@@ -10,7 +10,7 @@
 
 `深度/重打光` `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -27,7 +27,7 @@ Decompose this image into 5 separate full-canvas registered layers, keeping ever
 
 `HEX 锁色` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ Professional infographic design, flat color swatches, perfect color accuracy, mo
 
 > 让真实车辆驶上从纸质复古地图自然隆起的蜿蜒高架桥，一路延伸向黄金时刻下的城市天际线与地标微缩景观。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -96,7 +96,7 @@ Aspect ratio 1:1.
 
 `深度/重打光` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -142,7 +142,7 @@ Output = max(base + sum of (gain - 1) x layer, 0). Every gain at 1 gives back th
 
 > 16:9 无边框 macOS 浏览器暗色 SaaS 控制台 UI 演示样机，包含左侧导航、4 张玻璃 KPI 卡片、双线面积图与模型耗时明细表，界面文字清晰可用。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -159,7 +159,7 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -176,7 +176,7 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 `深度/重打光` `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -195,7 +195,7 @@ Produce a metric depth map of this image using a continuous rainbow gradient: bl
 
 > 在真实比例的复古印刷地图上，让目标城市的地标建筑、桥梁与街车在准确经纬位置立体升起，呈现 8K 移轴微距物理模型质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -212,7 +212,7 @@ A realistic, ultra-detailed macro photograph of a vintage printed geographic map
 
 `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -231,7 +231,7 @@ Clean infographic-style card for social media about drinking water. A title at t
 
 > 以类代码结构化参数驱动 16:9 四宫格生成：同时渲染四款瑞士复杂机械腕表的透视拆解、日内瓦纹微距与技术参数面板。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -279,7 +279,7 @@ class Haute_Horlogerie_DNA:
 
 `深度/重打光`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -305,7 +305,7 @@ Edit this exact 16:9 pixel art image while preserving EVERY OTHER PIXEL with 100
 
 > 按配色表与机位矩阵自动展开批量生成，锁定统一棚拍光影并按规范命名直写 Google Cloud Storage（gs://）。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -322,7 +322,7 @@ Execute a deterministic Nano Banana 3 batch generation job from the uploaded bas
 
 `搜索增强`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -339,7 +339,7 @@ Visualize the current weather forecast for the next 5 days in San Francisco as a
 
 `深度/重打光`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -356,7 +356,7 @@ Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo
 
 `深度/重打光`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -373,7 +373,7 @@ Wide 16:9 straight-on eye-level interior photograph of an intimate vintage Tokyo
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -390,7 +390,7 @@ Edit the attached illustration. Output the SAME canvas: identical framing, ident
 
 `深度/重打光`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -409,7 +409,7 @@ make a photo of the 3D floating graffiti "fofr", make a depth map of it, invert 
 
 > 在深炭灰工程制图网格上呈现瑞士陀飞轮机械表的斜向轴对称爆炸拆解图，精确绘制蓝宝石表镜、摆轮框架、红宝石轴承与自动陀及引线标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -426,7 +426,7 @@ Ultra-detailed luxury horology exploded-view technical infographic poster of a S
 
 `深度/重打光` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -441,7 +441,7 @@ Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of th
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9205adaf-682952.jpg" alt="Four diagrams from notes" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -488,7 +488,7 @@ Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of th
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/bd942c30-655565.gif" alt="Interactive jewelry fitting" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -505,7 +505,7 @@ Side-angle luxury haute joaillerie campaign photograph (16:9): a graceful bare f
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -520,7 +520,7 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg" alt="Map pin to isometric art" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -535,7 +535,7 @@ Segment each corn kernel in a distinct solid color, the other pixels will be sol
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg" alt="Chair fabric picker with a difference map" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -550,7 +550,7 @@ Edit this photo. Change only the chair's upholstery to smooth cognac brown leath
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130799901579813060/image-1.jpg" alt="Request four render passes in PixVerse Canvas" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -565,7 +565,7 @@ output パス名 ( color , normal , depth , segments )
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg" alt="Generate an Avala Tower image from a map link" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ a birdview photo of https://t.co/7qFctHmAU3
 
 <img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/2130520010221355298.gif" alt="Build a browser dungeon game with generated assets" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -595,7 +595,7 @@ a birdview photo of https://t.co/7qFctHmAU3
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e4bc086a-319501.gif" alt="Six lights in a claw machine" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -610,7 +610,7 @@ a birdview photo of https://t.co/7qFctHmAU3
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg" alt="Dense Japanese diagrams" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -625,7 +625,7 @@ a birdview photo of https://t.co/7qFctHmAU3
 
 `深度/重打光` `蒙版`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -640,7 +640,7 @@ From [Reference Image 1: street-level architectural photo], output a strictly pi
 
 `透明` `超分` · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -655,7 +655,7 @@ From [Reference Image 1: street-level architectural photo], output a strictly pi
 
 `HEX 锁色` `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -670,7 +670,7 @@ Generate a clean 16:9 editorial Bento-grid infographic on a pale slate backgroun
 
 `8K` `超分` · 16:9 · 8K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -685,7 +685,7 @@ Generate a clean 16:9 editorial Bento-grid infographic on a pale slate backgroun
 
 `搜索增强`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -698,7 +698,7 @@ Visualize the current weather forecast for the next 5 days in Tokyo as a clean, 
 
 ### Sonnets infographic with a banana sonnet
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -712,7 +712,7 @@ along with a lengthy literary analysis of the poem. Good vintage aesthetics.
 
 ### Google Map: view from the red arrow
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

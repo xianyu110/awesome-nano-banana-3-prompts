@@ -10,7 +10,7 @@
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -27,7 +27,7 @@ Tightly cropped 9:16 3D volumetric particle art of an ascending mythical phoenix
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -52,7 +52,7 @@ Portrait 4:5 composition. Maintain strong facial resemblance to the uploaded ref
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -69,7 +69,7 @@ A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -96,7 +96,7 @@ Files 2 through 5 must each have a transparent background. Keep all five files a
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -111,7 +111,7 @@ Flat vector illustration for a website hero section: a bright co-working space w
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ Create Isometric view from my queesntown balcony pano
 
 <img src="https://banana3.pro/prompts/storybook-hedgehog-picnic.webp" alt="Storybook hedgehog picnic" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -141,7 +141,7 @@ Children's picture book illustration of a small hedgehog and a rabbit sharing a 
 
 <img src="https://banana3.pro/prompts/anime-rooftop-greenhouse-rain.webp" alt="Anime rooftop greenhouse in the rain" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -160,7 +160,7 @@ Anime-style scene of a young man reading a book inside a small glass greenhouse 
 
 > 45 度等距俯视视角打造东京小巷深夜拉面店微缩剖面建筑模型，完整呈现暖光红灯笼、蒸汽铜锅、L 型桧木吧台与雨后石板路自行车细节。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -175,7 +175,7 @@ A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="Colored-Pencil Butterfly Illustration" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -190,7 +190,7 @@ A charming ultra-detailed 3D isometric cutaway miniature diorama of a late-night
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/811f34b0-227246.gif" alt="Riverside city in Blender" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -205,7 +205,7 @@ Generate a photorealistic architectural photograph of a futuristic riverside ped
 
 <img src="https://banana3.pro/prompts/synthwave-sunset-drive.webp" alt="Retro 80s synthwave drive" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -220,7 +220,7 @@ Retro 1980s synthwave illustration: a sleek wedge-shaped sports car with no badg
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg" alt="治愈系相框植物涂鸦填色页" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -235,7 +235,7 @@ A black and white coloring page featuring a grid-like composition of various rec
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -250,7 +250,7 @@ Anime illustration of a teenage girl with a short bob riding a bicycle along a s
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/a5eb994b-896251.gif" alt="Blender walk through Seoul" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -265,7 +265,7 @@ build this seoul street in blender and walk through it
 
 <img src="https://banana3.pro/prompts/toy-camper-van-3d.webp" alt="Toy-like 3D camper van" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -280,7 +280,7 @@ Cute toy-like 3D render of a chubby little camper van with exaggerated rounded p
 
 <img src="https://banana3.pro/prompts/winter-train-station-diorama.webp" alt="Miniature winter train station diorama" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -295,7 +295,7 @@ Miniature diorama of a tiny mountain train station in winter, built on a round w
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif" alt="One hairstyle, three views" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -310,7 +310,7 @@ This is a grey mannequin head from the front, the side and the back. Draw one ha
 
 <img src="https://banana3.pro/prompts/isometric-reading-nook.webp" alt="Isometric cozy reading room" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -325,7 +325,7 @@ Isometric 3D render of a cozy reading room shown as a cutaway cube with two wall
 
 <img src="https://banana3.pro/showcase/diorama.webp" alt="Miniature tram stop diorama" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -340,7 +340,7 @@ Isometric 3D miniature diorama of a tiny banana-yellow tram stop on a cobbleston
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif" alt="Four-view texturing" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -355,7 +355,7 @@ Texture this grey clay render of a 3D character. Do not change the pose, shape, 
 
 `搜索增强`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

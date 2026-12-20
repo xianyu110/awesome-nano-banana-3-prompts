@@ -10,7 +10,7 @@
 
 `depth-relight` `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -27,7 +27,7 @@ By [@Druchiii](https://github.com/Druchiii) · Source [EvoLinkAI/Awesome-Nano-Ba
 
 `hex-lock` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ By [@RockGrokAI](https://x.com/RockGrokAI) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 > Blend a printed vintage city map seamlessly into a golden-hour 3D tilt-shift diorama with a realistic vehicle curving toward iconic skyline landmarks.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -96,7 +96,7 @@ By [SimplyAnnisa](https://x.com/SimplyAnnisa) · Source [nexu-io/awesome-nano-ba
 
 `depth-relight` `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -142,7 +142,7 @@ By [@Jonathan360](https://x.com/Jonathan360) · Source [EvoLinkAI/Awesome-Nano-B
 
 > Generates a crisp 16:9 Linear/Vercel-inspired dark-mode SaaS dashboard UI mockup inside a frameless macOS browser with legible KPI cards, area chart, and model latency table.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -159,7 +159,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -176,7 +176,7 @@ By [@ClaudeCode_UT](https://x.com/ClaudeCode_UT) · Source [EvoLinkAI/Awesome-Na
 
 `depth-relight` `transparent` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -195,7 +195,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Render an ultra-detailed tilt-shift macro photograph where iconic landmarks of a real city rise physically as a 3D miniature sculpture directly from its exact coordinates on a vintage printed map.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -212,7 +212,7 @@ By [Mo](https://x.com/Kerroudjm) · Source [nexu-io/awesome-nano-banana-3-prompt
 
 `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -231,7 +231,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Use a structured object-oriented prompt schema to render four exploded Swiss mechanical timepieces with sapphire cases, rose-gold gears, and crisp technical data panels.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -279,7 +279,7 @@ By [Gdgtify](https://x.com/Gdgtify) · Source [nexu-io/awesome-nano-banana-3-pro
 
 `depth-relight`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -305,7 +305,7 @@ By [@ALSK_ai](https://x.com/ALSK_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -322,7 +322,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 `search-grounding`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -339,7 +339,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `depth-relight`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -356,7 +356,7 @@ By [@m4lkxx](https://x.com/m4lkxx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 `depth-relight`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -373,7 +373,7 @@ By [@riddi0908](https://x.com/riddi0908) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 `hex-lock`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -390,7 +390,7 @@ By [@AI_swwww](https://x.com/AI_swwww) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `depth-relight`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -409,7 +409,7 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 > Renders a diagonal axial exploded-view CAD assembly of a mechanical tourbillon watch on a dark drafting grid with copper-dot leader lines and accurate technical callouts.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -426,7 +426,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 `depth-relight` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -441,7 +441,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9205adaf-682952.jpg" alt="Four diagrams from notes" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -488,7 +488,7 @@ By [@shota7180](https://x.com/shota7180) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/bd942c30-655565.gif" alt="Interactive jewelry fitting" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -505,7 +505,7 @@ By [@SuiHuiJi](https://x.com/SuiHuiJi) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -520,7 +520,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg" alt="Map pin to isometric art" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -535,7 +535,7 @@ By [@laobaishare](https://x.com/laobaishare) · Source [EvoLinkAI/Awesome-Nano-B
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg" alt="Chair fabric picker with a difference map" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -550,7 +550,7 @@ By [@Sam1983Aing](https://github.com/Sam1983Aing) · Source [EvoLinkAI/Awesome-N
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130799901579813060/image-1.jpg" alt="Request four render passes in PixVerse Canvas" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -565,7 +565,7 @@ By [@tea_story_hoshi](https://x.com/tea_story_hoshi) · Source [EvoLinkAI/Awesom
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792479515431064/image-1.jpg" alt="Generate an Avala Tower image from a map link" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ By [@GoranMitic](https://x.com/GoranMitic) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/2130520010221355298.gif" alt="Build a browser dungeon game with generated assets" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -595,7 +595,7 @@ By [@akokoi1](https://x.com/akokoi1) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/e4bc086a-319501.gif" alt="Six lights in a claw machine" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -610,7 +610,7 @@ By [@Astronaut_1216](https://x.com/Astronaut_1216) · Source [EvoLinkAI/Awesome-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg" alt="Dense Japanese diagrams" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -625,7 +625,7 @@ By [@tetumemo](https://x.com/tetumemo) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `depth-relight` `mask`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -640,7 +640,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 `transparent` `upscale` · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -655,7 +655,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `hex-lock` `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -670,7 +670,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 `8k` `upscale` · 16:9 · 8K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -685,7 +685,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `search-grounding`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -698,7 +698,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Sonnets infographic with a banana sonnet
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -712,7 +712,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Google Map: view from the red arrow
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

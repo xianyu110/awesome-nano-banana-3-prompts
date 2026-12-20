@@ -12,7 +12,7 @@
 
 > Capture heroic mountain silhouettes, hazy atmospheric layers, authentic screen-print ink grain, and bold vintage poster typography in burnt orange, sage, and navy.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `8k` `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -68,7 +68,7 @@ By [@Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [EvoLinkAI/Awesom
 
 > Stage a relaxed model leaning against a giant sculpted clog on a glossy reflective studio floor backed by a sky-blue-to-lavender gradient and towering behind-subject typography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -97,7 +97,7 @@ By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-ba
 
 > Expand one clean SKU photo into nine distinct commercial photography setups—home, outdoor, macro label, hands-on use, minimal studio, flat-lay, and hero ad—in a single batch generation.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -114,7 +114,7 @@ By [Ur Meer](https://x.com/UrMeer289) · Source [nexu-io/awesome-nano-banana-3-p
 
 `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -131,7 +131,7 @@ By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -150,7 +150,7 @@ By [@aimikoda](https://x.com/aimikoda) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 > Captures crisp condensation droplets, suspended citrus slices, and an angled aluminum can with readable front label branding.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -169,7 +169,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Creates a clean Meta/Instagram 4:5 performance ad with product hero, concise value callouts, and clear negative space for CTA badges.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -186,7 +186,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -205,7 +205,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Black-and-white macro study of concert grand piano metallic strings and felt hammers upscaled to native 8K sharpness.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -224,7 +224,7 @@ By [Robert Cavlovic (Unsplash)](https://unsplash.com/photos/close-up-of-piano-st
 
 > Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -243,7 +243,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Balance black walls, winding white paths, traditional Cunfa rock textures, ancient pines, and delicate gold accents across tranquil Liubai negative space.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -260,7 +260,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `8k` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -277,7 +277,7 @@ By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -336,7 +336,7 @@ By [@SerhiyTo](https://github.com/SerhiyTo) · Source [EvoLinkAI/Awesome-Nano-Ba
 
 `hex-lock`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -353,7 +353,7 @@ By [@RockGrokAI](https://x.com/RockGrokAI) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -370,7 +370,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -389,7 +389,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Produce an agency-grade identity board for "MATCHA MODE" uniting hero beverage photography, takeout cups, glass bottles, boxes, tote bags, seals, and priced menus.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -450,7 +450,7 @@ By [Preda2005](https://x.com/Preda2005) · Source [nexu-io/awesome-nano-banana-3
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -467,7 +467,7 @@ By [@xerias_x](https://x.com/xerias_x) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -512,7 +512,7 @@ By [@nikopo545](https://x.com/nikopo545) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -529,7 +529,7 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -546,7 +546,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -740,7 +740,7 @@ By [@boss_leo_liu](https://x.com/boss_leo_liu) · Source [EvoLinkAI/Awesome-Nano
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -759,7 +759,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Generate four seasonal campaign worlds (Spring, Summer, Autumn, Winter) in a single 2x2 matrix while locking the exact product bottle or box silhouette across every quadrant.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -781,7 +781,7 @@ By [SRKDAN](https://x.com/SRKDAN) · Source [nexu-io/awesome-nano-banana-3-promp
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -796,7 +796,7 @@ By [@emollick](https://x.com/emollick) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 <img src="../images/077c562a81.webp" alt="Poster from a YouTube video" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -811,7 +811,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg" alt="Render Japanese magazine spread with text" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -826,7 +826,7 @@ By [@toshikaz55](https://x.com/toshikaz55) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://banana3.pro/prompts/misty-forest-light-rays.webp" alt="Misty old-growth forest with light rays" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -841,7 +841,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/prompts/alpine-meadow-sunrise.webp" alt="Alpine meadow at sunrise" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -856,7 +856,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg" alt="Social cover hierarchy" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -888,7 +888,7 @@ By [@antonyaigc](https://x.com/antonyaigc) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://banana3.pro/prompts/dewy-dragonfly-macro.webp" alt="Dew-covered dragonfly macro" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -903,7 +903,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg" alt="Amber studio light" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -918,7 +918,7 @@ By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg" alt="Macro creature grid" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -991,7 +991,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif" alt="Nine views for a vertical ad" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1010,7 +1010,7 @@ By [@lufei130](https://x.com/lufei130) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 > Museum-grade archival science visualization batch written directly to Cloud Storage GCS URIs for documentary decks.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1025,7 +1025,7 @@ By [NASA (Public Domain)](https://images.nasa.gov/details/as11-40-5903) · Sourc
 
 <img src="https://banana3.pro/showcase/interior.webp" alt="Japandi living room interior" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1040,7 +1040,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg" alt="Design a silver-brutalist flyer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1055,7 +1055,7 @@ By [@blueemi99](https://x.com/blueemi99) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif" alt="Candle ad first frame" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1070,7 +1070,7 @@ By [@AdventureGenAI](https://x.com/AdventureGenAI) · Source [EvoLinkAI/Awesome-
 
 <img src="https://banana3.pro/prompts/lighthouse-novel-book-cover.webp" alt="Literary novel book cover" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1083,7 +1083,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 ### Vintage movie poster from a video
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

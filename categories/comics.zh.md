@@ -10,7 +10,7 @@
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -25,7 +25,7 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/472a9ff8-951617.jpg" alt="Four-panel school comic" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -40,7 +40,7 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg" alt="新闻话题漫画讽刺场景" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -65,7 +65,7 @@ t      :: "____________"          ← the only thing you ever write
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/0a735fd1-399502.jpg" alt="Swap a comic character" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -80,7 +80,7 @@ t      :: "____________"          ← the only thing you ever write
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d425e9f-124477.jpg" alt="News cartoon grid" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

@@ -10,7 +10,7 @@
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -27,7 +27,7 @@ By [@chinagt1](https://x.com/chinagt1) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -52,7 +52,7 @@ By [@Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [EvoLinkAI/Awesom
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -69,7 +69,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -96,7 +96,7 @@ By [@SKYEVAL_AI](https://x.com/SKYEVAL_AI) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -111,7 +111,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ By [@NekDenis](https://x.com/NekDenis) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 <img src="https://banana3.pro/prompts/storybook-hedgehog-picnic.webp" alt="Storybook hedgehog picnic" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -141,7 +141,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/prompts/anime-rooftop-greenhouse-rain.webp" alt="Anime rooftop greenhouse in the rain" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -160,7 +160,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Constructs a museum-grade 45-degree isometric architectural cutaway miniature of a Tokyo alleyway ramen shop with glowing interior lamps, steam, signage, and cobblestone exterior.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -175,7 +175,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="Colored-Pencil Butterfly Illustration" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -190,7 +190,7 @@ By [@boss_leo_liu](https://x.com/boss_leo_liu) · Source [EvoLinkAI/Awesome-Nano
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/811f34b0-227246.gif" alt="Riverside city in Blender" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -205,7 +205,7 @@ By [@parumezan6](https://x.com/parumezan6) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://banana3.pro/prompts/synthwave-sunset-drive.webp" alt="Retro 80s synthwave drive" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -220,7 +220,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg" alt="Coloring page" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -235,7 +235,7 @@ By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -250,7 +250,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/a5eb994b-896251.gif" alt="Blender walk through Seoul" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -265,7 +265,7 @@ By [@yesvanrein](https://x.com/yesvanrein) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://banana3.pro/prompts/toy-camper-van-3d.webp" alt="Toy-like 3D camper van" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -280,7 +280,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/prompts/winter-train-station-diorama.webp" alt="Miniature winter train station diorama" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -295,7 +295,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif" alt="One hairstyle, three views" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -310,7 +310,7 @@ By [@AlpaguYavuz](https://x.com/AlpaguYavuz) · Source [EvoLinkAI/Awesome-Nano-B
 
 <img src="https://banana3.pro/prompts/isometric-reading-nook.webp" alt="Isometric cozy reading room" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -325,7 +325,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://banana3.pro/showcase/diorama.webp" alt="Miniature tram stop diorama" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -340,7 +340,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif" alt="Four-view texturing" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -355,7 +355,7 @@ By [@danikkk_wqs](https://x.com/danikkk_wqs) · Source [EvoLinkAI/Awesome-Nano-B
 
 `search-grounding`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

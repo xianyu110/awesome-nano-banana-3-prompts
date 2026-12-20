@@ -12,7 +12,7 @@
 
 > 4:3 极简俯拍创意包装概念图：纸袋外露部分是酥脆掉渣的真实摄影可颂，袋内遮挡部分无缝衔接印在牛皮纸上的极简黑线轮廓插画。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ Minimalist editorial studio flat-lay photograph on a pure matte off-white surfac
 
 `图层` `多图参考` `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -604,7 +604,7 @@ RENDER()
 
 `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -635,7 +635,7 @@ Camera & Composition: Shot straight overhead on a medium-format camera with a 10
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -654,7 +654,7 @@ Product photograph of a stand-up matte black coffee bag with a simple cream pape
 
 > 生成消费电子详情页经典的精密结构爆炸图，附带清晰的指示引线与核心硬件卖点标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -671,7 +671,7 @@ Ultra-clean studio commercial product render showing an exploded mechanical view
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -710,7 +710,7 @@ Authentic photographic rendering: natural optical micro-contrast, true lens phys
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c8d8ab96-065183.jpg" alt="反戴卡车帽的产品样机图" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -725,7 +725,7 @@ A professional close-up, rear-view product mockup photo of a woman wearing a two
 
 <img src="https://banana3.pro/prompts/lipstick-trio-rose-acrylic.webp" alt="Lipstick trio on rose acrylic" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -740,7 +740,7 @@ Beauty product photograph of three unbranded lipsticks in brushed gold cases, un
 
 <img src="https://banana3.pro/prompts/granola-bar-packaging.webp" alt="Granola bar packaging shot" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -755,7 +755,7 @@ Packaging photograph for a fictional snack. A single granola bar in a matte kraf
 
 <img src="https://banana3.pro/prompts/beige-headphones-color-blocks.webp" alt="Headphones on pastel color blocks" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -772,7 +772,7 @@ Playful tech product photograph of over-ear wireless headphones in matte sand-be
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -787,7 +787,7 @@ Create a professional e-commerce fashion photo. Take the blue floral dress from 
 
 <img src="https://banana3.pro/prompts/sneaker-concrete-pedestal.webp" alt="Sneaker on a concrete pedestal" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -802,7 +802,7 @@ Product hero shot of a chunky running sneaker in off-white mesh with pale lilac 
 
 <img src="https://banana3.pro/showcase/sneaker.webp" alt="White leather sneaker on grey" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -817,7 +817,7 @@ Studio product photo of a single plain white leather low-top sneaker with no log
 
 <img src="https://banana3.pro/prompts/green-dial-watch-slate.webp" alt="Green-dial watch on wet slate" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -832,7 +832,7 @@ Luxury product photograph of a minimalist stainless steel wristwatch with a deep
 
 <img src="https://banana3.pro/prompts/skincare-flatlay-eucalyptus.webp" alt="Skincare flat lay with eucalyptus" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -847,7 +847,7 @@ Top-down flat lay for a skincare brand's social feed: a frosted glass dropper bo
 
 <img src="https://banana3.pro/prompts/amber-perfume-desert-light.webp" alt="Amber perfume bottle in desert light" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -862,7 +862,7 @@ Fragrance campaign still life of a heavy faceted glass perfume bottle filled wit
 
 <img src="../images/f603e85ae4.webp" alt="Studio product shot of a matte black ceramic mug" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -877,7 +877,7 @@ A high-resolution, studio-lit product photograph of a minimalist ceramic coffee 
 
 `HEX 锁色` · 3:4 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

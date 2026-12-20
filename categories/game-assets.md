@@ -10,7 +10,7 @@
 
 `hex-lock` `layers` `mask` `multi-ref` `text-render` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -56,7 +56,7 @@ By [@fofrAI](https://x.com/fofrAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-pr
 
 `layers` `text-render` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ By [@nmatares](https://x.com/nmatares) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 `hex-lock` `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -94,7 +94,7 @@ By [@rikard_io](https://x.com/rikard_io) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 > Sculpt any uploaded subject in luminous, hand-polished Carrara marble revealing fine mineral veining, chisel craftsmanship, and soft museum gallery lighting.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -111,7 +111,7 @@ By [umesh_ai](https://x.com/umesh_ai) · Source [nexu-io/awesome-nano-banana-3-p
 
 `hex-lock` `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -142,7 +142,7 @@ By [@cayden970207](https://github.com/cayden970207) · Source [EvoLinkAI/Awesome
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -163,7 +163,7 @@ By [@UT_Codex](https://x.com/UT_Codex) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 > A structured collectible card recipe blending dynamic woodblock ink outlines, sumi-e elemental slashes, traditional patterned borders, and holographic foil sheen.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -186,7 +186,7 @@ By [MANISH1027512](https://x.com/MANISH1027512) · Source [nexu-io/awesome-nano-
 
 `search-grounding`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -203,7 +203,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -220,7 +220,7 @@ By [@dbanegasl](https://github.com/dbanegasl) · Source [EvoLinkAI/Awesome-Nano-
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -241,7 +241,7 @@ By [@Suciko](https://github.com/Suciko) · Source [EvoLinkAI/Awesome-Nano-Banana
 
 `hex-lock`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -261,7 +261,7 @@ By [@ulgerang](https://github.com/ulgerang) · Source [EvoLinkAI/Awesome-Nano-Ba
 
 `multi-ref`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -276,7 +276,7 @@ By [@javilopen](https://x.com/javilopen) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif" alt="Bug cast for Game Planet" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -291,7 +291,7 @@ By [@keremkilic5-eng](https://github.com/keremkilic5-eng) · Source [EvoLinkAI/A
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9f4e7cbd-839045.gif" alt="Webcam tracking in WebGL2" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -306,7 +306,7 @@ By [@vonzoxo](https://x.com/vonzoxo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif" alt="The Corridor" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -330,7 +330,7 @@ By [@joeychilson](https://x.com/joeychilson) · Source [EvoLinkAI/Awesome-Nano-B
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8e7a1ad5-074517.gif" alt="Seamless 12-second loop" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -345,7 +345,7 @@ By [@makeryinc](https://x.com/makeryinc) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif" alt="Eight-second blink loop" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -364,7 +364,7 @@ By [@TqMiracle18260](https://x.com/TqMiracle18260) · Source [EvoLinkAI/Awesome-
 
 > Transform any uploaded character into a polished side-by-side RPG status screen pairing restyled fantasy costume art with structured stats, skills, and icon bars.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -384,7 +384,7 @@ By [AI_Kei75](https://x.com/AI_Kei75) · Source [nexu-io/awesome-nano-banana-3-p
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/535-f31defde.gif" alt="Paint a Maze Solution into the Game Map" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -399,7 +399,7 @@ By [@KanaWorks_AI](https://x.com/KanaWorks_AI) · Source [EvoLinkAI/Awesome-Nano
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/509-5736853d.gif" alt="Split a Live2D Character into 34 Parts by Region" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -419,7 +419,7 @@ By [@videoai_otaku](https://x.com/videoai_otaku) · Source [EvoLinkAI/Awesome-Na
 
 <img src="../images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -435,7 +435,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif" alt="Eyes lead the turn" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -458,7 +458,7 @@ By [@TqMiracle18260](https://x.com/TqMiracle18260) · Source [EvoLinkAI/Awesome-
 
 <img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -471,7 +471,7 @@ By [@tetumemo](https://x.com/tetumemo) · Source [EvoLinkAI/Awesome-Nano-Banana-
 
 ### Isometric landmark in retro game style
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -484,7 +484,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Search-grounded isometric pixel art of Tokyo Skytree
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

@@ -12,7 +12,7 @@
 
 > Pack 6–7 modular infographic cells separated by bold black Swiss grid lines on warm #F5F0E6 cream paper with salmon, sky blue, mustard, and inverted warning blocks.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -95,7 +95,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `layers` `text-render` `transparent` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -112,7 +112,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `layers` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -131,7 +131,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Separates travertine pedestal, frosted glass serum bottle, botanical shadows, water droplets, and brand copy into independent layers.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -150,7 +150,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Splits a dark-mode SaaS hero visual into backdrop mesh, floating UI cards, 3D glass badge, and callout annotations for web parallax.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -169,7 +169,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -188,7 +188,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Decomposes a dynamic sneaker drop visual into clean background, floating shoe, motion graphics, and headline layers for instant Figma/PSD handoff.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -207,7 +207,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Layer a sculpted neon-purple oil-paint micro-landscape along a single curved ink stroke over minimalist light-gray Xuan paper with calligraphic academic typography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -228,7 +228,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Render a collectible desk figurine split vertically—solid painted exterior on the left and transparent cutaway mechanics with crisp white leader callouts on the right.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -245,7 +245,7 @@ By [ZeroZ_JQ](https://x.com/ZeroZ_JQ) · Source [nexu-io/awesome-nano-banana-3-p
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -274,7 +274,7 @@ By [@Airijinpei](https://x.com/Airijinpei) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 > Assemble layered Polaroid snapshots, masking-tape strips, torn topographic maps, and handwritten marker annotations into an editorial scrapbook slide.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -293,7 +293,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Float every ingredient layer—lettuce, salsa, melted cheddar, seasoned meat, and crispy shell—in crisp vertical alignment with thin typographic pointer lines.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -328,7 +328,7 @@ By [Strength04_X](https://x.com/Strength04_X) · Source [nexu-io/awesome-nano-ba
 
 > Separate a beverage vertically into five floating photorealistic ingredient layers—frozen crema splash, dark espresso, roasted beans, sugar crystals, and ceramic cup—with minimal pointer labels.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -345,7 +345,7 @@ By [M-studioAi](https://x.com/Strength04_X) · Source [nexu-io/awesome-nano-bana
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -416,7 +416,7 @@ By [@studio_yebisu](https://x.com/studio_yebisu) · Source [EvoLinkAI/Awesome-Na
 
 > Split the armchair into an editable foreground layer and auto-inpaint a warm wood-floor living room backdrop.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -435,7 +435,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Decompose any flagship hardware product or vehicle into cleanly separated 3D assemblies with accurate perspective, studio lighting, and crisp engineering leader lines.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -452,7 +452,7 @@ By [Pierrick Chevallier / IA](https://x.com/CharaspowerAI) · Source [nexu-io/aw
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -469,7 +469,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -486,7 +486,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -505,7 +505,7 @@ By [@notoro_ai](https://x.com/notoro_ai) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 > Disassemble a professional DSLR camera along a crisp optical axis—exposing glass lens elements, CMOS sensor, PCB, viewfinder prism, screws, and red ring accents.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -522,7 +522,7 @@ By [AIimagined](https://x.com/AIimagined) · Source [nexu-io/awesome-nano-banana
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -541,7 +541,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Deconstruct an industrial product or vehicle into floating 3D internal layers on pure white seamless studio paper with crisp material accents.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -556,7 +556,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `hex-lock` `layers` `svg` `text-render` · 4:5 · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -571,7 +571,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `hex-lock` `layers` `svg` · 3:2 · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -586,7 +586,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `layers` `text-render` `transparent` · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -601,7 +601,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -616,7 +616,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -631,7 +631,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -646,7 +646,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `layers` `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -661,7 +661,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -677,7 +677,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `layers`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

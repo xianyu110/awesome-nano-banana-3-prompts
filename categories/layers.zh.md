@@ -12,7 +12,7 @@
 
 > 以粗黑瑞士网格将暖米底色（#F5F0E6）划分为 6–7 个纯色波普功能模块，兼顾高信息密度与黑底白字警示对比。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -95,7 +95,7 @@ Draw CUSTOM flat pop-art illustrations for each concept:
 
 `图层` `文字渲染` `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -112,7 +112,7 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 `图层` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -131,7 +131,7 @@ A minimalist mid-century modern poster for a jazz festival in Paris, bold geomet
 
 > 将洞石展台、磨砂玻璃精华瓶、植物光影、水珠与品牌文案拆分为 5 层，方便设计师在不重绘产品的前提下自由替换文案或挪动瓶身。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -150,7 +150,7 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 
 > 将深色模式 SaaS 主视觉拆分为渐变背景、悬浮 UI 卡片、玻璃质感徽章与标注层，可直接用于官网视差滚动动效。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -169,7 +169,7 @@ Generate a modern dark-mode SaaS hero illustration structured into 4 distinct la
 
 > 将成稿海报一键拆分为纯净背景、主商品、前景装饰与标题文字 4 层，并自动补全商品和字样背后的完整背景。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -188,7 +188,7 @@ Perform smart layer decomposition on the uploaded flattened campaign poster, sep
 
 > 将球鞋首发主视觉自动拆分为背景、悬浮球鞋、动感图形与标题文字 4 个独立图层，背景自动补全，方便直接进 PSD/Figma 调整构图。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -207,7 +207,7 @@ Create a commercial sneaker launch poster structured for 4-layer decomposition (
 
 > 在浅灰肌理宣纸大留白中，用一笔曲线墨迹承载厚涂 3D 霓虹紫微缩山水景观，搭配大师级书法主标与衬线排布。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -228,7 +228,7 @@ The main title features artistic calligraphy that is highly eye-catching. The su
 
 > 将桌面潮玩手办左右对半分层展示：左侧保留完整涂装外观，右侧切换透明外壳露出精密机械内构并配白色引线标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -245,7 +245,7 @@ There is only one [Astro Boy] toy on the table. The toy is displayed split in ha
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -274,7 +274,7 @@ Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustr
 
 > 将拍立得相纸框、手写马克笔批注、和纸胶带、撕边地图与户外摄影分层叠贴，打造松弛艺术感叙事页。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -293,7 +293,7 @@ Travel journal collage, mixed media design, polaroid photo frames, handwritten m
 
 > 将生菜、番茄莎莎、融化芝士、烤肉馅与金黄玉米脆壳自上而下垂直悬浮分层，配纤细引线标注与真实软阴影。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -328,7 +328,7 @@ Ultra-detailed food textures, premium commercial aesthetic, 8K.
 
 > 将一杯咖啡按垂直序列悬浮拆解为油脂水花、浓缩液层、烘焙咖啡豆、糖粒与白瓷杯五层，右侧配极简引线标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -345,7 +345,7 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -416,7 +416,7 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 
 > 将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -435,7 +435,7 @@ Decompose the boucle armchair from the minimalist concrete studio into an indepe
 
 > 将复杂工业产品或新能源超跑沿统一透视轴精准分层拆解，清晰展示内部核心总成与干净的工程引线标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -452,7 +452,7 @@ Industrial product design exploded-view technical diagram of an aero-EV carbon-f
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -469,7 +469,7 @@ Industrial product design exploded-view technical diagram of an aero-EV carbon-f
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -486,7 +486,7 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -505,7 +505,7 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 
 > 沿光轴清晰展开单反相机镜片组、滤镜、传感器、电路板、取景器外壳与微距螺丝，保留经典红圈细节。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -522,7 +522,7 @@ Exploded view of a DSLR showing all its accessories and internal components such
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -541,7 +541,7 @@ Dramatic weather photograph of a rotating supercell thunderstorm over open prair
 
 > 以棚拍商业摄影质感将工业硬件或载具的内部精密组件分层悬浮拆解，纯净白底方便直接放进发布会 PPT。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -556,7 +556,7 @@ Product design, object or vehicle with material accents, exploded view diagram, 
 
 `HEX 锁色` `图层` `SVG` `文字渲染` · 4:5 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -571,7 +571,7 @@ Generate a 4:5 social performance ad as a self-contained layered SVG with live e
 
 `HEX 锁色` `图层` `SVG` · 3:2 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -586,7 +586,7 @@ Create a full-wrap paperback book cover layout as a layered SVG with live editab
 
 `图层` `文字渲染` `透明` · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -601,7 +601,7 @@ Decompose this flat e-commerce promotional graphic into 4 exact full-canvas regi
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -616,7 +616,7 @@ Decompose this studio photo into 3 separate full-canvas registered layers, keepi
 
 `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -631,7 +631,7 @@ A stylized Japanese travel poster in 3:4 aspect ratio showing: a soft pink cherr
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -646,7 +646,7 @@ Generate a stylized 16:9 2D side-scroller forest scene directly as 3 separate fu
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -661,7 +661,7 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -677,7 +677,7 @@ professional and glossy, showing the cover and a page with the stage.
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

@@ -12,7 +12,7 @@
 
 > 一次直出 9 格形象一致的 3D 哑光黏土柴犬程序员表情贴纸，自带白色模切描边、清晰英文热词标签与原生 RGBA 真透明通道。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ A 3x3 grid die-cut sticker sheet of nine adorable 3D matte clay developer mascot
 
 > 生成带完整白色模切描边的潮酷吉祥物贴纸，原生透明背景无需抠图，可直接用于 Slack/Telegram 表情包或实体贴纸印刷。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -50,7 +50,7 @@ A charming chibi cyberpunk Shiba Inu developer wearing tiny round glasses and ho
 
 > 直接生成真 4 通道透明底 3D 磨砂玻璃质感 UI 图标，边缘干净无白边杂色，直接拖进网页或 App 设计稿。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -69,7 +69,7 @@ A single centered 3D tactile frosted-glass camera aperture icon with a glowing w
 
 > 将任意上传角色转化为可直接导入游戏引擎的 4×4 透明底像素战斗序列帧，严格锁定角色比例、地面基线与循环衔接。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -88,7 +88,7 @@ Using the uploaded character reference image, generate a crisp 16-bit game-style
 
 > 保留品牌原有配色，将扁平矢量标志转化为柔软蓬松的毛绒立体公仔质感，悬浮于纯净浅灰棚拍空间中。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -107,7 +107,7 @@ Convert a simple flat vector logo into a soft, fluffy 3D object. Use original co
 
 > 直接输出带半透明玻璃质感与发光药液的 RPG 背包道具，精准处理透明玻璃边缘的 Alpha 通道，适配 Unity / Godot。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ Hand-painted stylized 2.5D RPG game inventory item: an ornate crystal alchemist 
 
 > 将经典物件或 Emoji 以高抛光透明水晶玻璃材质重构，圆润倒角折射锐利棚拍高光，干净悬浮易于透明底抠用。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -149,7 +149,7 @@ The overall aesthetic style is minimalist, modern, and clean, presenting the vis
 
 > 生成 4 枚具有空间磨砂玻璃折射质感的 3D SaaS UI 图标（云同步、盾牌锁、闪电、AI 星芒），原生真透明通道可直接拖入设计稿合成。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -166,7 +166,7 @@ A clean 2x2 grid set of four 3D frosted glass UI app icons floating with even sp
 
 `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -185,7 +185,7 @@ Image 1 is the clean original photo. Image 2 has a red box around one specific b
 
 > 将参考风景或打卡照转化为精致金属掐丝珐琅胸针，以标志性地貌地标为主体骨架、人物按真实比例化为小巧点缀。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -212,7 +212,7 @@ Avoid: black silhouette figure, blacked-out face, dark featureless head, portrai
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -231,7 +231,7 @@ Die-cut sticker sheet, six glossy stickers of one person, white border, charcoal
 
 > 居中生成单枚符合 macOS App Store 规范的超椭圆图标，连续曲率圆角平滑细腻，四周留白规范便于一键导出透明底。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -248,7 +248,7 @@ A macOS app icon for an app named 'Bichon Shop'. A single squircle icon with smo
 
 `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -265,7 +265,7 @@ Extract 3 separate full-canvas transparent cutouts from this image, returning on
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -282,7 +282,7 @@ Turn the brass into weathered verdigris copper. Keep the original silhouette and
 
 `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -301,7 +301,7 @@ Segment and extract only the red espresso machine onto a transparent background.
 
 > 直接输出带真实 Alpha 透明通道的等距游戏背包道具，玻璃半透明过渡自然，64px 小图依然轮廓清晰。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -320,7 +320,7 @@ Generate a single centered isometric RPG inventory icon of a crystal mana elixir
 
 > 将上传 Logo 转化为饱满有弹性的哑光充气抱枕质感，细腻还原面料缝线褶皱与柔和体积光影。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -339,7 +339,7 @@ Create a high-resolution 3D rendering of the logo in the attachment, the shape s
 
 > 生成圆润软萌的哑光黏土潮玩风 3D 角色资产，纯色极简影棚背景便于一键透明抠图，适配 App 引导页与游戏吉祥物。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -356,7 +356,7 @@ Cute 3D render of a streetwear vinyl-toy character wearing a ribbed purple beani
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -375,7 +375,7 @@ A brass steampunk compass game icon with crisp silhouette edges, zero white outl
 
 > 基于上传人像或 IP 角色一键生成多表情、带干净白色描边的模切贴纸合集，可直接用于社群表情包或实体贴纸印制。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -394,7 +394,7 @@ Help me turn the character into a white outline sticker similar to Figure 2. The
 
 > 单次生成 9 枚材质、光影与比例高度统一的彩色雕塑感 3D 图标，纯白无干扰底色便于程序自动九宫格切图与抠底。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -413,7 +413,7 @@ Create a cohesive collection of 9 distinct tactile 3D icons representing "dogs w
 
 > 高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -432,7 +432,7 @@ Extract the textured cream boucle armchair from the studio photograph onto a tru
 
 > 画面底部铺陈低多边形雪景，四周环绕樱桃红与冰蓝 3D 黏土质感礼盒、拐杖糖与星星，中央留出大面积纯色圆形文案区。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -449,7 +449,7 @@ A whimsical 3D isometric Christmas slide design. The layout features a low-poly 
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -508,7 +508,7 @@ n=6
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif" alt="Animated pet stickers" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -530,7 +530,7 @@ n=6
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg" alt="Rainy price signs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -545,7 +545,7 @@ n=6
 
 <img src="../images/a2a628300e.webp" alt="Kawaii red panda sticker" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -560,7 +560,7 @@ A kawaii-style sticker of a happy red panda wearing a tiny bamboo hat. It's munc
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="Compare three models on LINE sticker tasks" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -581,7 +581,7 @@ A kawaii-style sticker of a happy red panda wearing a tiny bamboo hat. It's munc
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -596,7 +596,7 @@ Turn the brass into weathered verdigris copper with subtle gold rivets around th
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -611,7 +611,7 @@ Extract these 3 objects into 3 separate centered transparent RGBA cutouts: (1) t
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -628,7 +628,7 @@ Next to the screen is a collectible packaging box with flat illustrations.
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -643,7 +643,7 @@ Image 1 is the clean original photo. Image 2 draws a red box around the target o
 
 `透明` · 1:1 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -658,7 +658,7 @@ Extract the primary foreground product (insulated ceramic travel tumbler with cu
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -671,7 +671,7 @@ Segment and extract only the car onto a transparent background. Keep the car at 
 
 ### Pop Art sticker
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

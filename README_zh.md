@@ -48,7 +48,7 @@ _共 926 个案例 · 573 个含完整提示词 · 16 个来源 · 更新于 202
 
 `HEX 锁色` `图层` `蒙版` `多图参考` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -94,7 +94,7 @@ NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar,
 
 `图层` `多图参考` `文字渲染` `透明` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -390,7 +390,7 @@ NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar,
 
 > 生成三栏对比型矢量信息图，市场团队无需重新生图，直接编辑 SVG 文本节点即可秒切英文、中文、日文版本。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -407,7 +407,7 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 `HEX 锁色` `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -662,7 +662,7 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 `8K` `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -750,7 +750,7 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 > 让大号粗体无衬线城市名本身成为构图骨架，将当地地标建筑、桥梁、街车与文化符号自然穿插于字母内外。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -771,7 +771,7 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 `HEX 锁色` `图层` `多图参考` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1047,7 +1047,7 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 > 以粗黑瑞士网格将暖米底色（#F5F0E6）划分为 6–7 个纯色波普功能模块，兼顾高信息密度与黑底白字警示对比。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1132,7 +1132,7 @@ Draw CUSTOM flat pop-art illustrations for each concept:
 
 > 直接输出带 `<g>` 模块分组与真实 `<text>` 节点的技术架构图，在 Figma 或代码编辑器中随时改节点名称，放大不失真。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1151,7 +1151,7 @@ Generate a clean modern technical architecture diagram as a layered vector SVG w
 
 > 输出矢量品牌图标与可编辑品牌名、Slogan 组合，图标与文字分层存放，导入 Illustrator / Figma 即可微调字距。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1168,7 +1168,7 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 `8K` `HEX 锁色` `多图参考` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1462,7 +1462,7 @@ Create a timeless geometric brand logo lockup as a clean layered vector SVG with
 
 > 以焦橙、鼠尾草绿与海军蓝限定三色呈现壮阔山峦、空气透视层次、细腻丝网印墨肌理与复古粗体标题。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1481,7 +1481,7 @@ WPA National Park poster style, flat vector illustration, majestic mountain land
 
 > 日落浮空岛奇幻世界观连续分镜海报，导出中英日三语对齐的可编辑文字层套图。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1498,7 +1498,7 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 `8K` `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1535,7 +1535,7 @@ Overall Feel: A sophisticated, immersive and visually rich collectible travel po
 
 `8K` `多图参考` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1559,7 +1559,7 @@ Negative: [equal-sized parts, wrong proportions, missing components, broken silh
 
 `8K` `HEX 锁色` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1904,7 +1904,7 @@ Negative: [equal-sized parts, wrong proportions, missing components, broken silh
 
 `8K` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1940,7 +1940,7 @@ OUTPUT: 8K vector, flat colors, crisp negative space, maximum graphic impact.
 
 > 让单词字母本身的笔画结构直接化身为语义图形，在纯净单色背景上输出高辨识度的现代平面字标。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1957,7 +1957,7 @@ Create a typographic illustration shaped like a {OBJECT}, where the text itself 
 
 `图层` `文字渲染` `透明` · 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1974,7 +1974,7 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 `8K` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1993,7 +1993,7 @@ Luxury golf fashion campaign at golden hour on a premium golf course, athletic f
 
 > 身着米白运动休闲装的模特惬意斜倚巨型洞洞鞋，天蓝至淡紫渐变背景后嵌超大竖排标语，8K 棚拍地面镜面反射。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2020,7 +2020,7 @@ Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper
 
 `图层` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2037,7 +2037,7 @@ A minimalist mid-century modern poster for a jazz festival in Paris, bold geomet
 
 `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2056,7 +2056,7 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 
 > 将洞石展台、磨砂玻璃精华瓶、植物光影、水珠与品牌文案拆分为 5 层，方便设计师在不重绘产品的前提下自由替换文案或挪动瓶身。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2073,7 +2073,7 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg" alt="Oak panels on unfinished stairs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2106,7 +2106,7 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg" alt="Flash on nail gems" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2141,7 +2141,7 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2168,7 +2168,7 @@ Environment and Photography: Luxurious ivory linen bedding, oversized white pill
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2193,7 +2193,7 @@ Environment and Photography: An urban rooftop parking terrace featuring concrete
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg" alt="Candlelit Christmas tree" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2220,7 +2220,7 @@ Environment and Photography: A magnificent Christmas tree adorned with oversized
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2247,7 +2247,7 @@ Environment and Photography: Snow-covered Christmas trees adorned with warm gold
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2278,7 +2278,7 @@ Important: Maintain the original person's exact identity. No face alteration, no
 
 `8K` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2315,7 +2315,7 @@ Negative Prompt: Distorted face, altered identity, extra fingers, extra limbs, u
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif" alt="Gold on cracked plaster" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2342,7 +2342,7 @@ PALETTE: molten gold, silver, ivory, pale grey.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg" alt="Palace dancer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

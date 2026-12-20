@@ -10,7 +10,7 @@
 
 `HEX 锁色` `图层` `蒙版` `多图参考` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -56,7 +56,7 @@ NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar,
 
 `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 
 `HEX 锁色` `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -94,7 +94,7 @@ Uniform solid pitch-black #000000 background, consistent centered framing across
 
 > 将上传人物或主体雕琢为温润光洁的汉白玉大理石雕塑，清晰呈现天然石材脉络、抛光折射与美术馆柔和塑形光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -111,7 +111,7 @@ A photorealistic image of an ultra-detailed sculpture of the subject in image ma
 
 `HEX 锁色` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -142,7 +142,7 @@ STRICT RULES:
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -163,7 +163,7 @@ STRICT RULES:
 
 > 融合浮世绘木版画粗细墨线、水墨元素特效、传统和风纹样边框与底层镭射闪卡反光，支持按角色表批量产卡。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -186,7 +186,7 @@ Border: The image should have a decorative border composed of Traditional Japane
 
 `搜索增强`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -203,7 +203,7 @@ Make a simple but stylish graphic of last night's Arsenal game in the Champion's
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -220,7 +220,7 @@ Separa este paisaje con Nano Banana 3 en cinco capas para un juego 2D. De atrás
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -241,7 +241,7 @@ Separa este paisaje con Nano Banana 3 en cinco capas para un juego 2D. De atrás
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -261,7 +261,7 @@ BOTTOM ROW: three large separate item icons evenly spaced on green, no frames, h
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -276,7 +276,7 @@ A background in the style of a classic point-and-click adventure game like India
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif" alt="Bug cast for Game Planet" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -291,7 +291,7 @@ Tıkır adında küçük, tombul bir retro robot, tam boy, karşıdan, tam ortad
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/9f4e7cbd-839045.gif" alt="Webcam tracking in WebGL2" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -306,7 +306,7 @@ Tıkır adında küçük, tombul bir retro robot, tam boy, karşıdan, tam ortad
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif" alt="The Corridor" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -330,7 +330,7 @@ panorama.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8e7a1ad5-074517.gif" alt="Seamless 12-second loop" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -345,7 +345,7 @@ panorama.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif" alt="Eight-second blink loop" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -364,7 +364,7 @@ panorama.
 
 > 保留原图角色特征并自动换装幻想 RPG 战袍，左右分栏呈现精美角色立绘与包含属性雷达、技能图标的现代游戏状态面板。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -384,7 +384,7 @@ The status screen should be rich and stylish, like a game from 2025.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/535-f31defde.gif" alt="Paint a Maze Solution into the Game Map" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -399,7 +399,7 @@ The status screen should be rich and stylish, like a game from 2025.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/509-5736853d.gif" alt="Split a Live2D Character into 34 Parts by Region" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -419,7 +419,7 @@ The status screen should be rich and stylish, like a game from 2025.
 
 <img src="../images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -435,7 +435,7 @@ frame-by-frame animation, square aspect ratio.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif" alt="Eyes lead the turn" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -458,7 +458,7 @@ frame-by-frame animation, square aspect ratio.
 
 <img src="https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg" alt="Convert a map pin into an isometric landmark" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -471,7 +471,7 @@ frame-by-frame animation, square aspect ratio.
 
 ### Isometric landmark in retro game style
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -484,7 +484,7 @@ Take this location and make the landmark an isometric image (building only), in 
 
 ### Search-grounded isometric pixel art of Tokyo Skytree
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

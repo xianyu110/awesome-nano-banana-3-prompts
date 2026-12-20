@@ -10,7 +10,7 @@
 
 `图层` `多图参考` `文字渲染` `透明` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -304,7 +304,7 @@
 
 `HEX 锁色` `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -559,7 +559,7 @@
 
 `8K` `图层` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -645,7 +645,7 @@
 
 `HEX 锁色` `图层` `多图参考` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -919,7 +919,7 @@
 
 `8K` `HEX 锁色` `多图参考` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1211,7 +1211,7 @@
 
 `HEX 锁色` `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1277,7 +1277,7 @@
 
 `8K` `多图参考` `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1311,7 +1311,7 @@ real-world news photograph from the end of history.
 
 `多图参考` `文字渲染` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1608,7 +1608,7 @@ real-world news photograph from the end of history.
 
 `8K` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1749,7 +1749,7 @@ real-world news photograph from the end of history.
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1766,7 +1766,7 @@ Create an ultra-realistic luxury winter fashion beauty campaign featuring a youn
 
 `图层` `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1802,7 +1802,7 @@ Important: Keep the exact same woman and facial identity across all sixteen pane
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1819,7 +1819,7 @@ Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrel
 
 `HEX 锁色` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2183,7 +2183,7 @@ Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrel
 
 `8K` `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2457,7 +2457,7 @@ Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrel
 
 `HEX 锁色` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2793,7 +2793,7 @@ Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrel
 
 `图层` `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2832,7 +2832,7 @@ NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exagg
 
 `8K` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2871,7 +2871,7 @@ Negative Prompt: Distorted face, altered identity, extra fingers, extra limbs, u
 
 `多图参考` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2900,7 +2900,7 @@ No text, no typography, no logos, no watermark.
 
 `多图参考` `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2960,7 +2960,7 @@ No text, no typography, no logos, no watermark.
 
 `图层` `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -2977,7 +2977,7 @@ No text, no typography, no logos, no watermark.
 
 `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3018,7 +3018,7 @@ No text, no captions, no Gemini logo, no watermark, no AI branding, no borders, 
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3046,7 +3046,7 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no water
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3063,7 +3063,7 @@ make a image so that world can see how good you are at realism , style switching
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3090,7 +3090,7 @@ Environment and Photography: A secluded garden featuring lush emerald lawns, den
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3109,7 +3109,7 @@ Environment and Photography: A secluded garden featuring lush emerald lawns, den
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3294,7 +3294,7 @@ Environment and Photography: A secluded garden featuring lush emerald lawns, den
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3323,7 +3323,7 @@ No text, no watermark, no artificial beauty filters, no exaggerated facial featu
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3340,7 +3340,7 @@ A casual iPhone front-camera selfie of a young woman in her early 20s sitting in
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3360,7 +3360,7 @@ A casual iPhone front-camera selfie of a young woman in her early 20s sitting in
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3377,7 +3377,7 @@ Consider the most unusual modern photography books, show me a photo page from on
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3404,7 +3404,7 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3533,7 +3533,7 @@ SCALE AND LIGHT: A steel ruler runs along the bottom edge with crisp millimetre 
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3558,7 +3558,7 @@ Vertical 9:16 composition, high detail, natural proportions, no artificial-looki
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3575,7 +3575,7 @@ A candid street-style medium portrait of a young man standing centered and leani
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3600,7 +3600,7 @@ Aspect ratio: 9:16, vertical composition.
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3735,7 +3735,7 @@ Aspect ratio: 9:16, vertical composition.
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -3760,7 +3760,7 @@ Important: Make it look like a real unedited photograph captured in everyday lif
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4066,7 +4066,7 @@ Important: Make it look like a real unedited photograph captured in everyday lif
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4141,7 +4141,7 @@ OUTPUT: 4:5 vertical composition, ultra-photorealistic, authentic analog film ae
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4158,7 +4158,7 @@ Strictly preserve appearance 1:1 — face, features, proportions, skin texture. 
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4175,7 +4175,7 @@ Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a floo
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4293,7 +4293,7 @@ Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a floo
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4348,7 +4348,7 @@ Forbidden — look:    a floating body that reads as falling, hair and clothing 
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4375,7 +4375,7 @@ Lighting and Photography: Dramatic low-key chiaroscuro lighting, warm directiona
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4435,7 +4435,7 @@ Lighting and Photography: Dramatic low-key chiaroscuro lighting, warm directiona
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4462,7 +4462,7 @@ Important: Natural human proportions, realistic hands and fingers, elegant relax
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4479,7 +4479,7 @@ A captivating portrait of a young woman with short, sleek black hair and a strai
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4511,7 +4511,7 @@ not illustration, not anime, not 3D rendering, no AI skin. No distorted anatomy
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4550,7 +4550,7 @@ Ultra-photorealistic, editorial quality, 4K details, clean four-grid layout, no 
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4567,7 +4567,7 @@ Create four separate portrait 4:5 versions of this workflow graphic, not a colla
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4594,7 +4594,7 @@ Keep the black sweater and baggy jeans consistent across all photographs. Do not
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4621,7 +4621,7 @@ Environment and Photography: Snow-covered Christmas trees adorned with warm gold
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4652,7 +4652,7 @@ Avoid artificial-looking skin, excessive retouching, distorted hands, oversatura
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4679,7 +4679,7 @@ Environment and Photography: An enchanting courtyard featuring ivy-covered limes
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4704,7 +4704,7 @@ IMPORTANT: The illustration must clearly represent the exact original photograph
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4731,7 +4731,7 @@ Environment and Photography: An urban rooftop parking terrace featuring concrete
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4754,7 +4754,7 @@ Soft, warm indoor lighting illuminates her face evenly, creating gentle highligh
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4781,7 +4781,7 @@ Environment and Photography: Luxurious ivory linen bedding, oversized white pill
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4874,7 +4874,7 @@ Environment and Photography: Luxurious ivory linen bedding, oversized white pill
 
 <img src="https://banana3.pro/prompts/chalkboard-cafe-menu.webp" alt="Chalkboard café menu board" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4889,7 +4889,7 @@ Photograph of a chalkboard menu board for a fictional café, hanging straight on
 
 <img src="https://banana3.pro/prompts/kid-cardboard-rocket-portrait.webp" alt="Kid building a cardboard rocket" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -4904,7 +4904,7 @@ Warm lifestyle portrait of a curious eight-year-old Latino boy at a kitchen tabl
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg" alt="Yellow fabric close-up" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5040,7 +5040,7 @@ Warm lifestyle portrait of a curious eight-year-old Latino boy at a kitchen tabl
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg" alt="An alien diplomat" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5056,7 +5056,7 @@ A beautiful stunning female alien-human hybrid, 50% human and 50% Anura (webbed 
 
 <img src="https://banana3.pro/prompts/woodworker-workshop-portrait.webp" alt="Elderly woodworker in his workshop" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5071,7 +5071,7 @@ Environmental portrait of an eighty-year-old Japanese woodworker in his small wo
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg" alt="Five satin portraits" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5086,7 +5086,7 @@ Ultra photo realistic, shot on an iphone 18 pro max. A smiling young woman <<<im
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/96da761a-530798.jpg" alt="Portrait shoot backstage" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5101,7 +5101,7 @@ I'd like to see a behind the scenes of a photoshoot how this photograph was crea
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="Hide Readable Words Inside Photos" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5116,7 +5116,7 @@ make a photo with a hidden word embedded into it, make the word hard to see unti
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg" alt="Amber greenhouse light" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5133,7 +5133,7 @@ Photorealistic portrait of an adult Black man in a deep-green velvet blazer insi
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5148,7 +5148,7 @@ Using the provided image of my cat, please add a small, knitted wizard hat on it
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg" alt="Street selfie comparison" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5175,7 +5175,7 @@ Using the provided image of my cat, please add a small, knitted wizard hat on it
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703813321359773/image-1.jpg" alt="Y2K shoe collage from reference photos" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5190,7 +5190,7 @@ extract and isolate the shoes from the images, and create an aesthetic y2k colla
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg" alt="Century-old portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5205,7 +5205,7 @@ Mejora la calidad de la foto y dale color
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130751533063245953/image-1.jpg" alt="Fragmented figure with indigo photographic lighting" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5220,7 +5220,7 @@ An enigmatic figure caught between disappearance and physical presence, dozens o
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-1.jpg" alt="Compare candid portraits from Nano Banana and GPT" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5235,7 +5235,7 @@ Candid iPhone photo of a beautiful young woman with long dark brown hair sitting
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg" alt="Villa stone wall" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5260,7 +5260,7 @@ Environment and Photography: Warm textured sandstone walls, dramatic foliage sha
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg" alt="High angle in the countryside" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5283,7 +5283,7 @@ Environment and Photography: Warm textured sandstone walls, dramatic foliage sha
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg" alt="Car selfie angles" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5401,7 +5401,7 @@ Environment and Photography: Warm textured sandstone walls, dramatic foliage sha
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-1.jpg" alt="Compare neon-lit retro armor portraits" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5416,7 +5416,7 @@ A warrior in heavy sci-fi armor glares right with gritted teeth. Vivid green neo
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg" alt="Front-facing suit pose" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5454,7 +5454,7 @@ Her right leg (viewer's left) is straight and weight-bearing, immediately in fro
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b4863e93-176075.jpg" alt="Winter street portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5469,7 +5469,7 @@ Her right leg (viewer's left) is straight and weight-bearing, immediately in fro
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg" alt="Four phone portraits" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5504,7 +5504,7 @@ Do not include exaggerated facial proportions, artificial skin smoothing, text, 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg" alt="Winter fashion portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5527,7 +5527,7 @@ Aspect ratio: 9:16, vertical composition, photorealistic, high resolution, profe
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/4250f7af-465760.jpg" alt="Paris by coordinates" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5542,7 +5542,7 @@ Create a realistic photograph at 48.8584° N, 2.2945° E, May 6, 1889, 14:00 hou
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg" alt="Monochrome last train" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5557,7 +5557,7 @@ A candid late-night モノクロ film photograph of woman seated beside dark 창
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130700561976844799/image-1.jpg" alt="Winter Café Portrait Lighting Comparison" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5588,7 +5588,7 @@ A candid late-night モノクロ film photograph of woman seated beside dark 창
 
 <img src="https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg" alt="Compare park-bench lifestyle photographs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5620,7 +5620,7 @@ A candid late-night モノクロ film photograph of woman seated beside dark 창
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5635,7 +5635,7 @@ Turn this rough pencil sketch of a futuristic car into a polished photo of the f
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792721384431774/image-1.jpg" alt="从蓝图升起的横滨地标塔" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5652,7 +5652,7 @@ Format 9:16
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif" alt="A saying as a GIF" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5669,7 +5669,7 @@ Without using the following text, create a slopcore metamaximalist image at 16K 
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5684,7 +5684,7 @@ Transform the provided photograph of a modern city street at night into the arti
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg" alt="Charcoal studio portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5699,7 +5699,7 @@ Transform [YOUR SELFIE] into a dramatic editorial portrait on a deep charcoal-bl
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg" alt="Restaurant portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5736,7 +5736,7 @@ Transform [YOUR SELFIE] into a dramatic editorial portrait on a deep charcoal-bl
 
 <img src="https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg" alt="Compare a watchmaker scene on twenty-one criteria" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5751,7 +5751,7 @@ A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique wa
 
 <img src="https://banana3.pro/prompts/watercolor-flower-market.webp" alt="Watercolor flower market" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5766,7 +5766,7 @@ Loose watercolor painting of a morning flower market on a narrow street, buckets
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg" alt="秋日广场与复古相机的 2×2 生活感胶片拼贴" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5797,7 +5797,7 @@ Her left hand, emerging from the ribbed cuff of the pastel pink hoodie with natu
 
 <img src="https://banana3.pro/prompts/tram-window-film-portrait.webp" alt="Film portrait by a tram window" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5812,7 +5812,7 @@ Portrait shot on 35mm color negative film of a South Asian woman in her twenties
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg" alt="Soft bedroom focus" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5835,7 +5835,7 @@ Portrait shot on 35mm color negative film of a South Asian woman in her twenties
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg" alt="Coastal portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5856,7 +5856,7 @@ Make it look like a genuine photograph taken by a professional travel photograph
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg" alt="Visual metaphor" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5871,7 +5871,7 @@ Create a 16K photo resolution slopcore metamaximalist image fully describing AI 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/020af45d-083115.jpg" alt="Night street portrait" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5893,7 +5893,7 @@ Outfit, pose and location: Long black wool coat over a cream knit. On a river br
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg" alt="Pink gaming headset" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5912,7 +5912,7 @@ Cozy gaming bedroom, hanging ivy, pastel pink cushions, lavender LED lighting an
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg" alt="Palace dancer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5937,7 +5937,7 @@ Environment and Photography: A mysterious palace interior featuring carved archi
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/12dafdc6-124946.jpg" alt="Chang’an by coordinates" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5952,7 +5952,7 @@ Create an ultra-realistic 35mm film photo at 34.2658° N, 108.9540° E, October 
 
 <img src="https://banana3.pro/prompts/head-chef-kitchen-portrait.webp" alt="Head chef in a busy kitchen" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5967,7 +5967,7 @@ Environmental portrait of a Middle Eastern woman in her fifties, the head chef o
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg" alt="Glossy black material" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -5994,7 +5994,7 @@ Environmental portrait of a Middle Eastern woman in her fifties, the head chef o
 
 > 还原真实电影胶片剧照的克制色彩、柔和宽银幕边缘像差与自然高光滚落，避免过度锐化的 CG 感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6009,7 +6009,7 @@ Authentic 2.39:1 anamorphic 35mm motion picture film still shot on ARRI Alexa 35
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg" alt="Candlelit Christmas tree" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6034,7 +6034,7 @@ Environment and Photography: A magnificent Christmas tree adorned with oversized
 
 <img src="https://banana3.pro/prompts/red-fox-snowfall.webp" alt="Red fox in falling snow" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6053,7 +6053,7 @@ Wildlife photograph of a red fox sitting alert in a snowy birch forest while lar
 
 > 针对社区反馈的 3 代默认“太光滑/偏商业插画感”，通过 35mm 粗颗粒、自然眩光与非摆拍构图找回真实胶片味。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6068,7 +6068,7 @@ Raw candid 35mm documentary street photograph captured on a Leica M6 with a 35mm
 
 <img src="https://banana3.pro/prompts/sunlit-cafe-street-bw.webp" alt="Black-and-white café street scene" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6083,7 +6083,7 @@ Candid black-and-white street photograph of a corner café in a European old tow
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg" alt="Edo street grain" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6100,7 +6100,7 @@ Vintage analog photo, faded colors, heavy grain, blur, low resolution, imperfect
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-1.jpg" alt="Four Models under Two Photographic Briefs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6117,7 +6117,7 @@ Chinese documentary and narrative-style photography: capturing authentic local f
 
 <img src="https://banana3.pro/showcase/food.webp" alt="Overhead tonkotsu ramen" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6132,7 +6132,7 @@ Overhead food photography of a bowl of tonkotsu ramen with chashu pork slices, a
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg" alt="Dark top against a pale wall" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6147,7 +6147,7 @@ Overhead food photography of a bowl of tonkotsu ramen with chashu pork slices, a
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/029e2c1e-851720.jpg" alt="Supercar reinterpretations" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6164,7 +6164,7 @@ I want you to take this old midjourney image and make it look like a photoreal p
 
 <img src="https://banana3.pro/prompts/blue-hour-skyline-light-trails.webp" alt="City skyline with traffic light trails" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6179,7 +6179,7 @@ Night cityscape photograph taken from a high rooftop just after blue hour. A den
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg" alt="High-angle street shot" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6201,7 +6201,7 @@ The photograph must look like a genuine spontaneous photo taken on a real Japane
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg" alt="Autumn contact sheet" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6228,7 +6228,7 @@ No giant decorative maple leaf in the centre, no floating leaves, no extra colla
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130741532475203591/image-1.jpg" alt="Reinterpret an older Midjourney scene as photography" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6245,7 +6245,7 @@ blue and white blockbuster video store covered in giant yellow mushrooms, Evenin
 
 <img src="https://banana3.pro/prompts/rooftop-village-golden-hour.webp" alt="Traveler on a rooftop above a seaside village" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6260,7 +6260,7 @@ Vertical travel photograph for a destination guide. A traveler seen from behind,
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg" alt="Abstractions in pictures" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6275,7 +6275,7 @@ Without using the following text, create a 16K photo resolution slopcore metamax
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/3495da6c-257450.jpg" alt="石灰绿背景下的金色圆片亮片裙" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6304,7 +6304,7 @@ Leg Poses:
 
 <img src="https://banana3.pro/prompts/silver-braid-window-light.webp" alt="Low-key portrait of a woman in her seventies" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6319,7 +6319,7 @@ Low-key fine-art portrait of a woman in her seventies with a long silver braid o
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg" alt="Office lighting" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6388,7 +6388,7 @@ Low-key fine-art portrait of a woman in her seventies with a long silver braid o
 
 <img src="https://banana3.pro/prompts/sunflower-field-golden-hour-portrait.webp" alt="Golden hour portrait in a sunflower field" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6401,7 +6401,7 @@ Outdoor portrait of a man in his thirties with vitiligo patches on his face and 
 
 ### Siamese cat with mismatched eyes
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6414,7 +6414,7 @@ Create a photorealistic image of a siamese cat with a green left eye and a blue 
 
 ### Photorealistic coral reef with a sea turtle
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6427,7 +6427,7 @@ A photorealistic wide-angle shot of a vibrant coral reef teeming with tropical f
 
 ### Back to the 80s
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -6441,7 +6441,7 @@ The photograph should capture the distinct fashion, hairstyles, and atmosphere.
 
 ### Marketing photoshoot of items on a wooden table
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

@@ -12,7 +12,7 @@
 
 > Test extreme native 8K micro-resolution with true skin pores, visible hair roots, weathered tiny buildings, and pedestrians nestled among real strands—zero CGI gloss.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ By [krafterlab](https://x.com/krafterlab) · Source [nexu-io/awesome-nano-banana
 
 > Reimagine a bustling contemporary riverwalk in Zhang Zeduan's scattered-perspective Song Dynasty ink-and-color handscroll style packed with microscopic crowds and bridges.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -51,7 +51,7 @@ By [dotey](https://x.com/dotey) · Source [nexu-io/awesome-nano-banana-3-prompts
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -66,7 +66,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `8k`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -81,7 +81,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `upscale`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

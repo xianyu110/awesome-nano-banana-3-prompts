@@ -12,7 +12,7 @@
 
 > Generates a 3x3 grid of 9 consistent 3D matte clay Shiba Inu developer mascot stickers with die-cut white borders, crisp English captions, and true RGBA alpha transparency.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 > Creates a playful developer mascot sticker with a clean white die-cut border on a native transparent PNG ready for Telegram, Slack, or print.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -50,7 +50,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Generates a single crisp frosted-glass and neon-amber 3D app icon on a true RGBA transparent canvas with zero halo fringe.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -69,7 +69,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Convert any uploaded character design into a game-ready 4×4 RGBA transparent pixel-art battle animation sheet with locked ground baseline and smooth loop registration.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -88,7 +88,7 @@ By [Kiki](https://x.com/Mayz1169) · Source [nexu-io/awesome-nano-banana-3-promp
 
 > Transform any flat vector logo into a soft, floating 3D fur-covered plush object preserving original brand colors with realistic studio hair lighting.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -107,7 +107,7 @@ By [toolfolio](https://x.com/toolfolio) · Source [nexu-io/awesome-nano-banana-3
 
 > Produces a production-ready translucent RPG inventory item with clean alpha edges around glass and glowing liquid.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Render an iconic everyday object or emoji in optically clear chamfered crystal glass with sharp refractive highlights floating cleanly over an uncluttered studio ground.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -149,7 +149,7 @@ By [ZHO_ZHO_ZHO](https://x.com/ZHO_ZHO_ZHO) · Source [nexu-io/awesome-nano-bana
 
 > Creates a 2x2 set of four Apple VisionOS-inspired 3D frosted glassmorphism SaaS UI icons floating on a genuine alpha-transparent background ready for direct UI compositing.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -166,7 +166,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 `transparent` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -185,7 +185,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Convert any landmark or travel photo into a tactile metallic hard-enamel lapel pin preserving true spatial hierarchy with raised gold cloisonné outlines.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -212,7 +212,7 @@ By [Emmma__0](https://x.com/Emmma__0) · Source [nexu-io/awesome-nano-banana-3-p
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -231,7 +231,7 @@ By [@officialvikinga](https://x.com/officialvikinga) · Source [EvoLinkAI/Awesom
 
 > Generate a single centered Apple App Store–grade squircle icon with smooth continuous curvature, crisp 3D depth, and generous white padding for instant alpha extraction.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -248,7 +248,7 @@ By [iamaiistudio](https://x.com/iamaiistudio) · Source [nexu-io/awesome-nano-ba
 
 `transparent` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -265,7 +265,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -282,7 +282,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 `transparent` · 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -301,7 +301,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -320,7 +320,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Re-render an attached flat mark as a plump, slightly elastic matte inflatable cushion with subtle seam stitching and crisp softbox volume.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -339,7 +339,7 @@ By [gizakdag](https://x.com/gizakdag) · Source [nexu-io/awesome-nano-banana-3-p
 
 > Generate a charming matte clay-textured 3D designer toy mascot centered on a clean studio background ready for instant alpha cutout into apps, games, and empty states.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -356,7 +356,7 @@ By [Amira Zairi](https://x.com/azed_ai) · Source [nexu-io/awesome-nano-banana-3
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -375,7 +375,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 > Convert an uploaded character or portrait into a cohesive sheet of expressive die-cut stickers with crisp white borders ready for messaging apps or print packs.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -394,7 +394,7 @@ By [op7418](https://x.com/op7418) · Source [nexu-io/awesome-nano-banana-3-promp
 
 > Batch-generate nine cohesive, colorful sculpted 3D icons sharing identical clay-plush material language and studio lighting on pure white for effortless automated slicing.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -413,7 +413,7 @@ By [Nano Banana 2.1](https://x.com/NanoBanana) · Source [nexu-io/awesome-nano-b
 
 > Extract the textured boucle armchair onto a clean alpha-transparent PNG canvas with crisp fabric edges.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -432,7 +432,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Arrange floating stylized clay-rendered 3D gifts, stars, and a low-poly snowy base around a clean central circular negative space for titles or game UI.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -449,7 +449,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -508,7 +508,7 @@ By [@DeepBlueX0](https://x.com/DeepBlueX0) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif" alt="Animated pet stickers" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -530,7 +530,7 @@ By [@googlejapan](https://x.com/googlejapan) · Source [EvoLinkAI/Awesome-Nano-B
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg" alt="Rainy price signs" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -545,7 +545,7 @@ By [@huemix777](https://x.com/huemix777) · Source [EvoLinkAI/Awesome-Nano-Banan
 
 <img src="../images/a2a628300e.webp" alt="Kawaii red panda sticker" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -560,7 +560,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="Compare three models on LINE sticker tasks" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -581,7 +581,7 @@ By [@CartonnageArt_Y](https://x.com/CartonnageArt_Y) · Source [EvoLinkAI/Awesom
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -596,7 +596,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -611,7 +611,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -628,7 +628,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -643,7 +643,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 `transparent` · 1:1 · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -658,7 +658,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `transparent`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -671,7 +671,7 @@ By [Google (Google Gemini cookbook — Get Started with Nano Banana)](https://gi
 
 ### Pop Art sticker
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

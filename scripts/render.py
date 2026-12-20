@@ -148,7 +148,7 @@ def card(c, lang, depth=0):
     summ = summ or c.get("summary") or c.get("summary_zh")
     if summ:
         out += ["> " + summ.replace("\n", " "), ""]
-    out += ["<details>", "<summary><b>📋 %s</b></summary>" % t["prompt"], "", fence(c["prompt"] or ""), "", "</details>", ""]
+    out += ["<details open>", "<summary><b>📋 %s</b></summary>" % t["prompt"], "", fence(c["prompt"] or ""), "", "</details>", ""]
     out.append(credit_line(c, lang) + " · 👉 **[%s](%s)**" % (t["try"], NC[lang]))
     out.append("")
     return "\n".join(out)

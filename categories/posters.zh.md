@@ -12,7 +12,7 @@
 
 > 以焦橙、鼠尾草绿与海军蓝限定三色呈现壮阔山峦、空气透视层次、细腻丝网印墨肌理与复古粗体标题。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ WPA National Park poster style, flat vector illustration, majestic mountain land
 
 `8K` `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -68,7 +68,7 @@ Overall Feel: A sophisticated, immersive and visually rich collectible travel po
 
 > 身着米白运动休闲装的模特惬意斜倚巨型洞洞鞋，天蓝至淡紫渐变背景后嵌超大竖排标语，8K 棚拍地面镜面反射。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -97,7 +97,7 @@ Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper
 
 > 仅凭 1 张标准商品图，一次生成居家、户外、微距特写、真人手持、极简棚拍、创意俯拍与主视觉广告等 9 大电商转化场景。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -114,7 +114,7 @@ Using the uploaded reference photo of this azure glass eau de parfum bottle, gen
 
 `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -131,7 +131,7 @@ Create a stylized travel poster / graphic collage for KASHEER. The main subject 
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -150,7 +150,7 @@ Create a book spine design based on this poster. The title is rotated 90 degrees
 
 > 高速凝固水花、冰块与鲜柚切片，铝罐表面冷凝水珠细腻逼真，罐身品牌字样完整清晰。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -169,7 +169,7 @@ Commercial high-speed studio beverage photography of a sleek matte-white 330ml a
 
 > 专为 Meta / Instagram 信息流投放设计的 4:5 转化广告图，内置卖点标注与留白区，出图即用。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -186,7 +186,7 @@ High-converting DTC social media performance ad (4:5) for a minimalist ergonomic
 
 `图层` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -205,7 +205,7 @@ Vertical event poster for a fictional open-air music festival. At the top, a hug
 
 > 黑白大三角钢琴金属琴弦、弦枕与阻尼音锤微距摄影，原生 8K 直接上采样呈现极高锐度且无伪影。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -224,7 +224,7 @@ Black-and-white architectural macro photograph of concert grand piano wound copp
 
 > 将定稿 2K 战役图无损放大至 8K 印刷精度，拉丝金属与极小免责声明文字纤毫毕现，零额外幻觉涂改。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -243,7 +243,7 @@ Perform lossless 2K-to-8K super-resolution upscaling on the uploaded 2K approved
 
 > 黛瓦白径层次构图，融入传统水墨山石皴法、古松隐院与极微人物比例，在黑白大留白中点缀克制鎏金。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -260,7 +260,7 @@ New Chinese-style minimalist illustration, hierarchical composition of dark wall
 
 `8K` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -277,7 +277,7 @@ Extreme macro beauty portrait of a young woman with natural freckles and vivid g
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -336,7 +336,7 @@ Extreme macro beauty portrait of a young woman with natural freckles and vivid g
 
 `HEX 锁色`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -353,7 +353,7 @@ A cinematic low-angle 35mm street-level photograph of a lone cybernetic courier 
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -370,7 +370,7 @@ Cover of a fictional design magazine, flat and straight on. The masthead runs ac
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -389,7 +389,7 @@ Mid-century travel poster for a fictional island, in a flat screen-print style w
 
 > 一张 4A 提案级视觉板统筹陶瓷碗主图、外带纸杯/玻璃瓶、礼盒、帆布袋、封口贴纸与带标价菜单，全套品牌资产一次对齐。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -450,7 +450,7 @@ Ultra-detailed, realistic, clean, aesthetic, and highly shareable.
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -467,7 +467,7 @@ Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
 
 `透明`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -512,7 +512,7 @@ Gemini Nano Banana 3の画像生成・編集・レイヤー分解能力の凄さ
 
 `SVG`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -529,7 +529,7 @@ make a self-recursive disposable camera photo of a woman at a thrift store pulli
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -546,7 +546,7 @@ Cinematic poster for a fictional science-fiction film. A lone astronaut in a wea
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ Retro Swiss-style concert poster for a fictional jazz night. Large bold sans-ser
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -740,7 +740,7 @@ Retro Swiss-style concert poster for a fictional jazz night. Large bold sans-ser
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -759,7 +759,7 @@ Wide social media ad banner for a fictional houseplant delivery service. The lef
 
 > 单张 2×2 宫格同步呈现春夏秋冬四套截然不同的色板与道具场景，同时在四个象限中严格锁定同一商品包装轮廓。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -781,7 +781,7 @@ Swap: [ITEM] / [MATERIAL] / [LABEL STYLE]
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -796,7 +796,7 @@ a stunning poster for hamlet, made completely out of the text in act 3 scene 1
 
 <img src="../images/077c562a81.webp" alt="Poster from a YouTube video" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -811,7 +811,7 @@ Generate a poster image that captures the key themes of this video.
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg" alt="Render Japanese magazine spread with text" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -826,7 +826,7 @@ Generate a poster image that captures the key themes of this video.
 
 <img src="https://banana3.pro/prompts/misty-forest-light-rays.webp" alt="Misty old-growth forest with light rays" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -841,7 +841,7 @@ Quiet nature photograph inside an old-growth temperate rainforest just after rai
 
 <img src="https://banana3.pro/prompts/alpine-meadow-sunrise.webp" alt="Alpine meadow at sunrise" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -856,7 +856,7 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg" alt="Social cover hierarchy" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -888,7 +888,7 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 
 <img src="https://banana3.pro/prompts/dewy-dragonfly-macro.webp" alt="Dew-covered dragonfly macro" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -903,7 +903,7 @@ Macro photograph of a dew-covered dragonfly resting on a single blade of grass a
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg" alt="Amber studio light" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -918,7 +918,7 @@ Young woman portrait in warm amber studio light, honey-toned glowing skin, freck
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg" alt="晨露微距昆虫摄影 JSON 模板（2×2）" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -991,7 +991,7 @@ Young woman portrait in warm amber studio light, honey-toned glowing skin, freck
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif" alt="Nine views for a vertical ad" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1010,7 +1010,7 @@ Vertical 9:16 photo collage arranged in a seamless 3x3 grid (9 distinct close-up
 
 > 博物馆级高精度科普与太空档案可视化批量生成，结果直写 gs://brand-assets-bucket/nb3/ 便于长视频与课件流水线调用。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1025,7 +1025,7 @@ Generate museum-grade archival space and science documentary visual plates inspi
 
 <img src="https://banana3.pro/showcase/interior.webp" alt="Japandi living room interior" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1040,7 +1040,7 @@ Architectural interior photograph of a calm Japandi living room: a low oak sofa 
 
 <img src="https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg" alt="Design a silver-brutalist flyer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1055,7 +1055,7 @@ Create a flyer in silverbrutalist with Nano Banana 3 model
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif" alt="Candle ad first frame" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1070,7 +1070,7 @@ Create a flyer in silverbrutalist with Nano Banana 3 model
 
 <img src="https://banana3.pro/prompts/lighthouse-novel-book-cover.webp" alt="Literary novel book cover" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1083,7 +1083,7 @@ Front cover design for a fictional literary novel, shown flat and straight on, n
 
 ### Vintage movie poster from a video
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

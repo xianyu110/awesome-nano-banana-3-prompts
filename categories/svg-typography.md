@@ -12,7 +12,7 @@
 
 > Generates a structured 3-column comparison infographic in vector SVG so marketing teams can swap EN/ZH/JA copy in seconds.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Turn a bold uppercase city name into the structural canvas itself—weaving iconic bridges, skylines, cafés, and transit into and around crisp vector letterforms.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -54,7 +54,7 @@ By [Goodmanprotocol](https://x.com/Goodmanprotocol) · Source [nexu-io/awesome-n
 
 > Outputs a crisp technical system diagram with grouped <g> components and real <text> labels you can rename directly in Figma or VS Code.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -73,7 +73,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Produces a scalable vector logo mark paired with editable brand wordmark and tagline in separate SVG groups.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -90,7 +90,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 `8k` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -126,7 +126,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Sculpt a single brand word so the letterforms themselves physically embody the word's meaning in crisp black-and-white graphic design.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -143,7 +143,7 @@ By [aziz4ai](https://x.com/aziz4ai) · Source [nexu-io/awesome-nano-banana-3-pro
 
 `layers` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -324,7 +324,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 > Enforce an exact 5-HEX engineering design system (#F2F2F2 grid, #B8D8BE sage blocks, #E91E63 alert pink, #FFF200 highlighter, #2D2926 hairline ink) with coordinate tags.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -378,7 +378,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `hex-lock` `layers` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -407,7 +407,7 @@ By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-B
 
 > Pair a central brain-and-circuitry render with glowing electric-blue and violet neural overlays, modular telemetry panels, and crisp scientific callout labels.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -457,7 +457,7 @@ By [YaZoraiz](https://x.com/YaZoraiz) · Source [nexu-io/awesome-nano-banana-3-p
 
 > Pin exact campaign HEX ribbon accents and bold geometric display typography over matte obsidian black.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -476,7 +476,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Structure high-trust management consulting slides with crisp action headlines, MECE conceptual frameworks, restrained navy-and-slate palettes, and zero decorative fluff.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -502,7 +502,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Lock a strict 3-ink screenprint palette (#C84B1E burnt orange, #133C4B deep teal, #F2E8D5 cream paper) with warped 1970s display lettering and halftone photography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -521,7 +521,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 > Produces medium-format commercial perfume photography on raw travertine stone with authentic thick-glass caustics, walnut cap texture, and crisp cotton-paper label typography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -540,7 +540,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 > Create iconic flat 2D hand-cut paper silhouettes and irregular modernist typography in high-contrast crimson red, charcoal black, and off-white paper grain.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -559,7 +559,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Lay out a crystal-clear 4-stage technical mechanism with numbered navy badges, flat vector diagrams, directional arrows, and a bottom key-takeaway callout box.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -578,7 +578,7 @@ By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-
 
 > Studio product review frame with realistic curved cylindrical bottle label wrap and editable SVG overlay headlines.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -597,7 +597,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -616,7 +616,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Combines brutalist concrete spiral staircase photography and a vermilion scale figure with a bold condensed Swiss grotesk masthead, grid-aligned cover lines, and crisp barcode.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -635,7 +635,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 > Compose an editorial Japanese-stationery-inspired flat-vector travel poster anchored by clean geometric architecture, subtle local transit, airy sky blues, and spacious serif typography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -654,7 +654,7 @@ By [Yasmina Ai](https://x.com/aiwithyasmina) · Source [nexu-io/awesome-nano-ban
 
 > Locks exact brand HEX colors and named Swiss typography onto a matte aluminum specialty coffee tin in studio lighting.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -671,7 +671,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -871,7 +871,7 @@ By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -890,7 +890,7 @@ By [@AdventureGenAI](https://x.com/AdventureGenAI) · Source [EvoLinkAI/Awesome-
 
 > Balances bold English serif headlines with vertical Song/Mincho CJK typography, a vermilion seal stamp, and Washi paper texture around overhead ceramic tea bowl photography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -909,7 +909,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 > Showcases Nano Banana 3's accurate Chinese character rendering with vertical editorial typography, seal stamp, and serene ceramic photography.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -928,7 +928,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Expand a single uploaded brand logo into a dense, Behance-grade 4:5 brand system board with labeled HEX swatches, font hierarchy, visual tiles, UI kit, and real-world mockups.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -947,7 +947,7 @@ By [simeon-sanai](https://x.com/Naiknelofar788) · Source [nexu-io/awesome-nano-
 
 > Create a complete luxury sculptural glass product kit: cutout hero, tabletop refraction light, and editable SVG spec card.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -966,7 +966,7 @@ By [OpenDesign Studio](https://open-design.ai) · Source [nexu-io/awesome-nano-b
 
 > Combines bold Chinese headline and clean English metadata on a Swiss neo-brutalist grid without glyph distortion.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -985,7 +985,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Channel mid-century corporate modernism with strict Swiss grid proportions, bold blue/black/white stripes, matte paper texture, and generous negative space.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1005,7 +1005,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Lock the subject's left facial profile while masking the right half exclusively inside bold vertical stacked letters with pixel-accurate anatomical alignment.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1024,7 +1024,7 @@ By [Emma](https://x.com/Emmma___0) · Source [nexu-io/awesome-nano-banana-3-prom
 
 > Creates a crisp 16:9 keynote slide adhering strictly to a corporate palette and specific editorial serif + sans-serif font pairing.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1043,7 +1043,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 > Build ultra-clean data-driven enterprise slides anchored in Plex sans-serif hierarchy, monochromatic grays, stark white space, and electric blue accents.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1063,7 +1063,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Pairs clean Japanese Katakana/Kanji titles with editorial photography for authentic indie print magazine aesthetics.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1080,7 +1080,7 @@ By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://g
 
 `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1099,7 +1099,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Render laser-etched typography, vector contact icons, and a clean brand mark onto a hand-held translucent acrylic card with blue-violet neon edge lighting.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1118,7 +1118,7 @@ By [宝玉](https://x.com/dotey) · Source [nexu-io/awesome-nano-banana-3-prompt
 
 > Distill a dense scientific paper or architecture spec into an intuitive, publication-grade multi-stage visual flowchart with clear causal arrows and crisp labels.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1135,7 +1135,7 @@ By [anderssandberg](https://x.com/anderssandberg) · Source [nexu-io/awesome-nan
 
 `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1154,7 +1154,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Transform a casual selfie into a crisp 85mm studio profile portrait locked to an exact brand HEX background color—no photoshoot required.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1173,7 +1173,7 @@ By [Pavol Rusnak](https://x.com/PavolRusnak) · Source [nexu-io/awesome-nano-ban
 
 > Combine bold circular network motifs, thick modernist lines, and a crisp navy, mustard, and white palette with generous negative space for editable deck copy.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1193,7 +1193,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Render six distinct brand marks sculpted purely from transparent splashing ocean water floating above a bright sea with accurate refraction and crisp spray droplets.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1212,7 +1212,7 @@ By [AIwithSynthia](https://x.com/AIwithSynthia) · Source [nexu-io/awesome-nano-
 
 > Structures a 16:9 asymmetrical 8-card frosted liquid-glass Bento grid infographic combining photorealistic hero photography with high-density metrics, icons, and zero text distortion.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1231,7 +1231,7 @@ By [magiccodelab](https://github.com/magiccodelab) · Source [magiccodelab/aweso
 
 > Convert any uploaded product or building into a crisp orthographic technical blueprint sheet featuring top plan, front elevation, and interior cross-section views.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1250,7 +1250,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 > Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1269,7 +1269,7 @@ By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-bana
 
 > Craft dramatic dark-and-white keynote slides featuring huge San Francisco typography, one hero feature per canvas, clean comparison grids, and subtle Apple gradients.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1292,7 +1292,7 @@ By [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompt
 
 `svg`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1307,7 +1307,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 <img src="../images/331065e9e5.webp" alt="“The Daily Grind” coffee shop logo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1322,7 +1322,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://banana3.pro/prompts/honey-crumb-bakery-logo.webp" alt="Bakery logo: Honey Crumb" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1339,7 +1339,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 🖼️ ref
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1354,7 +1354,7 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 <img src="https://banana3.pro/showcase/product.webp" alt="Ceramic coffee dripper on travertine" width="420">
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1373,7 +1373,7 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 > Select only the held icon in an atmospheric photograph, swap it with an uploaded brand mark, and naturally re-pose the fingers so light spills realistically across skin.
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1388,7 +1388,7 @@ By [Tatiana Tsiguleva](https://x.com/ciguleva) · Source [nexu-io/awesome-nano-b
 
 `hex-lock` `layers` `svg` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1403,7 +1403,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 `hex-lock` `text-render` · 3:4 · 2K
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1418,7 +1418,7 @@ By @plykitai · Source [plykitai/awesome-nano-banana-3-prompts](https://github.c
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
@@ -1433,7 +1433,7 @@ By RaphaelAI-OpenLab · Source [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts]
 
 `hex-lock` `text-render`
 
-<details>
+<details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text

@@ -12,7 +12,7 @@
 
 > 无任何 CGI 塑料光泽，真实还原额头毛孔、发根肌理、略显斑驳的微型建筑与穿梭在发丝街道间的微小行人。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -31,7 +31,7 @@ Macro photograph of a miniature city hidden in human hair, clearly on a real hum
 
 > 以张择端宋代工笔设色长卷笔法与散点透视描绘当代繁华河滨街景，人物船只与建筑细节经得起 8K 局部放大细看。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -51,7 +51,7 @@ Human Activity: The Riverwalk and sidewalks by the bridge are crowded with hundr
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -66,7 +66,7 @@ Da Vinci style anatomical sketch of a dissected Monarch butterfly. Detailed draw
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -81,7 +81,7 @@ Da Vinci style anatomical sketch of a dissected Monarch butterfly on textured pa
 
 `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text

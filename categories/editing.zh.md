@@ -10,7 +10,7 @@
 
 `8K` `SVG` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -29,7 +29,7 @@ Luxury golf fashion campaign at golden hour on a premium golf course, athletic f
 
 > 100% 锁定上传人物面部特征，将左侧半透明特写侧颜与右侧全身酷飒站姿无缝叠合，配胶片暖棕调与右上角金色漏光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -52,7 +52,7 @@ Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazi
 
 > 将白底棚拍商品无缝迁入阳光泳池石桌场景并重新计算真实反光与投影，同时 100% 锁定瓶身原有 Logo 和小字不失真。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -71,7 +71,7 @@ Keep the uploaded sunscreen bottle product 100% intact — preserve its exact si
 
 > 保持上传人像身份与自然肤质完全不变，在面部精准贴合半透明 3D 扫描网格、红色激光线与 5 项医美数据标注。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -90,7 +90,7 @@ Create a hyper-realistic, high-resolution portrait infographic based on (your ph
 
 > 融合祭坛暖金烛火、暗黑石柱发光裂纹与镜面石板倒影，内置 5 个可调变量一键切换奇幻过场与大片分镜。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -109,7 +109,7 @@ A highly detailed, cinematic wide shot of a grand, dark gothic hall with a dark 
 
 > 先拆大纲再按页批量生成统一视觉规范的幻灯片：暖米奶油纸底（#F3F0E9）、优雅衬线标题与现代无衬线正文。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -148,7 +148,7 @@ Article content is: []
 
 > 基于上传人像生成苹果风格黑白极简美学评估报告，涵盖面部轮廓线稿、三庭五眼比例分析与客观造型建议。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -189,7 +189,7 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 > 以单盏定向柔光主灯结合克制的肩部轮廓光，在无缝深炭灰背景下雕塑出高反差奢侈品男装光影层次与毛料细节。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -208,7 +208,7 @@ A high-end luxury menswear studio campaign portrait of a young European male mod
 
 > 左上角初升朝阳穿透远山鞍部，前景露珠草叶、中景镜面水田与戴斗笠农人剪影沿 Z 轴雾气层层递进。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -227,7 +227,7 @@ Cinematic wide-angle establishing film still at first light over layered hillsid
 
 > 通过 45° 巨型柔光箱主光、车顶轮廓背光与金属侧板补光精确控制暗黑影棚景深与反光层次，呈现柯达 Portra 400 胶片级大片质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -246,7 +246,7 @@ A realistic 35mm film photograph of a young woman standing confidently beside a 
 
 > 严格锁死原城市照片中的真实建筑、街道与行人，仅在楼宇后方的天空区域精准合成扁平霓虹风巨型奇幻生物。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -276,7 +276,7 @@ Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration cre
 
 `HEX 锁色` `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -293,7 +293,7 @@ Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration cre
 
 `HEX 锁色` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -310,7 +310,7 @@ generate a qr code for [link]. put the qr code in a photo, it's an ad for Nano B
 
 `多图参考` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -329,7 +329,7 @@ a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, wr
 
 > 一键消除百年老照片的折痕、撕裂、水渍与泛黄褪色，严格保留原始五官神态与织物纹理，高保真还原为现代棚拍级全彩高清肖像。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -346,7 +346,7 @@ Faithfully restore this damaged archival photograph with maximum fidelity to mod
 
 `8K` `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -377,7 +377,7 @@ Negative prompt: Cropped feet, cropped chair, extra fingers, distorted hands, al
 
 > 在电商换装多轮编辑中仅替换模特外套，严格锁定人物五官、发丝、站姿与街景背景，避免前代常见的人脸崩坏。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -396,7 +396,7 @@ Edit the uploaded street-style portrait by isolating ONLY the model's outer jack
 
 > 科幻硬核实景质感品牌大片套组：多比例自适应排版、金属头盔反光与严格品牌 HEX 色板锁定。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -415,7 +415,7 @@ Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic 
 
 > 左侧高窗柔和自然光精准塑形人物五官、亚麻围裙织纹与沾泥双手，暖赭石墙面营造真实匠人纪录片质感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -432,7 +432,7 @@ Naturalistic editorial portrait of a ceramic artist with short dark curly hair i
 
 `蒙版`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -475,7 +475,7 @@ Photorealistic candid smartphone selfie of a fictional 25-year-old adult Japanes
 
 `蒙版`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -492,7 +492,7 @@ Create a segmentation mask of the skin lesion in this dermoscopy image. The lesi
 
 `图层`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -509,7 +509,7 @@ The mountain landscape scene with horseback riders in <Picture 1> is <Subject 1>
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -563,7 +563,7 @@ Ultra-photorealistic 8K editorial photography, premium international fashion adv
 
 > 基于深度图与表面朝向重新打光：把冷灰漫反射光改为右侧低角度金黄日落长投影。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -580,7 +580,7 @@ Infer depth map and surface normals of the boucle armchair interior and relight 
 
 `蒙版`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -597,7 +597,7 @@ Replace the cracked blue mug inside the masked area with a matte terracotta cera
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -624,7 +624,7 @@ Composition: Vertical 3:4 portrait, close-up to medium framing, subject centered
 
 > 仅将客厅沙发的布艺材质精准替换为焦糖色粒面真皮，地毯、绿植、自然采光与画面构图 100% 保持原样不漂移。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -641,7 +641,7 @@ Using the uploaded living room photo, isolate ONLY the 3-seater sofa along its e
 
 `多图参考`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -660,7 +660,7 @@ Hace un meme mal editado y sin sentido en que estén chatgpt, gémini, Claude y 
 
 > 对平淡灰暗的原片执行对比度、色彩层次与光影重构，并自动裁除干扰构图的背景杂物。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -677,7 +677,7 @@ This photo is very boring and plain. Enhance it! Increase the contrast, boost th
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -736,7 +736,7 @@ FINAL VISION: A timeless modern fashion icon. A visually striking emerald-green 
 
 > 保持白色复古音箱本体与金色旋钮零像素变动，只把纯白摄影棚背景置入木桌与鼠尾草绿沙发客厅。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -755,7 +755,7 @@ Keep the white retro speaker body and brass dial 100% pixel-locked; replace only
 
 > 在完全锁定原人像底图的前提下，用醒目红笔圈注与箭头标出妆容、眉形及光影可优化细节。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -774,7 +774,7 @@ Analyze the uploaded portrait photograph while locking 100% of the subject's ori
 
 > 在昏暗深夜客厅中仅以手持手机屏幕作为主实用光源，精准呈现冷白屏光在镜框、面部与家居织物上的柔和衰减。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -793,7 +793,7 @@ Shot in a vertical 3:4 frame at slightly above eye level, medium close-up to thr
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -822,7 +822,7 @@ Negative prompt: Plastic skin, excessive retouching, artificial facial features,
 
 > 剥离原白底棚拍平光，依据深度图与表面法线给精华瓶重打百叶窗暖阳逆光，自动生成接触阴影与瓶液透光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -841,7 +841,7 @@ Using depth-map and surface-normal relighting, physically ground the uploaded fl
 
 > 以冷调逆光穿透薄雾勾勒滚花防滑瓶身与冷凝水珠高光，倒映在湿滑火山石台面上，后景虚化公路车与骑行头盔。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -858,7 +858,7 @@ Commercial hero product photograph of a sleek matte-black insulated cycling bott
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -928,7 +928,7 @@ No artificial AI appearance, no cartoon effects, no exaggerated body proportions
 
 > 细腻 35mm 胶片颗粒、柔和柯达 Portra 暖色调、边缘轻度漏光与角落复古日期戳，还原真实抓拍的温度与松弛感。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -945,7 +945,7 @@ Analog film photography aesthetic, 35mm film grain, outdoor lifestyle shot, slig
 
 `超分`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -964,7 +964,7 @@ tengo esta imagen en 1080p, 16:9. Podrías ajustarla para hacer upscailing a 4k?
 
 > 厚重层次感森林浓雾叠加低饱和灰蓝电影调色，孤身户外徒步者身着机能冲锋衣隐现于林间，氛围神秘深邃。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -983,7 +983,7 @@ Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated
 
 > 仅在表盘蒙版内替换纹路与指针材质，蒙版外的精钢表带、皮肤毛孔与柔和反光 100% 像素锁定。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1002,7 +1002,7 @@ Apply precision mask editing strictly inside the uploaded binary mask covering t
 
 > 将第二张图中的网站界面精准映射到显示器屏幕内，同时定向替换窗外场景与桌面材质，使整套样机氛围与网站视觉统一。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1019,7 +1019,7 @@ Place the website UI from the second uploaded photo accurately onto the computer
 
 `8K`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1052,7 +1052,7 @@ Important: Maintain the original person's exact identity. No face alteration, no
 
 > 严格保留原图人物五官辨识度，将服装无痕替换为剪裁利落的职业正装并切换纯净蓝底棚拍背景。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1073,7 +1073,7 @@ Crop the head and create a 2-inch ID photo with:
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1092,7 +1092,7 @@ Turn this product photo into a wide promotional banner for an online store: the 
 
 > 仅将输入人像身上的服装替换为参考图同款穿搭，人物五官、站姿、背景与自然褶皱阴影保持高度一致。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1111,7 +1111,7 @@ Replace the person's clothing in the input image with the target clothing shown 
 
 > 点选角色身上的酒红皮革马甲与白衬衫袖口调整材质纹理，保留人物神态、帽子与暖火粒子光效不变。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1128,7 +1128,7 @@ Use local click selection to isolate ONLY the character's crimson leather vest a
 
 `文字渲染`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1147,7 +1147,7 @@ Change only the headline text to read exactly "BANANA NIGHTS" and the line below
 
 > 完全保留原图商品、手部与背景环境像素不变，围绕核心主体轮廓叠加俏皮的白色手绘涂鸦角色与动效线条。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1162,7 +1162,7 @@ Analyze the uploaded photograph and strictly preserve the original subject, hand
 
 <img src="https://banana3.pro/showcase/combine.webp" alt="Edit: combine a product and a room" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1181,7 +1181,7 @@ Place the green ceramic coffee dripper from the first image on the oak coffee ta
 
 > 仅语义选中阳光客厅中央的中古扶手椅，将面料替换为深墨绿丝绒与胡桃木脚，窗影、地板与右侧画册堆叠完全不变。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1200,7 +1200,7 @@ Use local object selection to isolate ONLY the mid-century lounge armchair cente
 
 > 先锚定品牌色板、肌理与标志性光影基调，再将不同单品注入同一视觉世界，确保全线商品广告调性高度统一。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1224,7 +1224,7 @@ Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
 
 <img src="../images/33c6e79ced.webp" alt="Photosynthesis kids-cookbook infographic, then translated to Spanish" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1239,7 +1239,7 @@ Create a vibrant infographic that explains photosynthesis as if it were a recipe
 
 <img src="https://banana3.pro/showcase/sneaker-street.webp" alt="Edit: sneaker on a rainy night street" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1254,7 +1254,7 @@ Place this exact sneaker on a rain-wet city sidewalk at night, colorful shop-sig
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg" alt="Orange suit under marble" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1273,7 +1273,7 @@ photorealistic portrait of one adult man in a burnt-orange suit under a marble a
 
 > 把图 2 的全套衣服与配饰完整迁移到图 1 模特身上，在自然光户外街拍场景中保持人物身份与姿态统一。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1288,7 +1288,7 @@ Choose the person in Image 1 and dress them in all the clothing and accessories 
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/gallery.gif" alt="Change one price on a restaurant flyer" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1307,7 +1307,7 @@ Choose the person in Image 1 and dress them in all the clothing and accessories 
 
 > 将任意商品或日常物体从中部凌空切分，在上下分离缝隙中注入极具视觉冲击力的黄橙色卡通蘑菇云与冲击波。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1326,7 +1326,7 @@ The outside of the [OBJECT] remains photorealistic with detailed texture and lig
 
 🖼️ 需参考图
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1341,7 +1341,7 @@ Using the provided image of a living room, change only the blue sofa to be a vin
 
 <img src="https://banana3.pro/showcase/portrait.webp" alt="Potter laughing at the wheel" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1360,7 +1360,7 @@ Editorial portrait photo of a woman in her sixties with short silver curly hair 
 
 > 仅语义抠选模特外穿夹克，替换面料克重、蜡质光泽与明线五金，内搭 T 恤、头发丝与背景建筑毫发无损。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1375,7 +1375,7 @@ Use local object selection to isolate ONLY the outer workwear jacket worn by the
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif" alt="Sunlit sunscreen still" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1390,7 +1390,7 @@ Sunscreen lotion tube on a warm stone countertop bathed in warm golden hour sunl
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg" alt="Gadgets as buildings" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1427,7 +1427,7 @@ Cinematic, wide-angle, photorealistic render.
 
 <img src="https://banana3.pro/showcase/oldphoto-restored.webp" alt="Edit: restore and colorize an old photo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1442,7 +1442,7 @@ Restore this old photo: remove the creases, scratches, dust spots and yellowing,
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/gallery.gif" alt="Swap the brand in a vertical film template" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1461,7 +1461,7 @@ Restore this old photo: remove the creases, scratches, dust spots and yellowing,
 
 > 将上传的动漫角色插画精准贴合为跑车车身痛车涂装，真实保留车漆高光、门缝折线与自然景点光影。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1476,7 +1476,7 @@ Create a professional photograph of a sporty car with anime-style character artw
 
 <img src="https://banana3.pro/showcase/ec-serum-white.webp" alt="Edit: clean white-background product shot" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1495,7 +1495,7 @@ Create a new e-commerce packshot of this exact serum bottle: the bottle standing
 
 > 还原真实皮肤毛孔、细微雀斑、杂乱发丝与柔和窗光衰减，彻底告别 AI 常见的过度磨皮与塑料反光。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1510,7 +1510,7 @@ Intimate unretouched editorial portrait photographed on Hasselblad 500C/M medium
 
 <img src="https://banana3.pro/showcase/ec-coffee-bag-zh.webp" alt="Edit: translate a packaging label to Chinese" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1525,7 +1525,7 @@ Change only the label text "MORNING ROAST" to the Chinese words "晨光烘焙" i
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130768603888939330/image-1.jpg" alt="Change a portrait to an Einstein-like expression" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1540,7 +1540,7 @@ Change the expression of the person to have him tongue out like Einstein
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130816183071019269/gallery.gif" alt="Replace one flower and one logo label" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1586,7 +1586,7 @@ Change the expression of the person to have him tongue out like Einstein
 
 <img src="https://banana3.pro/showcase/ec-sweater-on-model.webp" alt="Edit: flat lay to on-model photo" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1601,7 +1601,7 @@ Show this exact oatmeal cable-knit sweater worn by a woman in her twenties with 
 
 <img src="https://banana3.pro/prompts/cobalt-suit-salt-flat-editorial.webp" alt="Fashion editorial on a salt flat" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1616,7 +1616,7 @@ Fashion editorial photograph for a magazine feature. A tall man in his late twen
 
 <img src="https://banana3.pro/showcase/ec-dripper-holiday.webp" alt="Edit: holiday gift scene for a product" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1631,7 +1631,7 @@ Place this exact coffee dripper in a cozy Christmas gift scene: on a wooden tabl
 
 <img src="https://banana3.pro/showcase/product-cafe.webp" alt="Edit: put a product into a café scene" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1646,7 +1646,7 @@ Place this exact coffee dripper on a wooden café counter in the middle of brewi
 
 <img src="https://banana3.pro/showcase/bridge-clean.webp" alt="Edit: remove people and objects" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1665,7 +1665,7 @@ Remove all the people on the bridge and the red scooter in the foreground. Fill 
 
 > 将上传的宠物或 IP 形象转化为短绒针织毛绒公仔并塞满明亮的日式电玩城娃娃机，画面干净无多余文字。
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1680,7 +1680,7 @@ Generate an image showing this animal as a simplified and deformed as an anime-l
 
 <img src="https://banana3.pro/showcase/interior-winter.webp" alt="Edit: turn a room into a winter evening" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1695,7 +1695,7 @@ Turn this room into a snowy winter evening: snow falling on the bamboo garden ou
 
 <img src="https://banana3.pro/showcase/ec-serum-in-hand.webp" alt="Edit: product held in hand" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1710,7 +1710,7 @@ Show this exact serum bottle held in a woman's hand above a white bathroom sink,
 
 <img src="https://banana3.pro/showcase/model-swap.webp" alt="Edit: swap the model, keep the outfit" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1725,7 +1725,7 @@ Replace the woman with a man in his thirties with short curly brown hair and a n
 
 <img src="https://banana3.pro/showcase/ec-sneaker-colorways.webp" alt="Edit: one product in four colorways" width="420">
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1740,7 +1740,7 @@ Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sa
 
 `蒙版` `超分` · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1755,7 +1755,7 @@ Create a 2 by 2 grid showing this exact sneaker in four colorways: all white, sa
 
 `蒙版`
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1770,7 +1770,7 @@ Replace the car inside the masked area with a vintage red convertible sports car
 
 `蒙版` · 3:4 · 2K
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1783,7 +1783,7 @@ Replace ONLY the white-masked background area around the skincare serum bottle w
 
 ### Colorize and restore a photograph
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1796,7 +1796,7 @@ Restore and colorize this photograph, adding natural, realistic colors and atmos
 
 ### Einstein infographic in Spanish, then translated to Japanese
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1809,7 +1809,7 @@ Make an infographic explaining Einstein's theory of General Relativity suitable 
 
 ### Toy fox figurine: three-turn conversational edit
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1822,7 +1822,7 @@ Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor n
 
 ### 带 Keep Clause 的单物体精准替换模板
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
@@ -1835,7 +1835,7 @@ In [Reference Image 1: living room photo], replace only the blue velvet armchair
 
 ### 60s fashion editorial fusion
 
-<details>
+<details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
