@@ -2,7 +2,7 @@
 
 [← 返回首页](../README_zh.md)
 
-🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
 ### 3x3 程序员柴犬 3D 黏土模切贴纸套组（真透明 PNG）
 

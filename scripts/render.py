@@ -6,6 +6,7 @@ REPO_URL = "https://github.com/" + REPO
 UTM = "utm_source=github&utm_medium=awesome-nano-banana-3-prompts"
 NC = {"en": "https://norcanvas.com/image?" + UTM, "zh": "https://norcanvas.com/zh/image?" + UTM}
 NC_PROMPTS = {"en": "https://norcanvas.com/prompts?" + UTM, "zh": "https://norcanvas.com/zh/prompts?" + UTM}
+NC_CLEAN = "https://norcanvas.com/prompts"
 
 CATEGORIES = {
     "layers": ("🧩", "Layer decomposition", "图层拆分"),
@@ -32,7 +33,7 @@ T = {
         "title": "Awesome Nano Banana 3 Prompts",
         "lang": "**English** · [简体中文](README_zh.md)",
         "intro": "A curated, auto-updated collection of the best **Nano Banana 3** (Google \x60gemini-nano-banana-3\x60, released 2026-12-08) prompts and cases, merged from every public NB3 prompt library on GitHub - deduplicated, categorized and credited. A GitHub Action pulls new cases from each source every day.",
-        "cta": "🍌 **Try any prompt on [Nor Canvas](%s)** - an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in. Browse 3,700+ more prompts in the [Nor Canvas prompt library](%s).",
+        "cta": "🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](%s), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.",
         "caps_h": "What's new in Nano Banana 3",
         "caps": [
             "**Layer decomposition** - split an image into 3-6 aligned layers (background, subjects, text) with the hidden background filled in (\x60gemini-nano-banana-3-layers\x60).",
@@ -64,7 +65,7 @@ T = {
         "title": "Awesome Nano Banana 3 提示词大全",
         "lang": "[English](README.md) · **简体中文**",
         "intro": "收录 **Nano Banana 3**（Google \x60gemini-nano-banana-3\x60，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。",
-        "cta": "🍌 **任何一条提示词都可以直接在 [Nor Canvas](%s) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](%s)。",
+        "cta": "🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](%s) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。",
         "caps_h": "Nano Banana 3 有哪些新能力",
         "caps": [
             "**图层拆分**：把一张图拆成 3-6 个对齐图层（背景、主体、文字），被遮挡的背景自动补全（\x60gemini-nano-banana-3-layers\x60）。",
@@ -198,7 +199,7 @@ def render_category(root, db, cat, cs, lang):
     full = sorted([c for c in cs if c["mode"] == "full"], key=sort_key)
     lo = sorted([c for c in cs if c["mode"] != "full"], key=lambda c: c["id"])
     out = ["# %s" % cat_name(cat, lang), "", "[%s](../%s)" % (t["home"], "README.md" if lang == "en" else "README_zh.md"), "",
-           T[lang]["cta"] % (NC[lang], NC_PROMPTS[lang]), ""]
+           T[lang]["cta"] % NC[lang], ""]
     out += [card(c, lang, depth=1) for c in full]
     if lo:
         out += ["## %s" % t["lo_h"], "", "_%s_" % t["lo_note"], "", link_table(lo, lang)]
@@ -213,7 +214,7 @@ def render_readme(root, db, bycat, lang):
     srcs = [s for s in db["sources"]]
     out = ["# %s" % t["title"], "", t["lang"], "",
            "[![Cases](https://img.shields.io/badge/cases-%d-FACC15)](data/prompts.json) [![Sync](%s/actions/workflows/sync.yml/badge.svg)](%s/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)" % (len(cases), REPO_URL, REPO_URL),
-           "", t["intro"], "", "> " + t["cta"] % (NC[lang], NC_PROMPTS[lang]), "",
+           "", t["intro"], "", "> " + t["cta"] % NC[lang], "",
            "_" + t["stats"] % (len(cases), nfull, sum(1 for s in srcs if s["mode"] != "skip"), db.get("updated_at")) + "_", "",
            "## %s" % t["caps_h"], ""] + ["- " + x for x in t["caps"]] + ["", "## %s" % t["nav"], "",
            "| %s | %s |" % (t["cat"], t["n"]), "|---|---|"]

@@ -6,7 +6,7 @@
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
-> 🍌 **任何一条提示词都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试** - 内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。更多 3700+ 条提示词见 [Nor Canvas 提示词库](https://norcanvas.com/zh/prompts?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)。
+> 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
 _共 920 个案例 · 573 个含完整提示词 · 16 个来源 · 更新于 2026-12-19_
 
@@ -2570,12 +2570,6 @@ _数量为「全文 / 仅链接」，按主来源统计。多个库里重复的�
 ## 自动更新机制
 
 `scripts/sync.py` 会克隆 [`sources.yml`](sources.yml) 里的每个来源，用各自的解析器解析，按原帖 ID、规范化后的提示词和近似重复度去重，合并各家最好的元数据，并且只会**新增**案例。[同步工作流](.github/workflows/sync.yml) 每天北京时间 09:00（UTC 01:00）运行。数据在 [`data/prompts.json`](data/prompts.json)。
-
-## 🔗 友链
-
-| 社区 | 简介 | 链接 |
-| :--- | :--- | :--- |
-| <img src="https://avatars.githubusercontent.com/linux-do" width="28" alt="LINUX DO"> **LINUX DO** | 新的理想型社区 · Where possible begins，佬友们在这里交流 | [https://linux.do](https://linux.do) · [GitHub 组织](https://github.com/linux-do) |
 
 ## 许可证
 
