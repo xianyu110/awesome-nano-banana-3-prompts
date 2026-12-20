@@ -2571,6 +2571,12 @@ _Counts: full / link-only, by primary source. Duplicates found in several librar
 
 `scripts/sync.py` clones every source in [`sources.yml`](sources.yml), parses it with a per-source parser, dedupes by post id, normalized prompt text and near-duplicate similarity, merges the best metadata from every copy, and only ever **adds** new cases. The [sync workflow](.github/workflows/sync.yml) runs daily at 09:00 Beijing time (01:00 UTC). Data lives in [`data/prompts.json`](data/prompts.json).
 
+## 🔗 Friend links
+
+| Community | About | Links |
+| :--- | :--- | :--- |
+| <img src="https://avatars.githubusercontent.com/linux-do" width="28" alt="LINUX DO"> **LINUX DO** | A community where possible begins — where makers and 佬友 hang out | [https://linux.do](https://linux.do) · [GitHub org](https://github.com/linux-do) |
+
 ## License
 
 Code and curation: [MIT](LICENSE). Every entry keeps its source license and attribution (shown on each card). Link-only entries contain only our own titles/descriptions and links. Creators who want a case credited differently or removed: open an issue - we add it to `data/removed.json` and it will never be re-imported.

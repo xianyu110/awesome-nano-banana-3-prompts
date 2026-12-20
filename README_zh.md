@@ -2571,6 +2571,12 @@ _数量为「全文 / 仅链接」，按主来源统计。多个库里重复的�
 
 `scripts/sync.py` 会克隆 [`sources.yml`](sources.yml) 里的每个来源，用各自的解析器解析，按原帖 ID、规范化后的提示词和近似重复度去重，合并各家最好的元数据，并且只会**新增**案例。[同步工作流](.github/workflows/sync.yml) 每天北京时间 09:00（UTC 01:00）运行。数据在 [`data/prompts.json`](data/prompts.json)。
 
+## 🔗 友链
+
+| 社区 | 简介 | 链接 |
+| :--- | :--- | :--- |
+| <img src="https://avatars.githubusercontent.com/linux-do" width="28" alt="LINUX DO"> **LINUX DO** | 新的理想型社区 · Where possible begins，佬友们在这里交流 | [https://linux.do](https://linux.do) · [GitHub 组织](https://github.com/linux-do) |
+
 ## 许可证
 
 代码与整理：[MIT](LICENSE)。每条案例保留其来源的许可证和署名（见每张卡片）。「仅链接」的条目只包含我们自己写的标题/简介和原文链接。原作者如需修改署名或删除，请提 Issue，我们会把它加入 `data/removed.json`，之后不会再被导入。
