@@ -665,6 +665,47 @@ Ultra-clean studio commercial product render showing an exploded mechanical view
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/ecommerce-marketing.json#ecom-exploded-tech-earbuds) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 红白运动鞋气垫微距
+
+<img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="红白运动鞋气垫微距" width="420">
+
+`SVG`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+SUBJECT: [YOUR BRAND/PRODUCT]
+
+[1. ART DIRECTION & SUBJECT INTERPRETATION]
+Ultra-premium editorial industrial design macro photograph capturing an iconic tactile fragment of the SUBJECT.
+If SUBJECT is a brand alone, automatically select that brand's most iconic flagship physical product and isolate its single most recognizable engineering or craftsmanship detail, strictly faithful to the brand's true design language, signature colorway, materials, and authentic subtle hardware markings.
+If SUBJECT is a product or object, envision a museum-grade flagship industrial design edition of it and isolate its most sculptural, tactile hero detail.
+If SUBJECT is a brand + product, render the authentic signature micro-architecture of that exact product.
+Never show the full product centered in a catalog packshot. Show only a tightly cropped 15%–25% architectural fragment of the object, transforming a small functional detail (such as a knurled dial, chamfered edge, recessed acoustic mesh, stitched joint, precision seam, lens ring, turbine fin, or woven contour) into a monumental sculptural composition.
+
+[2. UNCONVENTIONAL CAMERA ANGLE & FRAMING]
+Choose one bold, unexpected, high-design editorial macro angle that best reveals the 3D sculptural relief of this specific SUBJECT:
+either a steep oblique grazing angle (15°–30°) skimming across repeating micro-geometry into rapid depth, an exact 90-degree orthographic profile splitting the frame against generous clean negative space, an asymmetric rising-horizon corner crop, a dramatic 35-degree tilted diagonal composition, or a full-bleed edge-to-edge topographic material landscape with zero background.
+Create strong graphic tension through asymmetry, deliberate edge cropping, and decisive figure-ground balance.
+
+[3. EXTREME MATERIALITY & MICRO-SURFACE TACTILITY]
+Obsessive, hyper-tactile physical realism — surfaces so richly detailed they look irresistibly touchable. Emphasize the close juxtaposition of 2–3 contrasting authentic finishes native to the SUBJECT (for example: bead-blasted matte metal meeting a razor-thin mirror-chamfered bezel; directional brushed or radially spun metallic micro-grooves beside supple pebbled leather, knitted textile fibers, open-pore wood grain, precision diamond knurling, or soft-touch matte elastomer).
+Render true sub-millimeter manufacturing precision: tight 0.2mm assembly seams with dark ambient occlusion shadows, microscopic surface grain, realistic Fresnel edge reflections, crisp micro-bevels, and fine engraved, embossed, or woven brand/technical details that naturally follow the 3D surface curvature and light falloff.
+
+[4. STUDIO LIGHTING & SCULPTURAL CONTRAST]
+Master-level luxury commercial tabletop lighting. Use a large overhead and grazing diffused stripbox to paint smooth, liquid specular roll-offs and anisotropic light gradients across curved surfaces and metallic ridges. Place tight black flags (negative fill) just out of frame to carve deep, velvety contact shadows inside recessed ports, grooves, seams, and knurled textures, giving the materials dense physical weight and 3D relief.
+Backdrop: select the most high-contrast minimal studio environment for the SUBJECT's palette — either seamless bright alabaster-white/cool-gray studio negative space, a deep velvety obsidian/warm-espresso dark gradient void, or zero background (full-bleed surface crop).
+
+[5. CAMERA, LENS & 3D DEPTH PHYSICS]
+Shot on a medium-format digital studio camera (Hasselblad / Phase One) with a 120mm macro prime lens. Extremely crisp, razor-thin plane of focus locked strictly onto the primary micro-textured hero edge or tactile focal point, transitioning naturally into creamy, physically accurate optical bokeh across both closer foreground edges and receding background geometry to maximize the sensation of 3D space and macro scale.
+Authentic photographic rendering: natural optical micro-contrast, true lens physics, ultra-fine organic sensor texture, calibrated editorial color grading. Strictly avoid glossy CGI plastic sheen, artificial neon rim lights, floating dust clichés, water droplets, busy lifestyle props, or full-object e-commerce framing.
+```
+
+</details>
+
+作者 [@AmirMushich](https://x.com/AmirMushich) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/art-direct-a-macro-product-photograph-c011.md) (CC-BY-4.0) · [原帖](https://x.com/AmirMushich/status/2130427864667615647) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 反戴卡车帽的产品样机图
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c8d8ab96-065183.jpg" alt="反戴卡车帽的产品样机图" width="420">
@@ -741,45 +782,6 @@ Create a professional e-commerce fashion photo. Take the blue floral dress from 
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-advanced-composition-combining-multiple-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-60) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Art-direct a macro product photograph
-
-<img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="Art-direct a macro product photograph" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-SUBJECT: [YOUR BRAND/PRODUCT]
-
-[1. ART DIRECTION & SUBJECT INTERPRETATION]
-Ultra-premium editorial industrial design macro photograph capturing an iconic tactile fragment of the SUBJECT.
-If SUBJECT is a brand alone, automatically select that brand's most iconic flagship physical product and isolate its single most recognizable engineering or craftsmanship detail, strictly faithful to the brand's true design language, signature colorway, materials, and authentic subtle hardware markings.
-If SUBJECT is a product or object, envision a museum-grade flagship industrial design edition of it and isolate its most sculptural, tactile hero detail.
-If SUBJECT is a brand + product, render the authentic signature micro-architecture of that exact product.
-Never show the full product centered in a catalog packshot. Show only a tightly cropped 15%–25% architectural fragment of the object, transforming a small functional detail (such as a knurled dial, chamfered edge, recessed acoustic mesh, stitched joint, precision seam, lens ring, turbine fin, or woven contour) into a monumental sculptural composition.
-
-[2. UNCONVENTIONAL CAMERA ANGLE & FRAMING]
-Choose one bold, unexpected, high-design editorial macro angle that best reveals the 3D sculptural relief of this specific SUBJECT:
-either a steep oblique grazing angle (15°–30°) skimming across repeating micro-geometry into rapid depth, an exact 90-degree orthographic profile splitting the frame against generous clean negative space, an asymmetric rising-horizon corner crop, a dramatic 35-degree tilted diagonal composition, or a full-bleed edge-to-edge topographic material landscape with zero background.
-Create strong graphic tension through asymmetry, deliberate edge cropping, and decisive figure-ground balance.
-
-[3. EXTREME MATERIALITY & MICRO-SURFACE TACTILITY]
-Obsessive, hyper-tactile physical realism — surfaces so richly detailed they look irresistibly touchable. Emphasize the close juxtaposition of 2–3 contrasting authentic finishes native to the SUBJECT (for example: bead-blasted matte metal meeting a razor-thin mirror-chamfered bezel; directional brushed or radially spun metallic micro-grooves beside supple pebbled leather, knitted textile fibers, open-pore wood grain, precision diamond knurling, or soft-touch matte elastomer).
-Render true sub-millimeter manufacturing precision: tight 0.2mm assembly seams with dark ambient occlusion shadows, microscopic surface grain, realistic Fresnel edge reflections, crisp micro-bevels, and fine engraved, embossed, or woven brand/technical details that naturally follow the 3D surface curvature and light falloff.
-
-[4. STUDIO LIGHTING & SCULPTURAL CONTRAST]
-Master-level luxury commercial tabletop lighting. Use a large overhead and grazing diffused stripbox to paint smooth, liquid specular roll-offs and anisotropic light gradients across curved surfaces and metallic ridges. Place tight black flags (negative fill) just out of frame to carve deep, velvety contact shadows inside recessed ports, grooves, seams, and knurled textures, giving the materials dense physical weight and 3D relief.
-Backdrop: select the most high-contrast minimal studio environment for the SUBJECT's palette — either seamless bright alabaster-white/cool-gray studio negative space, a deep velvety obsidian/warm-espresso dark gradient void, or zero background (full-bleed surface crop).
-
-[5. CAMERA, LENS & 3D DEPTH PHYSICS]
-Shot on a medium-format digital studio camera (Hasselblad / Phase One) with a 120mm macro prime lens. Extremely crisp, razor-thin plane of focus locked strictly onto the primary micro-textured hero edge or tactile focal point, transitioning naturally into creamy, physically accurate optical bokeh across both closer foreground edges and receding background geometry to maximize the sensation of 3D space and macro scale.
-Authentic photographic rendering: natural optical micro-contrast, true lens physics, ultra-fine organic sensor texture, calibrated editorial color grading. Strictly avoid glossy CGI plastic sheen, artificial neon rim lights, floating dust clichés, water droplets, busy lifestyle props, or full-object e-commerce framing.
-```
-
-</details>
-
-作者 [@AmirMushich](https://x.com/AmirMushich) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/art-direct-a-macro-product-photograph-c011.md) (CC-BY-4.0) · [原帖](https://x.com/AmirMushich/status/2130427864667615647) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Sneaker on a concrete pedestal
 

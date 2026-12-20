@@ -239,6 +239,33 @@ There is only one [Astro Boy] toy on the table. The toy is displayed split in ha
 
 作者 [ZeroZ_JQ](https://x.com/ZeroZ_JQ) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#half-transparent-collectible-toy-disassembly) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 厚底球鞋黑白线稿
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg" alt="厚底球鞋黑白线稿" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspired by modern streetwear footwear.
+
+Composition: Display two sneakers together on a clean, pure-white background. Show one shoe from a three-quarter side angle, highlighting its layered sole, curved panels, stitching, mesh textures, and oversized silhouette. Position the second shoe from a top-down perspective, showcasing its tongue, laces, toe box, and inner design.
+
+Art Style: Intricate monochrome pen-and-ink line art, delicate technical outlines, fine detailing, realistic stitching patterns, dotted mesh textures, and beautifully illustrated overlapping materials.
+
+Details: Include expressive shoelaces, layered geometric panels, textured fabric, sculpted soles, and subtle brand-inspired design elements.
+
+Aesthetic: Minimalist luxury sneaker catalogue meets an architectural fashion sketchbook. Clean white background, crisp black outlines, no colors, no gradients, no shadows, no background objects.
+
+Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustration, elegant, symmetrical balance, professional product illustration
+```
+
+</details>
+
+作者 [@Airijinpei](https://x.com/Airijinpei) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [原帖](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）
 
 <img src="../images/4d524847de.webp" alt="混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）" width="420">
@@ -452,33 +479,6 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Monochrome shoe sketch
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg" alt="Monochrome shoe sketch" width="420">
-
-`图层`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspired by modern streetwear footwear.
-
-Composition: Display two sneakers together on a clean, pure-white background. Show one shoe from a three-quarter side angle, highlighting its layered sole, curved panels, stitching, mesh textures, and oversized silhouette. Position the second shoe from a top-down perspective, showcasing its tongue, laces, toe box, and inner design.
-
-Art Style: Intricate monochrome pen-and-ink line art, delicate technical outlines, fine detailing, realistic stitching patterns, dotted mesh textures, and beautifully illustrated overlapping materials.
-
-Details: Include expressive shoelaces, layered geometric panels, textured fabric, sculpted soles, and subtle brand-inspired design elements.
-
-Aesthetic: Minimalist luxury sneaker catalogue meets an architectural fashion sketchbook. Clean white background, crisp black outlines, no colors, no gradients, no shadows, no background objects.
-
-Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustration, elegant, symmetrical balance, professional product illustration
-```
-
-</details>
-
-作者 [@Airijinpei](https://x.com/Airijinpei) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [原帖](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Split a character and create replacement outfits
 
@@ -746,6 +746,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 甩发人像背景移除 | [@patrickassale](https://x.com/patrickassale) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89943a27/README.md) |
 | Nano Banana 3 launch: isolate, layers, transparent backgrounds | [@GoogleDeepMind](https://x.com/GoogleDeepMind) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/GoogleDeepMind/status/2130347348953845824) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md) |
 | 把漫画镜头移到角色身后 | @amjustadam | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504083727397297) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/moving-the-manga-camera-behind-the-characters.md) |
+| 小红海报拆层 · 前景人物 | [@EvoLinkAi](https://x.com/EvoLinkAi) | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://x.com/EvoLinkAi/status/2133232482455609541) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d5828de4/README.md) |
 | 上海外滩街景原生 4 层像素对齐拆图层（Layer 0 背景修复） | @aloneyue1988 | 图层拆分案例，涉及 图层, 蒙版, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/aloneyue1988/status/2130509825062871158) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-bund-4-layer-parallax-decomposition.md) |
 | 漫画封面拆分 · 标题标志 | [@jiro_favorite](https://x.com/jiro_favorite) | 图层拆分案例，涉及 图层, SVG，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/jiro_favorite/status/2130514792804974691) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-18) |
 | 把同一间空房布置成复古的世纪中叶会客厅 | @halshin (hal-shin) | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/30-staging-midcentury-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-30-staging-midcentury.md) |

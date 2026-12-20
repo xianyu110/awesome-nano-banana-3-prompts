@@ -2,13 +2,13 @@
 
 [English](README.md) · **简体中文**
 
-[![Cases](https://img.shields.io/badge/cases-920-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-926-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
-_共 920 个案例 · 573 个含完整提示词 · 16 个来源 · 更新于 2026-12-19_
+_共 926 个案例 · 573 个含完整提示词 · 16 个来源 · 更新于 2026-12-20_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -25,11 +25,11 @@ _共 920 个案例 · 573 个含完整提示词 · 16 个来源 · 更新于 202
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 88 |
+| [🧩 图层拆分](categories/layers.zh.md) | 89 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 50 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 106 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 109 |
 | [🎯 精准编辑与蒙版](categories/editing.zh.md) | 113 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 68 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 70 |
 | [🖼️ 海报与版式](categories/posters.zh.md) | 44 |
 | [🛍️ 产品与电商](categories/product.zh.md) | 37 |
 | [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 66 |
@@ -1968,6 +1968,23 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-poster-layers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-35) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 落日球场的巨型高尔夫球广告
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="落日球场的巨型高尔夫球广告" width="420">
+
+`8K` `SVG` `文字渲染`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+</details>
+
+作者 [@aniyaintel](https://x.com/aniyaintel) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md) (CC-BY-4.0) · [原帖](https://x.com/aniyaintel/status/2133465864813019551) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）
 
 <img src="images/56cf53f89f.webp" alt="巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）" width="420">
@@ -2049,185 +2066,6 @@ Design a luxury botanical skincare campaign key visual optimized for 5-layer dec
 </details>
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/layer-decomposition.json#layered-skincare-campaign-kit) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Scientist monuments
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg" alt="Scientist monuments" width="420">
-
-`图层` `SVG` `文字渲染`
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-2x2 grid, 16:9, do this for legendary scientists : Style = {
-<monumental_story_word_emblem>
-CORE IDEA:
-Transform any [SUBJECT / PERSON / EVENT / PLACE / CONCEPT / OBJECT] into ONE bold graphic emblem where a short identifying word becomes a miniature narrative environment.
-Typography is not a caption.
-Typography is the stage, architecture, terrain, silhouette, and structural skeleton of the image.
-Fuse:
-monumental black typographic mass,
-subject-specific miniature storytelling,
-simplified geometric character design,
-tactile editorial illustration,
-selective angular action geometry,
-intelligent negative-space symbolism.
-The result should read instantly as a powerful wordmark from a distance, then reveal tiny narrative details when viewed closely.
-</monumental_story_word_emblem>
-<subject_diagnosis>
-Silently determine:
-the shortest useful identifying word or phrase;
-the subject's strongest recognizable silhouette;
-3–7 narrative motifs associated with it;
-the dominant emotional mode;
-whether the subject is best expressed through architecture, figures, landscape, objects, motion, or symbolic geometry.
-Do not assume a human protagonist.
-For a scientific concept, use mechanisms, diagrams, tools, phenomena.
-For a place, use architecture, terrain, transport, vegetation, cultural objects.
-For an event, use agents, environments, machines, landmarks, consequences.
-For an animal, use anatomy, habitat, behavior, tracks, food, movement.
-For an abstract concept, infer metaphorically appropriate physical systems.
-</subject_diagnosis>
-<word_as_world>
-Create a bold custom wordmark.
-The letters must function as inhabitable or interactive forms.
-Possible transformations:
-counters become rooms, windows, tunnels, craters, caves, portals;
-horizontal strokes become bridges, roads, platforms, horizons;
-vertical stems become towers, cliffs, trees, launch structures;
-diagonals become ramps, trajectories, weapons, rays, slopes;
-curved bowls become moons, domes, waves, shields, habitats;
-letter gaps become alleys, trenches, canyons, channels;
-terminals become vehicles, creatures, branches, tools;
-baseline becomes landscape or stage.
-Tiny subject-relevant figures or objects may occupy, climb, cross, emerge from, or interact with the typography.
-Every miniature element must reinforce the subject.
-</word_as_world>
-<heroic_geometry>
-Introduce angular geometric energy only where the subject requires movement, conflict, urgency, ambition, discovery, or transformation.
-Use:
-sharp directional wedges,
-faceted anatomy,
-elongated triangles,
-motion streaks,
-radiating vectors,
-compressed diagonals,
-asymmetrical thrust,
-visual acceleration.
-For calm subjects, suppress this and favor rounded or vertical geometry.
-Never force action styling onto contemplative subjects.
-</heroic_geometry>
-<whimsical_materiality>
-Offset the monumental typography with subtle tactile warmth.
-Allow selected secondary elements to feel:
-cut-paper,
-gouache,
-felt,
-printed card,
-colored pencil,
-softly brushed,
-hand-cut collage.
-Keep shapes simplified and friendly without becoming childish unless the subject calls for it.
-The tactile softness should humanize the bold structural design.
-</whimsical_materiality>
-<symbolic_reduction>
-Create 1–3 extremely economical visual symbols.
-Examples:
-one apple,
-one flame,
-one moon,
-one leaf,
-one gear,
-one feather,
-one eye,
-one wave,
-one orbit,
-one crown,
-one characteristic tool.
-Prefer symbols capable of doing double duty:
-object + letter,
-symbol + negative space,
-landmark + punctuation,
-face + counter,
-tool + stroke.
-</symbolic_reduction>
-<palette>
-Default:
-warm off-white background,
-deep black,
-one dominant subject-derived accent,
-one secondary accent if needed.
-Possible accent logic:
-history / conflict → red
-science / technology → cobalt or teal
-nature → green
-energy / optimism → yellow
-night / mystery → indigo
-craft / heritage → rust, ochre, muted blue.
-Do not use a rainbow unless intrinsic to the subject.
-</palette>
-<compositional_logic>
-Strong central emblem.
-The identifying word should occupy approximately 55–75% of the visual hierarchy.
-Narrative details should be nested inside and around the word rather than scattered randomly.
-Use large surrounding negative space.
-Possible layouts:
-single massive word,
-two stacked words,
-word + dominant transformed initial,
-word built into landscape,
-word containing miniature sequential scenes.
-</compositional_logic>
-<transformation>
-STEP 1:
-Identify the shortest readable subject label.
-STEP 2:
-Analyze each letter for architectural and symbolic opportunities.
-STEP 3:
-Assign each letter a subject-specific function.
-STEP 4:
-Embed only the most meaningful miniature narrative motifs.
-STEP 5:
-Introduce one strong directional or emotional gesture.
-STEP 6:
-Add one tactile illustrative layer.
-STEP 7:
-Simplify until the image works from thumbnail scale.
-STEP 8:
-Recheck exact spelling.
-</transformation>
-<quality_rule>
-The viewer should experience:
-WORD
-→ SUBJECT
-→ STORY
-→ DETAILS.
-Not:
-random illustration
-→ text pasted on afterward.
-The word and the narrative must be inseparable.
-</quality_rule>
-<avoid>
-floating decorative icons
-generic infographic composition
-random people
-excessive tiny clutter
-full photorealism
-decorative gradients
-arbitrary low-poly effect everywhere
-conventional text above an image
-illegible transformed letters
-identical transformation across different subjects
-childishness when the topic is serious
-seriousness when the topic is playful
-</avoid>
-}
-```
-
-</details>
-
-作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1292.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132971716271825335) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 最新收录
 
@@ -2527,11 +2365,11 @@ Environment and Photography: A mysterious palace interior featuring carved archi
 
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 88 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 89 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 50 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 106 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 109 个案例 →
 - [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 113 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 68 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 70 个案例 →
 - [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 44 个案例 →
 - [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 37 个案例 →
 - [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 66 个案例 →
@@ -2551,10 +2389,10 @@ Environment and Photography: A mysterious palace interior featuring carved archi
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
 | [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 270 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 66 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 69 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 44 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 47 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |

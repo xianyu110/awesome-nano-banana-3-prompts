@@ -4,6 +4,23 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Golf fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="Golf fashion editorial" width="420">
+
+`8k` `svg` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+</details>
+
+By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md) (CC-BY-4.0) · [Original post](https://x.com/aniyaintel/status/2133465864813019551) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Cinematic Sepia Double-Exposure Editorial Fashion Portrait
 
 <img src="../images/a3c76442cd.webp" alt="Cinematic Sepia Double-Exposure Editorial Fashion Portrait" width="420">
@@ -164,23 +181,6 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 By [saniaspeaks_](https://x.com/saniaspeaks_) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#monochrome-luxury-facial-aesthetics-dashboard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Golf fashion editorial
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="Golf fashion editorial" width="420">
-
-`8k` `text-render`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
-```
-
-</details>
-
-By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md) (CC-BY-4.0) · [Original post](https://x.com/aniyaintel/status/2133465864813019551) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign
 
 <img src="../images/5995da2b6b.webp" alt="Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign" width="420">
@@ -339,6 +339,35 @@ Faithfully restore this damaged archival photograph with maximum fidelity to mod
 </details>
 
 By [Nano Banana 2.1](https://x.com/NanoBanana) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#archival-damaged-photo-restoration-and-4k-color-upscale) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Black suit in monochrome
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg" alt="Black suit in monochrome" width="420">
+
+`8k` `text-render`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Ultra-realistic black-and-white cinematic full-body fashion editorial portrait of a handsome young man, using the uploaded reference image for exact facial identity, facial structure, hairstyle, beard and skin texture.
+
+Pose: Sitting confidently in a luxurious dark leather armchair, one leg crossed over the other, right elbow resting on the chair arm with right hand gently touching his temple. Left arm relaxed on the opposite armrest. Serious, confident expression with an intense gaze slightly towards the side.
+
+Outfit: Elegant oversized black tailored overcoat over a traditional black kurta, matching loose-fit black trousers, polished black leather Chelsea boots and a sophisticated silver wristwatch.
+
+Environment: Minimalist photography studio with a textured grey wall, dramatic sunlight entering through a large grid-patterned window, casting sharp geometric shadows across the wall and floor.
+
+Photography: Full-body composition, entire chair and both feet completely visible, subject centered, eye-level camera angle, 85mm portrait lens, shallow depth of field, dramatic chiaroscuro lighting, rich black tones, detailed fabric textures, subtle film grain, luxury men's fashion magazine aesthetic.
+
+Quality: Photorealistic, 8K, fine-art monochrome photography, professional fashion campaign, vertical 3:4 aspect ratio.
+
+Negative prompt: Cropped feet, cropped chair, extra fingers, distorted hands, altered face, artificial skin, blurry details, text, watermark, logos.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1519.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133640338371985774) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Multi-Turn Model Outfit Swap (Identity Locked)
 
@@ -1014,35 +1043,6 @@ Important: Maintain the original person's exact identity. No face alteration, no
 </details>
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133982443141251157) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Black suit in monochrome
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg" alt="Black suit in monochrome" width="420">
-
-`8k`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Ultra-realistic black-and-white cinematic full-body fashion editorial portrait of a handsome young man, using the uploaded reference image for exact facial identity, facial structure, hairstyle, beard and skin texture.
-
-Pose: Sitting confidently in a luxurious dark leather armchair, one leg crossed over the other, right elbow resting on the chair arm with right hand gently touching his temple. Left arm relaxed on the opposite armrest. Serious, confident expression with an intense gaze slightly towards the side.
-
-Outfit: Elegant oversized black tailored overcoat over a traditional black kurta, matching loose-fit black trousers, polished black leather Chelsea boots and a sophisticated silver wristwatch.
-
-Environment: Minimalist photography studio with a textured grey wall, dramatic sunlight entering through a large grid-patterned window, casting sharp geometric shadows across the wall and floor.
-
-Photography: Full-body composition, entire chair and both feet completely visible, subject centered, eye-level camera angle, 85mm portrait lens, shallow depth of field, dramatic chiaroscuro lighting, rich black tones, detailed fabric textures, subtle film grain, luxury men's fashion magazine aesthetic.
-
-Quality: Photorealistic, 8K, fine-art monochrome photography, professional fashion campaign, vertical 3:4 aspect ratio.
-
-Negative prompt: Cropped feet, cropped chair, extra fingers, distorted hands, altered face, artificial skin, blurry details, text, watermark, logos.
-```
-
-</details>
-
-By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1519.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133640338371985774) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Studio 2-Inch Professional ID Portrait With Formal Attire Swap
 

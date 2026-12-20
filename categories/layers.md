@@ -239,6 +239,33 @@ There is only one [Astro Boy] toy on the table. The toy is displayed split in ha
 
 By [ZeroZ_JQ](https://x.com/ZeroZ_JQ) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#half-transparent-collectible-toy-disassembly) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Monochrome shoe sketch
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg" alt="Monochrome shoe sketch" width="420">
+
+`layers` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspired by modern streetwear footwear.
+
+Composition: Display two sneakers together on a clean, pure-white background. Show one shoe from a three-quarter side angle, highlighting its layered sole, curved panels, stitching, mesh textures, and oversized silhouette. Position the second shoe from a top-down perspective, showcasing its tongue, laces, toe box, and inner design.
+
+Art Style: Intricate monochrome pen-and-ink line art, delicate technical outlines, fine detailing, realistic stitching patterns, dotted mesh textures, and beautifully illustrated overlapping materials.
+
+Details: Include expressive shoelaces, layered geometric panels, textured fabric, sculpted soles, and subtle brand-inspired design elements.
+
+Aesthetic: Minimalist luxury sneaker catalogue meets an architectural fashion sketchbook. Clean white background, crisp black outlines, no colors, no gradients, no shadows, no background objects.
+
+Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustration, elegant, symmetrical balance, professional product illustration
+```
+
+</details>
+
+By [@Airijinpei](https://x.com/Airijinpei) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [Original post](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide
 
 <img src="../images/4d524847de.webp" alt="Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide" width="420">
@@ -452,33 +479,6 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Monochrome shoe sketch
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg" alt="Monochrome shoe sketch" width="420">
-
-`layers`
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspired by modern streetwear footwear.
-
-Composition: Display two sneakers together on a clean, pure-white background. Show one shoe from a three-quarter side angle, highlighting its layered sole, curved panels, stitching, mesh textures, and oversized silhouette. Position the second shoe from a top-down perspective, showcasing its tongue, laces, toe box, and inner design.
-
-Art Style: Intricate monochrome pen-and-ink line art, delicate technical outlines, fine detailing, realistic stitching patterns, dotted mesh textures, and beautifully illustrated overlapping materials.
-
-Details: Include expressive shoelaces, layered geometric panels, textured fabric, sculpted soles, and subtle brand-inspired design elements.
-
-Aesthetic: Minimalist luxury sneaker catalogue meets an architectural fashion sketchbook. Clean white background, crisp black outlines, no colors, no gradients, no shadows, no background objects.
-
-Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustration, elegant, symmetrical balance, professional product illustration
-```
-
-</details>
-
-By [@Airijinpei](https://x.com/Airijinpei) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [Original post](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Split a character and create replacement outfits
 
@@ -746,6 +746,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 甩发人像背景移除 | [@patrickassale](https://x.com/patrickassale) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/patrickassale/status/2130371677091750151) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89943a27/README.md) |
 | Nano Banana 3 launch: isolate, layers, transparent backgrounds | [@GoogleDeepMind](https://x.com/GoogleDeepMind) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/GoogleDeepMind/status/2130347348953845824) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md) |
 | Moving the manga camera behind the characters | @amjustadam | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504083727397297) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/moving-the-manga-camera-behind-the-characters.md) |
+| 小红海报拆层 · 前景人物 | [@EvoLinkAi](https://x.com/EvoLinkAi) | Layer decomposition case using layers, text-render, transparent - see the original for the full prompt. | [Original post](https://x.com/EvoLinkAi/status/2133232482455609541) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d5828de4/README.md) |
 | Shanghai Bund street photo 4-layer parallax decomposition (Layer 0 backdrop) | @aloneyue1988 | Layer decomposition case using layers, mask, transparent - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/aloneyue1988/status/2130509825062871158) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-bund-4-layer-parallax-decomposition.md) |
 | Manga cover → background / characters / title-logo layers (JP prompt) | [@jiro_favorite](https://x.com/jiro_favorite) | Layer decomposition case using layers, svg - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/jiro_favorite/status/2130514792804974691) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-18) |
 | Same Empty Room → Moody Mid-Century Lounge | @halshin (hal-shin) | Layer decomposition case using layers, mask - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/30-staging-midcentury-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-30-staging-midcentury.md) |

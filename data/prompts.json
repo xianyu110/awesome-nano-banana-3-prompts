@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-19",
- "count": 920,
+ "updated_at": "2026-12-20",
+ "count": 926,
  "sources": [
   {
    "id": "magiccodelab",
@@ -176,7 +176,7 @@
   },
   "ailingqu": {
    "full": 0,
-   "link-only": 44
+   "link-only": 47
   },
   "gptproto": {
    "full": 0,
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 66
+   "link-only": 69
   },
   "neshath": {
    "full": 0,
@@ -13320,6 +13320,13 @@
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/1.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/art-direct-a-macro-product-photograph-c011.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-60",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-790bc785/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7d0cc4bc/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-88a2a71c/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9100a636/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c8ced17b/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e7399810/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa1e69e2/README.md",
     "x:2130427864667615647"
    ],
    "mode": "full",
@@ -13335,12 +13342,14 @@
     "url": "https://x.com/AmirMushich"
    },
    "title": "Art-direct a macro product photograph",
-   "title_zh": null,
+   "title_zh": "红白运动鞋气垫微距",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/AmirMushich/status/2130427864667615647",
    "category": "product",
-   "capabilities": [],
+   "capabilities": [
+    "svg"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
@@ -13349,6 +13358,34 @@
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-60"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-790bc785/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7d0cc4bc/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-88a2a71c/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9100a636/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c8ced17b/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e7399810/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fa1e69e2/README.md"
     }
    ],
    "image": "https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg"
@@ -18013,11 +18050,14 @@
    "id": "d2f4ce6808",
    "added_at": "2026-12-10",
    "keys": [
+    "fp:3ad37bc86b579721",
     "fp:726001d1809a0f94",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/5.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-brand-specific-authenticity-card-c062.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56ee875c/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86539862/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ad38ea4e/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f55b1901/README.md",
     "x:2130392121224081425",
     "x:2130392126273867793"
    ],
@@ -18050,11 +18090,19 @@
    "also_in": [
     {
      "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56ee875c/README.md"
+    },
+    {
+     "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86539862/README.md"
     },
     {
      "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ad38ea4e/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f55b1901/README.md"
     }
    ],
    "image": "https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg"
@@ -22389,7 +22437,9 @@
    "added_at": "2026-12-11",
    "keys": [
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00eada2a/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0d0eb345/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3920d6d0/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4a2fb8c5/README.md",
     "x:2130356725471727760"
    ],
    "mode": "link-only",
@@ -30711,6 +30761,7 @@
    "keys": [
     "fp:10a694121b252409",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1413.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-555f6c04/README.md",
     "x:2133193973628096638"
    ],
    "mode": "full",
@@ -30726,18 +30777,26 @@
     "url": "https://x.com/createwithabs"
    },
    "title": "Clear umbrella in neon",
-   "title_zh": null,
+   "title_zh": "霓虹雨巷里的黄西装与透明伞",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/createwithabs/status/2133193973628096638",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-16",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-555f6c04/README.md"
+    }
+   ]
   },
   {
    "id": "894b62fce4",
@@ -31792,6 +31851,7 @@
    "keys": [
     "fp:c376fef081ad5b50",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4a791a2c/README.md",
     "x:2133533830317580387"
    ],
    "mode": "full",
@@ -31807,20 +31867,26 @@
     "url": "https://x.com/Airijinpei"
    },
    "title": "Monochrome shoe sketch",
-   "title_zh": null,
+   "title_zh": "厚底球鞋黑白线稿",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Airijinpei/status/2133533830317580387",
    "category": "layers",
    "capabilities": [
-    "layers"
+    "layers",
+    "transparent"
    ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4a791a2c/README.md"
+    }
+   ]
   },
   {
    "id": "417dac18e9",
@@ -32040,6 +32106,7 @@
    "keys": [
     "fp:f1169a06cde4467f",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1523.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9ebbeb94/README.md",
     "x:2133465864813019551"
    ],
    "mode": "full",
@@ -32055,13 +32122,14 @@
     "url": "https://x.com/aniyaintel"
    },
    "title": "Golf fashion editorial",
-   "title_zh": null,
+   "title_zh": "落日球场的巨型高尔夫球广告",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/aniyaintel/status/2133465864813019551",
    "category": "editing",
    "capabilities": [
     "8k",
+    "svg",
     "text-render"
    ],
    "aspect_ratio": null,
@@ -32069,7 +32137,12 @@
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9ebbeb94/README.md"
+    }
+   ]
   },
   {
    "id": "64bbf2058c",
@@ -32217,6 +32290,7 @@
    "keys": [
     "fp:15503069e56e5734",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1520.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2e1a3dc3/README.md",
     "x:2133550468613967903"
    ],
    "mode": "full",
@@ -32232,18 +32306,25 @@
     "url": "https://x.com/createwithabs"
    },
    "title": "Blue coat in a colonnade",
-   "title_zh": null,
+   "title_zh": "积水大理石厅里的钴蓝大衣",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/createwithabs/status/2133550468613967903",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2e1a3dc3/README.md"
+    }
+   ]
   },
   {
    "id": "81d8bb0a3a",
@@ -32502,6 +32583,7 @@
    "keys": [
     "fp:d174a8fe20cd28fa",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1522.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1bd632ed/README.md",
     "x:2133499298793111922"
    ],
    "mode": "full",
@@ -32517,7 +32599,7 @@
     "url": "https://x.com/Ziha_ai"
    },
    "title": "Winter portrait triptych",
-   "title_zh": null,
+   "title_zh": "雪林红围巾三联人像",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Ziha_ai/status/2133499298793111922",
@@ -32531,7 +32613,12 @@
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1bd632ed/README.md"
+    }
+   ]
   },
   {
    "id": "c014ab2b87",
@@ -32539,6 +32626,7 @@
    "keys": [
     "fp:0381529ecd81be83",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1519.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7c204aee/README.md",
     "x:2133640338371985774"
    ],
    "mode": "full",
@@ -32554,20 +32642,26 @@
     "url": "https://x.com/iamsoulAI"
    },
    "title": "Black suit in monochrome",
-   "title_zh": null,
+   "title_zh": "皮椅上的黑白男装人像",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/iamsoulAI/status/2133640338371985774",
    "category": "editing",
    "capabilities": [
-    "8k"
+    "8k",
+    "text-render"
    ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-18",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7c204aee/README.md"
+    }
+   ]
   },
   {
    "id": "d5f950c178",
@@ -32978,11 +33072,13 @@
    "added_at": "2026-12-19",
    "keys": [
     "fp:1e1080dfb3fdde18",
+    "fp:6a7632be19b7ce09",
     "fp:b26fb28724f00957",
     "fp:e30391f611d81137",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4409ed78/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-dffe0ff2/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0085",
     "x:2131008548499009836"
    ],
    "mode": "link-only",
@@ -33009,8 +33105,13 @@
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
-   "published_at": null,
-   "also_in": [],
+   "published_at": "2026-12-10",
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0085"
+    }
+   ],
    "image": null
   },
   {
@@ -33782,6 +33883,7 @@
    "keys": [
     "fp:bbd497c85b347d16",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0740a3ff/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0086",
     "x:2130676690930262091"
    ],
    "mode": "link-only",
@@ -33807,8 +33909,13 @@
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
-   "published_at": null,
-   "also_in": [],
+   "published_at": "2026-12-09",
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0086"
+    }
+   ],
    "image": null
   },
   {
@@ -33844,6 +33951,225 @@
    "published_at": "2026-12-18",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg",
    "also_in": []
+  },
+  {
+   "id": "35121a851d",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:b597b1c17dcd9713",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-14dda4d2/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3dc497cf/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-44fee4fc/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-51b5c730/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a2dfeb66/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a96db982/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cdd96a8c/README.md",
+    "x:2131011051785277469"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3dc497cf/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@michaelrabone",
+    "url": "https://x.com/michaelrabone"
+   },
+   "title": "壁炉与圣诞树旁的胶片人像 7",
+   "title_zh": "壁炉与圣诞树旁的胶片人像 7",
+   "original_url": "https://x.com/michaelrabone/status/2131011051785277469",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "52a9001912",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:7afea33446dafd35",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0087",
+    "x:2131327998057947557"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0087",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Faeiz4Ai",
+    "url": "https://x.com/Faeiz4Ai"
+   },
+   "title": "Overhead burgundy Arabic Jumu'ah editorial typography poster",
+   "title_zh": "深酒红正俯拍阿拉伯语书法排版海报",
+   "original_url": "https://x.com/Faeiz4Ai/status/2131327998057947557",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-11",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "69c013daeb",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:1aad3d3feed77e09",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0089",
+    "x:2133800677440999572"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0089",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@tisch_eins",
+    "url": "https://x.com/tisch_eins"
+   },
+   "title": "Full character reference sheet: 4 turnaround views, expressions & outfit detail",
+   "title_zh": "角色多视图设定表：四向转身、微表情与服饰细节",
+   "original_url": "https://x.com/tisch_eins/status/2133800677440999572",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-18",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "cf9a94e840",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:7dd4062e06a94ca0",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0088",
+    "x:2131394079225184671"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0088",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@Faeiz4Ai",
+    "url": "https://x.com/Faeiz4Ai"
+   },
+   "title": "Hijazi wooden Rawashin window & roses Arabic calligraphy poster",
+   "title_zh": "传统汉志木雕花窗与红玫瑰阿拉伯语书法海报",
+   "original_url": "https://x.com/Faeiz4Ai/status/2131394079225184671",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-11",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "d20789df48",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:14788f23c52acb7e",
+    "fp:a331489c177216b9",
+    "fp:d924e2ca9244dc3d",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-27bbf29d/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-89771e1d/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d5828de4/README.md",
+    "x:2133232482455609541"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-d5828de4/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@EvoLinkAi",
+    "url": "https://x.com/EvoLinkAi"
+   },
+   "title": "小红海报拆层 · 前景人物",
+   "title_zh": "小红海报拆层 · 前景人物",
+   "original_url": "https://x.com/EvoLinkAi/status/2133232482455609541",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "text-render",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "d94b58f14d",
+   "added_at": "2026-12-20",
+   "keys": [
+    "fp:67f155e3e5f39c7b",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-44ff7c0c/README.md",
+    "x:2130974799258362202"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-44ff7c0c/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@sammgrowth",
+    "url": "https://x.com/sammgrowth"
+   },
+   "title": "公寓门口的冰咖啡街拍",
+   "title_zh": "公寓门口的冰咖啡街拍",
+   "original_url": "https://x.com/sammgrowth/status/2130974799258362202",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock",
+    "layers",
+    "multi-ref",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
   }
  ]
 }

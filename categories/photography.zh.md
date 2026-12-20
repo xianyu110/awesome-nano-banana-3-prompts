@@ -1796,6 +1796,23 @@ Important: Keep the exact same woman and facial identity across all sixteen pane
 
 作者 [@MrDasCreates](https://x.com/MrDasCreates) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-753.md) (CC-BY-4.0) · [原帖](https://x.com/MrDasCreates/status/2131420104349102398) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 霓虹雨巷里的黄西装与透明伞
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg" alt="霓虹雨巷里的黄西装与透明伞" width="420">
+
+`图层` `透明`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrella in a neon-lit rainy alley at night, glowing raindrops, wet reflections, cinematic light, 3:4.
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1413.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2133193973628096638) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Overhead phone portrait
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg" alt="Overhead phone portrait" width="420">
@@ -2848,9 +2865,9 @@ Negative Prompt: Distorted face, altered identity, extra fingers, extra limbs, u
 
 作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1644.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2133885634943291635) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Winter portrait triptych
+### 雪林红围巾三联人像
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg" alt="Winter portrait triptych" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg" alt="雪林红围巾三联人像" width="420">
 
 `多图参考` `文字渲染`
 
@@ -4134,6 +4151,23 @@ Strictly preserve appearance 1:1 — face, features, proportions, skin texture. 
 </details>
 
 作者 [@oye_samia](https://x.com/oye_samia) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1152.md) (CC-BY-4.0) · [原帖](https://x.com/oye_samia/status/2132422852947349514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 积水大理石厅里的钴蓝大衣
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg" alt="积水大理石厅里的钴蓝大衣" width="420">
+
+`多图参考`
+
+<details>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a flooded marble hall, glowing paper boats around him, arched windows, dawn light, mirror reflections, 3:4.
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1520.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2133550468613967903) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Warm room selfie
 
@@ -5629,21 +5663,6 @@ Without using the following text, create a slopcore metamaximalist image at 16K 
 
 作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1055.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132233663060627844) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Blue coat in a colonnade
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg" alt="Blue coat in a colonnade" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a flooded marble hall, glowing paper boats around him, arched windows, dawn light, mirror reflections, 3:4.
-```
-
-</details>
-
-作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1520.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2133550468613967903) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Style transfer: city street in Van Gogh “Starry Night” style
 
 <img src="../images/7e4ce38d63.webp" alt="Style transfer: city street in Van Gogh “Starry Night” style" width="420">
@@ -5675,21 +5694,6 @@ Transform [YOUR SELFIE] into a dramatic editorial portrait on a deep charcoal-bl
 </details>
 
 作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1604.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2133782839925800975) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Clear umbrella in neon
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg" alt="Clear umbrella in neon" width="420">
-
-<details>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrella in a neon-lit rainy alley at night, glowing raindrops, wet reflections, cinematic light, 3:4.
-```
-
-</details>
-
-作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1413.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2133193973628096638) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Restaurant portrait
 

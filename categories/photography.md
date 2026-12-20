@@ -1796,6 +1796,23 @@ Important: Keep the exact same woman and facial identity across all sixteen pane
 
 By [@MrDasCreates](https://x.com/MrDasCreates) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-753.md) (CC-BY-4.0) · [Original post](https://x.com/MrDasCreates/status/2131420104349102398) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Clear umbrella in neon
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg" alt="Clear umbrella in neon" width="420">
+
+`layers` `transparent`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrella in a neon-lit rainy alley at night, glowing raindrops, wet reflections, cinematic light, 3:4.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1413.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2133193973628096638) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Overhead phone portrait
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg" alt="Overhead phone portrait" width="420">
@@ -4135,6 +4152,23 @@ Strictly preserve appearance 1:1 — face, features, proportions, skin texture. 
 
 By [@oye_samia](https://x.com/oye_samia) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1152.md) (CC-BY-4.0) · [Original post](https://x.com/oye_samia/status/2132422852947349514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Blue coat in a colonnade
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg" alt="Blue coat in a colonnade" width="420">
+
+`multi-ref`
+
+<details>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a flooded marble hall, glowing paper boats around him, arched windows, dawn light, mirror reflections, 3:4.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1520.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2133550468613967903) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Warm room selfie
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg" alt="Warm room selfie" width="420">
@@ -5629,21 +5663,6 @@ Without using the following text, create a slopcore metamaximalist image at 16K 
 
 By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1055.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2132233663060627844) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Blue coat in a colonnade
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg" alt="Blue coat in a colonnade" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a flooded marble hall, glowing paper boats around him, arched windows, dawn light, mirror reflections, 3:4.
-```
-
-</details>
-
-By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1520.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2133550468613967903) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Style transfer: city street in Van Gogh “Starry Night” style
 
 <img src="../images/7e4ce38d63.webp" alt="Style transfer: city street in Van Gogh “Starry Night” style" width="420">
@@ -5675,21 +5694,6 @@ Transform [YOUR SELFIE] into a dramatic editorial portrait on a deep charcoal-bl
 </details>
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1604.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133782839925800975) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Clear umbrella in neon
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg" alt="Clear umbrella in neon" width="420">
-
-<details>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrella in a neon-lit rainy alley at night, glowing raindrops, wet reflections, cinematic light, 3:4.
-```
-
-</details>
-
-By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1413.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2133193973628096638) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Restaurant portrait
 
