@@ -4725,6 +4725,35 @@ Environment and Photography: An urban rooftop parking terrace featuring concrete
 
 作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1661.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2133949951571025983) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 秋日公园四格生活拼贴
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg" alt="秋日公园四格生活拼贴" width="420">
+
+`文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a highly realistic, Pinterest-style four-panel autumn aesthetic photo collage in a vertical 4:5 layout, divided into four equal photographs with thin, clean white borders. The overall mood should feel cozy, candid, warm, and naturally photographed, with rich autumn colors and realistic textures.
+
+Top Left: A top-down outfit photograph of a person standing on a ground covered with scattered dry autumn leaves, wearing a deep burgundy chunky knitted button-down cardigan, extremely baggy chocolate-brown wide-leg denim jeans with natural fabric folds, and tan suede platform slip-on shoes. A minimal tan leather shoulder bag completes the outfit.
+
+Top Right: A close-up of a hand wearing a burgundy knitted sleeve holding a natural brown cardboard drink carrier over fallen autumn leaves. Inside are a white takeaway coffee cup with a clear burgundy COSTA COFFEE logo, a golden flaky croissant, a white Chanel hand cream egg, and a pretty pink hair claw clip. Keep the arrangement minimal, neat, and realistic. No AirPods, earphones, lip balms, or extra objects.
+
+Bottom Left: A relaxed lifestyle photograph of feet resting on a dark forest-green metal park bench, wearing tan suede platform slippers and cozy Fair Isle knitted socks featuring beautiful autumn-inspired stripes in mustard yellow, burgundy, forest green, cream, and burnt orange. A few naturally scattered dry leaves surround the bench.
+
+Bottom Right: A genuinely photorealistic autumn woodland park pathway, photographed like a professional travel photograph. A quiet walking trail stretches into the distance, surrounded by tall mature trees with golden yellow, burnt orange, and muted brown foliage. Natural fallen leaves cover the pathway, with a subtle black vintage park lamp and wooden railing along the side. Soft overcast daylight, realistic depth, natural shadows, and authentic outdoor photography. Avoid artificial-looking trees, exaggerated colors, fantasy effects, or illustration styles.
+
+Overall aesthetic: Authentic autumn lifestyle photography, warm earthy color grading, burgundy and chocolate-brown tones, natural daylight, subtle film grain, realistic fabric textures, candid Pinterest moodboard aesthetic. All four panels should look like separate real photographs taken during the same cozy autumn day.
+
+No giant decorative maple leaf in the centre, no floating leaves, no extra collage decorations, no text, no watermark, and no artificial AI-looking details.
+```
+
+</details>
+
+作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1085.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2132000750179844294) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare four models for UGC-style portrait realism
 
 <img src="https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg" alt="Compare four models for UGC-style portrait realism" width="420">
@@ -5126,6 +5155,87 @@ Photorealistic portrait of an adult Black man in a deep-green velvet blazer insi
 </details>
 
 作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1316.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2132824965510578208) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Sunlight and phone camera artifacts in a car
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/526ce63eb5.jpg" alt="Sunlight and phone camera artifacts in a car" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "prompt_type": "photorealistic_image_recreation",
+  "aspect_ratio": "9:16",
+  "resolution": "1152x2048",
+  "subject": {
+    "description": "Beautiful woman in her mid-twenties taking a close-up smartphone selfie inside a car",
+    "face": {
+      "shape": "Soft oval face, defined cheekbones, tapered jawline and rounded pointed chin",
+      "skin": "Light warm olive complexion, golden peach undertones, smooth luminous satin finish with subtle natural texture",
+      "eyes": "Large almond-shaped dark brown eyes, lifted outer corners, bright daylight reflections, direct confident gaze",
+      "eyebrows": "Thick dark groomed eyebrows with defined arches and tapered tails",
+      "nose": "Slender straight nose, narrow bridge, softly rounded lifted tip",
+      "lips": "Full rosy pink lips, defined cupid's bow, fuller lower lip, satin finish and subtle pout"
+    },
+    "hair": {
+      "color": "Deep espresso black with golden brown highlights under sunlight",
+      "style": "Long, thick, voluminous hair, slightly off-center parting, smooth roots transitioning into large loose waves around the shoulders",
+      "texture": "Silky glossy strands, natural separation, fine flyaways illuminated by sunlight",
+      "placement": "Cascading along both sides of the face, framing the cheeks"
+    },
+    "makeup": {
+      "style": "Feminine Instagram soft glam",
+      "base": "Luminous foundation, brightened under-eyes, warm contour, peachy rose blush",
+      "eyes": "Taupe smoky eyeshadow, bold elongated black winged eyeliner, dramatic fluffy cat-eye lashes",
+      "lips": "Dusty rose liner with pink nude satin lipstick",
+      "highlighter": "Champagne highlights on nose and cheekbones"
+    },
+    "outfit": "Fitted black sleeveless top, delicate yellow gold flat-link necklace"
+  },
+  "pose": {
+    "position": "Seated inside a car",
+    "head": "Strong diagonal tilt approximately 50 degrees clockwise, forehead toward upper right and chin toward lower left",
+    "expression": "Calm, confident, slightly sultry, relaxed jaw, closed mouth and subtle pout",
+    "gaze": "Direct eye contact with camera",
+    "shoulders": "Relaxed, one sunlit upper arm partially visible"
+  },
+  "composition": {
+    "shot": "Extreme close-up handheld smartphone selfie",
+    "framing": "Tight asymmetric portrait including face, neck, upper chest and partial shoulders",
+    "angle": "Slightly above eye level, strongly tilted diagonal composition",
+    "placement": "Face slightly right of center, occupying 75% of image width, hair extending beyond frame"
+  },
+  "environment": {
+    "location": "Modern car interior",
+    "background": "Dark charcoal leather seat and headrest, subtle upholstery stitching, pale gray window trim"
+  },
+  "lighting": {
+    "source": "Strong natural afternoon sunlight entering through upper right car window",
+    "effect": "Golden rim lighting along individual hair strands, forehead and shoulder",
+    "fill": "Soft reflected daylight illuminating facial features",
+    "shadows": "Gentle facial shadows, deep shadows within hair",
+    "flare": "Diffuse milky sunlight haze across upper right corner, natural bloom and slightly clipped highlights"
+  },
+  "camera": {
+    "device": "iPhone front-facing camera",
+    "lens": "26mm equivalent, f/2.2",
+    "focus": "Eyes and eyelashes",
+    "processing": "Subtle beauty filter, mild skin smoothing, realistic smartphone HDR, slight compression and soft microcontrast"
+  },
+  "color_grading": {
+    "style": "Warm, soft, slightly washed-out daylight",
+    "highlights": "Golden ivory",
+    "midtones": "Warm peach and beige",
+    "shadows": "Deep charcoal with cool blue undertones"
+  },
+  "aesthetic": "Authentic spontaneous Instagram car selfie, casually glamorous, realistic smartphone imperfections and natural sunlight"
+}
+```
+
+</details>
+
+作者 [@pixclipper](https://x.com/pixclipper) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1710.md) (CC-BY-4.0) · [原帖](https://x.com/pixclipper/status/2134101997787689082) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Add a knitted wizard hat to a cat photo
 
@@ -6196,33 +6306,6 @@ The photograph must look like a genuine spontaneous photo taken on a real Japane
 </details>
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1088.md) (CC-BY-4.0) · [原帖](https://x.com/Aqsahere_/status/2132110485223031022) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Autumn contact sheet
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg" alt="Autumn contact sheet" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a highly realistic, Pinterest-style four-panel autumn aesthetic photo collage in a vertical 4:5 layout, divided into four equal photographs with thin, clean white borders. The overall mood should feel cozy, candid, warm, and naturally photographed, with rich autumn colors and realistic textures.
-
-Top Left: A top-down outfit photograph of a person standing on a ground covered with scattered dry autumn leaves, wearing a deep burgundy chunky knitted button-down cardigan, extremely baggy chocolate-brown wide-leg denim jeans with natural fabric folds, and tan suede platform slip-on shoes. A minimal tan leather shoulder bag completes the outfit.
-
-Top Right: A close-up of a hand wearing a burgundy knitted sleeve holding a natural brown cardboard drink carrier over fallen autumn leaves. Inside are a white takeaway coffee cup with a clear burgundy COSTA COFFEE logo, a golden flaky croissant, a white Chanel hand cream egg, and a pretty pink hair claw clip. Keep the arrangement minimal, neat, and realistic. No AirPods, earphones, lip balms, or extra objects.
-
-Bottom Left: A relaxed lifestyle photograph of feet resting on a dark forest-green metal park bench, wearing tan suede platform slippers and cozy Fair Isle knitted socks featuring beautiful autumn-inspired stripes in mustard yellow, burgundy, forest green, cream, and burnt orange. A few naturally scattered dry leaves surround the bench.
-
-Bottom Right: A genuinely photorealistic autumn woodland park pathway, photographed like a professional travel photograph. A quiet walking trail stretches into the distance, surrounded by tall mature trees with golden yellow, burnt orange, and muted brown foliage. Natural fallen leaves cover the pathway, with a subtle black vintage park lamp and wooden railing along the side. Soft overcast daylight, realistic depth, natural shadows, and authentic outdoor photography. Avoid artificial-looking trees, exaggerated colors, fantasy effects, or illustration styles.
-
-Overall aesthetic: Authentic autumn lifestyle photography, warm earthy color grading, burgundy and chocolate-brown tones, natural daylight, subtle film grain, realistic fabric textures, candid Pinterest moodboard aesthetic. All four panels should look like separate real photographs taken during the same cozy autumn day.
-
-No giant decorative maple leaf in the centre, no floating leaves, no extra collage decorations, no text, no watermark, and no artificial AI-looking details.
-```
-
-</details>
-
-作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1085.md) (CC-BY-4.0) · [原帖](https://x.com/Naiknelofar788/status/2132000750179844294) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Reinterpret an older Midjourney scene as photography
 

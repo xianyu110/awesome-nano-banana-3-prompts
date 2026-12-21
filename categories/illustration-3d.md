@@ -107,6 +107,39 @@ Flat vector illustration for a website hero section: a bright co-working space w
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#flat-vector-coworking-hero) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Relight a watchmaker’s bench with four maps
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif" alt="Relight a watchmaker’s bench with four maps" width="420">
+
+`depth-relight`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate a photorealistic 16:9 widescreen image (aspect ratio 16:9).
+
+Subject: A straight-on, eye-level front view of an antique master watchmaker and horologist's workbench set against a weathered aged stone, exposed red brick, and cracked plaster workshop wall.
+
+Exact composition (well-balanced focal zones across the full frame):
+- Far left foreground/midground: A detailed antique brass armillary sphere resting beside a stack of embossed dark-brown leather horology books with gold tooling; mounted on the wall above is an ornate carved-wood antique pendulum clock with a white enamel dial and brass hands.
+- Center-left: A clear glass bell jar cloche on a dark wooden base enclosing an intricate brass mechanical clockwork mechanism, next to a brass magnifying glass and polished steel calipers lying on the heavily grained walnut workbench.
+- Center: An open velvet-lined wooden watchmaker's tray displaying ornate gold and silver pocket watches, tiny interlocking brass gears, escapement wheels, and miniature screwdrivers scattered neatly across the textured wood surface.
+- Center-right: A hammered copper oil can, two faceted emerald-green and amber glass apothecary oil vials, a small glazed ceramic dish, and an antique brass desk lamp (completely switched OFF, unlit).
+- Right side: Wooden shelves and a wall rack holding antique horology tools, coiled brass clock springs, glass specimen jars, and two vintage framed technical clockwork blueprint drawings mounted on the rough exposed brick and cracked stucco wall.
+
+CRITICAL technical requirements for PBR relighting albedo texture:
+- Perfectly EVEN, FLAT, SOFT, DIFFUSE ambient lighting across the entire scene (like an overcast softbox).
+- NO harsh directional shadows, NO strong sunlight beams, NO glowing/lit lamps, NO dramatic dark vignette, NO lens flare.
+- Deep depth of field (f/11) so EVERYTHING from foreground workbench edge to background brick wall is in razor-sharp crisp focus with ZERO background blur or bokeh.
+- Rich, crisp micro-textures everywhere: brick mortar, peeling plaster, carved wood grain, leather pores, brushed brass, polished copper, glass reflections, metallic gears.
+- Photorealistic, cinematic detail, 16:9 landscape aspect ratio.
+```
+
+</details>
+
+By [@vipi-n](https://github.com/vipi-n) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md) (CC-BY-4.0) · [Original post](https://github.com/vipi-n/pbr-relight-studio) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Isometric balcony
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">

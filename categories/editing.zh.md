@@ -469,6 +469,23 @@ Photorealistic candid smartphone selfie of a fictional 25-year-old adult Japanes
 
 作者 [@Live_life_style](https://x.com/Live_life_style) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-838.md) (CC-BY-4.0) · [原帖](https://x.com/Live_life_style/status/2131561021110448430) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Swap appliance controls between languages
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29b56baa2.gif" alt="Swap appliance controls between languages" width="420">
+
+`透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A striking photoreal advertising photograph of a single high-end minimalist front loading washing machine. Tight landscape medium closeup on its upper front at eye level viewed from a slight left three-quarter angle about 17 degrees, seeing a narrow sliver of the left side and the top. The white satin enameled machine fills 86 percent of frame width, both front corners entirely visible with margins, bottom cropped through the large circular door. The hero is ONE pristine blank dark charcoal grey smoked-glass flat INSET rectangular control panel across almost the entire width of the top front. This blank glass rectangular strip is exactly 4.8 times as wide as it is tall with small 8mm corner radii, taking up nearly a third of the picture height. Set into the white body with a precise white margin on every side, straight crisp four edges and all four corners in view. DARK GLASS IS COMPLETELY EMPTY from edge to edge, all switches and printing will be added later. No buttons, no knobs, no lights, no type, no symbols, no numbers, no logos, no outlet or cutouts, no extra drawer. Gentle diagonal broad softbox reflection and subtle reflected vertical gradient in that uninterrupted empty charcoal glass. Below is the upper arc of a monumental round black glass porthole with satin stainless trim and cream fabric visible inside the drum. Beautiful quiet contemporary European laundry room with chalk limestone wall, light oak slats, warm indirect sunlight through blinds creating soft diagonal shadows, soft blurred green plant in the background at far right. Nothing touches the appliance. Elegant premium industrial design, sophisticated warm and cool contrast, clean expensive whites, deep shadows, excellent micro contrast on the entire rectangular panel, shot with a real product photography camera 60mm lens. Edge-to-edge 16:9 image, no people, no text anywhere.
+```
+
+</details>
+
+作者 [@gokayfem](https://github.com/gokayfem) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1686.md) (CC-BY-4.0) · [原帖](https://github.com/gokayfem/imprint-panels) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Repeated mask evaluation
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg" alt="Repeated mask evaluation" width="420">
@@ -1872,7 +1889,8 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 《枫桥夜泊》与水墨河景 | @lingo24 | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/lingo24/status/2130208158769660191) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/maple-bridge.md) |
 | Mask-bounded keyboard swap vs. a "keep" clause | [Rohit Ghumare (Google Developer Expert)](https://x.com/ghumare64) | 精准编辑与蒙版案例，涉及 蒙版，完整提示词见原文。 | [原帖](https://aiengineeringfromscratch.com/blog/nano-banana-3-in-practice) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-39) |
 | Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits | [@googledevs](https://x.com/googledevs) | 精准编辑与蒙版案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/googledevs/status/2130347734054170655) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/googledevs-nano-banana-3-lamp-2130347734054170655.md) |
-| 腕表换钛灰表壳与 04:20 指针 | [@kimmonismus](https://x.com/kimmonismus) | 精准编辑与蒙版案例，涉及 HEX 锁色，完整提示词见原文。 | [原帖](https://x.com/kimmonismus/status/2130349132070125705) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md) |
+| 腕表换钛灰表壳与 04:20 指针 | [@kimmonismus](https://x.com/kimmonismus) | 精准编辑与蒙版案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/kimmonismus/status/2130349132070125705) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md) |
 | 虚构球队「西雅图大脚怪」队徽 | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 精准编辑与蒙版案例，涉及 蒙版, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-28) |
 | 科技评测 YouTube 视频封面 | @halshin (hal-shin) | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/03-youtube-thumbnail-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-03-youtube-thumbnail.md) |
+| 杂乱车库改成工具间 | [@eyishazyer](https://x.com/eyishazyer) | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344059239424088) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-573fc923/README.md) |
 | 摄影与微型水彩中的上海天际线 | @jixinzi | 精准编辑与蒙版案例，完整提示词见原文。 | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |

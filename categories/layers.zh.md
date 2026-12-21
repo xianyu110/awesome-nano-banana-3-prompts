@@ -266,6 +266,23 @@ Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustr
 
 作者 [@Airijinpei](https://x.com/Airijinpei) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [原帖](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 角色素体与服装透明图层分离及换装工作流
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="角色素体与服装透明图层分离及换装工作流" width="420">
+
+`图层` `透明` · 🖼️ 需参考图
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
+```
+
+</details>
+
+作者 [@notoro_ai](https://x.com/notoro_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [原帖](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）
 
 <img src="../images/4d524847de.webp" alt="混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）" width="420">
@@ -479,23 +496,6 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Split a character and create replacement outfits
-
-<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">
-
-`图层`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
-```
-
-</details>
-
-作者 [@notoro_ai](https://x.com/notoro_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [原帖](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 专业单反相机精密硬件爆炸拆解结构图
 
@@ -713,6 +713,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 蓝釉陶瓷杯三场景商品图 | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4eb101dd/README.md) |
 | 蓝发摄影角色插画分层预览 | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
 | Extract characters and layers, then build a mini game | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/CreaitiveLabs/status/2130459084944007376) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-15) |
+| 浴缸里的透明机械鸭 | [@eyishazyer](https://x.com/eyishazyer) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344077056626722) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md) |
 | 微缩裁缝与报纸丝绸礼服 | [@Maercihh](https://x.com/Maercihh) | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://x.com/Maercihh/status/2131008548499009836) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md) |
 | 五渔村海报 4 层全画幅对齐拆解（实测约 50s · 4,480 图像 Token） | @flaviocopes | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://flaviocopes.com/nano-banana-3/) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers) |
 | 二值 PNG Mask 局部精准皮包条纹编辑 | Google Cloud | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-bag-binary-mask.md) |

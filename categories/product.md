@@ -783,6 +783,21 @@ Create a professional e-commerce fashion photo. Take the blue floral dress from 
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#4-advanced-composition-combining-multiple-images) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-60) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Product labels that follow the camera
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b91ab4a29e.gif" alt="Product labels that follow the camera" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Make one full bleed photoreal campaign product photograph, horizontal 4:3. Show a single tall standard cylindrical beverage can, satin vermilion red enamel with bare silver rolled rims and bright tactile cold condensation droplets especially on the edges, hovering tilted 11 degrees clockwise at center. An exuberant frozen arc of sparkling clear soda surges up BEHIND it from bottom left, droplets catching like diamonds, two thin backlit blood orange wheels partly cropped far to the sides. Saturated sun-orange seamless backdrop darkening to deep warm red in one corner. Hard sparkling highlights, punchy modern Italian aperitivo campaign, camera at can mid-height. Show the whole can occupying 83% of picture height with a solid uninterrupted blank red front. An unbranded blank packaging prototype with absolutely nothing printed or embossed on the product. No letters, no label, no text, no logo, no watermarks or graphics anywhere. One product only. No hands. Frame the complete hero product with all edges visible, tack sharp across the entire front surface. Shot on medium format, real optical detail and material imperfections.
+```
+
+</details>
+
+By [@gokayfem](https://github.com/gokayfem) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1685.md) (CC-BY-4.0) · [Original post](https://github.com/gokayfem/imprint-glsl) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Sneaker on a concrete pedestal
 
 <img src="https://banana3.pro/prompts/sneaker-concrete-pedestal.webp" alt="Sneaker on a concrete pedestal" width="420">

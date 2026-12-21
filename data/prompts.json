@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-20",
- "count": 926,
+ "updated_at": "2026-12-21",
+ "count": 944,
  "sources": [
   {
    "id": "magiccodelab",
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 270,
+   "full": 280,
    "link-only": 0
   },
   "magiccodelab": {
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 69
+   "link-only": 77
   },
   "neshath": {
    "full": 0,
@@ -4067,6 +4067,7 @@
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/19.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/count-seven-turkish-coffee-cups-and-check-their-positions-c100.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-99",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0096",
     "x:2130340076517261519"
    ],
    "mode": "full",
@@ -4082,7 +4083,7 @@
     "url": "https://x.com/ozansihay"
    },
    "title": "Count seven Turkish coffee cups and check their positions",
-   "title_zh": null,
+   "title_zh": "七杯土耳其咖啡俯拍：计数与空间方位精准推理测试",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/ozansihay/status/2130340076517261519",
@@ -4093,6 +4094,10 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0096"
+    },
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-99"
@@ -4240,8 +4245,10 @@
    "added_at": "2026-12-10",
    "keys": [
     "fp:71dc1bd2dd3875ca",
+    "fp:e7fa61d84113b127",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/2.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0090",
     "x:2130477526321618957"
    ],
    "mode": "full",
@@ -4257,19 +4264,25 @@
     "url": "https://x.com/notoro_ai"
    },
    "title": "Split a character and create replacement outfits",
-   "title_zh": null,
+   "title_zh": "角色素体与服装透明图层分离及换装工作流",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/notoro_ai/status/2130477526321618957",
    "category": "layers",
    "capabilities": [
-    "layers"
+    "layers",
+    "transparent"
    ],
    "aspect_ratio": null,
    "resolution": null,
-   "needs_reference": null,
+   "needs_reference": true,
    "published_at": "2026-12-09",
-   "also_in": [],
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0090"
+    }
+   ],
    "image": "https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif"
   },
   {
@@ -9910,6 +9923,7 @@
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/10.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-mock-financial-analyst-screen-c081.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1de37f96/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0092",
     "x:2130351340652273667"
    ],
    "mode": "full",
@@ -9936,6 +9950,10 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0092"
+    },
     {
      "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1de37f96/README.md"
@@ -17418,6 +17436,7 @@
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/check-hands-holding-two-cups-while-pouring-a-third-c102.md",
     "src:https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-85",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-eb790107/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0091",
     "x:2130335900798222386"
    ],
    "mode": "full",
@@ -17446,6 +17465,10 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0091"
+    },
     {
      "source": "gptproto",
      "url": "https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-85"
@@ -19972,6 +19995,7 @@
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5c79ba26/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-61fb0f98/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7c2ded40/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0099",
     "x:2130514792804974691"
    ],
    "mode": "link-only",
@@ -19997,8 +20021,12 @@
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": true,
-   "published_at": null,
+   "published_at": "2026-12-09",
    "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0099"
+    },
     {
      "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-5c79ba26/README.md"
@@ -24740,6 +24768,7 @@
    "keys": [
     "fp:6671c5347d3e2497",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-807.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0098",
     "x:2131381486008066360"
    ],
    "mode": "full",
@@ -24755,7 +24784,7 @@
     "url": "https://x.com/tetumemo"
    },
    "title": "Dense Japanese diagrams",
-   "title_zh": null,
+   "title_zh": "日本霞关风高密度「青色申告」全景政务图解",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/tetumemo/status/2131381486008066360",
@@ -24766,7 +24795,12 @@
    "needs_reference": null,
    "published_at": "2026-12-11",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/5e0a9b33-066360.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0098"
+    }
+   ]
   },
   {
    "id": "cbe36f6903",
@@ -25776,6 +25810,7 @@
    "keys": [
     "fp:e29abe72bb365cac",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3c360a11/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0095",
     "x:2130683346879655968"
    ],
    "mode": "link-only",
@@ -25803,8 +25838,13 @@
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
-   "published_at": null,
-   "also_in": [],
+   "published_at": "2026-12-09",
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0095"
+    }
+   ],
    "image": null
   },
   {
@@ -27905,6 +27945,7 @@
    "keys": [
     "fp:c537f94e84581c94",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1085.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-505ae368/README.md",
     "x:2132000750179844294"
    ],
    "mode": "full",
@@ -27920,18 +27961,25 @@
     "url": "https://x.com/Naiknelofar788"
    },
    "title": "Autumn contact sheet",
-   "title_zh": null,
+   "title_zh": "秋日公园四格生活拼贴",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Naiknelofar788/status/2132000750179844294",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "text-render"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-13",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-505ae368/README.md"
+    }
+   ]
   },
   {
    "id": "ee6c98e547",
@@ -28661,6 +28709,7 @@
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e2933bbe/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-eaffc0e5/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ff0d8c5b/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0093",
     "x:2131756527656857734"
    ],
    "mode": "link-only",
@@ -28689,8 +28738,13 @@
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
-   "published_at": null,
-   "also_in": [],
+   "published_at": "2026-12-12",
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0093"
+    }
+   ],
    "image": null
   },
   {
@@ -31158,6 +31212,8 @@
    "keys": [
     "fp:59d5fcc888eb6ee2",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1389.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b75e9d30/README.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c0b2ea3e/README.md",
     "x:2133176572861718625"
    ],
    "mode": "full",
@@ -31173,7 +31229,7 @@
     "url": "https://x.com/boss_leo_liu"
    },
    "title": "Miniature city cover",
-   "title_zh": null,
+   "title_zh": "杭州纸上微缩城",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/boss_leo_liu/status/2133176572861718625",
@@ -31186,7 +31242,16 @@
    "needs_reference": null,
    "published_at": "2026-12-16",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b75e9d30/README.md"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c0b2ea3e/README.md"
+    }
+   ]
   },
   {
    "id": "bc2847499a",
@@ -31600,6 +31665,7 @@
    "keys": [
     "fp:4984124310bf467f",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1548.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0100",
     "x:2133541721619468514"
    ],
    "mode": "full",
@@ -31615,7 +31681,7 @@
     "url": "https://x.com/Gdgtify"
    },
    "title": "Four machine breakdowns",
-   "title_zh": null,
+   "title_zh": "四台复杂机械按真实占比平铺拆解轮廓信息图（2×2）",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Gdgtify/status/2133541721619468514",
@@ -31630,7 +31696,12 @@
    "needs_reference": null,
    "published_at": "2026-12-17",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0100"
+    }
+   ]
   },
   {
    "id": "1dee5de086",
@@ -33500,6 +33571,7 @@
    "keys": [
     "fp:81d60477585f134b",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1645.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0094",
     "x:2133880209501806894"
    ],
    "mode": "full",
@@ -33515,7 +33587,7 @@
     "url": "https://x.com/churvikv"
    },
    "title": "Gold on cracked plaster",
-   "title_zh": null,
+   "title_zh": "碎金箔裂纹、石膏肌理与羊毛毡松鼠混合媒介浮雕微距",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/churvikv/status/2133880209501806894",
@@ -33526,7 +33598,12 @@
    "needs_reference": null,
    "published_at": "2026-12-18",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0094"
+    }
+   ]
   },
   {
    "id": "b2ae8ec394",
@@ -33707,7 +33784,9 @@
    "added_at": "2026-12-19",
    "keys": [
     "fp:0f4b81bbcf056f37",
+    "fp:e248c57bb6978b53",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c48600f3/README.md",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0097",
     "x:2130349132070125705"
    ],
    "mode": "link-only",
@@ -33727,13 +33806,20 @@
    "original_url": "https://x.com/kimmonismus/status/2130349132070125705",
    "category": "editing",
    "capabilities": [
-    "hex-lock"
+    "hex-lock",
+    "layers",
+    "multi-ref"
    ],
    "aspect_ratio": null,
    "resolution": null,
-   "needs_reference": null,
-   "published_at": null,
-   "also_in": [],
+   "needs_reference": true,
+   "published_at": "2026-12-08",
+   "also_in": [
+    {
+     "source": "ailingqu",
+     "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0097"
+    }
+   ],
    "image": null
   },
   {
@@ -34170,6 +34256,615 @@
    "published_at": null,
    "also_in": [],
    "image": null
+  },
+  {
+   "id": "131fe3206e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:8b4aa4bbfbeae699",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1698.md",
+    "x:2134326499797029328"
+   ],
+   "mode": "full",
+   "prompt": "图一女子一手架刀参考图二造型，一手拿着图三手机，手机屏幕朝镜头，手机采取图三中间打开机盖的造型，手机比例要适合一只手能完全握住，不要有特别夸张的比例，女子气势凌厉，蓄势待发，神情坚定且严肃，9:16竖构图，聚焦于上半身写真，场景可以自拟。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1698.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@zi_xun38721",
+    "url": "https://x.com/zi_xun38721"
+   },
+   "title": "Four models interpret crowded reference sheets",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/zi_xun38721/status/2134326499797029328",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d7266061f.jpg",
+   "also_in": []
+  },
+  {
+   "id": "169ebeb3e2",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:3e8810140c2171a8",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10e0a50c/README.md",
+    "x:2131344067925873137"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10e0a50c/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "拉丝不锈钢椅与酒红皮坐垫",
+   "title_zh": "拉丝不锈钢椅与酒红皮坐垫",
+   "original_url": "https://x.com/eyishazyer/status/2131344067925873137",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "227536fbf5",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:7ee7069803211894",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1710.md",
+    "x:2134101997787689082"
+   ],
+   "mode": "full",
+   "prompt": "{\n  \"prompt_type\": \"photorealistic_image_recreation\",\n  \"aspect_ratio\": \"9:16\",\n  \"resolution\": \"1152x2048\",\n  \"subject\": {\n    \"description\": \"Beautiful woman in her mid-twenties taking a close-up smartphone selfie inside a car\",\n    \"face\": {\n      \"shape\": \"Soft oval face, defined cheekbones, tapered jawline and rounded pointed chin\",\n      \"skin\": \"Light warm olive complexion, golden peach undertones, smooth luminous satin finish with subtle natural texture\",\n      \"eyes\": \"Large almond-shaped dark brown eyes, lifted outer corners, bright daylight reflections, direct confident gaze\",\n      \"eyebrows\": \"Thick dark groomed eyebrows with defined arches and tapered tails\",\n      \"nose\": \"Slender straight nose, narrow bridge, softly rounded lifted tip\",\n      \"lips\": \"Full rosy pink lips, defined cupid's bow, fuller lower lip, satin finish and subtle pout\"\n    },\n    \"hair\": {\n      \"color\": \"Deep espresso black with golden brown highlights under sunlight\",\n      \"style\": \"Long, thick, voluminous hair, slightly off-center parting, smooth roots transitioning into large loose waves around the shoulders\",\n      \"texture\": \"Silky glossy strands, natural separation, fine flyaways illuminated by sunlight\",\n      \"placement\": \"Cascading along both sides of the face, framing the cheeks\"\n    },\n    \"makeup\": {\n      \"style\": \"Feminine Instagram soft glam\",\n      \"base\": \"Luminous foundation, brightened under-eyes, warm contour, peachy rose blush\",\n      \"eyes\": \"Taupe smoky eyeshadow, bold elongated black winged eyeliner, dramatic fluffy cat-eye lashes\",\n      \"lips\": \"Dusty rose liner with pink nude satin lipstick\",\n      \"highlighter\": \"Champagne highlights on nose and cheekbones\"\n    },\n    \"outfit\": \"Fitted black sleeveless top, delicate yellow gold flat-link necklace\"\n  },\n  \"pose\": {\n    \"position\": \"Seated inside a car\",\n    \"head\": \"Strong diagonal tilt approximately 50 degrees clockwise, forehead toward upper right and chin toward lower left\",\n    \"expression\": \"Calm, confident, slightly sultry, relaxed jaw, closed mouth and subtle pout\",\n    \"gaze\": \"Direct eye contact with camera\",\n    \"shoulders\": \"Relaxed, one sunlit upper arm partially visible\"\n  },\n  \"composition\": {\n    \"shot\": \"Extreme close-up handheld smartphone selfie\",\n    \"framing\": \"Tight asymmetric portrait including face, neck, upper chest and partial shoulders\",\n    \"angle\": \"Slightly above eye level, strongly tilted diagonal composition\",\n    \"placement\": \"Face slightly right of center, occupying 75% of image width, hair extending beyond frame\"\n  },\n  \"environment\": {\n    \"location\": \"Modern car interior\",\n    \"background\": \"Dark charcoal leather seat and headrest, subtle upholstery stitching, pale gray window trim\"\n  },\n  \"lighting\": {\n    \"source\": \"Strong natural afternoon sunlight entering through upper right car window\",\n    \"effect\": \"Golden rim lighting along individual hair strands, forehead and shoulder\",\n    \"fill\": \"Soft reflected daylight illuminating facial features\",\n    \"shadows\": \"Gentle facial shadows, deep shadows within hair\",\n    \"flare\": \"Diffuse milky sunlight haze across upper right corner, natural bloom and slightly clipped highlights\"\n  },\n  \"camera\": {\n    \"device\": \"iPhone front-facing camera\",\n    \"lens\": \"26mm equivalent, f/2.2\",\n    \"focus\": \"Eyes and eyelashes\",\n    \"processing\": \"Subtle beauty filter, mild skin smoothing, realistic smartphone HDR, slight compression and soft microcontrast\"\n  },\n  \"color_grading\": {\n    \"style\": \"Warm, soft, slightly washed-out daylight\",\n    \"highlights\": \"Golden ivory\",\n    \"midtones\": \"Warm peach and beige\",\n    \"shadows\": \"Deep charcoal with cool blue undertones\"\n  },\n  \"aesthetic\": \"Authentic spontaneous Instagram car selfie, casually glamorous, realistic smartphone imperfections and natural sunlight\"\n}",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1710.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@pixclipper",
+    "url": "https://x.com/pixclipper"
+   },
+   "title": "Sunlight and phone camera artifacts in a car",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/pixclipper/status/2134101997787689082",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/526ce63eb5.jpg",
+   "also_in": []
+  },
+  {
+   "id": "2320db604d",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:e485a5e422c7d3b4",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1686.md"
+   ],
+   "mode": "full",
+   "prompt": "A striking photoreal advertising photograph of a single high-end minimalist front loading washing machine. Tight landscape medium closeup on its upper front at eye level viewed from a slight left three-quarter angle about 17 degrees, seeing a narrow sliver of the left side and the top. The white satin enameled machine fills 86 percent of frame width, both front corners entirely visible with margins, bottom cropped through the large circular door. The hero is ONE pristine blank dark charcoal grey smoked-glass flat INSET rectangular control panel across almost the entire width of the top front. This blank glass rectangular strip is exactly 4.8 times as wide as it is tall with small 8mm corner radii, taking up nearly a third of the picture height. Set into the white body with a precise white margin on every side, straight crisp four edges and all four corners in view. DARK GLASS IS COMPLETELY EMPTY from edge to edge, all switches and printing will be added later. No buttons, no knobs, no lights, no type, no symbols, no numbers, no logos, no outlet or cutouts, no extra drawer. Gentle diagonal broad softbox reflection and subtle reflected vertical gradient in that uninterrupted empty charcoal glass. Below is the upper arc of a monumental round black glass porthole with satin stainless trim and cream fabric visible inside the drum. Beautiful quiet contemporary European laundry room with chalk limestone wall, light oak slats, warm indirect sunlight through blinds creating soft diagonal shadows, soft blurred green plant in the background at far right. Nothing touches the appliance. Elegant premium industrial design, sophisticated warm and cool contrast, clean expensive whites, deep shadows, excellent micro contrast on the entire rectangular panel, shot with a real product photography camera 60mm lens. Edge-to-edge 16:9 image, no people, no text anywhere.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1686.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@gokayfem",
+    "url": "https://github.com/gokayfem"
+   },
+   "title": "Swap appliance controls between languages",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/gokayfem/imprint-panels",
+   "category": "editing",
+   "capabilities": [
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29b56baa2.gif",
+   "also_in": []
+  },
+  {
+   "id": "2f9d1e4004",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:7d48b9f1122951ef",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1694.md"
+   ],
+   "mode": "full",
+   "prompt": "接近达标了：最新这张卡片区 y=246–685，高 440px，占 756 的 58.2%，离 60% 下限还差约 14px（2 个百分点）。请只做最后一次极小的纵向调整：把四张卡片的顶边从 y=246 上移到 y≈226（约上移 20px），底边保持 y≈685 不动；这样卡片区高约 460px、占画布约 61%，底部留白约 71px（9.4%）。主标题带 y≈70–190 不动。其余一切保持：四张等宽等距卡片（宽约 270px、间距约 41px、左右安全边距约 5%）、深灰标题带、中灰圆角编号块 01–04、浅灰标题条、每卡 4 条正文占位条、3 个向右箭头、纯灰度、无文字无图标无装饰。只输出一张图片。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1694.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@yumi966",
+    "url": "https://github.com/yumi966"
+   },
+   "title": "Grayscale templates for four-step slides",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/yumi966/ppt-layout-skill-open",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e699044da.jpg",
+   "also_in": []
+  },
+  {
+   "id": "524220a22d",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:89de2947718efb49",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md",
+    "x:2131344077056626722"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "浴缸里的透明机械鸭",
+   "title_zh": "浴缸里的透明机械鸭",
+   "original_url": "https://x.com/eyishazyer/status/2131344077056626722",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "76ba7b7eb0",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:31e23f5d74c4a0e0",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-df761e10/README.md",
+    "x:2131344063752503513"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-df761e10/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "橄榄绿山标背包改款",
+   "title_zh": "橄榄绿山标背包改款",
+   "original_url": "https://x.com/eyishazyer/status/2131344063752503513",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "8aee39a8ba",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:fe30bebcc1e3cb3a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1693.md"
+   ],
+   "mode": "full",
+   "prompt": "基于图 1（4:3 透明叠加包版效果图），制作一张去除待回贴文字与主花枝的干净透明环境层底图。彻底移除左上角的白色横排书法剧名“云初令”、红色小印章及其衬底的左上角花朵枝叶，同时彻底移除右下角两行金色文案“从前我只为别人而活 / 之后我只为我自己”及周围发光火星。完整保留四周其余环境装饰：顶部边缘的焦黑红焰残片、左侧边缘下方的小花枝叶及投射在画面上的柔和灰影、顶部右侧的枝叶投影，以及底部的深灰色渐变暗角。除上述保留的环境装饰与底部渐变外，画面其余区域保持完全透明干净，不新增任何人物、文字或装饰，确保后续可直接按原位回贴横题花枝与金色原字。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1693.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@RazerberryLee",
+    "url": "https://github.com/RazerberryLee"
+   },
+   "title": "Reframe a video without repainting the footage",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/RazerberryLee/cover-board-expansion-workflow",
+   "category": "transparent",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif",
+   "also_in": []
+  },
+  {
+   "id": "8c98348456",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:cb4249d3b81a6602",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-682ae3c6/README.md",
+    "x:2130360735909974362"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-682ae3c6/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@magsimich",
+    "url": "https://x.com/magsimich"
+   },
+   "title": "窗边奶油色毛衣自拍",
+   "title_zh": "窗边奶油色毛衣自拍",
+   "original_url": "https://x.com/magsimich/status/2130360735909974362",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "95dac5a8ee",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:1ec88e9b0e2d0e4e",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ecdf4549/README.md",
+    "x:2131344072560509064"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ecdf4549/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "灰粉色《Lost in Time》黑胶唱片封套",
+   "title_zh": "灰粉色《Lost in Time》黑胶唱片封套",
+   "original_url": "https://x.com/eyishazyer/status/2131344072560509064",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "9b38cbd964",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:00d3d765812f46e4",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1685.md"
+   ],
+   "mode": "full",
+   "prompt": "Make one full bleed photoreal campaign product photograph, horizontal 4:3. Show a single tall standard cylindrical beverage can, satin vermilion red enamel with bare silver rolled rims and bright tactile cold condensation droplets especially on the edges, hovering tilted 11 degrees clockwise at center. An exuberant frozen arc of sparkling clear soda surges up BEHIND it from bottom left, droplets catching like diamonds, two thin backlit blood orange wheels partly cropped far to the sides. Saturated sun-orange seamless backdrop darkening to deep warm red in one corner. Hard sparkling highlights, punchy modern Italian aperitivo campaign, camera at can mid-height. Show the whole can occupying 83% of picture height with a solid uninterrupted blank red front. An unbranded blank packaging prototype with absolutely nothing printed or embossed on the product. No letters, no label, no text, no logo, no watermarks or graphics anywhere. One product only. No hands. Frame the complete hero product with all edges visible, tack sharp across the entire front surface. Shot on medium format, real optical detail and material imperfections.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1685.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@gokayfem",
+    "url": "https://github.com/gokayfem"
+   },
+   "title": "Product labels that follow the camera",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/gokayfem/imprint-glsl",
+   "category": "product",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b91ab4a29e.gif",
+   "also_in": []
+  },
+  {
+   "id": "afa6979c26",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:fcfaec69a8384666",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1668.md"
+   ],
+   "mode": "full",
+   "prompt": "CANVAS LOCK. The attached picture is the finished master drawing. Return the same canvas: same size, same framing, same scale, every line of the kept part at exactly the same pixel position as in the attached picture. Do not move, rescale, recentre, crop or restyle anything.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1668.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Francesco149",
+    "url": "https://github.com/Francesco149"
+   },
+   "title": "Kirie keeps character parts on one canvas",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/Francesco149/kirie",
+   "category": "game-assets",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif",
+   "also_in": []
+  },
+  {
+   "id": "bf9df039b5",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:62e8a0b250ce5ae8",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1709.md",
+    "x:2134097267431010596"
+   ],
+   "mode": "full",
+   "prompt": "## 1. 画風・芸術表現\n実写写真ではないことが明確にわかる、超写実的な油絵。精緻な人物描写、繊細な陰影、肌・髪・衣服の質感を独自の油彩表現で描く。幻想的で温かみがあり、絵画としての品格を持たせる。\n\n## 2. 登場人物\n星野葵：24歳の日本人女性、心理学、脳科学専攻の大学院２年生。身長165cm,B88W60H90, ライトブラウンのセミロングヘア、知的な黒細ぶち丸眼鏡、ライトグレーのカジュアルなブレーザー、ベージュTシャツ、ネイビースラックス、冬用ブーツ上に、ボタンをとめずに厚手の防寒服を着る。\n\n## 3. シーン・動作\n雪が積もる地方の道路脇。雪が頭に降り積もった地蔵像が５体並んでいる。そのうち1体の雪を葵が払い、サンタ帽子を被せている。葵は笑顔。地蔵の表情は普段通り。落ち着いたまま。時間帯は夜で、月明りと星の瞬きが見える。\n\n## 4. 背景・演出\n周囲には誰もいない。時間帯は夜で、月明かりと星の瞬きが美しく映える。\n\n## 5. 構図・品質\n葵と地蔵を中心に描く構図。人物の手指、瞳、髪、衣装の質感まで緻密に描写。高精細、芸術的油彩、縦長3:4。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1709.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@eien_no_matoAA",
+    "url": "https://x.com/eien_no_matoAA"
+   },
+   "title": "A Santa hat for a roadside statue",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/eien_no_matoAA/status/2134097267431010596",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b6a93ef8.jpg",
+   "also_in": []
+  },
+  {
+   "id": "c5946e34bb",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:b93b8981bd92c4c1",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-41cf2430/README.md",
+    "x:2131344054864736613"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-41cf2430/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "枝头青蛙变成琥珀玻璃",
+   "title_zh": "枝头青蛙变成琥珀玻璃",
+   "original_url": "https://x.com/eyishazyer/status/2131344054864736613",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "c6f7214242",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:84720f74020a7133",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1675.md"
+   ],
+   "mode": "full",
+   "prompt": "Create one image: hi-bit 16-bit pixel art character sprite of KAIRI, a chubby blonde British Shorthair cat, cream-gold fur, very round head, chubby cheeks, small round ears, big warm copper-amber eyes, tiny pink nose, coral-pink collar with gold star tag. She sits upright, one paw raised holding a golden feather duster, tail curled around her paws, happy closed-mouth smile. Crisp visible pixels, rich 32-colour retro palette, 3-tone shading with dithering, stepped deep-plum outline, 16-bit console RPG sprite style, clean readable silhouette. Single cat only, centered, isolated on a solid flat pale cream background. No text, no watermark, no border, no extra cats, no smooth vector, no 3D render.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1675.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@kevinwithay",
+    "url": "https://github.com/kevinwithay"
+   },
+   "title": "Three cat sprites guide a story cover",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/kevinwithay/cat-chaos-cleanup",
+   "category": "game-assets",
+   "capabilities": [
+    "svg"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg",
+   "also_in": []
+  },
+  {
+   "id": "dac76dc587",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:85218d113e9052dc",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00dd0c2d/README.md",
+    "x:2131344082450681997"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00dd0c2d/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "复古手提箱里的瑞士微缩铁路",
+   "title_zh": "复古手提箱里的瑞士微缩铁路",
+   "original_url": "https://x.com/eyishazyer/status/2131344082450681997",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "e9517e048b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:99f398a4b4e2e101",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-573fc923/README.md",
+    "x:2131344059239424088"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-573fc923/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@eyishazyer",
+    "url": "https://x.com/eyishazyer"
+   },
+   "title": "杂乱车库改成工具间",
+   "title_zh": "杂乱车库改成工具间",
+   "original_url": "https://x.com/eyishazyer/status/2131344059239424088",
+   "category": "editing",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "eb4ea7fffb",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:0b5303bd56076b7a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md"
+   ],
+   "mode": "full",
+   "prompt": "Generate a photorealistic 16:9 widescreen image (aspect ratio 16:9).\n\nSubject: A straight-on, eye-level front view of an antique master watchmaker and horologist's workbench set against a weathered aged stone, exposed red brick, and cracked plaster workshop wall.\n\nExact composition (well-balanced focal zones across the full frame):\n- Far left foreground/midground: A detailed antique brass armillary sphere resting beside a stack of embossed dark-brown leather horology books with gold tooling; mounted on the wall above is an ornate carved-wood antique pendulum clock with a white enamel dial and brass hands.\n- Center-left: A clear glass bell jar cloche on a dark wooden base enclosing an intricate brass mechanical clockwork mechanism, next to a brass magnifying glass and polished steel calipers lying on the heavily grained walnut workbench.\n- Center: An open velvet-lined wooden watchmaker's tray displaying ornate gold and silver pocket watches, tiny interlocking brass gears, escapement wheels, and miniature screwdrivers scattered neatly across the textured wood surface.\n- Center-right: A hammered copper oil can, two faceted emerald-green and amber glass apothecary oil vials, a small glazed ceramic dish, and an antique brass desk lamp (completely switched OFF, unlit).\n- Right side: Wooden shelves and a wall rack holding antique horology tools, coiled brass clock springs, glass specimen jars, and two vintage framed technical clockwork blueprint drawings mounted on the rough exposed brick and cracked stucco wall.\n\nCRITICAL technical requirements for PBR relighting albedo texture:\n- Perfectly EVEN, FLAT, SOFT, DIFFUSE ambient lighting across the entire scene (like an overcast softbox).\n- NO harsh directional shadows, NO strong sunlight beams, NO glowing/lit lamps, NO dramatic dark vignette, NO lens flare.\n- Deep depth of field (f/11) so EVERYTHING from foreground workbench edge to background brick wall is in razor-sharp crisp focus with ZERO background blur or bokeh.\n- Rich, crisp micro-textures everywhere: brick mortar, peeling plaster, carved wood grain, leather pores, brushed brass, polished copper, glass reflections, metallic gears.\n- Photorealistic, cinematic detail, 16:9 landscape aspect ratio.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@vipi-n",
+    "url": "https://github.com/vipi-n"
+   },
+   "title": "Relight a watchmaker’s bench with four maps",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/vipi-n/pbr-relight-studio",
+   "category": "illustration-3d",
+   "capabilities": [
+    "depth-relight"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-20",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif",
+   "also_in": []
   }
  ]
 }

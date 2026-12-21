@@ -255,6 +255,23 @@ BOTTOM ROW: three large separate item icons evenly spaced on green, no frames, h
 
 作者 [@ulgerang](https://github.com/ulgerang) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1433.md) (CC-BY-4.0) · [原帖](https://github.com/Eulji-Lab/ui-material-forge) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Three cat sprites guide a story cover
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg" alt="Three cat sprites guide a story cover" width="420">
+
+`SVG`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create one image: hi-bit 16-bit pixel art character sprite of KAIRI, a chubby blonde British Shorthair cat, cream-gold fur, very round head, chubby cheeks, small round ears, big warm copper-amber eyes, tiny pink nose, coral-pink collar with gold star tag. She sits upright, one paw raised holding a golden feather duster, tail curled around her paws, happy closed-mouth smile. Crisp visible pixels, rich 32-colour retro palette, 3-tone shading with dithering, stepped deep-plum outline, 16-bit console RPG sprite style, clean readable silhouette. Single cat only, centered, isolated on a solid flat pale cream background. No text, no watermark, no border, no extra cats, no smooth vector, no 3D render.
+```
+
+</details>
+
+作者 [@kevinwithay](https://github.com/kevinwithay) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1675.md) (CC-BY-4.0) · [原帖](https://github.com/kevinwithay/cat-chaos-cleanup) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 地下神庙像素冒险场景
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg" alt="地下神庙像素冒险场景" width="420">
@@ -394,6 +411,21 @@ The status screen should be rich and stylish, like a game from 2025.
 </details>
 
 作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md) (CC-BY-4.0) · [原帖](https://x.com/KanaWorks_AI/status/2131181395120972225) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Kirie keeps character parts on one canvas
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif" alt="Kirie keeps character parts on one canvas" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+CANVAS LOCK. The attached picture is the finished master drawing. Return the same canvas: same size, same framing, same scale, every line of the kept part at exactly the same pixel position as in the attached picture. Do not move, rescale, recentre, crop or restyle anything.
+```
+
+</details>
+
+作者 [@Francesco149](https://github.com/Francesco149) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1668.md) (CC-BY-4.0) · [原帖](https://github.com/Francesco149/kirie) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Split a Live2D Character into 34 Parts by Region
 

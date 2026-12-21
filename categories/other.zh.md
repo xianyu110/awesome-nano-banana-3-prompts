@@ -4,9 +4,9 @@
 
 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
-### Four machine breakdowns
+### 四台复杂机械按真实占比平铺拆解轮廓信息图（2×2）
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg" alt="Four machine breakdowns" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg" alt="四台复杂机械按真实占比平铺拆解轮廓信息图（2×2）" width="420">
 
 `8K` `多图参考` `文字渲染`
 
@@ -265,6 +265,21 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 作者 [@Suzukiphill](https://x.com/Suzukiphill) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-446-batch-generate-varied-images-with-one-instruction.md) (CC-BY-4.0) · [原帖](https://x.com/Suzukiphill/status/2130829856426561640) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four models interpret crowded reference sheets
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d7266061f.jpg" alt="Four models interpret crowded reference sheets" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+图一女子一手架刀参考图二造型，一手拿着图三手机，手机屏幕朝镜头，手机采取图三中间打开机盖的造型，手机比例要适合一只手能完全握住，不要有特别夸张的比例，女子气势凌厉，蓄势待发，神情坚定且严肃，9:16竖构图，聚焦于上半身写真，场景可以自拟。
+```
+
+</details>
+
+作者 [@zi_xun38721](https://x.com/zi_xun38721) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1698.md) (CC-BY-4.0) · [原帖](https://x.com/zi_xun38721/status/2134326499797029328) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Floating knitwear
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg" alt="Floating knitwear" width="420">
@@ -341,9 +356,24 @@ golden hour, low sun on one side of his face
 
 作者 [@mentuur_x](https://x.com/mentuur_x) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1482.md) (CC-BY-4.0) · [原帖](https://x.com/mentuur_x/status/2133472269779312722) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Count seven Turkish coffee cups and check their positions
+### Grayscale templates for four-step slides
 
-<img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e699044da.jpg" alt="Grayscale templates for four-step slides" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+接近达标了：最新这张卡片区 y=246–685，高 440px，占 756 的 58.2%，离 60% 下限还差约 14px（2 个百分点）。请只做最后一次极小的纵向调整：把四张卡片的顶边从 y=246 上移到 y≈226（约上移 20px），底边保持 y≈685 不动；这样卡片区高约 460px、占画布约 61%，底部留白约 71px（9.4%）。主标题带 y≈70–190 不动。其余一切保持：四张等宽等距卡片（宽约 270px、间距约 41px、左右安全边距约 5%）、深灰标题带、中灰圆角编号块 01–04、浅灰标题条、每卡 4 条正文占位条、3 个向右箭头、纯灰度、无文字无图标无装饰。只输出一张图片。
+```
+
+</details>
+
+作者 [@yumi966](https://github.com/yumi966) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1694.md) (CC-BY-4.0) · [原帖](https://github.com/yumi966/ppt-layout-skill-open) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 七杯土耳其咖啡俯拍：计数与空间方位精准推理测试
+
+<img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="七杯土耳其咖啡俯拍：计数与空间方位精准推理测试" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
@@ -561,9 +591,9 @@ A minimalist composition featuring a single, delicate red maple leaf positioned 
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#5-minimalist-negative-space-design) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-54) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Gold on cracked plaster
+### 碎金箔裂纹、石膏肌理与羊毛毡松鼠混合媒介浮雕微距
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif" alt="Gold on cracked plaster" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif" alt="碎金箔裂纹、石膏肌理与羊毛毡松鼠混合媒介浮雕微距" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
@@ -692,6 +722,34 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 </details>
 
 作者 [@auriga_channel](https://x.com/auriga_channel) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1403.md) (CC-BY-4.0) · [原帖](https://x.com/auriga_channel/status/2133195785173090581) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A Santa hat for a roadside statue
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b6a93ef8.jpg" alt="A Santa hat for a roadside statue" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+## 1. 画風・芸術表現
+実写写真ではないことが明確にわかる、超写実的な油絵。精緻な人物描写、繊細な陰影、肌・髪・衣服の質感を独自の油彩表現で描く。幻想的で温かみがあり、絵画としての品格を持たせる。
+
+## 2. 登場人物
+星野葵：24歳の日本人女性、心理学、脳科学専攻の大学院２年生。身長165cm,B88W60H90, ライトブラウンのセミロングヘア、知的な黒細ぶち丸眼鏡、ライトグレーのカジュアルなブレーザー、ベージュTシャツ、ネイビースラックス、冬用ブーツ上に、ボタンをとめずに厚手の防寒服を着る。
+
+## 3. シーン・動作
+雪が積もる地方の道路脇。雪が頭に降り積もった地蔵像が５体並んでいる。そのうち1体の雪を葵が払い、サンタ帽子を被せている。葵は笑顔。地蔵の表情は普段通り。落ち着いたまま。時間帯は夜で、月明りと星の瞬きが見える。
+
+## 4. 背景・演出
+周囲には誰もいない。時間帯は夜で、月明かりと星の瞬きが美しく映える。
+
+## 5. 構図・品質
+葵と地蔵を中心に描く構図。人物の手指、瞳、髪、衣装の質感まで緻密に描写。高精細、芸術的油彩、縦長3:4。
+```
+
+</details>
+
+作者 [@eien_no_matoAA](https://x.com/eien_no_matoAA) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1709.md) (CC-BY-4.0) · [原帖](https://x.com/eien_no_matoAA/status/2134097267431010596) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Toy material test
 

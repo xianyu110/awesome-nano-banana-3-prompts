@@ -266,6 +266,23 @@ Output: Vertical 4:5 composition, ultra-detailed printable coloring-book illustr
 
 By [@Airijinpei](https://x.com/Airijinpei) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1514.md) (CC-BY-4.0) · [Original post](https://x.com/Airijinpei/status/2133533830317580387) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Split a character and create replacement outfits
+
+<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">
+
+`layers` `transparent` · 🖼️ ref
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
+```
+
+</details>
+
+By [@notoro_ai](https://x.com/notoro_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [Original post](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide
 
 <img src="../images/4d524847de.webp" alt="Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide" width="420">
@@ -479,23 +496,6 @@ Low-poly 3D landscape with flat-shaded triangular facets: layered mountains arou
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#low-poly-lake-cabin) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Split a character and create replacement outfits
-
-<img src="https://raw.githubusercontent.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/main/nano-banana-3/assets/previews/c013.gif" alt="Split a character and create replacement outfits" width="420">
-
-`layers`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-このイラストからキャラクターが着用している外側の衣装（上着、スカート、装飾品など）をすべて取り除き、キャラクター本体のみを抽出してください。抽出部分以外はすべて完全な透過（透明背景）にしてください。外側の衣装の下には、無地のシンプルなタンクトップとショートパンツ（インナーウェア）を着用している状態にし、単独の画像としても自然で健全な服装になるように描画してください。衣装に隠れていた肩、腕、胴体、脚などのボディラインは、元のイラストの絵柄・頭身・塗りのタッチに合わせて自然に補完し、顔・髪型・ポーズ・配置は元のイラストと完全に一致させてください。
-```
-
-</details>
-
-By [@notoro_ai](https://x.com/notoro_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/split-a-character-and-create-replacement-outfits-c013.md) (CC-BY-4.0) · [Original post](https://x.com/notoro_ai/status/2130477526321618957) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### DSLR Camera Hardware Exploded Assembly Technical Breakdown
 
@@ -713,6 +713,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 蓝釉陶瓷杯三场景商品图 | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4eb101dd/README.md) |
 | Finished illustration → stackable layer assets (JP prompt) | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | Layer decomposition case using layers, transparent - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
 | Extract characters and layers, then build a mini game | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | Layer decomposition case using layers - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/CreaitiveLabs/status/2130459084944007376) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-15) |
+| 浴缸里的透明机械鸭 | [@eyishazyer](https://x.com/eyishazyer) | Layer decomposition case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/eyishazyer/status/2131344077056626722) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md) |
 | 微缩裁缝与报纸丝绸礼服 | [@Maercihh](https://x.com/Maercihh) | Layer decomposition case using layers, text-render, transparent - see the original for the full prompt. | [Original post](https://x.com/Maercihh/status/2131008548499009836) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md) |
 | Cinque Terre Poster 4-Layer Registered PNG Decomposition | @flaviocopes | Layer decomposition case using layers, text-render, transparent - see the original for the full prompt. | [Original post](https://flaviocopes.com/nano-banana-3/) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers) |
 | Bounded leather tote stripe edit with a binary PNG mask | Google Cloud | Layer decomposition case using layers, mask - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-bag-binary-mask.md) |

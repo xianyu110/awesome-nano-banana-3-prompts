@@ -541,6 +541,21 @@ By [@googlejapan](https://x.com/googlejapan) · Source [EvoLinkAI/Awesome-Nano-B
 
 By [@huemix777](https://x.com/huemix777) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1162.md) (CC-BY-4.0) · [Original post](https://x.com/huemix777/status/2132305041709031799) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Reframe a video without repainting the footage
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif" alt="Reframe a video without repainting the footage" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+基于图 1（4:3 透明叠加包版效果图），制作一张去除待回贴文字与主花枝的干净透明环境层底图。彻底移除左上角的白色横排书法剧名“云初令”、红色小印章及其衬底的左上角花朵枝叶，同时彻底移除右下角两行金色文案“从前我只为别人而活 / 之后我只为我自己”及周围发光火星。完整保留四周其余环境装饰：顶部边缘的焦黑红焰残片、左侧边缘下方的小花枝叶及投射在画面上的柔和灰影、顶部右侧的枝叶投影，以及底部的深灰色渐变暗角。除上述保留的环境装饰与底部渐变外，画面其余区域保持完全透明干净，不新增任何人物、文字或装饰，确保后续可直接按原位回贴横题花枝与金色原字。
+```
+
+</details>
+
+By [@RazerberryLee](https://github.com/RazerberryLee) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1693.md) (CC-BY-4.0) · [Original post](https://github.com/RazerberryLee/cover-board-expansion-workflow) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Kawaii red panda sticker
 
 <img src="../images/a2a628300e.webp" alt="Kawaii red panda sticker" width="420">
