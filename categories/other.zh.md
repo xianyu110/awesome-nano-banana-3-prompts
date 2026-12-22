@@ -766,6 +766,21 @@ Make an image of a blue axolotl squishy wearing a tuxedo and dancing on stage
 
 作者 [@doodlestein](https://x.com/doodlestein) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1082.md) (CC-BY-4.0) · [原帖](https://x.com/doodlestein/status/2131894050793853298) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Match cuts along the curves of Wuhan
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5052bdbd8.jpg" alt="Match cuts along the curves of Wuhan" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+35mm cinema documentary still, Leica SL2, Kodak Vision3 500T and Portra 400 film look, natural restrained colors, organic real-world texture, soft highlight roll-off, fine 35mm film grain. STRICT ANTI-AI-SLOP: ZERO CGI, ZERO oversaturated HDR, ZERO plastic gloss, ZERO fisheye distortion, ZERO fake bent straight buildings, ZERO text, ZERO letters, ZERO logos, ZERO watermarks, ZERO borders.\nSTRICT CONVEX ARC GEOMETRY (16:9, NON-NEGOTIABLE): ONE dominant, natural, symmetrical wide convex dome arc formed by the subject's OWN authentic physical shape spanning 100% edge-to-edge from far left to far right across the lower 58%: smooth highest apex strictly centered at x=50%, y=42%-44% from top, sloping gently and symmetrically downward to y=62%-68% at far left and far right edges. CRITICAL: NOTHING tall may stab upward above y=42% into the upper negative space. Keep the entire upper 38% (y=0%-38%) 100% calm, clean, uncluttered negative space for title.\nUPPER NEGATIVE SPACE (DARK): Fill the entire upper 40% above the arc with deep, quiet, completely uncluttered dark negative space (velvety midnight-navy night sky, pitch-black museum shadow, or deep dark twilight, avg luma < 50) for crisp warm-white serif title.\nSUBJECT:\n600mm super-telephoto blue-hour documentary photograph of Wuhan's iconic Yellow Crane Tower (Huanghelou) with its authentic five-story golden yellow glazed-tile upturned eaves on Snake Hill, framed symmetrically in the lower half. Rising directly behind the tower, a gigantic luminous warm-cream super full moon disc forms the exact sweeping wide convex arc (moon top rim cresting cleanly at x=50%, y=42%, sloping smoothly to y=62% at left and right edges). The straight undistorted silhouette of Yellow Crane Tower sits strictly lower inside the moon (tower finial strictly below y=54% so it NEVER pierces the moon rim!), warm amber temple lights glowing along its lower pavilions and trees. Upper 40% is deep spotless midnight-blue night sky.
+```
+
+</details>
+
+作者 [@reyno2012-sudo](https://github.com/reyno2012-sudo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1739.md) (CC-BY-4.0) · [原帖](https://github.com/reyno2012-sudo/wenlv-arc) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Switch off one lantern
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/03ae6f17-877016.gif" alt="Switch off one lantern" width="420">

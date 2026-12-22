@@ -447,6 +447,21 @@ By [@Francesco149](https://github.com/Francesco149) · Source [EvoLinkAI/Awesome
 
 By [@videoai_otaku](https://x.com/videoai_otaku) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md) (CC-BY-4.0) · [Original post](https://x.com/videoai_otaku/status/2131314503178735800) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Furnish a mushroom cottage with stickers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e60d20723.jpg" alt="Furnish a mushroom cottage with stickers" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Illustrate the empty interior of a cozy cottage carved inside a giant mushroom, drawn as a full-page storybook scene, landscape 4:3. Gentle front-facing view with slight perspective: curved warm honey-wood walls that bow outward like the inside of a barrel, visible curved ceiling beams meeting under the mushroom cap's gills at the very top, a large round window with a wooden frame on the back wall showing a soft green forest with a pale sky, golden sunbeams falling diagonally across the room, a wide wooden plank floor taking the lower third with warm light patches, a small arched wooden door set into the back wall at the far left, tiny colorful mushrooms and ferns sprouting in unexpected places (a few in the corners, along the baseboard, one growing from a beam), a little moss and ivy, a few glowing dust motes. The room is COMPLETELY EMPTY of furniture, rugs, lamps, characters, pictures and objects: lots of open wall and open floor space to place stickers. Rich but uncluttered, cohesive, full-bleed to the edges, no frame, no border.
+```
+
+</details>
+
+By [@bjartelund](https://github.com/bjartelund) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1720.md) (CC-BY-4.0) · [Original post](https://github.com/bjartelund/little-rooms) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Sprite sheet: 3x3 jumping animation grid
 
 <img src="../images/fbf61d401d.webp" alt="Sprite sheet: 3x3 jumping animation grid" width="420">

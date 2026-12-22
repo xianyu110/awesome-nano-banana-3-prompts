@@ -63,6 +63,23 @@ A set of six glossy 3D icons arranged in a neat 3 by 2 grid on a soft light-grey
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#glossy-3d-icon-set) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four aligned maps for a harbor in Blender
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a8b367df.gif" alt="Four aligned maps for a harbor in Blender" width="420">
+
+`depth-relight`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[TASK: MONOCULAR_METRIC_DEPTH] Produce a 1:1 pixel-aligned continuous rainbow metric depth map registered strictly to this 16:9 image (red near -> orange -> yellow -> green -> cyan -> blue -> violet far, zero white sky, flat water surface). Zero textures or shadows.
+```
+
+</details>
+
+By [@abiao1073258791-ship-it](https://github.com/abiao1073258791-ship-it) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1726.md) (CC-BY-4.0) · [Original post](https://github.com/abiao1073258791-ship-it/AbiaoWorld) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Storefront reconstruction
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif" alt="Storefront reconstruction" width="420">

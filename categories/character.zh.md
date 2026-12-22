@@ -976,6 +976,27 @@ Aesthetic is fine-art ballet photography: cool desaturated grading with blue-gra
 
 作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1518.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2133354491311190264) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Keeping a school corridor consistent in Time Capsule
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c144fecbf0.jpg" alt="Keeping a school corridor consistent in Time Capsule" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+view from inside a pitch-dark second-floor classroom, looking down through a window at a school playground at night,
+dark window frame and wall edges framing the shot, a vertical window mullion, 50mm telephoto,
+far away a lone man has just squeezed through the gap of a rusty closed iron school gate, tiny flashlight beam on the dirt ground,
+low fence, a few bare trees, small concrete assembly stand, voyeuristic peeking composition,
+[char_protagonist]
+```
+
+</details>
+
+作者 [@yongmmin](https://github.com/yongmmin) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1740.md) (CC-BY-4.0) · [原帖](https://github.com/yongmmin/ai-short-film) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Office group photo from up to 14 reference images
 
 <img src="../images/bcb982926f.webp" alt="Office group photo from up to 14 reference images" width="420">
@@ -1089,6 +1110,31 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### From a character sheet to a talking presenter
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif" alt="From a character sheet to a talking presenter" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.
+She has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.
+Her honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.
+Her outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.
+Her personality is energetic, approachable, naturally expressive and slightly playful.
+Design the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.
+Include expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.
+Along the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.
+Use a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.
+Maintain identical facial features, hairstyle, clothing and accessories across every photograph.
+Avoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.
+```
+
+</details>
+
+作者 [@HeyAbhishek](https://x.com/HeyAbhishek) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1735.md) (CC-BY-4.0) · [原帖](https://x.com/HeyAbhishek/status/2134236150579830935) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Six-view reference sheet
 

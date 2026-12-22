@@ -4,6 +4,54 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### A novel chapter becomes a vertical comic
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a0846de60.jpg" alt="A novel chapter becomes a vertical comic" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+COMIC STYLE & FORMAT
+Soft pastel slice-of-life webcomic art style, gentle rounded dark-brown ink lineart with varied organic weight, warm muted pastel cel-shading with soft painterly light washes, expressive anime-influenced facial proportions, cozy nostalgic atmosphere, no photorealism, no 3D render.
+Vertical webscroll webtoon comic strip containing 3 stacked panels arranged top-to-bottom, separated by clean white horizontal gutters.
+
+LANGUAGE & LETTERING
+Comic lettering in Indonesian. Clean white oval speech bubbles with thin black borders and clear directional tails pointing directly to the speaker's mouth. Rectangular narration boxes with subtle warm-cream tinted fill. Hand-lettered comic SFX integrated naturally into the action. Only the exact quoted words in PANEL BREAKDOWN appear as readable text.
+
+COMPOSITION & FRAMING
+Dynamic three-beat scroll pacing moving from a wide high-angle storm shot down to a medium tracking shot and ending with a dramatic low-angle reveal of the hidden alley shopfront.
+
+LIGHTING & MOOD
+Overcast stormy twilight, cool slate-blue and muted sage rain palette, subtle warm amber lantern glow emerging only at the deepest end of the alley.
+
+CRITICAL
+Match the exact facial features, hair silhouette, proportions, and wardrobe of every character to their attached reference sheets. No extra limbs, no distorted hands or extra fingers, no merged faces, no swapped outfits between characters. Render the peeling signboard reading "Gema Masa" clearly without misspelling.
+
+CHARACTERS
+KAI [gambar_kai] — 17, messy dark-black hair with soft bangs, dusty-slate hooded jacket over white school shirt and grey trousers, hood pulled up over his damp head running anxiously through the rain.
+
+LOCATION
+Narrow dead-end urban Indonesian alleyway soaked in eternal gentle rain, squeezed between tall muted pastel-grey office buildings. Thick damp sage-green moss covers weathered brick side walls, wet cobblestones reflecting soft overcast slate light and faint yellow glow. Tucked at the deepest end is an old tucked-away wooden cassette shop facade with a dusty glass display window, aged brass doorknob, and a slightly crooked peeling wooden signboard painted in faded serif lettering reading "Gema Masa". [gambar_gang_gema]
+
+PANEL BREAKDOWN
+SUB-PANEL 1 (top, wide high-angle establishing): Heavy rain pouring over muted pastel-grey city rooftops and wet asphalt, soft splash rings across puddles.
+NARRATION BOX (top left): "Bagi Kai, waktu selalu terasa bergulir dengan kejam—dan hari esok adalah ruang gelap yang menakutkan."
+SFX: "BRUUUSH!"
+
+SUB-PANEL 2 (middle, medium tracking shot): KAI dashes forward head-down through a narrow gap between towering buildings, gripping his damp hooded jacket shut, expression panicked and breathless.
+SFX: "PLAK! PLAK!"
+
+SUB-PANEL 3 (bottom, low-angle reveal): KAI stops panting in the quiet moss-covered dead-end alley, looking up at the crooked peeling wooden signboard reading "Gema Masa" glowing faintly in warm yellow light.
+NARRATION BOX (bottom right): "Aneh. Tidak ada suara kota sama sekali."
+```
+
+</details>
+
+By [@nnnarendra](https://github.com/nnnarendra) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1742.md) (CC-BY-4.0) · [Original post](https://github.com/nnnarendra/nair-komik-skill) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Noir ink comic panel
 
 <img src="https://banana3.pro/prompts/ink-noir-comic-panel.webp" alt="Noir ink comic panel" width="420">

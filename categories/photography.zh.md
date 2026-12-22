@@ -3012,6 +3012,23 @@ No text, no captions, no Gemini logo, no watermark, no AI branding, no borders, 
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1155.md) (CC-BY-4.0) · [原帖](https://x.com/Ziha_ai/status/2132356742059323426) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A leather jacket on a curved stairway
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg" alt="A leather jacket on a curved stairway" width="420">
+
+`HEX 锁色`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxed charcoal-black (#1C1B19) leather zip jacket, white dress shirt, deep burgundy (#591A22) tie, slate-gray (#585C60) pleated trousers, and narrow black sunglasses. His short curly dark mullet-taper reaches eyebrow level in front and the nape in back, with a matte natural finish, moderate crown volume, and loose flyaways. Maintaining a closed neutral mouth and relaxed eyebrows, he looks right in near-profile with a serious, confident demeanor, leaning lightly back-left onto his left hip with his torso angled 30 degrees right and hands tucked casually into his jacket pockets. He rests against an aged, ornate dark antique bronze (#36332D) spiral balustrade with bas-relief scrollwork, winged crests, and a polished marble cap rail sweeping across the lower-right foreground and upper ramp. Curved, satin-gloss veined sage-green marble walls (#4B5647) with cream-gray streaks and a bronze tubular handrail wrap around a matte taupe-gray stone ramp floor, rising into a warm off-white (#CFCAC0) matte plaster dome with a carved cornice frieze and a bright circular oculus window upper-right. Moderately directional natural daylight from the oculus and off-frame left falls from 45 degrees top-left, casting soft-edged charcoal shadows beneath the upper ramp and inside the reliefs while catching specular highlights on the leather, cheekbone, collar, and diagonal floor shafts, softened by ceiling bounce within a moody, desaturated split-complementary palette. Shot as a digital European menswear editorial photograph from a slight low angle on a 35mm lens at f/5.6, 1/125s, and ISO 400, it renders deep depth of field, tack-sharp focus on the subject, crisp textures, subtle grain, lifted matte blacks, and warm highlights, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1728.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2134201569642168781) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Five flash portraits
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg" alt="Five flash portraits" width="420">
@@ -3102,6 +3119,23 @@ Environment and Photography: A secluded garden featuring lush emerald lawns, den
 </details>
 
 作者 [@Baizhou_AI](https://x.com/Baizhou_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1505.md) (CC-BY-4.0) · [原帖](https://x.com/Baizhou_AI/status/2133361719460430153) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 藏在清水混凝土建筑里的名字
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="藏在清水混凝土建筑里的名字" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
+```
+
+</details>
+
+作者 [@nateherk](https://x.com/nateherk) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md) (CC-BY-4.0) · [原帖](https://x.com/nateherk/status/2131085963816251727) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 宠物时尚摄影 JSON 模板
 
@@ -4429,6 +4463,27 @@ Lighting and Photography: Dramatic low-key chiaroscuro lighting, warm directiona
 
 作者 [@leayaana](https://x.com/leayaana) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1318.md) (CC-BY-4.0) · [原帖](https://x.com/leayaana/status/2132942272002130406) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 粉色电竞房里的沙发飞吻
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg" alt="粉色电竞房里的沙发飞吻" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Ultra-realistic full-body portrait of a beautiful 23-year-old blonde woman with soft, bouncy waves, feathered curtain bangs, glowing fair complexion, captivating hazel eyes, delicate eyeliner, rosy cheeks and glossy pink lips. She wears an elegant pastel pink off-shoulder knee-length knit dress with thin straps, long loose sleeves, matching pastel pink velvet choker, minimalist silver necklace, baby-pink manicure and pedicure, and oversized pastel pink gaming headphones.
+
+She sits comfortably on a pastel pink upholstered sofa, leaning slightly toward the camera, closing one eye and blowing a playful kiss. Her legs extend naturally forward at a slight diagonal, with both bare feet comfortably resting side by side on a soft cream-colored ottoman, completely visible.
+
+Cozy gaming bedroom, hanging ivy, pastel pink cushions, lavender LED lighting and gentle frontal illumination. Full-length head-to-toe framing, both feet entirely within the composition, balanced perspective, realistic anatomy, natural fabric folds, 4K, vertical 9:16.
+```
+
+</details>
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1650.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2133967006575853684) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 高级餐厅生活方式写真
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg" alt="高级餐厅生活方式写真" width="420">
@@ -5126,21 +5181,6 @@ I'd like to see a behind the scenes of a photoshoot how this photograph was crea
 
 作者 [@icreatelife](https://x.com/icreatelife) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-742.md) (CC-BY-4.0) · [原帖](https://x.com/icreatelife/status/2131437284725530798) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Hide Readable Words Inside Photos
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg" alt="Hide Readable Words Inside Photos" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "X". Choose different fonts and architecture styles, but it shouldn't be something where you look at the image and you immediately can read the word. You really have to look for it, but then it's very clear.
-```
-
-</details>
-
-作者 [@nateherk](https://x.com/nateherk) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md) (CC-BY-4.0) · [原帖](https://x.com/nateherk/status/2131085963816251727) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Amber greenhouse light
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg" alt="Amber greenhouse light" width="420">
@@ -5365,6 +5405,21 @@ Environment and Photography: Warm textured sandstone walls, dramatic foliage sha
 </details>
 
 作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1664.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2133973599451267549) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Liquid splashes behind drink cans
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbe5ec3c55.jpg" alt="Liquid splashes behind drink cans" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A single crown-shaped liquid splash of **[LÍQUIDO]**, frozen mid-air, centered, on a pure solid black background, dramatic rim light, high-speed photography, nothing else in frame, no text, no can, no bottle.
+```
+
+</details>
+
+作者 [@matheusc17h](https://github.com/matheusc17h) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1733.md) (CC-BY-4.0) · [原帖](https://github.com/matheusc17h/monsters) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### High angle in the countryside
 
@@ -5999,25 +6054,6 @@ Outfit, pose and location: Long black wool coat over a cream knit. On a river br
 
 作者 [@weiinberg](https://x.com/weiinberg) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-934.md) (CC-BY-4.0) · [原帖](https://x.com/weiinberg/status/2131745185940083115) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Pink gaming headset
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg" alt="Pink gaming headset" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Ultra-realistic full-body portrait of a beautiful 23-year-old blonde woman with soft, bouncy waves, feathered curtain bangs, glowing fair complexion, captivating hazel eyes, delicate eyeliner, rosy cheeks and glossy pink lips. She wears an elegant pastel pink off-shoulder knee-length knit dress with thin straps, long loose sleeves, matching pastel pink velvet choker, minimalist silver necklace, baby-pink manicure and pedicure, and oversized pastel pink gaming headphones.
-
-She sits comfortably on a pastel pink upholstered sofa, leaning slightly toward the camera, closing one eye and blowing a playful kiss. Her legs extend naturally forward at a slight diagonal, with both bare feet comfortably resting side by side on a soft cream-colored ottoman, completely visible.
-
-Cozy gaming bedroom, hanging ivy, pastel pink cushions, lavender LED lighting and gentle frontal illumination. Full-length head-to-toe framing, both feet entirely within the composition, balanced perspective, realistic anatomy, natural fabric folds, 4K, vertical 9:16.
-```
-
-</details>
-
-作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1650.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2133967006575853684) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Palace dancer
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg" alt="Palace dancer" width="420">
@@ -6382,6 +6418,21 @@ Leg Poses:
 </details>
 
 作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-792.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2131418508915257450) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A word hidden in the landscape
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg" alt="A word hidden in the landscape" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word "fofr". form the word out of [...]
+```
+
+</details>
+
+作者 [@fofrAI](https://x.com/fofrAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1727.md) (CC-BY-4.0) · [原帖](https://x.com/fofrAI/status/2135004822864892292) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Low-key portrait of a woman in her seventies
 

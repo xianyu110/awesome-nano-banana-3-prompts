@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-21",
- "count": 944,
+ "updated_at": "2026-12-22",
+ "count": 955,
  "sources": [
   {
    "id": "magiccodelab",
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 280,
+   "full": 289,
    "link-only": 0
   },
   "magiccodelab": {
@@ -200,7 +200,7 @@
   },
   "raphaelai": {
    "full": 8,
-   "link-only": 77
+   "link-only": 79
   },
   "neshath": {
    "full": 0,
@@ -18077,6 +18077,7 @@
     "fp:726001d1809a0f94",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/5.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/generate-a-brand-specific-authenticity-card-c062.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-405a2b98/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56ee875c/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-86539862/README.md",
     "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ad38ea4e/README.md",
@@ -18111,6 +18112,10 @@
    "needs_reference": null,
    "published_at": "2026-12-08",
    "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-405a2b98/README.md"
+    },
     {
      "source": "raphaelai",
      "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56ee875c/README.md"
@@ -22364,6 +22369,7 @@
     "fp:83a00b18c5716ce4",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/630.md",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-630-hide-readable-words-inside-photos.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e1a4c709/README.md",
     "x:2131085963816251727"
    ],
    "mode": "full",
@@ -22379,18 +22385,25 @@
     "url": "https://x.com/nateherk"
    },
    "title": "Hide Readable Words Inside Photos",
-   "title_zh": null,
+   "title_zh": "藏在清水混凝土建筑里的名字",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/nateherk/status/2131085963816251727",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-11",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/630-608d1773.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e1a4c709/README.md"
+    }
+   ]
   },
   {
    "id": "20b00462bf",
@@ -27544,6 +27557,7 @@
    "keys": [
     "fp:b2edd73fe6ad6490",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1160.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-907fe6c6/README.md",
     "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0060",
     "x:2132338596644610056"
    ],
@@ -27574,6 +27588,10 @@
     {
      "source": "ailingqu",
      "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0060"
+    },
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-907fe6c6/README.md"
     }
    ],
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg",
@@ -33503,6 +33521,7 @@
    "keys": [
     "fp:5a53cc85d0d7bef5",
     "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1650.md",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b03717ff/README.md",
     "x:2133967006575853684"
    ],
    "mode": "full",
@@ -33518,18 +33537,25 @@
     "url": "https://x.com/Just_sharon7"
    },
    "title": "Pink gaming headset",
-   "title_zh": null,
+   "title_zh": "粉色电竞房里的沙发飞吻",
    "summary": null,
    "summary_zh": null,
    "original_url": "https://x.com/Just_sharon7/status/2133967006575853684",
    "category": "photography",
-   "capabilities": [],
+   "capabilities": [
+    "multi-ref"
+   ],
    "aspect_ratio": null,
    "resolution": null,
    "needs_reference": null,
    "published_at": "2026-12-19",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg",
-   "also_in": []
+   "also_in": [
+    {
+     "source": "raphaelai",
+     "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b03717ff/README.md"
+    }
+   ]
   },
   {
    "id": "9eb2fcdfdb",
@@ -34864,6 +34890,385 @@
    "needs_reference": null,
    "published_at": "2026-12-20",
    "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif",
+   "also_in": []
+  },
+  {
+   "id": "0105a125af",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:0bc7a39428fe1458",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1742.md"
+   ],
+   "mode": "full",
+   "prompt": "COMIC STYLE & FORMAT\nSoft pastel slice-of-life webcomic art style, gentle rounded dark-brown ink lineart with varied organic weight, warm muted pastel cel-shading with soft painterly light washes, expressive anime-influenced facial proportions, cozy nostalgic atmosphere, no photorealism, no 3D render.\nVertical webscroll webtoon comic strip containing 3 stacked panels arranged top-to-bottom, separated by clean white horizontal gutters.\n\nLANGUAGE & LETTERING\nComic lettering in Indonesian. Clean white oval speech bubbles with thin black borders and clear directional tails pointing directly to the speaker's mouth. Rectangular narration boxes with subtle warm-cream tinted fill. Hand-lettered comic SFX integrated naturally into the action. Only the exact quoted words in PANEL BREAKDOWN appear as readable text.\n\nCOMPOSITION & FRAMING\nDynamic three-beat scroll pacing moving from a wide high-angle storm shot down to a medium tracking shot and ending with a dramatic low-angle reveal of the hidden alley shopfront.\n\nLIGHTING & MOOD\nOvercast stormy twilight, cool slate-blue and muted sage rain palette, subtle warm amber lantern glow emerging only at the deepest end of the alley.\n\nCRITICAL\nMatch the exact facial features, hair silhouette, proportions, and wardrobe of every character to their attached reference sheets. No extra limbs, no distorted hands or extra fingers, no merged faces, no swapped outfits between characters. Render the peeling signboard reading \"Gema Masa\" clearly without misspelling.\n\nCHARACTERS\nKAI [gambar_kai] — 17, messy dark-black hair with soft bangs, dusty-slate hooded jacket over white school shirt and grey trousers, hood pulled up over his damp head running anxiously through the rain.\n\nLOCATION\nNarrow dead-end urban Indonesian alleyway soaked in eternal gentle rain, squeezed between tall muted pastel-grey office buildings. Thick damp sage-green moss covers weathered brick side walls, wet cobblestones reflecting soft overcast slate light and faint yellow glow. Tucked at the deepest end is an old tucked-away wooden cassette shop facade with a dusty glass display window, aged brass doorknob, and a slightly crooked peeling wooden signboard painted in faded serif lettering reading \"Gema Masa\". [gambar_gang_gema]\n\nPANEL BREAKDOWN\nSUB-PANEL 1 (top, wide high-angle establishing): Heavy rain pouring over muted pastel-grey city rooftops and wet asphalt, soft splash rings across puddles.\nNARRATION BOX (top left): \"Bagi Kai, waktu selalu terasa bergulir dengan kejam—dan hari esok adalah ruang gelap yang menakutkan.\"\nSFX: \"BRUUUSH!\"\n\nSUB-PANEL 2 (middle, medium tracking shot): KAI dashes forward head-down through a narrow gap between towering buildings, gripping his damp hooded jacket shut, expression panicked and breathless.\nSFX: \"PLAK! PLAK!\"\n\nSUB-PANEL 3 (bottom, low-angle reveal): KAI stops panting in the quiet moss-covered dead-end alley, looking up at the crooked peeling wooden signboard reading \"Gema Masa\" glowing faintly in warm yellow light.\nNARRATION BOX (bottom right): \"Aneh. Tidak ada suara kota sama sekali.\"",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1742.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@nnnarendra",
+    "url": "https://github.com/nnnarendra"
+   },
+   "title": "A novel chapter becomes a vertical comic",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/nnnarendra/nair-komik-skill",
+   "category": "comics",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a0846de60.jpg",
+   "also_in": []
+  },
+  {
+   "id": "01b6b19fbf",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:a190ac5c3409a4d2",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1728.md",
+    "x:2134201569642168781"
+   ],
+   "mode": "full",
+   "prompt": "Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxed charcoal-black (#1C1B19) leather zip jacket, white dress shirt, deep burgundy (#591A22) tie, slate-gray (#585C60) pleated trousers, and narrow black sunglasses. His short curly dark mullet-taper reaches eyebrow level in front and the nape in back, with a matte natural finish, moderate crown volume, and loose flyaways. Maintaining a closed neutral mouth and relaxed eyebrows, he looks right in near-profile with a serious, confident demeanor, leaning lightly back-left onto his left hip with his torso angled 30 degrees right and hands tucked casually into his jacket pockets. He rests against an aged, ornate dark antique bronze (#36332D) spiral balustrade with bas-relief scrollwork, winged crests, and a polished marble cap rail sweeping across the lower-right foreground and upper ramp. Curved, satin-gloss veined sage-green marble walls (#4B5647) with cream-gray streaks and a bronze tubular handrail wrap around a matte taupe-gray stone ramp floor, rising into a warm off-white (#CFCAC0) matte plaster dome with a carved cornice frieze and a bright circular oculus window upper-right. Moderately directional natural daylight from the oculus and off-frame left falls from 45 degrees top-left, casting soft-edged charcoal shadows beneath the upper ramp and inside the reliefs while catching specular highlights on the leather, cheekbone, collar, and diagonal floor shafts, softened by ceiling bounce within a moody, desaturated split-complementary palette. Shot as a digital European menswear editorial photograph from a slight low angle on a 35mm lens at f/5.6, 1/125s, and ISO 400, it renders deep depth of field, tack-sharp focus on the subject, crisp textures, subtle grain, lifted matte blacks, and warm highlights, framed in a 3:4 vertical aspect ratio.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1728.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "title": "A leather jacket on a curved stairway",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/pictsbyai/status/2134201569642168781",
+   "category": "photography",
+   "capabilities": [
+    "hex-lock"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg",
+   "also_in": []
+  },
+  {
+   "id": "3b9f59062b",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:066a6af3b473f785",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1733.md"
+   ],
+   "mode": "full",
+   "prompt": "A single crown-shaped liquid splash of **[LÍQUIDO]**, frozen mid-air, centered, on a pure solid black background, dramatic rim light, high-speed photography, nothing else in frame, no text, no can, no bottle.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1733.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@matheusc17h",
+    "url": "https://github.com/matheusc17h"
+   },
+   "title": "Liquid splashes behind drink cans",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/matheusc17h/monsters",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbe5ec3c55.jpg",
+   "also_in": []
+  },
+  {
+   "id": "44b1b88c00",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:77b97487fc27c823",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1735.md",
+    "x:2134236150579830935"
+   ],
+   "mode": "full",
+   "prompt": "Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.\nShe has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.\nHer honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.\nHer outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.\nHer personality is energetic, approachable, naturally expressive and slightly playful.\nDesign the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.\nInclude expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.\nAlong the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.\nUse a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.\nMaintain identical facial features, hairstyle, clothing and accessories across every photograph.\nAvoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1735.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@HeyAbhishek",
+    "url": "https://x.com/HeyAbhishek"
+   },
+   "title": "From a character sheet to a talking presenter",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/HeyAbhishek/status/2134236150579830935",
+   "category": "character",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-19",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif",
+   "also_in": []
+  },
+  {
+   "id": "7d303aa3a8",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:3c9448460025567a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1726.md"
+   ],
+   "mode": "full",
+   "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a 1:1 pixel-aligned continuous rainbow metric depth map registered strictly to this 16:9 image (red near -> orange -> yellow -> green -> cyan -> blue -> violet far, zero white sky, flat water surface). Zero textures or shadows.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1726.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@abiao1073258791-ship-it",
+    "url": "https://github.com/abiao1073258791-ship-it"
+   },
+   "title": "Four aligned maps for a harbor in Blender",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/abiao1073258791-ship-it/AbiaoWorld",
+   "category": "illustration-3d",
+   "capabilities": [
+    "depth-relight"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-22",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a8b367df.gif",
+   "also_in": []
+  },
+  {
+   "id": "833e2d8012",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:d7a775226b84aab7",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5148205/README.md",
+    "x:2132502876111147081"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f5148205/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@leayaana",
+    "url": "https://x.com/leayaana"
+   },
+   "title": "卧室里的星星 T 恤试穿广告",
+   "title_zh": "卧室里的星星 T 恤试穿广告",
+   "original_url": "https://x.com/leayaana/status/2132502876111147081",
+   "category": "svg-typography",
+   "capabilities": [
+    "svg"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "b10d4d3a6e",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:cb652bfb6dabd61e",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1740.md"
+   ],
+   "mode": "full",
+   "prompt": "view from inside a pitch-dark second-floor classroom, looking down through a window at a school playground at night,\ndark window frame and wall edges framing the shot, a vertical window mullion, 50mm telephoto,\nfar away a lone man has just squeezed through the gap of a rusty closed iron school gate, tiny flashlight beam on the dirt ground,\nlow fence, a few bare trees, small concrete assembly stand, voyeuristic peeking composition,\n[char_protagonist]",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1740.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@yongmmin",
+    "url": "https://github.com/yongmmin"
+   },
+   "title": "Keeping a school corridor consistent in Time Capsule",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/yongmmin/ai-short-film",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c144fecbf0.jpg",
+   "also_in": []
+  },
+  {
+   "id": "cb7fd98f4d",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:863d61a7fd3ea5c5",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1739.md"
+   ],
+   "mode": "full",
+   "prompt": "35mm cinema documentary still, Leica SL2, Kodak Vision3 500T and Portra 400 film look, natural restrained colors, organic real-world texture, soft highlight roll-off, fine 35mm film grain. STRICT ANTI-AI-SLOP: ZERO CGI, ZERO oversaturated HDR, ZERO plastic gloss, ZERO fisheye distortion, ZERO fake bent straight buildings, ZERO text, ZERO letters, ZERO logos, ZERO watermarks, ZERO borders.\\nSTRICT CONVEX ARC GEOMETRY (16:9, NON-NEGOTIABLE): ONE dominant, natural, symmetrical wide convex dome arc formed by the subject's OWN authentic physical shape spanning 100% edge-to-edge from far left to far right across the lower 58%: smooth highest apex strictly centered at x=50%, y=42%-44% from top, sloping gently and symmetrically downward to y=62%-68% at far left and far right edges. CRITICAL: NOTHING tall may stab upward above y=42% into the upper negative space. Keep the entire upper 38% (y=0%-38%) 100% calm, clean, uncluttered negative space for title.\\nUPPER NEGATIVE SPACE (DARK): Fill the entire upper 40% above the arc with deep, quiet, completely uncluttered dark negative space (velvety midnight-navy night sky, pitch-black museum shadow, or deep dark twilight, avg luma < 50) for crisp warm-white serif title.\\nSUBJECT:\\n600mm super-telephoto blue-hour documentary photograph of Wuhan's iconic Yellow Crane Tower (Huanghelou) with its authentic five-story golden yellow glazed-tile upturned eaves on Snake Hill, framed symmetrically in the lower half. Rising directly behind the tower, a gigantic luminous warm-cream super full moon disc forms the exact sweeping wide convex arc (moon top rim cresting cleanly at x=50%, y=42%, sloping smoothly to y=62% at left and right edges). The straight undistorted silhouette of Yellow Crane Tower sits strictly lower inside the moon (tower finial strictly below y=54% so it NEVER pierces the moon rim!), warm amber temple lights glowing along its lower pavilions and trees. Upper 40% is deep spotless midnight-blue night sky.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1739.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@reyno2012-sudo",
+    "url": "https://github.com/reyno2012-sudo"
+   },
+   "title": "Match cuts along the curves of Wuhan",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/reyno2012-sudo/wenlv-arc",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5052bdbd8.jpg",
+   "also_in": []
+  },
+  {
+   "id": "dfb2ff0ccc",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:b62e95e3e9ae577b",
+    "src:https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-79828f09/README.md",
+    "x:2133179304234398081"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "raphaelai",
+    "repo": "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-79828f09/README.md",
+    "license": "MIT (own templates only)"
+   },
+   "author": {
+    "name": "@VibeEverything",
+    "url": "https://x.com/VibeEverything"
+   },
+   "title": "炭灰影棚三视图角色参考",
+   "title_zh": "炭灰影棚三视图角色参考",
+   "original_url": "https://x.com/VibeEverything/status/2133179304234398081",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock",
+    "layers",
+    "svg",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "eb63a66750",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:36476ee4e53ec7db",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1720.md"
+   ],
+   "mode": "full",
+   "prompt": "Illustrate the empty interior of a cozy cottage carved inside a giant mushroom, drawn as a full-page storybook scene, landscape 4:3. Gentle front-facing view with slight perspective: curved warm honey-wood walls that bow outward like the inside of a barrel, visible curved ceiling beams meeting under the mushroom cap's gills at the very top, a large round window with a wooden frame on the back wall showing a soft green forest with a pale sky, golden sunbeams falling diagonally across the room, a wide wooden plank floor taking the lower third with warm light patches, a small arched wooden door set into the back wall at the far left, tiny colorful mushrooms and ferns sprouting in unexpected places (a few in the corners, along the baseboard, one growing from a beam), a little moss and ivy, a few glowing dust motes. The room is COMPLETELY EMPTY of furniture, rugs, lamps, characters, pictures and objects: lots of open wall and open floor space to place stickers. Rich but uncluttered, cohesive, full-bleed to the edges, no frame, no border.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1720.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@bjartelund",
+    "url": "https://github.com/bjartelund"
+   },
+   "title": "Furnish a mushroom cottage with stickers",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/bjartelund/little-rooms",
+   "category": "game-assets",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e60d20723.jpg",
+   "also_in": []
+  },
+  {
+   "id": "f6b7bb6ceb",
+   "added_at": "2026-12-22",
+   "keys": [
+    "fp:3e192e77c246ff6e",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1727.md",
+    "x:2135004822864892292"
+   ],
+   "mode": "full",
+   "prompt": "make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"fofr\". form the word out of [...]",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1727.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@fofrAI",
+    "url": "https://x.com/fofrAI"
+   },
+   "title": "A word hidden in the landscape",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/fofrAI/status/2135004822864892292",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-21",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg",
    "also_in": []
   }
  ]
