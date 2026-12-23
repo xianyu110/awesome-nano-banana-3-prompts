@@ -153,6 +153,196 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Science diagrams
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0bcb704da.jpg" alt="Science diagrams" width="420">
+
+`多图参考` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for days that changed science: 2x2 grid, 16:9, do this for 4 days that shocked humans: [EXPERIMENTAL_STYLE: DIMENSIONAL_GLYPH_METAMORPHOSIS]
+ 
+INPUT: $ SUBJECT
+ 
+[STYLE EQUATION]
+ 
+(
+  Minimalist Silhouette Art
+  +
+  Sculptural Retro Illustration
+  +
+  Geometric Scientific Abstraction
+  +
+  Pictorial Typography
+  +
+  Precision Editorial Engraving
+)
+ 
+-
+ 
+(
+  Literal Typography
+  +
+  Conventional Diagram Layouts
+  +
+  Standard Poster Composition
+  +
+  Photographic Realism
+  +
+  Decorative Repetition Without Meaning
+)
+ 
+=
+ 
+[EMERGENT VISUAL LANGUAGE]
+
+[INSTRUCTION]
+ 
+Render the visual solution to this equation.
+ 
+Do not merely combine recognizable aesthetic features.
+ 
+Instead, transform the functions of the five parent styles.
+
+[TRANSFORMATION 01: TYPOGRAPHY → PHYSICAL MATTER]
+ 
+Treat typographic geometry as a sculptural material.
+ 
+Strokes become volumes.
+Counters become cavities.
+Curves become structural supports.
+Letterform rhythm becomes spatial architecture.
+ 
+No readable lettering is required.
+ 
+Generate the geometry through semantic inference
+from $SUBJECT.
+
+[TRANSFORMATION 02: SILHOUETTE → OPTICAL SPACE]
+ 
+Interpret negative space as an active physical component.
+ 
+Empty regions may function as:
+- Structural voids
+- Implied surfaces
+- Optical transitions
+- Geometric intersections
+ 
+Preserve the subject's essential visual identity.
+
+[TRANSFORMATION 03: DIAGRAM → ORNAMENTAL PHYSICS]
+ 
+Convert scientific diagram aesthetics into
+a visual system governing the artwork's geometry.
+ 
+Precision lines should describe:
+- Curvature
+- Form relationships
+- Spatial organization
+- Directional energy
+- Structural complexity
+ 
+Diagrammatic marks should emerge from the subject,
+not from arbitrary scientific symbolism.
+
+[TRANSFORMATION 04: RETRO ILLUSTRATION → MATERIAL CONTRADICTION]
+ 
+Introduce unexpected physical materials
+into otherwise graphic structures.
+ 
+Allow solid geometric forms to exhibit:
+- Soft sculptural curvature
+- Tactile vintage surface finishes
+- Idealized dimensional lighting
+- Carefully controlled material transitions
+ 
+Create tension between printed flatness
+and physical dimensionality.
+
+[TRANSFORMATION 05: ENGRAVING → STRUCTURAL DETAIL]
+ 
+Transform fine editorial engraving into
+an integral component of the object.
+ 
+Fine lines may become:
+- Surface incisions
+- Geometric seams
+- Optical depth cues
+- Structural subdivisions
+- Flowing ornamental pathways
+
+[EMERGENT STYLE GENERATOR]
+ 
+Analyze $ SUBJECT and determine which visual characteristics
+should undergo each transformation.
+ 
+Do not apply all transformations uniformly.
+ 
+Instead:
+ 
+1. Identify the subject's dominant visual identity.
+2. Determine which parent style best expresses that identity.
+3. Introduce contrasting transformations from other parents.
+4. Resolve contradictions through coherent visual geometry.
+5. Preserve recognizability while maximizing stylistic novelty.
+
+[COLOR LOGIC]
+ 
+Primarily ivory, black, and deep charcoal.
+ 
+Allow selective accents inspired by retro-modern palettes.
+ 
+Color should clarify structural relationships,
+not simply decorate surfaces.
+
+[COMPOSITION]
+ 
+Create one dominant dimensional graphic construction.
+ 
+Balance:
+- Sculptural physicality
+- Typographic abstraction
+- Mathematical precision
+- Optical ambiguity
+- Editorial sophistication
+ 
+Invent the final arrangement dynamically.
+ 
+Do not impose a fixed compositional template.
+
+[OUTPUT]
+ 
+A radically hybrid visual artifact that feels
+simultaneously designed, sculpted, illustrated,
+engineered, and optically constructed.
+ 
+The result should not look like a collage of five styles.
+ 
+It should appear to belong to an entirely new,
+internally coherent artistic movement.
+
+[ABSOLUTE CONSTRAINT]
+ 
+The artistic grammar must transfer to ANY subject.
+ 
+Never inherit characters, objects, professions,
+sports, vehicles, landmarks, or narratives
+from the reference images.
+ 
+Transfer only visual principles.
+ 
+Prioritize conceptual transformation over imitation.
+Hybridization assessment
+HybridPrimary strengthVisual
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1856.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2135421106534355447) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Place a Landing Page Headline Between Depth Layers
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/511-76f16d7e.gif" alt="Place a Landing Page Headline Between Depth Layers" width="420">
@@ -222,6 +412,29 @@ Clean infographic-style card for social media about drinking water. A title at t
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#hydration-infographic-card) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Depth map · Weave
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20ad90e84c.gif" alt="Depth map · Weave" width="420">
+
+`深度/重打光`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Estimate a single dense inverse depth map for the supplied 16:9 photograph. Preserve the exact pixel positions of every visible surface, the lens, frame edges, scale and occlusions. Output pure grayscale, near white for nearest, black for farthest.
+
+Render the foreground rider, visor, hair, hands, helmet and bicycle near white with smooth shallow depth curvature, precise spokes and gaps. Use mid gray for the full humanoid sentinel, with each foot at the same depth as its patch of road.
+
+The roadway must be a continuous smooth gradient from very light gray at the bottom edge to charcoal at the vanishing point. Place the suspended shrine and bridge structure in depth, dark gray for the distant apartment blocks and pure black for empty sky.
+
+Crisp silhouette boundaries. Ignore color, illumination, reflections, cast shadows, markings, rain, beams and glow. Only the depth pass, no labels, borders or inset.
+```
+
+</details>
+
+作者 [@MengTo](https://x.com/MengTo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1760.md) (CC-BY-4.0) · [原帖](https://x.com/MengTo/status/2134861503287455884) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 2×2 顶级机械腕表结构化代码风技术图鉴矩阵
 
@@ -755,7 +968,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Math infographic: the derivative as instantaneous rate of change | [@hqmank](https://x.com/hqmank) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/hqmank/status/2130494154224570380) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-74) |
 | Jet engine cutaway (3D + engineering knowledge) | neshath | 信息图、UI 与图解案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#2-jet-engine-cutaway-3d--engineering-knowledge) |
 | 低成本多轮家装搭建（1K 连续加软装后终版升 4K） | @roosnewsletter | 信息图、UI 与图解案例，涉及 超分，完整提示词见原文。 | [原帖](https://roo.beehiiv.com/p/nano-banana-3-prompts) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#roos-4turn-room-to-4k-upscale) |
-| 复古手提箱里的瑞士微缩铁路 | [@eyishazyer](https://x.com/eyishazyer) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344082450681997) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00dd0c2d/README.md) |
+| 复古手提箱里的瑞士微缩铁路 | [@eyishazyer](https://x.com/eyishazyer) | 信息图、UI 与图解案例，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344082450681997) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-00dd0c2d/README.md) |
 | 带引线标注的放射式世界地图信息图 | [@Gdgtify](https://x.com/Gdgtify) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131140398840234369) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0046) |
 | 音乐厅木质弧形吊顶声学反射写实剖面图 | [@Google](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/#concert-hall) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0083) |
 | 金色圣诞挂球里的灰猫 | [@googlejapan](https://x.com/googlejapan) | 信息图、UI 与图解案例，完整提示词见原文。 | [原帖](https://x.com/googlejapan/status/2131252639505547443) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4ba06132/README.md) |

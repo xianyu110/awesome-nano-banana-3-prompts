@@ -368,6 +368,134 @@ Create an epic painterly sunset floating sky-island fantasy landscape keyframe w
 
 作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1319.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132926259818648046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Character sheets · JSON
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815c475a72.jpg" alt="Character sheets · JSON" width="420">
+
+`多图参考` `文字渲染` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "task": "Create a cinematic, ultra-photorealistic character design sheet using the supplied reference photographs.",
+  "reference_rules": {
+    "reference_1": "Use as the exact layout and editorial design reference.",
+    "reference_2": "Use as the locked character identity reference.",
+    "identity_lock": "Preserve facial structure, hairstyle, skin tone, natural body proportions and distinctive features across every panel."
+  },
+  "image_format": {
+    "aspect_ratio": "16:9",
+    "orientation": "landscape",
+    "resolution": "4K",
+    "style": "Premium AAA character production sheet",
+    "background": "Warm light gray seamless studio",
+    "language": "English only"
+  },
+  "character": {
+    "age": "25 years old",
+    "gender": "female",
+    "skin": "Naturally sun-kissed olive complexion",
+    "hair": "Long, dark brown, naturally wavy, slightly damp hair",
+    "eyes": "Deep brown",
+    "expression": "Calm, confident, slightly elevated gaze",
+    "makeup": "Minimal natural makeup",
+    "body": "Natural athletic proportions matching the reference"
+  },
+  "outfit": {
+    "top": "Fitted white Real Madrid football jersey with metallic gold shoulder stripes, embroidered club crest and gold Fly Emirates lettering",
+    "bottom": "Opaque black relaxed-fit mid-thigh athletic shorts with thin metallic gold piping and elastic waistband, providing full coverage from every angle",
+    "footwear": "Barefoot",
+    "accessories": [
+      "Delicate gold necklace",
+      "Multiple elegant rings",
+      "Black nail polish"
+    ],
+    "prop": "Fresh green tropical coconut"
+  },
+  "layout": {
+    "header": {
+      "left": "CHARACTER SETTING FILE",
+      "right": "VIEWS | COLOR PALETTE | DETAILS"
+    },
+    "left_section": {
+      "width": "30%",
+      "content": "Large cinematic portrait close-up",
+      "pose": "One hand gently touching her hair, looking slightly upward",
+      "details": "Visible skin pores, individual hair strands, realistic eyes and natural facial asymmetry",
+      "label": "PORTRAIT CLOSE-UP"
+    },
+    "center_section": {
+      "width": "42%",
+      "views": [
+        "FRONT - full body facing camera",
+        "LEFT PROFILE - strict 90-degree side view",
+        "BACK - full body rear view"
+      ],
+      "pose": "Neutral standing position with relaxed arms",
+      "consistency": "Identical character, clothing, proportions, lighting and scale",
+      "alignment": "Perfectly aligned feet and head height"
+    },
+    "right_section": {
+      "width": "28%",
+      "color_palette": [
+        "Pure white",
+        "Metallic gold",
+        "Matte black",
+        "Warm olive skin",
+        "Dark espresso brown"
+      ],
+      "detail_grid": {
+        "format": "2x2",
+        "panels": [
+          "Embroidered Real Madrid crest",
+          "Black shorts fabric and gold stitching",
+          "Jewelry and rings close-up",
+          "Fresh green coconut texture"
+        ]
+      }
+    }
+  },
+  "photography": {
+    "camera": "Sony A7R V",
+    "portrait_lens": "85mm f/2.8",
+    "full_body_lens": "70mm f/5.6",
+    "lighting": "Large softbox with subtle fill and natural contact shadows",
+    "texture": "Authentic skin microtexture, realistic fabric weave and embroidery",
+    "color_grading": "Warm editorial neutrals"
+  },
+  "graphic_design": {
+    "style": "Swiss minimalist editorial design",
+    "typography": "Elegant uppercase editorial typography",
+    "dividers": "Thin gray lines",
+    "spacing": "Balanced professional grid",
+    "watermark": false
+  },
+  "negative_prompt": [
+    "Inconsistent facial identity",
+    "Different outfits between views",
+    "Missing shorts",
+    "Transparent clothing",
+    "Exaggerated anatomy",
+    "Plastic skin",
+    "Deformed hands",
+    "Extra fingers",
+    "Cropped feet",
+    "Incorrect perspective",
+    "Blurry details",
+    "Chinese text",
+    "Random lettering",
+    "Watermarks",
+    "Cartoon rendering"
+  ]
+}
+```
+
+</details>
+
+作者 [@summertimeog](https://x.com/summertimeog) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1860.md) (CC-BY-4.0) · [原帖](https://x.com/summertimeog/status/2135006534677454990) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 赛博朋克机能风动漫黑客少女全套角色设定表
 
 <img src="../images/f065a0bf30.webp" alt="赛博朋克机能风动漫黑客少女全套角色设定表" width="420">
@@ -535,6 +663,180 @@ Language: Chinese and English labels.
 </details>
 
 作者 [cheerselflin](https://x.com/cheerselflin) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#hand-drawn-fashion-character-deconstruction-sheet) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Scene concepts · JSON
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1498fe893a.jpg" alt="Scene concepts · JSON" width="420">
+
+`HEX 锁色` `图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "meta": {
+    "image_quality": "High",
+    "image_type": "Photo",
+    "resolution_estimation": "864x1080",
+    "camera_characteristics": {
+      "noise": "Low",
+      "sharpness": "Sharp",
+      "artifacts": "None",
+      "lens_character": {
+        "type": "Wide",
+        "distortion": "Mild",
+        "focal_feel": "Phone"
+      }
+    },
+    "transfer_mode": "identity_preserved_single_target_replacement_multi_subject_scene_retention"
+  },
+  "subject_selection": {
+    "person_count_visible": 12,
+    "primary_subject": "single_replaceable_subject",
+    "selection_basis": [
+      "dominant_in_frame",
+      "closest_to_camera",
+      "most_centered",
+      "largest_visible_body_area"
+    ],
+    "secondary_subjects": "scene_preserved_not_replaced"
+  },
+  "global_context": {
+    "scene_description": "Outdoor resort balcony overlooking a curved turquoise swimming pool with palm trees, lounge chairs, and ocean view in distance.",
+    "environment_type": "Outdoor",
+    "time_of_day": "Day",
+    "lighting": {
+      "source": "Sun",
+      "direction": "Top",
+      "quality": "Soft",
+      "color_temp": "Warm",
+      "contrast": "Medium",
+      "light_character": {
+        "type": "Natural",
+        "falloff": "Soft",
+        "specularity": "Moderate"
+      },
+      "shadow_behavior": {
+        "presence": "Soft",
+        "edge": "Soft",
+        "direction": "Behind",
+        "distance_from_subject": "Close",
+        "intensity": "Medium"
+      },
+      "surface_response": {
+        "skin_specularity": "High",
+        "highlight_behavior": "Soft",
+        "shadow_rolloff": "Soft"
+      }
+    }
+  },
+  "composition": {
+    "camera_angle": "High",
+    "framing": "Medium",
+    "depth_of_field": "Moderate",
+    "subject_layout": "Primary subject centered in foreground; distant patrons scattered by pool.",
+    "interaction_structure": "Subject taking high-angle selfie.",
+    "occlusion_structure": "Balcony railing occludes lower torso; foreground arm partially cut at right frame."
+  },
+  "primary_subject": {
+    "role_in_scene": "Selfie taker on balcony",
+    "pose_description": "Torso angled slightly left, right arm extended holding camera, left arm resting down, head tilted softly.",
+    "body_orientation": "Torso three-quarters left, face forward, shoulders angled.",
+    "body_physics": {
+      "weight_distribution": "forward",
+      "gravity_effect": "Medium",
+      "soft_tissue_behavior": "Natural",
+      "compression_zones": "Ribbed fabric compressing chest and torso contours",
+      "tension_areas": "Across bust neckline and shoulder-armpit seam"
+    },
+    "perspective_behavior": {
+      "foreshortening": "Mild",
+      "foreground_emphasis": "High",
+      "camera_to_body_distance": "Close",
+      "distortion_on_body": "Mild"
+    },
+    "expression_state": "smiling",
+    "expression_intensity": "moderate",
+    "wardrobe": {
+      "outfit_description": "Off-white ribbed long-sleeve crop top with deep square-scoop neckline and matching high-waisted shorts.",
+      "materials": [
+        "Ribbed cotton knit"
+      ],
+      "colors": [
+        "#F4EFE6"
+      ],
+      "fit": "Fitted",
+      "layering": "No",
+      "wear_state": "New",
+      "fabric_behavior": {
+        "stretch": "High",
+        "thickness": "Medium",
+        "structure": "Soft",
+        "edge_response": "Tight",
+        "opacity": "Opaque"
+      },
+      "accessories": []
+    }
+  },
+  "secondary_subjects": [
+    {
+      "role_in_scene": "scene_anchor",
+      "approximate_position": "background",
+      "relative_scale": "smaller",
+      "pose_role": "lounging and swimming",
+      "body_orientation": "various",
+      "wardrobe_category": "swimwear and casual resort attire",
+      "occlusion_effect": "none"
+    }
+  ],
+  "environment_assets": {
+    "background_elements": [
+      "Resort swimming pool",
+      "Sun umbrellas",
+      "Lounge chairs",
+      "Palm trees",
+      "Balcony railing"
+    ],
+    "surfaces_textures": [
+      "Water",
+      "Concrete pavers",
+      "Painted metal railing",
+      "Lush foliage"
+    ]
+  },
+  "style_constraints": {
+    "mood": "Warm, summery, relaxed, vacation",
+    "aesthetic": "UGC",
+    "post_processing": "Natural saturation and contrast"
+  },
+  "texture_fidelity": {
+    "skin": "Natural",
+    "hair": "Normal",
+    "fabric_detail": "High",
+    "material_response": "Matte"
+  },
+  "reconstruction_notes": {
+    "transfer_priority": [
+      "Pose",
+      "Clothing",
+      "BodyPhysics",
+      "LightingIntegration",
+      "ShadowAccuracy",
+      "CameraRealism",
+      "Perspective",
+      "Environment",
+      "Mood"
+    ],
+    "identity_lock": "Preserve identity from target image while allowing full physical lighting interaction",
+    "scene_lock": "Maintain composition; replace only primary subject"
+  }
+}
+```
+
+</details>
+
+作者 [@nullbytestack](https://x.com/nullbytestack) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1876.md) (CC-BY-4.0) · [原帖](https://x.com/nullbytestack/status/2135037255689379929) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）
 
@@ -752,6 +1054,33 @@ Color grade: Fujifilm Pro 400H cool pastel film look — cyan-blue shadow tint, 
 
 作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1513.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2133624507185103352) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 16:9 试镜级写实角色多视图与六表情设定表
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif" alt="16:9 试镜级写实角色多视图与六表情设定表" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.
+She has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.
+Her honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.
+Her outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.
+Her personality is energetic, approachable, naturally expressive and slightly playful.
+Design the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.
+Include expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.
+Along the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.
+Use a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.
+Maintain identical facial features, hairstyle, clothing and accessories across every photograph.
+Avoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.
+```
+
+</details>
+
+作者 [@HeyAbhishek](https://x.com/HeyAbhishek) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1735.md) (CC-BY-4.0) · [原帖](https://x.com/HeyAbhishek/status/2134236150579830935) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Christmas cat selfie
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg" alt="Christmas cat selfie" width="420">
@@ -949,6 +1278,26 @@ Capture her entire body from a slightly elevated three-quarter side angle. Textu
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1651.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2133918086462083287) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Multiple views · 3
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b835848dba.jpg" alt="Multiple views · 3" width="420">
+
+`HEX 锁色`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photorealistic three-panel character sheet of the woman in the reference, with windswept dark hair and black wraparound sunglasses. Glossy chocolate-brown leather jacket with a high curly shearling collar and thick cuffs, brown suede gloves, ivory rib-knit mini skirt, bare legs, and padded white mid-calf snow boots with side ties. Round fuzzy butter-yellow handbag in her right hand. Full-body front, full-body back, and tight face close-up. Light-gray studio backdrop, thin white dividers, no text.
+
+A tight-medium shot features a young South Asian woman, estimated to be in her mid-20s, standing in front of a breathtaking alpine landscape dominated by snow-covered mountains and a clear blue sky. She exudes striking, model-like features, most of which are partially obscured as she pulls up her glossy, dark brown shearling jacket with oversized cuffs to shield her lower face. Her hands are gloved in lined brown suede, their texture contrasting with the shiny leather of the jacket. She also wears dark wraparound sunglasses that mirror the snow beneath, and her long, jet-black hair flutters across her face in the wind, catching glints of sunlight. To the right, a man in a gray parka with a fur-lined hood and snow boots stands at a distance, slightly out of focus beside yellow poles that hint at a ski or hiking area; the overall scene appears lightly dusted with snow flurries. The light is harsh and bright, typical of high-altitude locations, producing crisp shadows and strong specular highlights on the woman’s jacket and the wintry landscape behind her. The dominant color palette consists of bright icy whites, warm brown and gray tones, and muted blue hues in the sky. Captured at eye level with a consumer digital camera, the image exhibits deep focus, rendering the subject sharp and detailed against the expansive mountain backdrop.
+HEX VALUES: ["#f8edde", "#6f96b5", "#87a9c3", "#5d82a6", "#58332a", "#42211a", "#e4d9c9", "#9fbdce", "#c9b7a5", "#281611", "#b79e8a", "#7b4639", "#966256", "#907b70", "#685249"]
+```
+
+</details>
+
+作者 [@abxxai](https://x.com/abxxai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1859.md) (CC-BY-4.0) · [原帖](https://x.com/abxxai/status/2135015558890623348) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Ballet in a worn room
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg" alt="Ballet in a worn room" width="420">
@@ -1013,6 +1362,23 @@ An office group photo of these people, they are making funny faces.
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-46) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 3D 动画圣诞家庭电影双角色三视图设定表
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif" alt="3D 动画圣诞家庭电影双角色三视图设定表" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left half: MIA, early 20s, wavy brown hair in a loose bun, forest-green knit sweater, calm warm smile; full body front view, side view and a face close-up. Right half: CLAIRE, her older sister, early 30s, sharp blonde bob, red Christmas sweater with a snowflake pattern, one eyebrow raised in a judgy smirk; full body front view, side view and a face close-up.
+```
+
+</details>
+
+作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1495.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2133573703090815156) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）
 
@@ -1111,31 +1477,6 @@ Claymation-style 3D character of a small, round cactus with a cheerful face, tin
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#clay-cactus-character) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### From a character sheet to a talking presenter
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif" alt="From a character sheet to a talking presenter" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create a photorealistic horizontal 16:9 character reference sheet for an original 24-year-old American lifestyle and fitness content creator.
-She has an effortlessly charming appearance, expressive blue-green eyes, naturally shaped eyebrows, subtle freckles across her nose, soft facial features, a slightly rounded face and a warm smile with subtle dimples.
-Her honey-blonde hair has slightly darker roots and is styled in a high ponytail with natural volume, soft waves and a few loose strands framing her face. She wears minimal everyday makeup and a touch of tinted lip balm.
-Her outfit consists of a premium sage-green athletic zip-up jacket with long sleeves, a structured raised collar, subtle curved stitching and a matte fabric finish, zipped up to the collarbone. Pair it with black high-waisted athletic leggings, white running shoes, small gold hoop earrings, a delicate gold necklace and a cream-colored smartwatch.
-Her personality is energetic, approachable, naturally expressive and slightly playful.
-Design the reference sheet like a professional casting portfolio. Place a large detailed portrait on the left, three full-body photographs from different angles in the center and six smaller candid facial expressions on the right.
-Include expressions of genuine surprise, amusement, excitement, curiosity, natural conversation and a relaxed smile.
-Along the bottom, include detailed photographs of her ponytail, athletic jacket, accessories and fabric textures.
-Use a neutral warm-gray background with soft natural daylight. Capture individual hair strands, visible pores, subtle facial asymmetry, realistic fabric folds and authentic human proportions.
-Maintain identical facial features, hairstyle, clothing and accessories across every photograph.
-Avoid excessive retouching, artificial perfection, CGI aesthetics, text and watermarks.
-```
-
-</details>
-
-作者 [@HeyAbhishek](https://x.com/HeyAbhishek) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1735.md) (CC-BY-4.0) · [原帖](https://x.com/HeyAbhishek/status/2134236150579830935) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Six-view reference sheet
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/cc7e4129-151542.jpg" alt="Six-view reference sheet" width="420">
@@ -1168,21 +1509,6 @@ Make a 3 panel comic in a gritty, noir art style with high-contrast black and wh
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#6-sequential-art-comic-panel-storyboard) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-55) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Talking holiday cast
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif" alt="Talking holiday cast" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Character sheet for a 3D animated family Christmas movie, warm stylized CGI with soft rounded shapes, expressive big eyes, original characters. Plain light grey background. Left half: MIA, early 20s, wavy brown hair in a loose bun, forest-green knit sweater, calm warm smile; full body front view, side view and a face close-up. Right half: CLAIRE, her older sister, early 30s, sharp blonde bob, red Christmas sweater with a snowflake pattern, one eyebrow raised in a judgy smirk; full body front view, side view and a face close-up.
-```
-
-</details>
-
-作者 [@AdventureGenAI](https://x.com/AdventureGenAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1495.md) (CC-BY-4.0) · [原帖](https://x.com/AdventureGenAI/status/2133573703090815156) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### 多参考图显式标注的人物 + 商品实拍模板
 
 `多图参考`
@@ -1214,6 +1540,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 午饭后围坐沙发喝茶 | [@Faeiz4Ai](https://x.com/Faeiz4Ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Faeiz4Ai/status/2131723571831447781) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f075c89/README.md) |
 | 拉丝不锈钢椅与酒红皮坐垫 | [@eyishazyer](https://x.com/eyishazyer) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344067925873137) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10e0a50c/README.md) |
 | Kingdom Hearts character model sheets for Roxas, Xion and Lea | [@tttbone95](https://x.com/tttbone95) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/tttbone95/status/2132569548616339787) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kingdom-hearts-character-model-sheets.md) |
+| 移除护手霜瓶后的木桌 | [@uyui_ai](https://x.com/uyui_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/uyui_ai/status/2131974032891539726) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c25784e5/README.md) |
 | 东京复古喫茶店的奶油苏打人像 | [@halukik_0520](https://x.com/halukik_0520) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/halukik_0520/status/2130448042172289220) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-85b2bb91/README.md) |
 | 海滩上与白马的俯拍自拍 | [@filipugc](https://x.com/filipugc) | 角色与多图一致性案例，涉及 HEX 锁色, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/filipugc/status/2131189401749459095) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-16b99e3a/README.md) |
 | 壁炉与圣诞树旁的胶片人像 7 | [@michaelrabone](https://x.com/michaelrabone) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/michaelrabone/status/2131011051785277469) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-3dc497cf/README.md) |
@@ -1222,6 +1549,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 曼哈顿上空的蓝鲸（模型对照） | [@0xileri](https://x.com/0xileri) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/0xileri/status/2132122231438458925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0a2a0ab7/README.md) |
+| 窗外有飞鲸的客厅 | [@vamsibatchuk](https://x.com/vamsibatchuk) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/vamsibatchuk/status/2130583963534327918) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2de416e7/README.md) |
 | 停在麦当劳停车场的企业号星舰 | [@michaelrabone](https://x.com/michaelrabone) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/michaelrabone/status/2132838120299315574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4a77691/README.md) |
 | 角色多视图设定表：四向转身、微表情与服饰细节 | [@tisch_eins](https://x.com/tisch_eins) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/tisch_eins/status/2133800677440999572) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0089) |
 | 月光试衣间里的飞蛾裁缝 | [@Diplomeme](https://x.com/Diplomeme) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Diplomeme/status/2131321772717006900) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8a1f1845/README.md) |
@@ -1235,7 +1563,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 镜面房间里的碎蓝椅（模型对照） | [@argofowl](https://x.com/argofowl) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/argofowl/status/2130490559324442892) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a4d24bc0/README.md) |
 | Nano Banana3で生成したプロレス技のイラスト置いときます。 | [@PINE_CONE0225](https://x.com/PINE_CONE0225) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/PINE_CONE0225/status/2130462252696519023) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pine-cone0225-nano-banana-3-519023.md) |
 | 五帧电影感日落人像组图 | [@harboriis](https://x.com/harboriis) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |
-| 枝头青蛙变成琥珀玻璃 | [@eyishazyer](https://x.com/eyishazyer) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344054864736613) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-41cf2430/README.md) |
+| 枝头青蛙变成琥珀玻璃 | [@eyishazyer](https://x.com/eyishazyer) | 角色与多图一致性案例，涉及 图层, 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344054864736613) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-41cf2430/README.md) |
 | 八十年代街机厅里的小狗装角色 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130982004640342094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8571f043/README.md) |
 | 夜色下的威尼斯图书馆 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130979978086916595) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cf18c29e/README.md) |
 | Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |

@@ -356,6 +356,30 @@ Create a hyper-realistic vertical exploded infographic composition of a morning 
 
 作者 [M-studioAi](https://x.com/Strength04_X) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#vertical-exploded-espresso-coffee-layer-infographic) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Layer separation · Android
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/144d8dbb03.gif" alt="Layer separation · Android" width="420">
+
+`图层` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Native layer decomposition job. Return EXACTLY SIX separate registered 4096 square PNG plates in z order, 0 opaque and 1 through 5 with true RGBA alpha. No contact sheets or grids, no labels, no backdrop or checkerboard in transparent areas. Image 1 is the only master drawing. Preserve its exact linework, proportions, composition, original brush texture, vivid colors, cel shading and facial expression. Reconstruct the hidden parts under occluders for parallax. Keep the full horizontal extent, centered vertically, naturally extend the scene about 6 percent above and below to fill a square. All images use that identical framing, match the same exact contours. Image 2 is only a color reference for the character, never transfer the character's pose, outfit, lighting or background from it. Do not modernize, restyle or simplify.
+This is an archival reconstruction of the garden and the girl in the first image. 
+0. Opaque azure sky gradient extended across entire canvas to ground, with original scattered airborne pink petals and tiny distant blue-green ridge. No girl, nearby trees, branches or foreground.
+1. All background foliage as one layer. Tall dark pine behind the girl and distant pale pink sakura hillside, bright green and yellow flowering bushes, dark earth slopes. Preserve the gaps of sky through the branches. Reconstruct behind hair. No water, nearby rocks, girl or side framing pink branches.
+2. The lower landscape of the tumbling water and mossy river stones on both sides, including fallen wood, extend behind central rock. Keep sparkling waterfall texture. No central boulder, hands or girl.
+3. Only the huge foreground mossy boulder her hands rest on, with tiny petals and beautiful patches of lime green and bare stone. Complete the surface under hands. No living figure. Preserve its exact position.
+4. Isolate only the girl with her windblown pink hair and dark ribbons, in the warm white ribbed sweater, including both hands and every finger resting on the rock. Preserve face, surprised blue eyes, parted lips, intricate thin flyaway hair strands, fingers, sleeve folds, dark mauve hair shadows and expression exactly from the master. Accurate true transparency in the gaps between hair locks. Preserve shading and line weight. No rocks or background.
+5. Just the framing cherry boughs with pink blossoms entering at the left and right edges of the sky. No loose petals, no yellow bushes or background. Transparent gaps.
+```
+
+</details>
+
+作者 [@BeyondtheApex](https://github.com/BeyondtheApex) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1797.md) (CC-BY-4.0) · [原帖](https://github.com/BeyondtheApex/kamiina-botan) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Create seamless parallax loops from transparent layers
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/505-84f93982.gif" alt="Create seamless parallax loops from transparent layers" width="420">
@@ -552,6 +576,23 @@ Product design, object or vehicle with material accents, exploded view diagram, 
 
 作者 [2slides Community](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#exploded-product-internal-components-slide) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Extreme long shot
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19bc92e951.jpg" alt="Extreme long shot" width="420">
+
+`图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+EXTREME LONG SHOT taken from a hillside about 300 metres away. The woman is a tiny figure, less than 3% of the frame, walking alone along a dirt path in the lower third. An old village of stone houses on a mountainside, a valley full of morning mist, layers of ridges, first sun on the peaks. Her mustard scarf is the only warm accent, so the eye finds her. Static camera, deep focus. Cinematic, anamorphic.
+```
+
+</details>
+
+作者 [@lugarzen](https://x.com/lugarzen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1893.md) (CC-BY-4.0) · [原帖](https://x.com/lugarzen/status/2134299951454671329) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）
 
 `HEX 锁色` `图层` `SVG` `文字渲染` · 4:5 · 2K
@@ -713,12 +754,13 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 蓝釉陶瓷杯三场景商品图 | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4eb101dd/README.md) |
 | 蓝发摄影角色插画分层预览 | [@Kyramel_Lab](https://x.com/Kyramel_Lab) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/Kyramel_Lab/status/2130507326960676921) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-16) |
 | Extract characters and layers, then build a mini game | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 图层拆分案例，涉及 图层，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/CreaitiveLabs/status/2130459084944007376) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-15) |
-| 浴缸里的透明机械鸭 | [@eyishazyer](https://x.com/eyishazyer) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344077056626722) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md) |
+| 浴缸里的透明机械鸭 | [@eyishazyer](https://x.com/eyishazyer) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344077056626722) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adb1099a/README.md) |
 | 微缩裁缝与报纸丝绸礼服 | [@Maercihh](https://x.com/Maercihh) | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://x.com/Maercihh/status/2131008548499009836) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-fde86e0f/README.md) |
 | 五渔村海报 4 层全画幅对齐拆解（实测约 50s · 4,480 图像 Token） | @flaviocopes | 图层拆分案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://flaviocopes.com/nano-banana-3/) · [plykitai](https://github.com/plykitai/awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers) |
 | 二值 PNG Mask 局部精准皮包条纹编辑 | Google Cloud | 图层拆分案例，涉及 图层, 蒙版，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#mask-based-editing) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-bag-binary-mask.md) |
 | Convert an existing slide into a layered SVG | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 图层拆分案例，涉及 图层, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-16) |
 | AURA 香水海报四层拆分 | [@maobao_ai](https://x.com/maobao_ai) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/maobao_ai/status/2130510136045420564) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-17) |
+| 金毛幼犬去背景 | [@kimmonismus](https://x.com/kimmonismus) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/kimmonismus/status/2130349355316166970) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e8d6114e/README.md) |
 | 同人物跨场景换装：金黄刺绣咖啡馆拿铁一致性编辑 | @KhanWasdn | 图层拆分案例，涉及 图层, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/KhanWasdn/status/2130537541254390147#look-2) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/south-asian-yellow-cafe-identity-consistent-portrait.md) |
 | 戴护目镜的土豆吉祥物（模型对照） | [@argofowl](https://x.com/argofowl) | 图层拆分案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/argofowl/status/2130490563577434391) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-de4b3468/README.md) |
 | NanoBanana 3 Studio: native transparent PNG + layered SVG | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | 图层拆分案例，涉及 图层, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/DynamicWebPaige/status/2130348573632147775) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/dynamicwebpaige-nano-banana-3-studio-2130348573632147775.md) |

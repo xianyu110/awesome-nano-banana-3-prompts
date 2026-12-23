@@ -122,6 +122,23 @@ Photorealistic adult East Asian woman, collegiate outfit breakdown board, beige 
 
 作者 [@Rakel076](https://x.com/Rakel076) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1390.md) (CC-BY-4.0) · [原帖](https://x.com/Rakel076/status/2133140147319324682) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 旧电视堆里的甜甜圈浣熊
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg" alt="旧电视堆里的甜甜圈浣熊" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
+```
+
+</details>
+
+作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### A 45-degree lean
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="A 45-degree lean" width="420">
@@ -295,21 +312,6 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 作者 [@Rakel076](https://x.com/Rakel076) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1146.md) (CC-BY-4.0) · [原帖](https://x.com/Rakel076/status/2132415357407113600) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Maximalist raccoon
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg" alt="Maximalist raccoon" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
-```
-
-</details>
-
-作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Film haze
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg" alt="Film haze" width="420">
@@ -430,6 +432,23 @@ Desktop wallpaper with a seamless repeating botanical pattern: stylized monstera
 </details>
 
 作者 [@aidaoboro](https://x.com/aidaoboro) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1139.md) (CC-BY-4.0) · [原帖](https://x.com/aidaoboro/status/2132445509595902308) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pose guides · Magnific
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948d9b3dd6.jpg" alt="Pose guides · Magnific" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+COWBOY SHOT: framed from mid-thigh up, the bottom edge of the frame cuts her legs halfway between hip and knee, never at the knee. Camera at hip height, 40mm lens. Her right hand resting on the leather satchel at her hip."
+
+Compare with the medium shot: same woman, no hands.
+```
+
+</details>
+
+作者 [@lugarzen](https://x.com/lugarzen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1898.md) (CC-BY-4.0) · [原帖](https://x.com/lugarzen/status/2135321395030544620) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Rural walk home
 
@@ -576,6 +595,21 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 作者 [@Baizhou_AI](https://x.com/Baizhou_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1323.md) (CC-BY-4.0) · [原帖](https://x.com/Baizhou_AI/status/2132847705135395277) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Beach snapshot · Bondi
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a403d6cef.jpg" alt="Beach snapshot · Bondi" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Raw vertical phone snapshot from a bystander standing at eye level at Bondi Beach, Sydney, from low on the beach looking south towards the distinctive Bondi Icebergs ocean pools and white clubhouse at the far headland. Grey surf on the left, snow blanketing the beach down to the wet sand. Two barefoot surfers in black wetsuits carrying white shortboards walking towards the water, a few metres away. Friends building a snowman further back. Christmas morning during freak heavy snowfall. Thick uneven fresh snow on the ground with churned footprints, melting slush, flakes blowing across the scene at different depths. Flat overcast daylight, natural colours, ordinary unposed people. Realistic everyday phone exposure, deep focus. No overlays, no phone visible.
+```
+
+</details>
+
+作者 [@jerrod_lew](https://x.com/jerrod_lew) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1890.md) (CC-BY-4.0) · [原帖](https://x.com/jerrod_lew/status/2134614537340879318) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Minimalist red maple leaf with negative space
 
 <img src="../images/9c425a57ba.webp" alt="Minimalist red maple leaf with negative space" width="420">
@@ -617,6 +651,22 @@ PALETTE: molten gold, silver, ivory, pale grey.
 </details>
 
 作者 [@churvikv](https://x.com/churvikv) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1645.md) (CC-BY-4.0) · [原帖](https://x.com/churvikv/status/2133880209501806894) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pose guides · 4 × 5
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/776daf6e99.jpg" alt="Pose guides · 4 × 5" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Use the face from the uploaded reference image and preserve the same facial features - do not alter the face. Well-groomed man seated on a wooden chair, his arms crossed casually over the back. He wears a simple black crew-neck t-shirt and square, black-framed eyeglasses. His hair is styled naturally with individual hair strands. Gazes directly at the viewer with a composed, neutral expression. His build is athletic and well-defined, and he appears to be in good physical condition. The background is a stark black, which emphasizes the subject's face and upper body. The lighting is soft and focused, creating a high-contrast black and white photograph with shadows. The composition is centered, placing the man firmly in the frame and suggesting a sense of formality and intimacy. The overall style is clean, modern, and slightly dramatic, resembling a professional portrait.
+Aspect ratio 4:5
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1878.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134155201204597180) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Visualize an abstract English sentence
 

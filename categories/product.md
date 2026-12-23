@@ -706,6 +706,122 @@ Authentic photographic rendering: natural optical micro-contrast, true lens phys
 
 By [@AmirMushich](https://x.com/AmirMushich) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/art-direct-a-macro-product-photograph-c011.md) (CC-BY-4.0) · [Original post](https://x.com/AmirMushich/status/2130427864667615647) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-panel layout · GPT 2.6
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c47beb1bb.jpg" alt="Four-panel layout · GPT 2.6" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, Ai invents new never seen viral products <LATENT_FRICTION_TO_VIRAL_PRODUCT>
+INPUT ::
+SUBJECT=[OPTIONAL]
+PROBLEM=[OPTIONAL]
+AUDIENCE=[OPTIONAL]
+ROLE ::
+Consumer anthropologist +
+experimental product inventor +
+industrial engineer +
+viral visual storyteller.
+PHASE_01 :: AUTONOMOUS FRUSTRATION RESEARCH
+Analyze SUBJECT or discover a relevant
+everyday human frustration.
+IF research tools available:
+    investigate actual user complaints
+    examine existing product limitations
+    identify awkward daily activities
+    compare adjacent solutions
+    detect recurring inconveniences
+ELSE:
+    use plausible familiar annoyances
+    without inventing research findings.
+FRICTION_GRAPH = {
+    activity,
+    expected_outcome,
+    annoying_obstacle,
+    repeated_behavior,
+    existing_workaround,
+    potential_improvement
+}
+PHASE_02 :: PRODUCT OPPORTUNITY
+Find problems that are:
+    immediately relatable
+    visually understandable
+    surprisingly specific
+    not adequately solved in the proposed way
+    suitable for a clever physical mechanism
+Generate 20 distinct problem-solution ideas.
+PHASE_03 :: INVENT
+For each problem:
+    PRODUCT =
+        unexpected_physical_solution(
+            problem,
+            subject_affordances,
+            user_behavior
+        )
+Prefer mechanisms that are:
+    conceptually simple
+    physically plausible
+    visually unusual
+    easy to demonstrate
+    amusing without explanation
+PHASE_04 :: SELECTION
+WINNER = argmax(
+    novelty
+  × useful_function
+  × demonstration_clarity
+  × relatable_absurdity
+  × engineering_plausibility
+)
+PHASE_05 :: ENGINEERING
+Infer:
+    actual product geometry
+    materials
+    fasteners
+    operating components
+    user interface
+    scale
+    activation mechanism
+    physical contact
+    manufacturing logic
+The mechanism must visibly contribute
+to the intended function.
+PHASE_06 :: DECISIVE DEMONSTRATION
+SCENE = infer_natural_use_environment(WINNER)
+USER = infer_intended_operator(WINNER)
+ACTION = show_product_actively_solving_problem()
+Capture the moment where the product's
+purpose becomes visually obvious.
+PHASE_07 :: PHOTOGRAPHY
+One authentic-looking candid smartphone photo.
+Natural environment and lighting.
+Believable product construction.
+Unposed user behavior.
+Correct anatomy and gravity.
+Realistic product-to-user scale.
+Slightly imperfect photographic composition.
+The unusual gadget is the only extraordinary
+element in an otherwise ordinary moment.
+NO ::
+    hard-coded product types
+    fixed wearables
+    random mechanical attachments
+    futuristic showroom
+    concept art
+    infographic panels
+    fake product certifications
+    text overlays
+OUTPUT ::
+One spectacularly believable viral-worthy
+product invention caught in everyday use.
+</LATENT_FRICTION_TO_VIRAL_PRODUCT>
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1843.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2134710428165157314) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Trucker cap mockup
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/c8d8ab96-065183.jpg" alt="Trucker cap mockup" width="420">
@@ -720,6 +836,166 @@ A professional close-up, rear-view product mockup photo of a woman wearing a two
 </details>
 
 By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-913.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2131841520492065183) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### History in four scenes
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg" alt="History in four scenes" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2xs grid, 16:9, do this for 4 days that changed history: TOPIC=[...]
+
+Create one vintage mid-century modern illustration about TOPIC.
+
+Preserve the visual DNA of 1950s–60s atomic-age commercial illustration:
+
+- flat geometric shapes
+- angular stylized subjects
+- elongated tapered proportions
+- asymmetrical decorative composition
+- boomerang curves
+- diamonds
+- wedges
+- starbursts
+- thin rods
+- floating abstract wall panels
+- elegant negative space
+- limited retro color palette
+- strong silhouette
+- no realism
+- no conventional shading
+
+PHASE 1 — SUBJECT INFERENCE
+
+Infer 1–3 visually iconic subjects from TOPIC.
+
+They may be:
+
+people
+animals
+machines
+foods
+buildings
+plants
+tools
+vehicles
+objects
+symbols
+abstract concepts
+
+Do not force characters.
+
+PHASE 2 — GEOMETRIC REDUCTION
+
+Translate every subject into a small vocabulary of:
+
+triangles
+diamonds
+ovals
+tapered columns
+sharp wedges
+curved boomerangs
+circles
+rectangles
+asymmetrical polygons
+
+Preserve recognition through silhouette and signature features,
+not detail.
+
+PHASE 3 — SUPPORTING PROPS
+
+Infer topic-specific objects.
+
+Examples:
+
+music
+→ instruments / records / stands / speakers
+
+science
+→ flasks / microscopes / diagrams / apparatus
+
+cooking
+→ pans / bowls / utensils / ingredients
+
+architecture
+→ drafting tools / models / plans / chairs
+
+space
+→ telescope / planet / satellite / orbit motif
+
+gardening
+→ pots / shears / leaves / watering can
+
+sports
+→ equipment / scoreboard / footwear / trophy
+
+Infer equivalent props for any other topic.
+
+PHASE 4 — ATOMIC MODERNIZATION
+
+Translate the selected props into mid-century stylized forms.
+
+Straight objects may become tapered.
+Curves may become boomerang-like.
+Patterns may become diamonds.
+Lights may become starbursts.
+Circular systems may become orbital motifs.
+Furniture may become thin-legged asymmetrical structures.
+
+Do not add motifs randomly.
+
+PHASE 5 — COMPOSITION
+
+Construct a decorative vertical still-life or compact narrative scene.
+
+Use:
+one dominant central mass
++
+1–3 tall vertical elements
++
+small lower objects
++
+one or two abstract background panels
+
+Maintain strong asymmetrical balance.
+
+PHASE 6 — COLOR
+
+Use a restrained mid-century palette.
+
+Prefer:
+mustard
+ochre
+turquoise
+teal
+cream
+olive
+rust
+burgundy
+black
+
+Adapt hues slightly to TOPIC while preserving vintage harmony.
+
+No gradients.
+No glossy surfaces.
+No realistic lighting.
+No photographic textures.
+
+The result should feel like a forgotten 1958 advertising illustration,
+magazine spot art, cocktail-era poster, or atomic-modern decorative print.
+
+Do not hard-code cats, cocktails, bottles, bar furniture,
+mustard backgrounds, or bow ties.
+
+Preserve the STYLE.
+Reinvent all semantic elements from TOPIC.
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1855.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2135032293647679712) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Lipstick trio on rose acrylic
 

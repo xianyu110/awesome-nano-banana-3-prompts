@@ -255,6 +255,23 @@ BOTTOM ROW: three large separate item icons evenly spaced on green, no frames, h
 
 By [@ulgerang](https://github.com/ulgerang) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1433.md) (CC-BY-4.0) · [Original post](https://github.com/Eulji-Lab/ui-material-forge) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Face layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e1d5aa00a.jpg" alt="Face layers" width="420">
+
+`layers`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+パーツの位置はそのまま、隠れていたところだけ描き足して
+```
+
+</details>
+
+By [@FushimiAiko](https://x.com/FushimiAiko) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1746.md) (CC-BY-4.0) · [Original post](https://x.com/FushimiAiko/status/2135216256030777684) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Three cat sprites guide a story cover
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg" alt="Three cat sprites guide a story cover" width="420">

@@ -4,6 +4,37 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Fashion editorial · 9 × 16
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/672bed0cdc.jpg" alt="Fashion editorial · 9 × 16" width="420">
+
+`8k` `layers` `text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic, premium cinematic editorial portrait in vertical 9:16 format.
+
+Face Reference: Use the exact face and identity of the man in the newly uploaded reference image. Preserve his facial structure, eyes, nose, lips, jawline, natural skin tone, curly dark hair, beard and facial proportions. Absolutely no face alteration, beautification or identity changes.
+
+Subject & Styling: A confident, stylish man wearing a mustard-brown premium leather jacket over a blue denim shirt, with elegant black sunglasses. One hand casually adjusting his sunglasses, wearing a sophisticated black wristwatch. Maintain the hairstyle and beard from the uploaded face reference.
+
+Composition: Dramatic close-up portrait, subject positioned slightly towards the left. On the right side, display enormous vertically stacked typography spelling SOUL, with individual letters creatively cropped, layered and integrated into the portrait. Use bold dark charcoal typography with photographic texture.
+
+Background & Lighting: Warm ivory studio background, soft golden cinematic lighting, natural skin texture, realistic shadows and beautiful highlights.
+
+Signature: Add elegant handwritten golden script at the bottom left reading "Soul AI", with a stylish underline.
+
+Quality: 8K photorealism, luxury fashion magazine aesthetic, professional studio photography, sophisticated colour grading, extremely detailed facial features, sharp focus and premium artistic composition.
+
+Important: The uploaded image is the sole facial identity reference. Keep the same recognizable person throughout. No additional people, no distorted hands, no extra fingers, no unwanted text, no logos and no watermark.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1886.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2134669365270532396) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Golf fashion editorial
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg" alt="Golf fashion editorial" width="420">
@@ -100,6 +131,35 @@ A highly detailed, cinematic wide shot of a grand, dark gothic hall with a dark 
 </details>
 
 By [nomen_machine](https://x.com/nomen_machine) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#gothic-hall-volumetric-altar-relighting) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Green leather
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74940eb354.jpg" alt="Green leather" width="420">
+
+`8k` `multi-ref`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-realistic 8K luxury fashion editorial photograph of the SAME PERSON from the uploaded reference image. Preserve the exact facial identity, facial features, skin tone, beard, hairstyle and natural body proportions. Do not alter or beautify the face.
+
+Outfit: Dark forest-green premium leather bomber jacket, plain white crew-neck T-shirt, elegant loose-fit grey pleated tailored trousers, clean white luxury sneakers, black baseball cap and black rectangular sunglasses.
+
+Pose: Standing casually beside an open driver's door of a luxurious black SUV, one hand holding the open car door while the other rests inside the trouser pocket. Legs casually crossed at the ankles. Head slightly turned to the side, looking away from the camera with a confident, relaxed expression.
+
+Location: Modern luxury villa garage with minimalist white architectural walls, natural daylight entering from the side and subtle greenery visible outside. A sophisticated black luxury SUV with tinted windows in the background.
+
+Photography: Full-body composition, eye-level camera angle, natural candid luxury lifestyle photography, sophisticated European street-style aesthetic, realistic fabric textures, detailed leather jacket, soft natural shadows, premium editorial colour grading, professional fashion campaign photography.
+
+Quality: Photorealistic, 8K, sharp facial details, natural anatomy, realistic proportions, cinematic composition, vertical 9:16.
+
+No extra people, no text, no watermark, no artificial-looking skin. Keep the face and identity exactly consistent with the uploaded reference photograph.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1883.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2134501934094799311) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Article-to-Warm-Humanist Editorial PPT Deck Generation Pipeline
 
@@ -520,6 +580,33 @@ The mountain landscape scene with horseback riders in <Picture 1> is <Subject 1>
 
 By [@ttywisp](https://x.com/ttywisp) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-451-transfer-an-illustration-style-to-horseback-riders.md) (CC-BY-4.0) · [Original post](https://x.com/ttywisp/status/2130831898741965087) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Relighting · Slipstream Relay
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86cad45c96.gif" alt="Relighting · Slipstream Relay" width="420">
+
+`depth-relight`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photograph a new 16:9 live-action frame of Slipstream Relay in a midnight monsoon. Match image 1's camera, crop, scale and staging precisely. Use image 2 for the adult woman's identity, face, hair and suit.
+
+She is the clear focal point, seated still on a graphite bicycle in the left foreground. Her head is at the left quarter of frame. Give her the same angular face, pale silver hair gathered in a low ponytail with loose damp strands, bare crown and broad translucent amber wraparound visor. Her helmet rests on the rear rack. One gloved hand rests on her thigh, the other on the handlebar. Keep her eyes visible, natural skin texture, lashes, and visor droplets sharply resolved.
+
+Preserve the fitted deep petrol ribbed pilot suit, asymmetrical zip, chipped ochre ceramic shoulders and thigh guards, small analog seal at the clavicle, black impact pads and two faint amber seams.
+
+On the right midground stands a towering, slender, full-height red humanoid mecha with long twin head fins, articulated hands, narrow waist, lacquered crimson armor and exposed mechanical joints. Its cool cyan lamp directs a restrained shaft through rain onto the road.
+
+Keep the suspended inverted pagoda and two warm neon rings hanging from the upper center. Place dark rail gantries on the left and distant teal towers behind the bridge. Clear central vanishing point. Ground both feet with tight contact shadows. Let a broken red reflection extend from them through shallow puddles.
+
+Resolve raised curb edges, recessed drainage joints, gritty wet asphalt, chipped lane arrows, fine ripples and beads on the visor. Amber rim on wet hair, cool fill, localized metallic glints, textured blacks, fine rain at three depths. Cinematic industrial mecha design, realistic 35mm photography. Single frame, original designs, no text or logos.
+```
+
+</details>
+
+By [@MengTo](https://x.com/MengTo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1761.md) (CC-BY-4.0) · [Original post](https://x.com/MengTo/status/2134861354939060524) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Chair pose study
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg" alt="Chair pose study" width="420">
@@ -572,6 +659,49 @@ Ultra-photorealistic 8K editorial photography, premium international fashion adv
 
 By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1156.md) (CC-BY-4.0) · [Original post](https://x.com/AaqibVx/status/2132476973004042334) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fashion editorial · Emerald
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d189ccbf2e.jpg" alt="Fashion editorial · Emerald" width="420">
+
+`8k`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a breathtaking, ultra-photorealistic luxury fashion campaign featuring the exact woman from the reference image. Preserve her facial identity with absolute accuracy — identical face, facial proportions, natural skin tone, eyes, nose, lips and distinctive features. She must look like a real international fashion model, never an AI-generated character.
+
+**THE LOOK — SIGNATURE EMERALD**
+
+Dress her in an exquisitely tailored deep emerald-green designer jumpsuit, featuring an oversized architectural silhouette, sculptural sleeves, premium textured fabric, sophisticated waist detailing and beautifully structured trousers. Pair it with extraordinary ivory leather platform combat boots with chunky sculpted soles, refined gold statement earrings and understated luxury accessories. Every element should look custom-designed by a world-class fashion house.
+
+**THE POSE — COMMANDING PRESENCE**
+
+She sits on an asymmetrical arrangement of monumental ivory architectural blocks. One leg extends elegantly toward the foreground, showcasing the statement boots, while the other rests on a higher platform with a naturally bent knee. One hand rests effortlessly on the podium. Her shoulders are relaxed, chin slightly elevated, and eyes locked directly into the camera. Her expression communicates confidence, mystery and effortless authority.
+
+**THE SET — AN ARCHITECTURAL MASTERPIECE**
+
+An extraordinary minimalist fashion installation with towering ivory geometric structures, an enormous translucent sculptural lantern suspended in the background, and dramatic botanical shadows sweeping across the architecture. Introduce subtle emerald reflections and carefully controlled negative space. The environment should feel like a million-dollar luxury fashion campaign, not a regular photography studio.
+
+**CINEMATIC LIGHTING**
+
+Powerful late-afternoon sunlight enters diagonally through an architectural opening. Create dramatic long shadows, delicate highlights on her curls, dimensional fabric textures and naturally illuminated skin. Rich cinematic contrast without losing shadow detail. Every shadow must look physically authentic.
+
+**PHOTOGRAPHY DIRECTION**
+
+Captured on a Phase One medium-format camera, 80mm portrait lens, sophisticated low-angle fashion composition, extraordinary detail retention, realistic optical depth, subtle film grain, impeccable editorial color science and premium luxury advertising photography.
+
+**FINAL VISUAL IDENTITY**
+
+An unforgettable international luxury fashion campaign. Deep emerald, warm ivory and champagne-gold visual palette. Bold architectural composition, effortless feminine power, timeless designer aesthetics, cinematic realism, 8K ultra-high resolution.
+
+**STRICT QUALITY CONTROL:** Preserve the exact reference face. No face swapping, no identity drift, no artificial skin, no exaggerated body proportions, no extra fingers, no malformed footwear, no floating objects, no distorted clothing, no text, no logos, no watermark.
+```
+
+</details>
+
+By [@AaqibVx](https://x.com/AaqibVx) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1888.md) (CC-BY-4.0) · [Original post](https://x.com/AaqibVx/status/2134644730491523324) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight
 
 <img src="../images/4c35e8c2a5.webp" alt="Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight" width="420">
@@ -607,6 +737,168 @@ Replace the cracked blue mug inside the masked area with a matte terracotta cera
 </details>
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#hard-mask-editing) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-45) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial · JSON
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif" alt="Fashion editorial · JSON" width="420">
+
+`multi-ref`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "prompt_type": "reference_character_fashion_ugc",
+
+  "CORE_RULE": "Use the supplied character reference as a locked identity. Preserve the exact same face, facial structure, hairstyle, body proportions and outfit in every generation. The final result must look like authentic, unedited smartphone photography captured by a friend.",
+
+  "image_format": {
+    "orientation": "vertical",
+    "aspect_ratio": "9:16",
+    "resolution": "4K",
+    "photography_type": "casual handheld iPhone photography",
+    "visual_style": "viral Instagram fashion UGC",
+    "output": "One individual photograph per generation"
+  },
+
+  "character": {
+    "age": 24,
+    "appearance": "Beautiful Mediterranean-European brunette woman with naturally warm olive skin and distinctive feminine facial features",
+    "face": {
+      "shape": "Soft oval face with defined cheekbones and a delicate jawline",
+      "eyes": "Almond-shaped hazel brown eyes with naturally expressive eyelids",
+      "eyebrows": "Thick dark eyebrows with a subtle natural arch",
+      "nose": "Delicate straight nose with a softly rounded tip",
+      "lips": "Naturally full lips with a subtle glossy nude finish",
+      "expression": "Playful, confident, spontaneous and effortlessly charismatic"
+    },
+    "hair": {
+      "color": "Dark chocolate brown",
+      "style": "Voluminous messy high bun",
+      "details": "Loose face-framing strands, subtle flyaway hairs and realistic individual hair texture"
+    },
+    "body": {
+      "build": "Slim athletic hourglass silhouette",
+      "proportions": "Natural feminine proportions, defined waist, long legs and relaxed shoulders",
+      "posture": "Confident but effortless with realistic weight distribution"
+    },
+    "skin": {
+      "tone": "Warm naturally tanned olive skin",
+      "texture": "Visible pores, subtle imperfections, peach fuzz and realistic skin highlights",
+      "makeup": "Soft glam makeup, subtle winged eyeliner, natural eyelashes, warm blush and glossy nude lips"
+    }
+  },
+
+  "outfit": {
+    "dress": {
+      "type": "Fitted bodycon mini dress",
+      "color": "Bubblegum pink",
+      "material": "Soft stretchy matte fabric",
+      "details": "Thin spaghetti straps, square neckline, subtle horizontal ruching, realistic fabric tension and a small side slit"
+    },
+    "footwear": {
+      "type": "Black thigh-high leather boots",
+      "details": "Pointed toes, thin high heels, subtle leather reflections and natural creases around the knees and ankles"
+    },
+    "accessories": {
+      "handbag": "Small black heart-shaped handbag with short handles and subtle rhinestone detailing",
+      "jewelry": "Minimal delicate jewelry",
+      "nails": "Natural nude manicure"
+    }
+  },
+
+  "environment": {
+    "location": "Modern underground parking garage with a curved pedestrian ramp",
+    "architecture": "Minimalist curved white walls with a dark gray lower section",
+    "floor": "Light gray polished concrete with curved charcoal sections and subtle reflections",
+    "ceiling": "Low industrial white ceiling with exposed red fire sprinkler pipes and electrical conduits",
+    "lighting": "Vertical white LED light strips evenly distributed along the curved walls",
+    "atmosphere": "Empty, clean, modern, slightly industrial and believable",
+    "background": "Realistic architectural depth with visible perspective and natural environmental imperfections"
+  },
+
+  "camera": {
+    "device": "iPhone rear camera",
+    "lens": "24mm equivalent, standard 1x lens",
+    "camera_operator": "A friend casually photographing her while walking",
+    "camera_height": "Natural chest or eye level",
+    "composition": "Slightly imperfect handheld framing",
+    "focus": "Natural smartphone autofocus",
+    "depth_of_field": "Realistic smartphone depth of field with a recognizable background",
+    "exposure": "Automatic smartphone exposure with subtle highlight clipping",
+    "white_balance": "Neutral indoor white balance",
+    "processing": "Subtle smartphone sharpening, realistic dynamic range and minimal digital noise"
+  },
+
+  "pose_variations": [
+    {
+      "shot": 1,
+      "description": "Full-body frontal photograph of her walking confidently toward the camera, maintaining direct eye contact, holding the handbag in her left hand and making a playful gesture with her right hand."
+    },
+    {
+      "shot": 2,
+      "description": "Full-body side profile captured mid-stride. She turns her head over her shoulder toward the camera with a playful smile while the handbag swings naturally."
+    },
+    {
+      "shot": 3,
+      "description": "She casually leans against the white wall between two vertical LED lights, ankles crossed, holding the handbag with both hands and looking slightly away from the camera."
+    },
+    {
+      "shot": 4,
+      "description": "Close candid portrait of her laughing naturally while adjusting a loose strand of hair with her right hand. Genuine eye movement, visible smile lines and spontaneous facial expression."
+    }
+  ],
+
+  "realism_requirements": {
+    "facial_consistency": "Maintain identical facial landmarks across every image",
+    "body_consistency": "Preserve the same anatomical proportions across every pose",
+    "fabric_physics": "Realistic stretching, compression, wrinkles and gravity",
+    "hair_physics": "Natural loose strands and subtle movement",
+    "lighting_physics": "Accurate contact shadows, realistic reflections and ambient light interaction",
+    "human_details": "Natural asymmetry, believable hand positioning and anatomically correct fingers",
+    "ugc_authenticity": "The photograph should feel like a spontaneous moment from a friend's camera roll, suitable for an organic Instagram post"
+  },
+
+  "negative_prompt": [
+    "identity drift",
+    "different facial features",
+    "inconsistent hairstyle",
+    "different outfit",
+    "changing body proportions",
+    "artificial beauty filters",
+    "plastic skin",
+    "waxy skin texture",
+    "excessive skin smoothing",
+    "unnatural facial symmetry",
+    "exaggerated anatomy",
+    "deformed hands",
+    "extra fingers",
+    "missing fingers",
+    "distorted feet",
+    "floating accessories",
+    "unnatural clothing folds",
+    "professional studio lighting",
+    "cinematic color grading",
+    "excessive background blur",
+    "artificial bokeh",
+    "overprocessed HDR",
+    "CGI",
+    "3D render",
+    "illustration",
+    "AI artifacts",
+    "text",
+    "watermarks",
+    "collage"
+  ],
+
+  "FINAL_INSTRUCTION": "Generate one photorealistic image using one of the specified pose variations. Use the same character reference for every generation. Only change the pose, facial expression, camera angle and framing. Preserve the character's identity, clothing, accessories, environment and overall visual aesthetic throughout the entire series."
+}
+```
+
+</details>
+
+By [@summertimeog](https://x.com/summertimeog) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1880.md) (CC-BY-4.0) · [Original post](https://x.com/summertimeog/status/2134261899084636365) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Freckled editorial portrait
 
@@ -1061,6 +1353,34 @@ Important: Maintain the original person's exact identity. No face alteration, no
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133982443141251157) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A second shadow
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dbfb2f533.jpg" alt="A second shadow" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform the uploaded photograph into a sophisticated conceptual editorial diptych poster in a vertical 3:4 aspect ratio. Divide the composition into two equal horizontal panels, each occupying exactly 50% of the canvas, seamlessly connected without borders, gaps, or dividing lines.
+Upper Panel — Reality
+Preserve the original uploaded photograph, maintaining the subject’s identity, natural proportions, environment, colors, lighting, shadows, and photographic authenticity. Apply subtle cinematic color grading, delicate film grain, and refined editorial composition. Keep this section entirely photographic, without typography or illustrations.
+Lower Panel — Hidden Identity
+Reimagine the original subject through a poetic, surreal visual metaphor that reveals its hidden personality, potential, dreams, power, or emotional depth.
+Recreate the subject as a sophisticated miniature editorial illustration, retaining its recognizable appearance and original pose. However, transform its shadow into something dramatically different, unexpected, and symbolically meaningful. The shadow should represent a more powerful, imaginative, majestic, or emotionally expressive version of the original subject.
+The transformed shadow must emerge naturally from the subject, maintaining believable directional lighting and visual continuity.
+Use a warm ivory textured paper background, delicate charcoal illustrations, muted natural colors inspired by the original photograph, subtle geometric shapes, fine architectural lines, understated botanical elements, and generous negative space.
+Add an elegant two-to-four-word conceptual title in thin, high-contrast luxury serif typography in the upper-left corner of the lower panel, accompanied by a small, widely spaced uppercase subtitle that complements the visual metaphor.
+Create a premium contemporary gallery aesthetic with poetic storytelling, minimalist art direction, subtle vintage print textures, and sophisticated visual symbolism.
+Avoid ordinary reflections, identical shadows, repetitive compositions, excessive decoration, cartoonish illustrations, overly saturated colors, watermarks, and unnecessary text.
+The lower panel must communicate a completely new conceptual meaning while remaining visually connected to the original photograph
+```
+
+</details>
+
+By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1847.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2134872087714013275) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Studio 2-Inch Professional ID Portrait With Formal Attire Swap
 
 <img src="../images/e1e5ecf718.webp" alt="Studio 2-Inch Professional ID Portrait With Formal Attire Swap" width="420">
@@ -1083,6 +1403,131 @@ Crop the head and create a 2-inch ID photo with:
 </details>
 
 By [songguoxiansen](https://x.com/songguoxiansen) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-two-inch-id-portrait-mask) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Surreal diptych · JSON
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b87bf2b2bd.jpg" alt="Surreal diptych · JSON" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "task": "Transform the uploaded photograph into an experimental surrealist diptych poster.",
+  "output": {
+    "format": "Single finished poster",
+    "aspect_ratio": "3:4",
+    "orientation": "Vertical",
+    "style": "Contemporary surrealist pop-art editorial illustration",
+    "quality": "Refined international photography exhibition aesthetic"
+  },
+  "composition": {
+    "layout": "Two-part vertical diptych",
+    "division": {
+      "direction": "Horizontal centerline",
+      "upper_section": "50%",
+      "lower_section": "50%"
+    },
+    "seam": "Seamless connection without borders, white lines, or visible transitions"
+  },
+  "upper_half": {
+    "treatment": "Preserve the original uploaded photograph faithfully.",
+    "preserve": [
+      "Original subject and identity",
+      "Background",
+      "Original colors",
+      "Natural proportions",
+      "Lighting and shadows",
+      "Photographic details"
+    ],
+    "allowed_adjustments": [
+      "Minor tonal corrections",
+      "Natural background extensions"
+    ],
+    "text": "No text"
+  },
+  "lower_half": {
+    "treatment": "Completely reinterpret the original subject as a bold surreal pop-art caricature.",
+    "artistic_direction": [
+      "Dramatically exaggerated distinctive features",
+      "Expressive asymmetrical shapes",
+      "Oversized details",
+      "Unexpected organic forms",
+      "Playful visual distortions",
+      "Elongated silhouettes",
+      "Unconventional anatomy",
+      "Striking facial expressions",
+      "Subtle visual resemblance to the original subject"
+    ],
+    "visual_style": {
+      "surfaces": "Smooth illustrated surfaces",
+      "contours": "Crisp graphic contours",
+      "shadows": "Bold graphic shadows",
+      "highlights": "Selective glossy highlights",
+      "color_palette": "Limited but vibrant colors inspired by the original photograph",
+      "background": "Clean single-color background strongly contrasting with the subject"
+    },
+    "composition": {
+      "arrangement": "Compact and visually striking",
+      "negative_space": "Generous",
+      "visual_identity": "Mischievous, experimental, and contemporary"
+    }
+  },
+  "typography": {
+    "title": {
+      "language": "English",
+      "word_count": "2-4 words",
+      "generation": "Create an original artistic title inspired by the photograph's atmosphere"
+    },
+    "subtitle": "Short complementary subtitle",
+    "microtext": "Small amount of editorial-style microtext",
+    "font_styles": [
+      "Elegant Didone-style serif",
+      "Modern sans-serif",
+      "Experimental Swiss-style typography"
+    ],
+    "layout": [
+      "Asymmetrical balance",
+      "Spatial rhythm",
+      "Visual tension",
+      "Sophisticated editorial hierarchy"
+    ]
+  },
+  "art_direction": {
+    "overall_feel": [
+      "Refined",
+      "Restrained",
+      "Highly artistic",
+      "Surreal",
+      "Experimental",
+      "Editorial",
+      "Exhibition-quality"
+    ],
+    "inspiration": "International contemporary photography exhibition poster"
+  },
+  "negative_prompt": [
+    "Photographic replication in the lower half",
+    "Realistic proportions",
+    "Ordinary cartoon filters",
+    "Complex backgrounds",
+    "Unnecessary objects",
+    "Fragmented geometry",
+    "Excessive textures",
+    "Decorative clutter",
+    "Borders",
+    "White dividing lines",
+    "Visible transitions",
+    "Unbalanced typography"
+  ],
+  "final_instruction": "Generate exactly one finished, cohesive diptych exhibition poster. Preserve the original photograph in the upper half and create a dramatically reimagined surreal pop-art caricature in the lower half. Ensure the typography, composition, colors, and artistic direction feel like one professionally designed international exhibition artwork."
+}
+```
+
+</details>
+
+By [@Noray1_](https://x.com/Noray1_) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1849.md) (CC-BY-4.0) · [Original post](https://x.com/Noray1_/status/2134704294842794417) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edit: product photo to sale banner
 
@@ -1119,6 +1564,23 @@ Replace the person's clothing in the input image with the target clothing shown 
 </details>
 
 By [skirano](https://x.com/skirano) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#character-clothing-outfit-swap-lock) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial · Noël
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b1c4a9592.jpg" alt="Fashion editorial · Noël" width="420">
+
+`8k`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Cinematic Christmas editorial portrait of a young woman with wavy brunette hair and natural freckles, warm golden fairy lights bokeh in the background, soft candlelight glow on her skin, cream knit sweater, gentle smile looking directly into the camera, hyperrealistic skin texture with visible pores, cozy luxury holiday magazine photography, shot on an 85mm lens, shallow depth of field, ultra detailed, 8K.
+```
+
+</details>
+
+By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1884.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2134587020307751248) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Click-to-Edit Character Vest Texture Swap
 
@@ -1208,6 +1670,37 @@ Use local object selection to isolate ONLY the mid-century lounge armchair cente
 </details>
 
 By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#velvet-armchair-living-room-local-restyle) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Costume swaps · Satin
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f688525298.jpg" alt="Costume swaps · Satin" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Outfit:
+A fitted long-sleeved blouse in high-gloss ivory satin with a petrol blue and gold floral print, a deep plunging V neckline and wide petrol blue lapels, with softly gathered shoulders. A long cream silk scarf tied loosely around her neck, the ends blowing in the breeze, with a gold crescent pendant hanging at the knot. High-waisted fitted leggings in high-gloss patent petrol blue, with a wide petrol blue belt and a large round gold buckle, and cream gathered cuffs at the wrists of the blouse. Glossy petrol blue patent pointed pumps.
+```
+
+</details>
+
+By [@MarioSchijf](https://x.com/MarioSchijf) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1902.md) (CC-BY-4.0) · [Original post](https://x.com/MarioSchijf/status/2135128173058597164) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial · Agbada
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb703b5a91.jpg" alt="Fashion editorial · Agbada" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic portrait of a Nigerian man in an indigo-blue agbada with gold embroidery, standing in a sunlit sandstone archway courtyard, golden-hour light, shallow depth of field, 3:4, no text, no jewellery, no wrist accessories
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1901.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2135361520381108561) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### The Brand Envelope: Wrap Any Product Photo in a Locked Brand World
 

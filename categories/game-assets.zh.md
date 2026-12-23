@@ -255,6 +255,23 @@ BOTTOM ROW: three large separate item icons evenly spaced on green, no frames, h
 
 作者 [@ulgerang](https://github.com/ulgerang) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1433.md) (CC-BY-4.0) · [原帖](https://github.com/Eulji-Lab/ui-material-forge) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Face layers
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e1d5aa00a.jpg" alt="Face layers" width="420">
+
+`图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+パーツの位置はそのまま、隠れていたところだけ描き足して
+```
+
+</details>
+
+作者 [@FushimiAiko](https://x.com/FushimiAiko) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1746.md) (CC-BY-4.0) · [原帖](https://x.com/FushimiAiko/status/2135216256030777684) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Three cat sprites guide a story cover
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg" alt="Three cat sprites guide a story cover" width="420">

@@ -4,6 +4,192 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Poster design · Photo × Illustration
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078ae9a481.jpg" alt="Poster design · Photo × Illustration" width="420">
+
+`hex-lock` `multi-ref` `svg` `text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "project": "Premium Editorial Photo-to-Illustration Comparison Poster",
+  "reference_image": "<<<image_1>>>",
+  "aspect_ratio": "3:4",
+  "orientation": "vertical",
+  "quality": "ultra-high resolution, premium editorial finish",
+  "composition": {
+    "layout": "two equal horizontal panels",
+    "top_panel": "50%",
+    "bottom_panel": "50%",
+    "alignment": "precise horizontal centerline",
+    "full_bleed": true,
+    "seamless_join": true,
+    "borders": false,
+    "dividers": false,
+    "text": false,
+    "labels": false
+  },
+  "top_half": {
+    "type": "original photograph",
+    "instruction": "Use the uploaded photograph exactly as provided, preserving its authenticity and original photographic quality.",
+    "preserve": [
+      "Subject identities",
+      "Facial features",
+      "Natural expressions",
+      "Hairstyles",
+      "Clothing",
+      "Accessories",
+      "Body proportions",
+      "Original poses",
+      "Important objects",
+      "Background environment",
+      "Natural colors",
+      "Lighting and shadows",
+      "Original atmosphere"
+    ],
+    "allowed_adjustments": [
+      "Minimal cropping to fit the composition"
+    ],
+    "identity_lock": "strict",
+    "reconstruction": false,
+    "stylization": false,
+    "beautification": false,
+    "color_modification": false
+  },
+  "bottom_half": {
+    "type": "minimalist hand-drawn screen-print illustration",
+    "instruction": "Reinterpret the exact same scene as a playful, expressive, handcrafted black-ink editorial illustration while preserving its visual story and recognizable characteristics.",
+    "art_direction": {
+      "style": [
+        "Naive hand-drawn illustration",
+        "Minimalist editorial cartoon",
+        "Bold black-ink drawing",
+        "Playful screen-print aesthetic",
+        "Contemporary handmade illustration",
+        "Organic imperfect linework"
+      ],
+      "mood": "warm, charming, spontaneous, humorous and expressive",
+      "dimensionality": "strictly flat 2D"
+    },
+    "color_palette": {
+      "maximum_colors": 2,
+      "background": "#FFFFFF",
+      "outlines": "#080807",
+      "solid_shapes": "#080807",
+      "additional_colors": false,
+      "gradients": false,
+      "gray_tones": false,
+      "shading": false,
+      "shadows": false
+    },
+    "linework": {
+      "stroke_type": "broad black marker and dry brush strokes",
+      "stroke_weight": "bold, thick and naturally inconsistent",
+      "contours": "organic, irregular and slightly exaggerated",
+      "hand_drawn_wobble": true,
+      "pressure_variation": true,
+      "natural_imperfections": true,
+      "smooth_vector_lines": false,
+      "thin_outlines": false,
+      "mechanical_precision": false
+    },
+    "character_design": {
+      "heads": "rounded, oversized and slightly irregular",
+      "eyes": "minimal expressive black dots or simple curved strokes",
+      "nose": "small simplified organic marks",
+      "mouth": "playful expressive curved lines",
+      "facial_features": "minimal, charming and intentionally simplified",
+      "hands": "rounded mitten-shaped hands",
+      "limbs": "chunky, simplified and softly curved",
+      "body_proportions": "playfully exaggerated with coherent anatomy",
+      "hair": "bold recognizable silhouettes with minimal internal details",
+      "clothing": "simplified graphic shapes with recognizable silhouettes",
+      "accessories": "retain distinctive glasses, hats, jewelry and other identifying features",
+      "animals": "apply the same playful simplification, chunky proportions and expressive features",
+      "recognizability": "maintain distinctive visual characteristics of every original subject"
+    },
+    "scene_reconstruction": {
+      "preserve_original_story": true,
+      "preserve_subject_count": true,
+      "preserve_relative_positions": true,
+      "preserve_poses": true,
+      "preserve_interactions": true,
+      "preserve_important_objects": true,
+      "preserve_camera_angle": true,
+      "background_detail_removal": "70-90%",
+      "background": "pure uninterrupted white",
+      "negative_space": "generous and carefully balanced",
+      "silhouettes": "bold, compact and instantly recognizable",
+      "visual_complexity": "minimal"
+    },
+    "texture_and_patterns": {
+      "pattern": "small, dense, irregular hand-drawn black dots",
+      "application": "one suitable garment or textile area only",
+      "maximum_patterned_areas": 1,
+      "distribution": "organic and naturally uneven",
+      "additional_decoration": false
+    }
+  },
+  "negative_prompt": [
+    "Photorealistic lower panel",
+    "Realistic facial rendering",
+    "Photographic textures in illustration",
+    "Simple photo filter",
+    "Automatic image tracing",
+    "Thin delicate outlines",
+    "Smooth vector graphics",
+    "Corporate icon aesthetics",
+    "Mechanical symmetry",
+    "Perfect geometric shapes",
+    "3D rendering",
+    "Gradients",
+    "Gray tones",
+    "Realistic shading",
+    "Cast shadows",
+    "Additional colors",
+    "Excessive background details",
+    "Overly detailed facial features",
+    "Excessive patterns",
+    "Malformed anatomy",
+    "Extra fingers",
+    "Detached hands",
+    "Extra limbs",
+    "Duplicated subjects",
+    "Unrelated characters",
+    "Unrelated objects",
+    "Changed activities",
+    "Altered original photograph",
+    "Unequal panel sizes",
+    "Borders",
+    "Decorative frames",
+    "Dividing lines",
+    "Additional panels",
+    "Typography",
+    "Letters",
+    "Numbers",
+    "Logos",
+    "Signatures",
+    "Watermarks"
+  ],
+  "final_output": {
+    "visual_concept": "One photograph, two visual interpretations",
+    "upper_panel": "Authentic untouched original photograph",
+    "lower_panel": "Expressive minimalist black-ink cartoon interpretation on pure white",
+    "visual_consistency": "Both panels must communicate the exact same moment, relationships and visual story.",
+    "transformation_strength": "high for illustration style, strict preservation of scene identity",
+    "panel_ratio": "exactly 50:50",
+    "finish": "premium, sophisticated, playful, handcrafted and gallery-worthy editorial poster"
+  }
+}
+```
+
+</details>
+
+By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1846.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2135270349008974007) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### WPA Vintage National Park Screenprint Landscape Poster
 
 <img src="../images/fa73d5fa5e.webp" alt="WPA Vintage National Park Screenprint Landscape Poster" width="420">
@@ -216,6 +402,23 @@ Black-and-white architectural macro photograph of concert grand piano wound copp
 
 By [Robert Cavlovic (Unsplash)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-8k-grand-piano-macro) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Poster design · Freedom
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d83b0f9011.jpg" alt="Poster design · Freedom" width="420">
+
+`mask` `text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A high-quality digital graphic featuring the word FREEDOM in large, bold, sans-serif capital letters. The letters act as a frame or mask, with a detailed portrait of a young man with curly dark hair and a hopeful expression looking upward visible inside the text. Inside the letters behind him is a bright blue sky with soft white clouds and small birds flying. The entire text is set against a solid deep teal background. The letters have a subtle drop shadow creating a 3D effect. Typography poster, double exposure text masking effect, warm sunlight on his face, ultra detailed, editorial poster design, vertical 4:5 format.
+```
+
+</details>
+
+By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1870.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2134167223115960450) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock
 
 <img src="../images/935b98289d.webp" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="420">
@@ -329,6 +532,140 @@ By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Ban
 </details>
 
 By [@SerhiyTo](https://github.com/SerhiyTo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1307.md) (CC-BY-4.0) · [Original post](https://github.com/SerhiyTo/genai-lab) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Poster design · Elan
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565e8d9e24.jpg" alt="Poster design · Elan" width="420">
+
+`8k` `layers`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A high-fashion magazine cover for ELAN, featuring an elegant woman with sleek black hair in a low bun, wearing an emerald green tailored blazer with gold buttons and layered gold necklaces. The background is a solid deep emerald green with the text GOLDEN HOUR in large bold gold serif font. A torn-paper collage effect in the middle reveals a close-up of her eyes and partial face. The masthead ELAN is at the top in white serif letters, small cover lines on the sides, a barcode at the bottom corner. Studio lighting, 8k, ultra-detailed, editorial photography, vertical 4:5 format.
+```
+
+</details>
+
+By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1869.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2134216197520683023) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Rain poster · Let It Rain
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14497990d2.jpg" alt="Rain poster · Let It Rain" width="420">
+
+`hex-lock` `text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+{
+  "title": "LET IT RAIN",
+  "aspect_ratio": "3:4",
+  "orientation": "Vertical",
+  "style": [
+    "Surreal conceptual photography",
+    "Bold European cultural poster design",
+    "Swiss typography",
+    "Vintage French advertising aesthetics",
+    "Mid-century editorial photography"
+  ],
+  "concept": {
+    "theme": "A sophisticated optical illusion with a humorous second meaning",
+    "first_impression": "Seven open red umbrellas scattered across a mustard-yellow surface",
+    "hidden_meaning": "Seven female dancers wearing sculptural umbrella-shaped dresses"
+  },
+  "subjects": {
+    "count": 7,
+    "description": "Adult female dancers captured in dynamic movement",
+    "costume": {
+      "dress": "Enormous circular, gently pleated scarlet-red dresses",
+      "details": "Thin radial seams, realistic fabric tension and sculptural silhouettes",
+      "headwear": "Tiny raised central hats resembling umbrella tips",
+      "stockings": "Black stockings",
+      "footwear": "Polished black dance heels"
+    },
+    "visible_details": [
+      "Exposed arms",
+      "Outstretched legs",
+      "Occasional glimpses of faces",
+      "Natural hand gestures",
+      "Flowing fabric"
+    ]
+  },
+  "environment": {
+    "background": "Highly saturated monochromatic mustard-yellow floor",
+    "props": "Several oversized elongated glossy cobalt-blue raindrop-shaped objects scattered across the floor",
+    "atmosphere": "Playful, sophisticated, whimsical and visually unexpected"
+  },
+  "composition": {
+    "camera_angle": "Perfectly overhead, 90-degree bird's-eye view",
+    "movement": "Dancers rushing in different directions through an invisible rainstorm",
+    "arrangement": [
+      "Dramatic diagonal movement",
+      "Overlapping circular silhouettes",
+      "Asymmetrical edge cropping",
+      "Balanced negative space",
+      "Deliberately irregular spacing"
+    ]
+  },
+  "lighting": {
+    "type": "Strong directional studio lighting",
+    "shadows": "Long, sharply defined burnt-orange shadows",
+    "highlights": "Glossy reflections on raindrops and subtle fabric highlights"
+  },
+  "color_palette": {
+    "scarlet_red": "#E32119",
+    "mustard_yellow": "#F2BC24",
+    "cobalt_blue": "#1648D8",
+    "burnt_orange": "#B85016",
+    "deep_black": "#101010"
+  },
+  "typography": {
+    "style": "Oversized condensed Swiss sans-serif",
+    "color": "Deep black",
+    "layout": "Diagonal typography flowing through negative space, echoing the direction of falling rain",
+    "hierarchy": {
+      "headline": "LET IT RAIN",
+      "subheadline": "An Unexpected Forecast",
+      "editorial_text": "A little rain never stopped the dance."
+    },
+    "requirements": [
+      "Precise spelling",
+      "Bold editorial hierarchy",
+      "Seamless integration with the composition",
+      "Clean and highly legible letterforms"
+    ]
+  },
+  "finishing": [
+    "Photorealistic materials",
+    "Subtle analog film grain",
+    "Tactile vintage paper texture",
+    "Slightly imperfect ink registration",
+    "Rich saturated colors",
+    "Premium art direction"
+  ],
+  "negative_prompt": [
+    "Actual umbrellas",
+    "Literal rainfall",
+    "Cartoon illustration",
+    "Plastic-looking fabric",
+    "Excessive CGI",
+    "Distorted anatomy",
+    "Extra limbs",
+    "Incorrect spelling",
+    "Cluttered composition",
+    "Watermarks",
+    "Brand logos",
+    "Borders"
+  ]
+}
+```
+
+</details>
+
+By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1845.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2135410392419451222) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Neon courier
 
@@ -460,6 +797,38 @@ Create an image at 31.7784° N, 35.2298° E, April 3, 33 AD, 3:00 PM
 </details>
 
 By [@xerias_x](https://x.com/xerias_x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-748.md) (CC-BY-4.0) · [Original post](https://x.com/xerias_x/status/2131425903645478996) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Surreal diptych · 2
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85234a5c20.jpg" alt="Surreal diptych · 2" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform the uploaded photograph into a diptych poster (a two-part composition) using an experimental photographic approach in a vertical 3:4 aspect ratio.
+
+Divide the image into equal upper and lower halves along a horizontal centerline, with each half occupying 50% of the total. Join the upper and lower sections seamlessly, without any white lines, borders, or transitions.
+
+The upper half retains the original photograph as it is, faithfully preserving the subject, background, colors, proportions, and natural light and shadows. Only minor tonal adjustments and natural extensions of the background are permitted, and no text is added.
+
+The lower half completely reimagines the original subject as a bold, surreal pop-art caricature. Transform its most distinctive features into dramatically exaggerated proportions, expressive asymmetrical shapes, oversized details, and unexpected organic forms. Introduce playful visual distortions, elongated silhouettes, unconventional anatomy, and striking facial expressions while retaining subtle visual cues from the original subject.
+Use smooth illustrated surfaces, crisp contours, graphic shadows, selective glossy highlights, and a limited yet vibrant color palette inspired by the original photograph. Replace the original environment with a clean, single-color background that strongly contrasts with the subject.
+Keep the composition compact, visually striking, and surrounded by generous negative space. The result should feel like a contemporary surrealist editorial illustration with a mischievous personality and a strong artistic identity.
+Avoid photographic replication, realistic proportions, ordinary cartoon filters, complex backgrounds, unnecessary objects, fragmented geometry, excessive textures, and decorative clutter.
+
+Generate an English art title of 2–4 words to suit the photograph’s atmosphere, combining it with a short subtitle and a small amount of editorial-style microtext. Blend Didone-style serif type, modern sans-serif type, and experimental Swiss-style typography, emphasizing asymmetrical balance, spatial rhythm, and visual tension.
+
+Finish the entire piece as a refined, restrained, and highly artistic poster for an international photography exhibition.
+
+Output only one finished work.
+```
+
+</details>
+
+By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1848.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2134581137745850610) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Rebuild a bottle ad
 
@@ -851,6 +1220,21 @@ Wide landscape photograph for a travel magazine spread. Jagged limestone peaks r
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#alpine-meadow-sunrise) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Poster design · Santa
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8315c0c6.jpg" alt="Poster design · Santa" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Santa Claus speeding down a snowy, pine tree-lined road at night in a wildly exaggerated vintage rat rod, in the style of Ed "Big Daddy" Roth. Santa has bulging bloodshot eyes, a huge toothy grin, a wild flowing white beard and a floppy red Santa hat blowing in the wind. He grips an oversized steering wheel while driving a chopped red and black 1930s hot rod with a massive exposed chrome engine, enormous rear tires and exaggerated exhaust pipes shooting flames. A sack of Christmas presents is strapped to the back. Snow sprays from the spinning tires as the car races beneath a moonlit midnight-blue sky. Classic 1960s underground hot rod cartoon art, Rat Fink aesthetic, bold black ink outlines, exaggerated proportions, grotesque cartoon humor, saturated colors, vintage airbrushed shading and dynamic speed lines. Dramatic low-angle three-quarter front view, with Santa and the rat rod dominating the composition. Simple snowy forest background, rebellious Christmas energy.
+```
+
+</details>
+
+By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1854.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2135450304921420109) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Social cover hierarchy
 

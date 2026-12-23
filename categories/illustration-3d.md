@@ -4,6 +4,23 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Studio portrait · 3D
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/724cf13f2a.jpg" alt="Studio portrait · 3D" width="420">
+
+`layers`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Google Gemini - A cinematic studio portrait of a woman seated at a textured stone table against a muted warm gray background. She wears a dark brown satin blouse, subtle evening makeup, and softly layered shoulder-length hair. In front of her is a glass of cold brew coffee with ice and a metal straw. Placed beside it is a glossy 3D chibi figurine of the same woman, with a big rounded head, expressive eyes, soft blush cheeks, and simplified facial features, holding a miniature cold brew glass. The chibi has a high-quality collectible toy look with gentle reflections. Intimate evening café vibe, moody soft lighting, shallow depth of field, realistic human combined with stylized 3D character, cinematic and cozy, 1: 1 aspect ratio.
+```
+
+</details>
+
+By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1872.md) (CC-BY-4.0) · [Original post](https://x.com/aniyaintel/status/2135256888468250701) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Phoenix from text alone
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg" alt="Phoenix from text alone" width="420">
@@ -20,6 +37,29 @@ Tightly cropped 9:16 3D volumetric particle art of an ascending mythical phoenix
 </details>
 
 By [@chinagt1](https://x.com/chinagt1) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1547.md) (CC-BY-4.0) · [Original post](https://x.com/chinagt1/status/2133551098048975021) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four-panel layout
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10b577696b.jpg" alt="Four-panel layout" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+2x2 grid, 16:9, do this for fictional influencers: hook  = ΔHUE(outfit, wall)·0.40
+     + skin_frac²·0.30
+     + neg_space(bottom 0.15H, flat)·0.20     // caption zone
+     + [eye_line == 0.38H]·0.10                // upper-third rule
+∇hook = 0 → RENDER argmax
+// daring dial: skin_frac term is quadratic — coefficient you set literally
+// rewards skin area. Complementary ΔHUE (fuchsia vs concrete wall) does the rest
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1857.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2134615547296043499) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Vintage holiday card
 
@@ -157,6 +197,21 @@ CRITICAL technical requirements for PBR relighting albedo texture:
 
 By [@vipi-n](https://github.com/vipi-n) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md) (CC-BY-4.0) · [Original post](https://github.com/vipi-n/pbr-relight-studio) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fox illustration · Magnific
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964caa619f.jpg" alt="Fox illustration · Magnific" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A small fox stands poised on a moss-covered fallen log in a quiet forest clearing. Framed at the fox’s eye level in a gentle medium shot, with softly blurred ferns and trees behind it, dappled sunlight filters through the canopy and lays warm patches of gold across the moss and russet fur; render as handcrafted claymation in a stop-motion storybook style, with tactile sculpted-clay textures, subtle fingerprints, charming miniature-set details, delicate natural greens, warm highlights, and a playful, tender, heartwarming mood.
+```
+
+</details>
+
+By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1853.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2134725527235694700) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Isometric balcony
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg" alt="Isometric balcony" width="420">
@@ -281,6 +336,21 @@ A black and white coloring page featuring a grid-like composition of various rec
 
 By [@heathergreen](https://x.com/heathergreen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1150.md) (CC-BY-4.0) · [Original post](https://x.com/heathergreen/status/2132566300190703789) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Miniature landmarks
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7bc8503f0.jpg" alt="Miniature landmarks" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A miniature isometric architectural diorama of [LANDMARK NAME], accurately reflecting its real-world structure and proportions, placed on a small floating base with subtle surrounding buildings and landscape elements inspired by [CITY / COUNTRY]. Realistic materials and natural textures, physically accurate stone, concrete, metal, and glass surfaces. True-to-life color palette based on the actual landmark, muted and realistic tones. Off-white studio background with soft, natural lighting, gentle shadows, and clean composition. High-detail, realistic yet refined 3D render, premium architectural model aesthetic, no people, no text.
+```
+
+</details>
+
+By [@egeberkina](https://x.com/egeberkina) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [Original post](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Anime seaside bike ride
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
@@ -325,6 +395,21 @@ Cute toy-like 3D render of a chubby little camper van with exaggerated rounded p
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#toy-camper-van-3d) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Costume swaps · Python
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2bab50a3.gif" alt="Costume swaps · Python" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+This is one mannequin seen from the front, the side and the back. Dress it in the same outfit in all three views: a loose T-shirt with a small print on the chest, wide trousers with a belt, ankle socks. Flat anime colours only: one flat colour for each part, and thin even dark lines for seams, pockets and edges. No shading, no gradients, no folds, no texture. Keep the picture's size, the white ground and the three figures exactly where they are, and leave the head, the hands and all bare skin grey.
+```
+
+</details>
+
+By [@AlpaguYavuz](https://x.com/AlpaguYavuz) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1816.md) (CC-BY-4.0) · [Original post](https://x.com/AlpaguYavuz/status/2134071117996503518) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Miniature winter train station diorama
 

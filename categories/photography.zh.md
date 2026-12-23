@@ -1205,6 +1205,385 @@
 
 作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1321.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132873805928259841) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Portrait · Grok × GPT
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59d0bc2065.jpg" alt="Portrait · Grok × GPT" width="420">
+
+`HEX 锁色` `图层` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+"outfit": {
+"type": "romantic vintage-inspired floral mini dress with a fitted corset-style bodice and layered chiffon skirt",
+"style": "romantic cottagecore, delicate feminine summer fashion",
+"color_palette": {
+"base": "soft warm ivory white",
+"base_hex": "#F3EEE7",
+"floral_pattern": "muted powder blue roses with delicate faded sage-gray leaves",
+"floral_hex": "#9DAFC3",
+"ribbons": "soft pastel dusty blue",
+"ribbon_hex": "#B5C4D4"
+},
+"bodice": {
+"structure": "fitted corset-inspired bodice with delicate vertical tailoring seams",
+"neckline": "soft sweetheart neckline with delicate ivory ruffled lace trim",
+"upper_section": "subtly gathered floral fabric with fine natural pleats",
+"center_detail": "small delicate ivory string bow tied at the center of the neckline with two thin hanging ends",
+"waist": "naturally fitted waist with elegant vertical panel construction",
+"lining": "fully lined opaque ivory fabric"
+},
+"shoulder_straps": {
+"type": "wide soft translucent chiffon ribbons",
+"color": "pastel powder blue",
+"design": "two individually tied romantic bows resting on top of both shoulders",
+"ribbon_tails": "long flowing ribbon ends falling naturally along the outer upper arms",
+"texture": "lightweight semi-transparent chiffon with delicate folded edges",
+"visibility": "both shoulder bows clearly visible and naturally positioned"
+},
+"skirt": {
+"length": "above-knee mini dress",
+"silhouette": "soft voluminous A-line silhouette",
+"construction": "three overlapping asymmetrical tiers of lightweight floral chiffon",
+"details": "cascading waterfall ruffles with delicate rolled hems",
+"movement": "natural lightweight fabric draping over her bent knees while seated",
+"lining": "opaque matching ivory underskirt",
+"physics": "realistic fabric compression, overlapping folds and gravity-driven draping"
+},
+"floral_print": {
+"pattern": "small scattered vintage powder blue rose bouquets",
+"leaves": "fine muted gray-green botanical stems and leaves",
+"density": "delicate evenly distributed floral clusters with generous ivory negative space",
+"appearance": "soft faded watercolor botanical print"
+},
+"material": {
+"primary": "lightweight floral chiffon",
+"secondary": "soft opaque cotton lining",
+"details": [
+"fine visible fabric weave",
+"delicate stitching",
+"natural fabric wrinkles",
+"realistic ribbon translucency",
+"soft flash reflections",
+"subtle shadows between ruffle layers"
+]
+}
+},
+"accessories": {
+"earrings": "small polished silver hoop earrings",
+"necklace": "delicate thin gold chain with tiny spaced freshwater pearls and a single small dangling pearl pendant",
+"glasses": "none"
+},
+"composition_adjustment": {
+"pose": "sitting casually on the carpeted floor against an empty dark charcoal sofa with both knees bent",
+"hair_placement": "long dark brown hair falling naturally behind the shoulders while leaving both pastel blue bows visible, with loose strands framing the face",
+"framing": "include the face, shoulder bows, fitted floral bodice and part of the layered skirt",
+"lighting": "direct nighttime smartphone flash illuminating the ivory dress and creating realistic shadows between the chiffon layers"
+},
+"negative_prompt": [
+"white T-shirt",
+"black top",
+"strapless dress",
+"missing shoulder bows",
+"oversized ribbons",
+"large floral patterns",
+"bright saturated blue",
+"wedding dress",
+"ball gown",
+"transparent bodice",
+"latex fabric",
+"plastic fabric",
+"artificially narrow waist",
+"unnatural body proportions",
+"mannequin",
+"gaming controller",
+"joystick",
+"objects on sofa"
+],
+"final_instruction": "Preserve the playful scrunched-nose pout, slightly narrowed hazel eyes, subtly drawn-in eyebrows, glossy dusty rose lips, natural freckles and authentic unretouched skin texture. The woman is wearing an ivory floral chiffon mini dress with pastel blue shoulder bows, a fitted romantic bodice and cascading layered ruffles. Preserve the spontaneous nighttime iPhone flash selfie aesthetic, seated pose and completely empty dark sofa."
+}
+```
+
+</details>
+
+作者 [@SophieNavarrett](https://x.com/SophieNavarrett) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1840.md) (CC-BY-4.0) · [原帖](https://x.com/SophieNavarrett/status/2135465145807605902) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 阳光下的草地自拍
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg" alt="阳光下的草地自拍" width="420">
+
+`8K` `HEX 锁色` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "image_type": "ultra-realistic candid smartphone selfie",
+  "subject": {
+    "gender": "female",
+    "age": "young adult, approximately 23 years old",
+    "appearance": "natural Mediterranean-looking beauty",
+    "face": {
+      "shape": "soft oval face with subtly tapered jawline",
+      "proportions": "balanced facial proportions, moderately wide cheekbones, delicate lower face",
+      "forehead": "medium-height forehead partially covered by loose hair strands",
+      "cheeks": "soft, naturally rounded cheeks with subtle cheekbone definition",
+      "chin": "small, softly rounded chin",
+      "jawline": "delicate, feminine and naturally defined",
+      "nose": {
+        "shape": "small straight nose with a softly rounded tip",
+        "bridge": "slender and naturally straight",
+        "nostrils": "small and subtle"
+      },
+      "eyes": {
+        "color": "deep warm brown",
+        "shape": "large almond-shaped eyes with softly rounded contours",
+        "size": "naturally large and expressive",
+        "spacing": "balanced natural eye spacing",
+        "eyelashes": "dark, naturally long and individually visible",
+        "eyeliner": "very subtle dark eyeliner along the upper lash line",
+        "gaze": "looking directly toward the elevated smartphone camera",
+        "expression": "calm, slightly serious and naturally confident"
+      },
+      "eyebrows": {
+        "color": "dark brown",
+        "shape": "natural soft arch",
+        "thickness": "medium",
+        "texture": "individual eyebrow hairs, not heavily styled"
+      },
+      "lips": {
+        "shape": "naturally full lips with a softly defined cupid's bow",
+        "upper_lip": "medium fullness",
+        "lower_lip": "slightly fuller than upper lip",
+        "color": "muted warm dusty rose with subtle brown undertones",
+        "finish": "natural satin finish",
+        "expression": "closed relaxed lips without smiling or exaggerated pouting"
+      },
+      "skin": {
+        "tone": "warm light-medium olive complexion with golden undertones",
+        "texture": "authentic human skin with visible fine pores and subtle imperfections",
+        "cheek_color": "natural warm pink blush",
+        "details": "subtle freckles, tiny natural skin marks and realistic tonal variations",
+        "finish": "natural sunlit skin, neither excessively glossy nor matte",
+        "makeup": "minimal natural makeup"
+      }
+    },
+    "hair": {
+      "color": "very dark chocolate brown, almost black",
+      "length": "medium-long, extending slightly below the shoulders",
+      "texture": "naturally straight with subtle soft bends",
+      "density": "medium to thick",
+      "parting": "slightly off-center part",
+      "styling": "loose, unstyled and naturally wind-swept",
+      "front_strands": "several long dark strands falling diagonally across the forehead, one eye, nose bridge and cheek",
+      "highlights": "subtle warm brown reflections caused by direct sunlight",
+      "details": "fine individual strands, natural flyaways and realistic hair texture"
+    },
+    "body": {
+      "build": "slender feminine physique with natural soft curves",
+      "shoulders": "slender, relaxed and gently rounded shoulders",
+      "collarbones": "naturally visible collarbones",
+      "waist": "slim natural waist",
+      "proportions": "realistic adult human anatomy with natural proportions",
+      "skin_tone": "warm golden olive with subtle sun-kissed variation",
+      "skin_details": "small natural freckles and tiny moles on shoulders and arms"
+    },
+    "accessories": {
+      "earrings": "small delicate dangling gold earrings",
+      "necklace": "none",
+      "additional_accessories": "none"
+    }
+  },
+  "outfit": {
+    "type": "leopard-print string bikini",
+    "top": {
+      "style": "classic triangular halter bikini top",
+      "base_color": "warm cream and light beige",
+      "pattern": "irregular black and dark brown leopard rosettes with caramel-colored centers",
+      "straps": "very thin matching leopard-print strings",
+      "fabric": "matte lightweight swimwear fabric",
+      "details": "thin decorative strings wrapping naturally around the midriff"
+    },
+    "bottom": {
+      "style": "matching leopard-print bikini bottom",
+      "visibility": "partially visible near the lower-right edge of the photograph",
+      "pattern": "identical cream, brown and black leopard print"
+    }
+  },
+  "pose": {
+    "position": "standing outdoors on uneven grassy ground",
+    "camera_arm": "one arm extended diagonally toward the camera, occupying the right side of the image and continuing beyond the frame",
+    "other_arm": "held naturally behind the body",
+    "shoulders": "slightly rotated relative to the camera",
+    "torso": "subtly angled rather than directly frontal",
+    "head": "slightly tilted and turned toward the camera",
+    "chin": "gently lowered",
+    "expression": "neutral, relaxed, subtly confident",
+    "overall_feeling": "spontaneous personal summer selfie rather than a professional modeling pose"
+  },
+  "composition": {
+    "aspect_ratio": "735:593",
+    "orientation": "horizontal landscape",
+    "framing": "close-up high-angle selfie showing the head, shoulders, upper torso and partial waist",
+    "camera_position": "held above the subject's eye level at approximately arm's length",
+    "camera_angle": "approximately 40 degrees downward",
+    "subject_position": "face positioned in the upper central area, torso occupying the lower central area",
+    "face_center": {
+      "x_percent": 54,
+      "y_percent": 27
+    },
+    "head_crop": "top of the hair slightly cropped by the upper image boundary",
+    "extended_arm": "runs diagonally from the right shoulder toward the lower-right edge",
+    "lower_crop": "image ends around the waist and upper hips",
+    "perspective": "natural smartphone wide-angle perspective, making the face appear slightly closer and larger than the torso",
+    "symmetry": "naturally asymmetrical composition",
+    "depth_of_field": "deep focus with clearly recognizable background vegetation"
+  },
+  "environment": {
+    "location": "quiet Mediterranean countryside during summer",
+    "background": {
+      "vegetation": "dense wild green grass, small leafy shrubs and uneven natural vegetation",
+      "ground": "mixture of green grass, dry yellowish grass and exposed brown soil",
+      "left_side": "dense sunlit green shrubs with a small patch of dry earth near the lower-left corner",
+      "right_side": "long uneven grass with mixed green and yellow tones",
+      "upper_area": "dense natural vegetation filling the entire background",
+      "shadow": "elongated dark human-shaped shadow falling diagonally across the grass on the upper-right side"
+    },
+    "weather": "clear sunny summer day",
+    "sky_visibility": "no visible sky",
+    "buildings": "none",
+    "other_people": "none",
+    "artificial_objects": "none"
+  },
+  "lighting": {
+    "type": "direct natural sunlight",
+    "time_of_day": "late afternoon",
+    "direction": "from the upper-left side of the photograph",
+    "temperature": "warm daylight, approximately 5400K",
+    "intensity": "strong direct sunlight with natural contrast",
+    "face_lighting": "warm highlights across the cheeks, nose and forehead with irregular soft shadows created by loose hair strands",
+    "body_lighting": "bright golden highlights across the shoulders, collarbones and extended arm",
+    "shadows": "natural moderately hard-edged outdoor shadows",
+    "highlights": "bright but not excessively overexposed",
+    "ambient_light": "subtle green reflected light from surrounding vegetation",
+    "artificial_lighting": "none",
+    "flash": false
+  },
+  "color_palette": {
+    "skin_highlights": "#E9B78E",
+    "skin_midtones": "#C58E6D",
+    "skin_shadows": "#A16F56",
+    "lips": "#A66D60",
+    "hair": "#29201D",
+    "hair_highlights": "#594438",
+    "vegetation_highlights": "#8B9A4D",
+    "vegetation_midtones": "#64743C",
+    "vegetation_shadows": "#37452C",
+    "dry_grass": "#A19A6A",
+    "bikini_base": "#D8C6A7",
+    "bikini_pattern": "#382820",
+    "overall_grading": "warm natural skin tones contrasted with slightly muted earthy greens"
+  },
+  "camera": {
+    "device": "consumer smartphone front-facing camera",
+    "lens_equivalent": "24mm wide-angle",
+    "aperture_simulation": "f/2.2",
+    "iso_simulation": 50,
+    "shutter_speed_simulation": "1/800s",
+    "focus": "sharp focus on the face with naturally detailed surroundings",
+    "distortion": "subtle realistic wide-angle perspective distortion",
+    "dynamic_range": "ordinary smartphone dynamic range",
+    "white_balance": "slightly warm automatic daylight white balance",
+    "exposure": "slightly bright natural daylight exposure",
+    "portrait_mode": false,
+    "artificial_background_blur": false
+  },
+  "image_quality": {
+    "resolution": {
+      "width": 735,
+      "height": 593
+    },
+    "realism": "indistinguishable from an authentic casual smartphone photograph",
+    "sharpness": "moderate natural digital sharpness",
+    "grain": "very subtle digital sensor noise",
+    "compression": "slight social-media JPEG compression",
+    "texture": "realistic fine detail without excessive microcontrast",
+    "skin_processing": "minimal automatic smartphone processing",
+    "retouching": "none",
+    "hdr": "subtle standard smartphone HDR",
+    "saturation": "natural, moderately warm and slightly muted",
+    "contrast": "medium-high natural sunlight contrast",
+    "aesthetic": "authentic early-2020s Instagram summer selfie",
+    "professional_quality": false,
+    "cinematic_processing": false
+  },
+  "generation_priorities": [
+    "Preserve the exact described facial geometry and natural proportions",
+    "Maintain the elevated downward-facing smartphone selfie perspective",
+    "Reproduce the dark hair strands crossing the face",
+    "Keep the neutral closed-mouth expression and direct eye contact",
+    "Maintain the warm olive skin tone and natural skin texture",
+    "Reproduce the cream and dark brown leopard-print bikini",
+    "Preserve the extended arm composition on the right side",
+    "Fill the entire background with realistic wild countryside vegetation",
+    "Match the warm directional sunlight and natural shadows",
+    "Prioritize authentic amateur photography over polished editorial aesthetics"
+  ],
+  "negative_prompt": [
+    "artificial intelligence appearance",
+    "CGI",
+    "3D rendering",
+    "illustration",
+    "anime",
+    "plastic skin",
+    "porcelain skin",
+    "waxy skin",
+    "excessive skin smoothing",
+    "beauty filter",
+    "perfect facial symmetry",
+    "exaggerated facial features",
+    "unnatural body proportions",
+    "anatomical errors",
+    "oversized eyes",
+    "excessively plump lips",
+    "heavy makeup",
+    "bright lipstick",
+    "glossy makeup",
+    "blonde hair",
+    "curly hair",
+    "perfectly styled hair",
+    "studio photography",
+    "fashion editorial",
+    "professional DSLR aesthetic",
+    "cinematic color grading",
+    "orange and teal filter",
+    "artificial bokeh",
+    "blurred background",
+    "oversaturated green grass",
+    "oversaturated orange skin",
+    "excessive HDR",
+    "dramatic lens flare",
+    "excessive sharpening",
+    "8K hyper-detailed aesthetic",
+    "visible smartphone",
+    "mirror selfie",
+    "extra limbs",
+    "deformed arms",
+    "text",
+    "watermark",
+    "logo",
+    "image borders"
+  ]
+}
+```
+
+</details>
+
+作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1320.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132897739453194714) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### White against dark upholstery
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg" alt="White against dark upholstery" width="420">
@@ -1743,6 +2122,39 @@ real-world news photograph from the end of history.
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-gaming-room-portraits-across-two-versions-c094.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2130379048442593657) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fashion collage
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238ee2feb8.jpg" alt="Fashion collage" width="420">
+
+`8K` `多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an ultra-realistic, luxury fashion photoshoot collage featuring the SAME MAN from the uploaded reference image. Preserve his exact facial identity, facial features, hairstyle, skin tone, beard, and natural body proportions. Do not change or beautify his face.
+
+Outfit: Elegant, perfectly tailored black three-piece formal suit, crisp white dress shirt, white tie, red pocket square, polished black formal shoes, luxury wristwatch, and reflective blue aviator sunglasses.
+
+Composition: Create a premium three-photo collage with one large full-body portrait on the left and two smaller portraits stacked vertically on the right.
+
+Pose 1 – Full Body: Standing confidently beside a waterfront promenade, one leg slightly bent with the foot resting against a low stone wall, one hand near the trouser pocket and the other relaxed. A modern luxury city skyline in the background.
+
+Pose 2 – Upper Body: Leaning casually against an elegant outdoor architectural structure, one hand adjusting the suit jacket, looking directly at the camera with a confident expression.
+
+Pose 3 – Side Pose: Sitting or leaning against a waterfront railing, body turned slightly sideways, looking over the shoulder with a stylish model-like expression.
+
+Environment: Beautiful modern waterfront location, turquoise-blue water, luxury city skyscrapers, elegant stone walkways and contemporary architecture.
+
+Photography style: High-end men's fashion editorial, luxury lifestyle photography, natural golden-hour sunlight, realistic skin texture, sharp facial details, professional DSLR photography, sophisticated colour grading, premium cinematic aesthetic.
+
+Output: Vertical 3:4 composition, three-panel collage, photorealistic 8K quality. Maintain consistent facial identity, outfit, sunglasses and accessories across all three photographs. No text, no watermark, no extra people.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1891.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134610642753732985) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Vayen 滑雪时尚广告·双手扶帽
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/f6fb26f5-551026.jpg" alt="Vayen 滑雪时尚广告·双手扶帽" width="420">
@@ -1795,6 +2207,247 @@ Important: Keep the exact same woman and facial identity across all sixteen pane
 </details>
 
 作者 [@MrDasCreates](https://x.com/MrDasCreates) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-753.md) (CC-BY-4.0) · [原帖](https://x.com/MrDasCreates/status/2131420104349102398) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Portrait · JSON
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e63243f78e.jpg" alt="Portrait · JSON" width="420">
+
+`HEX 锁色` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "image_type": "Ultra-realistic candid outdoor smartphone selfie",
+  "aspect_ratio": "5:4",
+  "resolution": {
+    "width": 2272,
+    "height": 1817
+  },
+  "reference_image_required": false,
+  "subject": {
+    "gender": "female",
+    "age": "27 years old",
+    "appearance": {
+      "skin_tone": "Warm peach and light tan with natural pink undertones",
+      "complexion": "Sun-kissed complexion with delicate freckles across the forehead, nose and cheeks",
+      "skin_texture": "Visible pores, subtle imperfections, tiny moles and natural skin creases",
+      "overall_appearance": "Distinctive naturally beautiful adult woman with copper-red hair and authentic individual facial features"
+    },
+    "face": {
+      "shape": "Softly tapered oval face",
+      "cheekbones": "Gently defined cheekbones",
+      "chin": "Small rounded chin",
+      "nose": "Straight bridge with a softly rounded tip",
+      "lips": {
+        "shape": "Naturally full lips with a defined Cupid's bow",
+        "color": "Muted dusty rose",
+        "expression": "Relaxed closed-mouth pout",
+        "texture": "Natural lip lines with a subtle satin sheen"
+      },
+      "eyebrows": "Naturally arched medium-brown eyebrows",
+      "expression": "Relaxed, confident and subtly playful",
+      "head_position": "Looking upward directly toward the phone camera",
+      "facial_realism": "Natural facial asymmetry, realistic skin texture and minimal makeup"
+    },
+    "hair": {
+      "color": "Rich copper red with darker chestnut roots and warm auburn highlights",
+      "length": "Long",
+      "density": "Naturally thick and voluminous",
+      "texture": "Loose irregular waves with individual flyaway strands",
+      "parting": "Slightly off-center natural parting",
+      "styling": "Casually wind-tousled",
+      "distribution": "Most hair falls behind the shoulders, with a heavier section resting over the shoulder on the viewer's right",
+      "details": "Fine loose strands crossing the collarbone and sides of the face"
+    },
+    "body": {
+      "build": "Natural healthy adult feminine physique",
+      "shoulders": "One shoulder raised toward the camera",
+      "arms": "Natural anatomy with realistic perspective foreshortening",
+      "waist": "Naturally defined waist",
+      "proportions": "Realistic adult proportions with subtle asymmetry",
+      "skin_details": "Natural tanning variations, subtle freckles and realistic shadows"
+    }
+  },
+  "pose": {
+    "body_orientation": "Standing outdoors while looking upward at a smartphone held above the head",
+    "torso": "Slight diagonal orientation toward the lower right of the frame",
+    "arms": {
+      "viewer_right_arm": "Extended upward toward the camera, becoming larger through natural wide-angle perspective and exiting the right edge",
+      "viewer_left_arm": "Relaxed and positioned slightly behind the body"
+    },
+    "hands": {
+      "gesture": "One-handed overhead selfie",
+      "visibility": "Both hands and the smartphone remain outside the frame"
+    },
+    "pose_style": "Spontaneous personal summer vacation selfie"
+  },
+  "clothing": {
+    "top": {
+      "type": "Classic triangle halter bikini top",
+      "color": "Solid pure black",
+      "fabric": "Opaque matte swimwear fabric",
+      "design": "Minimal triangular panels with narrow black halter straps",
+      "details": "Natural fabric gathering and realistic seam tension",
+      "branding": "No logos, patterns, prints or decorations"
+    },
+    "bottom": {
+      "type": "Matching string bikini bottoms",
+      "color": "Solid pure black",
+      "material": "Opaque matte swimwear fabric",
+      "design": "Thin matching black side straps",
+      "visibility": "Only the upper hip straps enter the lower edge of the photograph"
+    }
+  },
+  "accessories": {
+    "sunglasses": {
+      "type": "Narrow glossy black oval sunglasses",
+      "style": "Retro Y2K wraparound sunglasses",
+      "frame": "Polished black acetate",
+      "lenses": "Very dark opaque black lenses",
+      "shape": "Horizontally elongated oval silhouette",
+      "reflections": "Subtle natural daylight reflections along the upper rims",
+      "position": "Worn naturally over both eyes with eyebrows visible above the frames"
+    },
+    "jewelry": "No prominent jewelry"
+  },
+  "environment": {
+    "location": "Outdoor grassy meadow in natural open shade",
+    "ground": {
+      "surface": "Uneven natural grass mixed with small patches of exposed soil",
+      "vegetation": "Short grass, clover, scattered weeds and tiny white wildflowers",
+      "color": "Muted olive green and deep moss green",
+      "details": "Small irregular gray and cream-colored pebbles, particularly on the left side"
+    },
+    "background": {
+      "coverage": "Grass fills the entire background",
+      "lighting": "Small patch of direct sunlight in the upper-left corner",
+      "depth": "Naturally detailed ground texture without artificial blur",
+      "sky_visibility": "None",
+      "human_elements": "No other people, buildings or artificial objects"
+    }
+  },
+  "composition": {
+    "orientation": "Horizontal landscape",
+    "framing": "High-angle selfie cropped from the top of the head to the upper hips",
+    "subject_position": "Face slightly left of center with the torso extending diagonally toward the lower right",
+    "face_position": "Center of sunglasses approximately 47% horizontally and 23% vertically",
+    "head_position": "The crown of the head is slightly cropped by the upper edge",
+    "arm_position": "Extended camera-holding arm occupies the middle-right portion of the frame",
+    "negative_space": "Natural grass visible around the head and beneath the extended arm",
+    "camera_alignment": "Steep downward angle with a subtle clockwise tilt",
+    "crop": "Preserve the face, shoulders, complete bikini top, waist and upper hip straps",
+    "visual_balance": "Dark sunglasses provide the primary visual anchor against copper hair and green grass"
+  },
+  "camera": {
+    "device": "Consumer smartphone front-facing camera",
+    "camera_style": "Authentic handheld iPhone vacation selfie",
+    "lens": "Moderately wide-angle smartphone lens",
+    "equivalent_focal_length": "24-28mm",
+    "camera_distance": "Approximately one extended arm from the face",
+    "camera_height": "Above the forehead",
+    "camera_angle": "Steep downward overhead selfie perspective",
+    "perspective": "Natural close-range foreshortening with realistic spatial proportions",
+    "focus": "Sharpest around the face, sunglasses and hairline",
+    "depth_of_field": "Deep smartphone depth of field with recognizable grass texture",
+    "exposure": "Automatic exposure balanced for the face in open shade",
+    "white_balance": "Neutral daylight with slightly warm skin tones",
+    "flash": false
+  },
+  "lighting": {
+    "type": "Natural diffused outdoor daylight",
+    "direction": "Soft illumination from above and slightly toward the upper left",
+    "intensity": "Moderately bright daylight",
+    "skin_lighting": "Soft highlights across the forehead, nose, shoulders and arms",
+    "shadows": "Subtle natural shadows beneath the sunglasses, chin and hair",
+    "background_lighting": "Small irregular patch of bright sunlight on the grass",
+    "contrast": "Moderate natural contrast",
+    "artificial_lighting": "None"
+  },
+  "color_grading": {
+    "style": "Authentic minimally processed smartphone photography",
+    "saturation": "Natural balanced saturation",
+    "temperature": "Neutral daylight with warm skin tones",
+    "greens": "Muted olive and moss greens",
+    "blacks": "Deep natural black with preserved fabric texture",
+    "filters": "None",
+    "approximate_palette": {
+      "hair": "#6A351E",
+      "lips": "#AF5D63",
+      "skin_midtones": "#D19C85",
+      "sunlit_grass": "#E4DAAC",
+      "bright_foliage": "#6E723C",
+      "grass_shadows": "#2C4127",
+      "bikini": "#151923"
+    }
+  },
+  "image_quality": {
+    "photorealism": "Indistinguishable from an authentic smartphone selfie",
+    "aesthetic": "Casual summer vacation photo dump",
+    "sharpness": "Natural consumer smartphone sharpness",
+    "texture": "Visible pores, individual hair strands, fine fabric texture and detailed grass",
+    "dynamic_range": "Typical smartphone dynamic range",
+    "noise": "Subtle natural digital noise",
+    "retouching": "None",
+    "skin_smoothing": "None",
+    "background_blur": "Minimal",
+    "professional_finish": false,
+    "cgi_appearance": false
+  },
+  "generation_priorities": [
+    "Preserve the horizontal 5:4 overhead selfie composition",
+    "Maintain realistic arm-length smartphone perspective",
+    "Preserve the copper-red wavy hair and natural freckles",
+    "Keep the glossy black oval sunglasses worn over the eyes",
+    "Maintain the solid black bikini with matching black straps",
+    "Preserve the natural grassy background",
+    "Maintain authentic unretouched smartphone photography",
+    "Preserve realistic facial and physical proportions"
+  ],
+  "negative_prompt": [
+    "generic AI-generated face",
+    "plastic skin",
+    "airbrushed skin",
+    "excessive beauty filters",
+    "artificial facial symmetry",
+    "heavy makeup",
+    "exaggerated body proportions",
+    "vertical portrait",
+    "tight headshot",
+    "eye-level camera",
+    "full-body photograph",
+    "mirror selfie",
+    "visible smartphone",
+    "extra arms",
+    "deformed anatomy",
+    "missing sunglasses",
+    "transparent sunglasses",
+    "leopard print",
+    "patterned bikini",
+    "colored straps",
+    "T-shirt",
+    "ocean",
+    "beach",
+    "visible horizon",
+    "studio lighting",
+    "cinematic color grading",
+    "artificial background blur",
+    "fisheye distortion",
+    "excessive HDR",
+    "CGI",
+    "illustration",
+    "text",
+    "logos",
+    "watermarks"
+  ],
+  "final_instruction": "Generate a single ultra-realistic horizontal 5:4 smartphone selfie of a 27-year-old woman with copper-red wavy hair, natural freckles, glossy black oval sunglasses and a solid black bikini standing on grass. Maintain the steep overhead arm-length camera perspective, natural facial expression, original framing, realistic skin texture and soft outdoor daylight. The final result should look like an authentic spontaneous summer vacation photograph captured on a personal smartphone."
+}
+```
+
+</details>
+
+作者 [@heyitskevinai](https://x.com/heyitskevinai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1873.md) (CC-BY-4.0) · [原帖](https://x.com/heyitskevinai/status/2135051574686908660) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 霓虹雨巷里的黄西装与透明伞
 
@@ -2176,280 +2829,6 @@ Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrel
 </details>
 
 作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1521.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2133519365962096860) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### High-angle framing
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg" alt="High-angle framing" width="420">
-
-`8K` `HEX 锁色`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-{
-  "image_type": "ultra-realistic candid smartphone selfie",
-  "subject": {
-    "gender": "female",
-    "age": "young adult, approximately 23 years old",
-    "appearance": "natural Mediterranean-looking beauty",
-    "face": {
-      "shape": "soft oval face with subtly tapered jawline",
-      "proportions": "balanced facial proportions, moderately wide cheekbones, delicate lower face",
-      "forehead": "medium-height forehead partially covered by loose hair strands",
-      "cheeks": "soft, naturally rounded cheeks with subtle cheekbone definition",
-      "chin": "small, softly rounded chin",
-      "jawline": "delicate, feminine and naturally defined",
-      "nose": {
-        "shape": "small straight nose with a softly rounded tip",
-        "bridge": "slender and naturally straight",
-        "nostrils": "small and subtle"
-      },
-      "eyes": {
-        "color": "deep warm brown",
-        "shape": "large almond-shaped eyes with softly rounded contours",
-        "size": "naturally large and expressive",
-        "spacing": "balanced natural eye spacing",
-        "eyelashes": "dark, naturally long and individually visible",
-        "eyeliner": "very subtle dark eyeliner along the upper lash line",
-        "gaze": "looking directly toward the elevated smartphone camera",
-        "expression": "calm, slightly serious and naturally confident"
-      },
-      "eyebrows": {
-        "color": "dark brown",
-        "shape": "natural soft arch",
-        "thickness": "medium",
-        "texture": "individual eyebrow hairs, not heavily styled"
-      },
-      "lips": {
-        "shape": "naturally full lips with a softly defined cupid's bow",
-        "upper_lip": "medium fullness",
-        "lower_lip": "slightly fuller than upper lip",
-        "color": "muted warm dusty rose with subtle brown undertones",
-        "finish": "natural satin finish",
-        "expression": "closed relaxed lips without smiling or exaggerated pouting"
-      },
-      "skin": {
-        "tone": "warm light-medium olive complexion with golden undertones",
-        "texture": "authentic human skin with visible fine pores and subtle imperfections",
-        "cheek_color": "natural warm pink blush",
-        "details": "subtle freckles, tiny natural skin marks and realistic tonal variations",
-        "finish": "natural sunlit skin, neither excessively glossy nor matte",
-        "makeup": "minimal natural makeup"
-      }
-    },
-    "hair": {
-      "color": "very dark chocolate brown, almost black",
-      "length": "medium-long, extending slightly below the shoulders",
-      "texture": "naturally straight with subtle soft bends",
-      "density": "medium to thick",
-      "parting": "slightly off-center part",
-      "styling": "loose, unstyled and naturally wind-swept",
-      "front_strands": "several long dark strands falling diagonally across the forehead, one eye, nose bridge and cheek",
-      "highlights": "subtle warm brown reflections caused by direct sunlight",
-      "details": "fine individual strands, natural flyaways and realistic hair texture"
-    },
-    "body": {
-      "build": "slender feminine physique with natural soft curves",
-      "shoulders": "slender, relaxed and gently rounded shoulders",
-      "collarbones": "naturally visible collarbones",
-      "waist": "slim natural waist",
-      "proportions": "realistic adult human anatomy with natural proportions",
-      "skin_tone": "warm golden olive with subtle sun-kissed variation",
-      "skin_details": "small natural freckles and tiny moles on shoulders and arms"
-    },
-    "accessories": {
-      "earrings": "small delicate dangling gold earrings",
-      "necklace": "none",
-      "additional_accessories": "none"
-    }
-  },
-  "outfit": {
-    "type": "leopard-print string bikini",
-    "top": {
-      "style": "classic triangular halter bikini top",
-      "base_color": "warm cream and light beige",
-      "pattern": "irregular black and dark brown leopard rosettes with caramel-colored centers",
-      "straps": "very thin matching leopard-print strings",
-      "fabric": "matte lightweight swimwear fabric",
-      "details": "thin decorative strings wrapping naturally around the midriff"
-    },
-    "bottom": {
-      "style": "matching leopard-print bikini bottom",
-      "visibility": "partially visible near the lower-right edge of the photograph",
-      "pattern": "identical cream, brown and black leopard print"
-    }
-  },
-  "pose": {
-    "position": "standing outdoors on uneven grassy ground",
-    "camera_arm": "one arm extended diagonally toward the camera, occupying the right side of the image and continuing beyond the frame",
-    "other_arm": "held naturally behind the body",
-    "shoulders": "slightly rotated relative to the camera",
-    "torso": "subtly angled rather than directly frontal",
-    "head": "slightly tilted and turned toward the camera",
-    "chin": "gently lowered",
-    "expression": "neutral, relaxed, subtly confident",
-    "overall_feeling": "spontaneous personal summer selfie rather than a professional modeling pose"
-  },
-  "composition": {
-    "aspect_ratio": "735:593",
-    "orientation": "horizontal landscape",
-    "framing": "close-up high-angle selfie showing the head, shoulders, upper torso and partial waist",
-    "camera_position": "held above the subject's eye level at approximately arm's length",
-    "camera_angle": "approximately 40 degrees downward",
-    "subject_position": "face positioned in the upper central area, torso occupying the lower central area",
-    "face_center": {
-      "x_percent": 54,
-      "y_percent": 27
-    },
-    "head_crop": "top of the hair slightly cropped by the upper image boundary",
-    "extended_arm": "runs diagonally from the right shoulder toward the lower-right edge",
-    "lower_crop": "image ends around the waist and upper hips",
-    "perspective": "natural smartphone wide-angle perspective, making the face appear slightly closer and larger than the torso",
-    "symmetry": "naturally asymmetrical composition",
-    "depth_of_field": "deep focus with clearly recognizable background vegetation"
-  },
-  "environment": {
-    "location": "quiet Mediterranean countryside during summer",
-    "background": {
-      "vegetation": "dense wild green grass, small leafy shrubs and uneven natural vegetation",
-      "ground": "mixture of green grass, dry yellowish grass and exposed brown soil",
-      "left_side": "dense sunlit green shrubs with a small patch of dry earth near the lower-left corner",
-      "right_side": "long uneven grass with mixed green and yellow tones",
-      "upper_area": "dense natural vegetation filling the entire background",
-      "shadow": "elongated dark human-shaped shadow falling diagonally across the grass on the upper-right side"
-    },
-    "weather": "clear sunny summer day",
-    "sky_visibility": "no visible sky",
-    "buildings": "none",
-    "other_people": "none",
-    "artificial_objects": "none"
-  },
-  "lighting": {
-    "type": "direct natural sunlight",
-    "time_of_day": "late afternoon",
-    "direction": "from the upper-left side of the photograph",
-    "temperature": "warm daylight, approximately 5400K",
-    "intensity": "strong direct sunlight with natural contrast",
-    "face_lighting": "warm highlights across the cheeks, nose and forehead with irregular soft shadows created by loose hair strands",
-    "body_lighting": "bright golden highlights across the shoulders, collarbones and extended arm",
-    "shadows": "natural moderately hard-edged outdoor shadows",
-    "highlights": "bright but not excessively overexposed",
-    "ambient_light": "subtle green reflected light from surrounding vegetation",
-    "artificial_lighting": "none",
-    "flash": false
-  },
-  "color_palette": {
-    "skin_highlights": "#E9B78E",
-    "skin_midtones": "#C58E6D",
-    "skin_shadows": "#A16F56",
-    "lips": "#A66D60",
-    "hair": "#29201D",
-    "hair_highlights": "#594438",
-    "vegetation_highlights": "#8B9A4D",
-    "vegetation_midtones": "#64743C",
-    "vegetation_shadows": "#37452C",
-    "dry_grass": "#A19A6A",
-    "bikini_base": "#D8C6A7",
-    "bikini_pattern": "#382820",
-    "overall_grading": "warm natural skin tones contrasted with slightly muted earthy greens"
-  },
-  "camera": {
-    "device": "consumer smartphone front-facing camera",
-    "lens_equivalent": "24mm wide-angle",
-    "aperture_simulation": "f/2.2",
-    "iso_simulation": 50,
-    "shutter_speed_simulation": "1/800s",
-    "focus": "sharp focus on the face with naturally detailed surroundings",
-    "distortion": "subtle realistic wide-angle perspective distortion",
-    "dynamic_range": "ordinary smartphone dynamic range",
-    "white_balance": "slightly warm automatic daylight white balance",
-    "exposure": "slightly bright natural daylight exposure",
-    "portrait_mode": false,
-    "artificial_background_blur": false
-  },
-  "image_quality": {
-    "resolution": {
-      "width": 735,
-      "height": 593
-    },
-    "realism": "indistinguishable from an authentic casual smartphone photograph",
-    "sharpness": "moderate natural digital sharpness",
-    "grain": "very subtle digital sensor noise",
-    "compression": "slight social-media JPEG compression",
-    "texture": "realistic fine detail without excessive microcontrast",
-    "skin_processing": "minimal automatic smartphone processing",
-    "retouching": "none",
-    "hdr": "subtle standard smartphone HDR",
-    "saturation": "natural, moderately warm and slightly muted",
-    "contrast": "medium-high natural sunlight contrast",
-    "aesthetic": "authentic early-2020s Instagram summer selfie",
-    "professional_quality": false,
-    "cinematic_processing": false
-  },
-  "generation_priorities": [
-    "Preserve the exact described facial geometry and natural proportions",
-    "Maintain the elevated downward-facing smartphone selfie perspective",
-    "Reproduce the dark hair strands crossing the face",
-    "Keep the neutral closed-mouth expression and direct eye contact",
-    "Maintain the warm olive skin tone and natural skin texture",
-    "Reproduce the cream and dark brown leopard-print bikini",
-    "Preserve the extended arm composition on the right side",
-    "Fill the entire background with realistic wild countryside vegetation",
-    "Match the warm directional sunlight and natural shadows",
-    "Prioritize authentic amateur photography over polished editorial aesthetics"
-  ],
-  "negative_prompt": [
-    "artificial intelligence appearance",
-    "CGI",
-    "3D rendering",
-    "illustration",
-    "anime",
-    "plastic skin",
-    "porcelain skin",
-    "waxy skin",
-    "excessive skin smoothing",
-    "beauty filter",
-    "perfect facial symmetry",
-    "exaggerated facial features",
-    "unnatural body proportions",
-    "anatomical errors",
-    "oversized eyes",
-    "excessively plump lips",
-    "heavy makeup",
-    "bright lipstick",
-    "glossy makeup",
-    "blonde hair",
-    "curly hair",
-    "perfectly styled hair",
-    "studio photography",
-    "fashion editorial",
-    "professional DSLR aesthetic",
-    "cinematic color grading",
-    "orange and teal filter",
-    "artificial bokeh",
-    "blurred background",
-    "oversaturated green grass",
-    "oversaturated orange skin",
-    "excessive HDR",
-    "dramatic lens flare",
-    "excessive sharpening",
-    "8K hyper-detailed aesthetic",
-    "visible smartphone",
-    "mirror selfie",
-    "extra limbs",
-    "deformed arms",
-    "text",
-    "watermark",
-    "logo",
-    "image borders"
-  ]
-}
-```
-
-</details>
-
-作者 [@chrisonss](https://x.com/chrisonss) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1320.md) (CC-BY-4.0) · [原帖](https://x.com/chrisonss/status/2132897739453194714) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Coastal road portrait
 
@@ -3012,9 +3391,26 @@ No text, no captions, no Gemini logo, no watermark, no AI branding, no borders, 
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1155.md) (CC-BY-4.0) · [原帖](https://x.com/Ziha_ai/status/2132356742059323426) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### A leather jacket on a curved stairway
+### 石板街道上的全黑男装街拍
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg" alt="A leather jacket on a curved stairway" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8a912aa66.jpg" alt="石板街道上的全黑男装街拍" width="420">
+
+`图层` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Centered in a full-length posed stance, a young handsome man leans lightly against a low stone ledge at a 45-degree angle with relaxed hands tucked in his coat pockets, wearing an all-black oversized layered shirt, double-breasted jacket, overcoat, wide-leg trousers, and glossy loafers, his head turned in a serious left-profile gaze with closed lips and a matte dark brown-black short wavy crop showing uneven curls and minor flyaways reaching mid-ear and above the brows. He stands on curved charcoal-gray and reddish-brown granite cobblestones along a European street, asymmetrically framed by an ornate black cast-iron lamppost on a left plinth, a glossy black Porsche 911 on the right, a center-right globe lamp, and a cropped pedestrian exiting right, backed by a weathered matte cream-beige rusticated limestone facade with cool gray undertones, rain streaks, sash windows, chestnut-brown wooden double doors, a small security dome, and an upper-left boxwood-and-ivy planter. Soft overcast overhead daylight with stone ambient fill casts short soft-edged gray shadows and specular highlights across the car, ironwork, loafers, and cheekbones, shaping a desaturated, high-contrast neutral palette of limestone beige, jet black, cobble gray, and chestnut brown with a calm, sophisticated mood. Shot straight-on as a tack-sharp street-editorial digital photograph on a 35mm lens at f/5.6, 1/250s, and ISO 200 with deep focus, low noise, and cool-neutral grading featuring deepened blacks and subtle clarity, the image is framed in a 3:4 vertical portrait aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1885.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2134563957553676708) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 六组十六进制色码控制的螺旋大理石坡道男装大片
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg" alt="六组十六进制色码控制的螺旋大理石坡道男装大片" width="420">
 
 `HEX 锁色`
 
@@ -3028,6 +3424,23 @@ Positioned along the lower-center-left third in a three-quarter environmental po
 </details>
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1728.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2134201569642168781) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Monochrome portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d733edd961.jpg" alt="Monochrome portrait" width="420">
+
+`8K`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Ultra-realistic 8K luxury black-and-white fashion editorial portrait of a stylish, confident male model. Wearing a perfectly tailored black designer suit, crisp white shirt, luxury wristwatch and dark sunglasses. Sharp jawline, perfectly groomed thick beard, sophisticated hairstyle and intense confident expression. Standing in an elegant luxury architectural setting, one hand adjusting his suit jacket. Dramatic cinematic lighting, deep blacks, rich whites, beautiful shadows, high-contrast monochrome photography, premium Vogue magazine aesthetic, 85mm portrait lens, shallow depth of field, flawless composition, powerful masculine elegance. Photorealistic, no colors, no text, no logos, no watermark.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1896.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134981197583601868) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Five flash portraits
 
@@ -3368,6 +3781,94 @@ A casual iPhone front-camera selfie of a young woman in her early 20s sitting in
 
 作者 [@Octoberry](https://x.com/Octoberry) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-back-seat-selfies-at-night-u111.md) (CC-BY-4.0) · [原帖](https://x.com/Octoberry/status/2130376200535322638) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Visual comparison · Sunburst
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/375d8a8eb2.jpg" alt="Visual comparison · Sunburst" width="420">
+
+`多图参考`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Semirealism; stylized features, and rich saturated color.
+
+Full-length shot of a stunning beautiful ranger elf woman with blue eyes and pale skin, standing near the end of a weathered wooden pier on a foggy winter morning, turned in three-quarter view as she looks out across the still gray water with a calm, watchful expression. She has windswept dark chestnut hair tucked loosely behind her ears, rosy cold-touched cheeks, and a faint wisp of breath visible in the chilly morning air. Slung neatly across her shoulder by a wide leather strap is one worn brown leather bow case with silver buckles, alongside a compact leather quiver resting at her hip. She wears a tailored, fitted olive-brown matte waxed canvas coat reaching down to her knees, open, with a structured high collar, a dark charcoal knit scarf, fitted dark leather gloves, fitted dark slate trousers, and matte dark brown leather very-high-heeled boots. The frost-dusted wooden planks of the pier stretch beneath her boots toward two weathered wooden mooring bollards wrapped in damp hemp rope, with three dark timber pilings rising from the cold gray lake water just off the edge. Thick silver-blue winter fog blankets the water and partially hides a distant line of snow-dusted pine trees and a single dark rowboat anchored far out in the mist. Soft, diffused pale morning light filters through the overcast fog, catching the matte waxed texture of her jacket, the frost along the pier planks, and muted silvery reflections on the flat water. Eye-level view.
+
+Do not render common AI rendering artifacts so the image feels deliberately composed, cleanly rendered, and consistent with its intended style. No speckled microtextures. No unwanted stippling, gritty mottling, tiny flecks, and image noise. Preserving intended detail. Give objects understandable shapes and coherent construction. Fix melted edges, merged parts, and ambiguous anatomy. Control and reduce the excessive gloss or waxy smoothing that can obscure objects. Make lighting purposeful. Establish clear light sources, consistent shadows and highlights, and controlled reflections. Use bloom, rim lighting, and atmospheric effects selectively. Concentrate sharpness, contrast, and detail around the focal point.
+```
+
+</details>
+
+作者 [@Alaryn_Heart](https://x.com/Alaryn_Heart) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1881.md) (CC-BY-4.0) · [原帖](https://x.com/Alaryn_Heart/status/2134249171104284824) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A full glass
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a052d51b7.jpg" alt="A full glass" width="420">
+
+`透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A hyper-realistic candid close-up photograph of a beautiful
+32-year-old Polish woman sitting at a restaurant table.
+
+She has shoulder-length dark brown hair, natural makeup,
+brown eyes, realistic skin texture and wears a simple
+black evening dress.
+
+She looks directly at the camera with a slightly amused,
+subtle smile.
+
+In the immediate foreground stands an elegant, large,
+transparent stemmed wine glass containing deep burgundy
+red wine.
+
+CRITICAL VISUAL REQUIREMENT:
+
+The wine glass is filled completely to the brim, with red
+wine reaching the absolute upper edge of the glass.
+The entire bowl is filled with liquid, from its bottom
+to the drinking rim.
+
+The horizontal surface of the red wine is exactly level
+with the rim, forming a visible meniscus held by surface
+tension. There is absolutely no empty space above the wine
+and no transparent air gap inside the bowl.
+
+The glass is unusually full, almost overflowing, but the
+wine remains inside without spilling.
+
+The camera captures the woman from chest level upward,
+with the wine glass prominently positioned in front of her.
+The camera is positioned slightly above the glass rim,
+clearly revealing the surface of the wine.
+
+Both the woman's face and the completely filled wine glass
+are in sharp focus.
+
+A white tablecloth, stainless steel cutlery and a softly
+lit, realistic restaurant interior in the background.
+
+Natural warm indoor lighting, authentic glass reflections,
+physically realistic light refraction through the wine,
+subtle imperfections, visible skin pores and individual
+hair strands.
+
+Photographed casually on an iPhone 15 Pro by someone sitting
+across the table. Natural colors, realistic exposure,
+no skin smoothing, no beauty filters, no artificial glow,
+no CGI appearance.
+
+Horizontal close-up composition, 16:9 aspect ratio.
+```
+
+</details>
+
+作者 [@swiat_ai](https://x.com/swiat_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1841.md) (CC-BY-4.0) · [原帖](https://x.com/swiat_ai/status/2134987945174004078) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Qipao Portrait across Image Models
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-1.jpg" alt="Qipao Portrait across Image Models" width="420">
@@ -3603,6 +4104,33 @@ A candid street-style medium portrait of a young man standing centered and leani
 
 作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1546.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2133476793726509329) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Business portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/076a5c8e69.jpg" alt="Business portrait" width="420">
+
+`8K`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an ultra-realistic 8K luxury corporate fashion portrait of a sophisticated, stylish man with a confident executive personality. He is wearing a perfectly tailored black luxury three-piece suit, crisp white shirt, elegant black tie, premium wristwatch and polished leather shoes.
+
+Pose: Standing confidently inside a prestigious modern corporate office, one hand casually adjusting his suit jacket, the other resting naturally in his pocket.
+
+Environment: Floor-to-ceiling glass windows overlooking a magnificent city skyline, luxurious marble interiors, designer furniture and subtle golden architectural lighting.
+
+Appearance: Sharp masculine features, perfectly styled hair, well-groomed thick beard, natural skin texture and an intense yet composed expression.
+
+Photography: Premium Forbes magazine editorial aesthetic, cinematic composition, 85mm portrait lens, shallow depth of field, sophisticated lighting, rich blacks, natural skin tones, exceptional fabric details, photorealistic, 8K quality.
+
+No text, no logos, no watermark, no extra people.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1892.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134914501392953432) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 阿尔卑斯雪道鱼眼滑雪人像
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg" alt="阿尔卑斯雪道鱼眼滑雪人像" width="420">
@@ -3787,6 +4315,23 @@ Important: Make it look like a real unedited photograph captured in everyday lif
 </details>
 
 作者 [@Aqsahere_](https://x.com/Aqsahere_) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-929.md) (CC-BY-4.0) · [原帖](https://x.com/Aqsahere_/status/2131726904755646824) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Visual comparison · Galata
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d5d4ec6d5.jpg" alt="Visual comparison · Galata" width="420">
+
+`文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Draw a girl walking on a street. Behind her, the Galata Tower is visible. It is winter and snowing. The girl is wearing a black coat and a red scarf. She is holding a bouquet of kokina flowers in her hand. In the background, there is a cafe with a brown sign. The sign reads "galata kafe". In front of the cafe on the street, there is a tiny table with a white cat sleeping on top of it.
+```
+
+</details>
+
+作者 [@gozdekcr](https://github.com/gozdekcr) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1794.md) (CC-BY-4.0) · [原帖](https://github.com/gozdekcr/model-comparison) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Selfie from one JSON prompt
 
@@ -4954,6 +5499,23 @@ Environment and Photography: Luxurious ivory linen bedding, oversized white pill
 
 作者 [@Bhavani_00007](https://x.com/Bhavani_00007) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-results-from-an-indoor-selfie-prompt-u175.md) (CC-BY-4.0) · [原帖](https://x.com/Bhavani_00007/status/2130355094504046741) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Coat portrait · 3 × 4 · 45°
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ef8984688.jpg" alt="Coat portrait · 3 × 4 · 45°" width="420">
+
+`图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A lean man wearing an oversized charcoal-black wool coat, a black collared shirt, and dark rectangular sunglasses sits relaxed at a 45-degree angle on the right side of the frame, his medium-short tousled dark brown wavy hair falling to the tops of his ears with a matte finish, slight flyaways, and an informal off-center part, while his serious, candid expression features relaxed eyebrows, closed neutral lips, and a gaze turned away toward the right. Seated in a lightly worn beige tubular bistro chair at an outdoor European sidewalk cafe, he is positioned behind a foreground black slatted folding table with X-legs holding a pristine clear glass latte with layered foam on a white saucer, a flat black smartphone, and a short water tumbler, all set over muted gray-beige grid-patterned floor tiles against a softly blurred, aged matte warm beige plaster facade with classical recessed paneling, horizontal molding, and a recessed wooden doorway. Soft, low-intensity overcast daylight from the front-left casts diffused ambient fill and short, deep black shadows beneath the table and within his coat folds, catching subtle highlights along his sunglasses, glassware, and table edge across a desaturated, monochromatic palette of charcoal black, warm taupe beige, muted slate gray, and warm amber accents that evokes a quiet, sophisticated urban mood. Captured straight-on in the style of minimalist European street editorial photography with an 85mm lens at f/2.8, ISO 400, and 1/250s, the realistic digital photograph features medium depth of field, slightly soft sharpness, lifted matte blacks, cool-neutral shadows, and light film grain, framed in a 3:4 vertical portrait aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1899.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2135288733322596701) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Chalkboard café menu board
 
 <img src="https://banana3.pro/prompts/chalkboard-cafe-menu.webp" alt="Chalkboard café menu board" width="420">
@@ -5406,6 +5968,21 @@ Environment and Photography: Warm textured sandstone walls, dramatic foliage sha
 
 作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1664.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2133973599451267549) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Rooftop kite
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b5a3b8f1.jpg" alt="Rooftop kite" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photorealistic portrait of a Nigerian man in a teal kaftan on a rooftop at golden hour, holding a large orange geometric kite, city skyline behind, cinematic light, 3:4, no text
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1889.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2134637018487410925) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Liquid splashes behind drink cans
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbe5ec3c55.jpg" alt="Liquid splashes behind drink cans" width="420">
@@ -5420,6 +5997,40 @@ A single crown-shaped liquid splash of **[LÍQUIDO]**, frozen mid-air, centered,
 </details>
 
 作者 [@matheusc17h](https://github.com/matheusc17h) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1733.md) (CC-BY-4.0) · [原帖](https://github.com/matheusc17h/monsters) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Giant dog
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbb43a5af5.jpg" alt="Giant dog" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A giant Shiba Inu carrying a lit Christmas tree across Shibuya like a stick. Wet crosswalk at blue hour, low angle, tiny yellow taxi beside one paw, photorealistic fur.
+```
+
+</details>
+
+作者 [@BobLf9jc](https://x.com/BobLf9jc) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1852.md) (CC-BY-4.0) · [原帖](https://x.com/BobLf9jc/status/2135000004901454284) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Portrait · Knit
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/daf2dea2fb.jpg" alt="Portrait · Knit" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A young East Asian woman with long, wavy black hair and wispy bangs, gazing upward with a soft, dreamy expression and glossy coral lips. She wears a cream white oversized knit cardigan with wide sleeves and large front pockets, plus a chunky deep red waffle-knit scarf draped over her shoulders. One hand holds a white paper coffee cup, the other is extended palm-up to catch falling snow. She stands beside a lavishly decorated Christmas tree with red and gold baubles, candy canes, a big red velvet bow, and string lights. Warm amber glow from a café window and a round arched mirror in the background. Snowflakes falling across the frame, cozy winter Christmas atmosphere, soft film-like color grading, warm golden tones, shallow depth of field, Xiaohongshu-style lifestyle photography, portrait composition, 3:4 ratio, high detail, realistic.
+
+Negative prompt:
+
+blurry, distorted hands, extra fingers, deformed face, oversaturated, harsh lighting, low resolution, watermark, text artifacts, cartoon, plastic skin
+```
+
+</details>
+
+作者 [@Ziha_ai](https://x.com/Ziha_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1875.md) (CC-BY-4.0) · [原帖](https://x.com/Ziha_ai/status/2135038869859176772) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### High angle in the countryside
 
@@ -5562,6 +6173,21 @@ A single crown-shaped liquid splash of **[LÍQUIDO]**, frozen mid-air, centered,
 
 作者 [@summertimeog](https://x.com/summertimeog) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1524.md) (CC-BY-4.0) · [原帖](https://x.com/summertimeog/status/2133488216510464249) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Station portrait · Agbada
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40706d8508.jpg" alt="Station portrait · Agbada" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+adult Nigerian man in white agbada in a futuristic train station, cinematic light, photorealistic, no jewellery.
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1879.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2134273935638458691) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare neon-lit retro armor portraits
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-1.jpg" alt="Compare neon-lit retro armor portraits" width="420">
@@ -5614,6 +6240,21 @@ Her right leg (viewer's left) is straight and weight-bearing, immediately in fro
 </details>
 
 作者 [@asheem01](https://x.com/asheem01) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1639.md) (CC-BY-4.0) · [原帖](https://x.com/asheem01/status/2133904973305905217) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Coat portrait · 3 × 4
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c96004989.jpg" alt="Coat portrait · 3 × 4" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A man in a belted jet-black wool overcoat with an upturned collar and black leather gloves stands slightly right of center in a three-quarter profile facing left, his short-to-medium dark brown wavy hair falling to mid-ear and the nape in a messy, matte-finished textured cut with natural flyaways and no defined part. His brows are furrowed, his eyes squint slightly as he looks off to the left, and his mouth is neutral and slightly parted in a serious, confident expression, while his gloved left hand is raised to his chest, gripping the coat collar. He stands on a pristine outdoor alpine resort terrace beside a brushed stainless steel spa pool with rippling water and a clear glass railing framed in thin brushed metal, backed by a dense midground forest of dark green pines and rust-brown autumn larches rising into a steep, snow-dusted rocky mountain slope. Bright, highly directional natural sunlight from a 45-degree front-left angle sculpts his face and clothing with hard, warm light, casting deep black, sharply defined shadows across the back of his coat and the terrace while creating specular highlights on his cheekbone, nose, leather glove, and steel railing, balanced by subtle cool ambient fill from the snow and sky against a moderately saturated, high-contrast palette of jet black, deep forest green, rust brown, slate gray, and snow white. Captured as a realistic editorial digital photograph at eye level with an 85mm lens at f/4, ISO 100, and 1/1000s, the image features tack-sharp focus on the subject, a medium depth of field softly defocusing the alpine backdrop, crisp matte wool and glossy leather textures, and luxury winter fashion campaign styling with deep blacks and muted earth-tone grading, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1874.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2134926345012703379) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Winter street portrait
 
@@ -6094,6 +6735,21 @@ Create an ultra-realistic 35mm film photo at 34.2658° N, 108.9540° E, October 
 
 作者 [@Kkvsb6](https://x.com/Kkvsb6) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-944.md) (CC-BY-4.0) · [原帖](https://x.com/Kkvsb6/status/2131728517088124946) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Coffee ski slope
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f523d94819.jpg" alt="Coffee ski slope" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Turn the milk foam in a red cappuccino cup into a ski resort. A tiny skier in red carves two tracks through the foam, revealing espresso. Add a chairlift, a Christmas tree and a full-size spoon. Macro photo, warm window light.
+```
+
+</details>
+
+作者 [@BobLf9jc](https://x.com/BobLf9jc) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1851.md) (CC-BY-4.0) · [原帖](https://x.com/BobLf9jc/status/2135012426492084358) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Head chef in a busy kitchen
 
 <img src="https://banana3.pro/prompts/head-chef-kitchen-portrait.webp" alt="Head chef in a busy kitchen" width="420">
@@ -6131,6 +6787,21 @@ Environmental portrait of a Middle Eastern woman in her fifties, the head chef o
 </details>
 
 作者 [@krovsax](https://x.com/krovsax) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1418.md) (CC-BY-4.0) · [原帖](https://x.com/krovsax/status/2133111381297656016) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Winter morning
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/023099dcb0.jpg" alt="Winter morning" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+9:16 candid portrait, woman from ref image, long dark brown hair in low morning sun, deep burgundy wool coat over ivory turtleneck, sunlit cobblestone flower market, 85mm f/1.8, real skin pores, clean, no grain.
+```
+
+</details>
+
+作者 [@nansolooo](https://x.com/nansolooo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1894.md) (CC-BY-4.0) · [原帖](https://x.com/nansolooo/status/2135009423827333367) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 变形宽银幕独立电影剧照（黄金时刻）
 
@@ -6210,6 +6881,21 @@ Raw candid 35mm documentary street photograph captured on a Leica M6 with a 35mm
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/anti-plastic-photo.json#photo-anti-plastic-35mm-street) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### After the rain
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01423b6e70.jpg" alt="After the rain" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+9:16 candid couple portrait, woman (ref, long dark brown hair, camel trench coat) close with a man in a dark leather jacket on a wet cobblestone lane at dusk, looking at each other, warm lamp bokeh, 85mm, real skin, no grain.
+```
+
+</details>
+
+作者 [@nansolooo](https://x.com/nansolooo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1897.md) (CC-BY-4.0) · [原帖](https://x.com/nansolooo/status/2135085900682158117) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Black-and-white café street scene
 
 <img src="https://banana3.pro/prompts/sunlit-cafe-street-bw.webp" alt="Black-and-white café street scene" width="420">
@@ -6224,6 +6910,63 @@ Candid black-and-white street photograph of a corner café in a European old tow
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sunlit-cafe-street-bw) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Street photography · Paris
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8e1819ab1.jpg" alt="Street photography · Paris" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an exceptionally photorealistic, high-end luxury lifestyle fashion portrait of a stylish, sophisticated man standing on an elegant Parisian boulevard, with the magnificent Eiffel Tower illuminated in the background during a breathtaking golden-hour sunset.
+
+1. Facial Identity — Absolute Priority
+
+Use the uploaded reference photograph as the exclusive facial identity reference. Preserve the person's exact recognizable identity, including original face shape, forehead, eyes, eyebrows, nose, lips, jawline, beard, hairstyle, skin tone, facial proportions and natural skin characteristics. Maintain authentic facial asymmetry and realistic skin pores. Absolutely no face reconstruction, beautification, artificial enhancement, age modification or identity alteration. The final subject must unmistakably look like the person in the reference photograph.
+
+2. Luxury Styling & Wardrobe
+
+Dress him in a premium beige-taupe quarter-zip knitted sweater featuring an elegant slightly raised collar and partially open zipper. Rich, finely detailed knit texture, sophisticated tailoring, natural fabric folds and a relaxed yet luxurious fit. Complement the outfit with an exquisite luxury silver wristwatch featuring a refined dark dial, clearly visible on his left wrist. Minimalist European old-money fashion aesthetic.
+
+3. Pose & Body Language
+
+The man stands confidently in the center of the composition, facing directly towards the camera. Both arms are naturally crossed over his chest, with one hand comfortably resting over the opposite arm. His left wristwatch remains naturally visible. Straight but relaxed posture, shoulders naturally positioned, authentic body proportions and effortless confidence.
+
+4. Facial Expression
+
+A calm, confident and approachable expression with a very subtle, genuine smile. Direct eye contact with the camera. Natural facial muscle definition, relaxed eyes and an effortlessly sophisticated personality. No exaggerated smile or artificial expression.
+
+5. Parisian Environment
+
+A magnificent Parisian boulevard with authentic Haussmann-style architecture, elegant French buildings, beautiful balconies and intricate architectural details along the left side. The iconic Eiffel Tower stands prominently in the background on the right, beautifully illuminated in warm golden light.
+
+Leafless winter trees line the boulevard, creating an elegant seasonal atmosphere. A few sophisticated black and dark luxury automobiles are naturally positioned along the street. A realistic pedestrian crossing adds depth to the foreground. Maintain authentic Parisian geography, architectural proportions and environmental realism.
+
+6. Cinematic Lighting & Atmosphere
+
+Capture the magical transition of a Parisian winter sunset. A beautiful peach, amber and soft orange sky creates a warm cinematic atmosphere. The Eiffel Tower glows with magnificent golden illumination.
+
+Soft directional sunset light gently illuminates the man's face, producing natural skin tones, delicate highlights and beautifully controlled shadows. Add subtle warm rim lighting around the subject, balanced with cooler ambient tones in the surrounding architecture. Realistic atmospheric depth, delicate reflections and natural environmental lighting.
+
+7. Professional Photography & Composition
+
+Shot on a professional full-frame cinema photography camera using an 85mm premium portrait lens at f/1.8.
+
+- Vertical 4:5 editorial portrait composition.
+- Medium portrait, framed naturally from the waist upwards.
+- Eye-level camera perspective.
+- Perfectly balanced central subject placement.
+- Natural anatomical proportions and realistic perspective.
+- Exceptionally sharp facial focus and detailed eyes.
+- Beautifully softened background with the Eiffel Tower remaining clearly recognizable.
+- Authentic optical bokeh and realistic depth separation.
+- Detailed knitted fabric, natural skin pores and individual hair strands.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1900.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2135277373054415057) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Edo street grain
 
@@ -6321,6 +7064,42 @@ Night cityscape photograph taken from a high rooftop just after blue hour. A den
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#blue-hour-skyline-light-trails) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Mirror selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d720c84d4b.jpg" alt="Mirror selfie" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A candid, moody dark aesthetic mirror selfie of a young woman with long, natural dark wavy hair cascading over her shoulders. She holds a silver iPhone 17 Pro with both hands, completely obscuring her face as she takes the photo, showing the phone's metallic silver back with its triple-camera Pro setup and subtle Apple logo. 
+
+She wears a simple, minimalist black traditional kurti with a matching unembellished black dupatta casually draped over her shoulder and arm—completely plain, matte fabric with no embroidery, lace, patterns, or metallic work. Both of her hands and fingers are natural with completely bare skin, free of any henna (mehndi), tattoos, or jewelry.
+
+The background is completely pitch-black and deeply shadowed, with a dark, muted wooden door frame barely visible on the far right edge. In the upper right corner, a tiny whimsical touch of digital graphics is present: two glowing yellow sparkle stars (✨) and a soft small blue-white cloud (☁️). 
+
+The image has authentic low-light photography characteristics: cinematic low-key chiaroscuro, natural soft film grain, subtle noise, gentle warm rim lighting defining her silhouette and hair against the deep black surroundings, captured in a nostalgic, intimate nighttime mirror selfie aesthetic.
+```
+
+</details>
+
+作者 [@Airijinpei](https://x.com/Airijinpei) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1877.md) (CC-BY-4.0) · [原帖](https://x.com/Airijinpei/status/2134183842361770156) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Riverside light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4879324b4.jpg" alt="Riverside light" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+9:16 candid portrait, woman from reference image, long dark brown hair in the breeze, espresso suede jacket over cream knit, stone bridge at golden hour, soft river bokeh, 85mm f/1.8, natural skin pores, clean, no grain.
+```
+
+</details>
+
+作者 [@nansolooo](https://x.com/nansolooo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1882.md) (CC-BY-4.0) · [原帖](https://x.com/nansolooo/status/2134359980979728432) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### High-angle street shot
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg" alt="High-angle street shot" width="420">
@@ -6389,6 +7168,21 @@ Without using the following text, create a 16K photo resolution slopcore metamax
 </details>
 
 作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1052.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132240089338261545) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Blue hour by the sea
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7680e28249.jpg" alt="Blue hour by the sea" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+9:16 candid couple portrait, woman from ref image (long dark brown hair, charcoal wool coat) close with a man in a navy coat on a stone sea promenade at blue hour, warm lamp glow, 85mm f/1.8, real skin, clean, no grain.
+```
+
+</details>
+
+作者 [@nansolooo](https://x.com/nansolooo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1887.md) (CC-BY-4.0) · [原帖](https://x.com/nansolooo/status/2134647199212679227) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 石灰绿背景下的金色圆片亮片裙
 
@@ -6532,6 +7326,83 @@ Outdoor portrait of a man in his thirties with vitiligo patches on his face and 
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#sunflower-field-golden-hour-portrait) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Tram backdrop
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89955240e7.jpg" alt="Tram backdrop" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Photorealistic portrait of a Nigerian man in a rust-orange linen shirt on a sunlit Lisbon cobblestone street, vintage yellow tram behind, golden-hour light, 3:4, no text
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1895.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2135000256265736327) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Street photography · 1990s
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414b1edaa9.jpg" alt="Street photography · 1990s" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A hyper-realistic archival street photograph taken in a 
+typical Polish residential housing estate in November 1997, 
+during a cold, rainy afternoon.
+
+In the background, enormous ten-story prefabricated concrete 
+apartment blocks built during the communist era, with faded 
+gray facades, weathered concrete panels, mismatched balcony 
+enclosures, lace curtains and old wooden window frames.
+
+In the foreground, a modest bus stop shelter made of painted 
+metal and scratched glass. Several ordinary Polish residents 
+wait for the bus, wearing period-accurate winter jackets, 
+wool hats and worn leather shoes.
+
+An elderly woman carries a plastic shopping bag. A teenage 
+boy wears a loose tracksuit and a backpack. A man stands 
+under a black umbrella, smoking a cigarette.
+
+An old red-and-cream Jelcz M11 city bus approaches the stop 
+along a wet, uneven asphalt road. A parked beige Fiat 126p 
+and a dark green FSO Polonez are visible in the background.
+
+Beside the bus stop stands a small green newspaper kiosk 
+with a weathered sign reading "RUCH". At the ground level 
+of an apartment block, a small grocery shop displays a 
+hand-painted sign reading "SKLEP SPOŻYWCZY".
+
+Rain-soaked concrete pavement, muddy puddles, fallen brown 
+leaves, bare trees, rusty metal railings and neglected lawns.
+
+Flat, gray overcast daylight, muted natural colors, subtle 
+35mm consumer film grain, slightly soft focus, imperfect 
+exposure and modest photographic contrast.
+
+Captured on an inexpensive 1990s compact analog camera 
+using consumer color negative film. An ordinary family 
+album photograph, not a professional editorial image.
+
+Historically accurate Polish everyday life in 1997. 
+No modern cars, smartphones, LED advertising screens, 
+contemporary clothing or renovated apartment facades.
+
+No cinematic color grading, no artificial glow, no exaggerated 
+vintage filter, no sepia, no stylization, no CGI appearance.
+
+Authentic, mundane, gritty documentary realism.
+
+Wide horizontal composition, 16:9 aspect ratio.
+```
+
+</details>
+
+作者 [@swiat_ai](https://x.com/swiat_ai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1842.md) (CC-BY-4.0) · [原帖](https://x.com/swiat_ai/status/2134987936210833610) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Siamese cat with mismatched eyes
 

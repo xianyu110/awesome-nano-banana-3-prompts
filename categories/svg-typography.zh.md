@@ -46,6 +46,213 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 作者 [Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#city-name-landmark-typographic-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Food typography
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb2c13d800.jpg" alt="Food typography" width="420">
+
+`8K` `HEX 锁色` `图层` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+{
+  "project": "Food × Typography Editorial Poster",
+  "theme": "Traditional Chinese Sichuan Cuisine",
+  "food": "Sichuan Chili Oil Wontons",
+  "aspect_ratio": "9:16",
+  "orientation": "Vertical",
+  "style": {
+    "aesthetic": "Premium contemporary Chinese editorial",
+    "photography": "Ultra-photorealistic commercial food photography",
+    "art_direction": "Luxury food advertising combined with high-fashion magazine typography",
+    "visual_quality": "Ultra-detailed, sophisticated, cinematic, print-ready"
+  },
+  "color_palette": {
+    "chinese_lacquer_red": "#A92322",
+    "chili_orange": "#E65324",
+    "jade_green": "#267052",
+    "sesame_gold": "#D3A44D",
+    "warm_ivory": "#F7F1E6"
+  },
+  "background": {
+    "color": "#F7F1E6",
+    "description": "Clean warm ivory background with subtle premium paper texture, soft tonal transitions and carefully balanced negative space"
+  },
+  "typography": {
+    "headline": {
+      "text": "WONTON",
+      "font_style": "Luxurious Didone or Bodoni-style serif",
+      "color": "#A92322",
+      "size": "Enormous, dominant, oversized",
+      "layout": "Vertically arranged across the canvas",
+      "characteristics": [
+        "High contrast between thick and thin strokes",
+        "Elegant sharp serifs",
+        "Refined letter spacing",
+        "Strong editorial hierarchy",
+        "Fully recognizable letterforms"
+      ]
+    },
+    "upper_label": {
+      "text": "CHINA • SICHUAN CUISINE",
+      "font_style": "Small uppercase modern sans-serif",
+      "letter_spacing": "Wide",
+      "position": "Top center"
+    },
+    "dish_name": {
+      "text": "Sichuan Chili Oil Wontons",
+      "font_style": "Elegant italic serif",
+      "position": "Lower editorial section"
+    },
+    "editorial_description": {
+      "text": "Delicate handmade wontons dressed in fragrant chili oil, fresh garlic and the unmistakable tingle of Sichuan pepper.",
+      "font_style": "Refined, highly legible editorial serif",
+      "position": "Below the dish name"
+    },
+    "footer": {
+      "text": "CHILI OIL • GARLIC • SICHUAN PEPPER",
+      "font_style": "Small uppercase sans-serif with generous tracking",
+      "position": "Bottom center"
+    },
+    "text_accuracy": "Render all supplied text exactly as written, with correct spelling, punctuation and capitalization. Do not introduce additional text."
+  },
+  "hero_food": {
+    "subject": "Traditional handmade Sichuan chili oil wontons",
+    "appearance": [
+      "Beautifully folded delicate wrappers",
+      "Slightly translucent silky dough",
+      "Subtly visible filling beneath the wrappers",
+      "Natural irregular handmade folds",
+      "Glossy ruby-red chili oil coating",
+      "Appetizing golden-red highlights",
+      "Realistic moisture and delicate surface textures"
+    ],
+    "arrangement": "Several individual wontons floating in a graceful cascading composition through the giant letterforms"
+  },
+  "ingredients": [
+    {
+      "name": "Chili oil",
+      "appearance": "Translucent ruby-red liquid with luminous golden reflections"
+    },
+    {
+      "name": "Scallions",
+      "appearance": "Finely chopped fresh jade-green rings"
+    },
+    {
+      "name": "Sesame seeds",
+      "appearance": "Delicately toasted golden sesame seeds"
+    },
+    {
+      "name": "Dried red chilies",
+      "appearance": "Small crushed crimson chili flakes"
+    },
+    {
+      "name": "Sichuan peppercorns",
+      "appearance": "Natural aromatic reddish-brown textured peppercorns"
+    },
+    {
+      "name": "Garlic",
+      "appearance": "Tiny freshly minced ivory garlic pieces"
+    }
+  ],
+  "composition": {
+    "layout": "Dynamic vertical cascading composition",
+    "visual_hierarchy": "Giant typography, hero wontons, flowing chili oil, scattered ingredients, refined editorial details",
+    "food_typography_interaction": [
+      "Position individual wontons partially behind the giant letters",
+      "Allow other wontons to overlap the foreground",
+      "Rest selected wontons naturally against curved letter edges and elegant serifs",
+      "Thread flowing chili oil through the circular openings of both O letters",
+      "Alternate food elements between foreground, middle ground and background",
+      "Create convincing three-dimensional depth through realistic occlusion and contact shadows",
+      "Preserve the readability of every headline letter"
+    ],
+    "negative_space": "Generous, intentional and carefully balanced",
+    "depth": "Immersive three-dimensional layering with realistic spatial relationships"
+  },
+  "chopsticks": {
+    "material": "Premium dark natural wood",
+    "appearance": "Slender, smooth and subtly polished",
+    "position": "Entering diagonally from the upper-right corner",
+    "action": "Gently gripping and lifting one perfectly folded wonton above the composition",
+    "details": "Realistic grip, natural contact pressure and a delicate droplet of chili oil suspended beneath the lifted wonton"
+  },
+  "liquid_dynamics": {
+    "subject": "Flowing Sichuan chili oil",
+    "motion": "A graceful continuous ribbon of translucent ruby-red chili oil weaving through the typography",
+    "interaction": [
+      "Pass through circular letter openings",
+      "Flow naturally over delicate wonton folds",
+      "Wrap around selected letter edges",
+      "Break into suspended golden-red droplets",
+      "Follow realistic gravity and surface tension"
+    ],
+    "texture": "Glossy, viscous, translucent and richly saturated",
+    "photography_style": "High-speed liquid photography with frozen motion"
+  },
+  "lighting": {
+    "type": "Sophisticated directional studio lighting",
+    "key_light": "Large soft diffused light from the upper left",
+    "fill_light": "Subtle warm reflected light",
+    "rim_light": "Delicate backlighting illuminating translucent wrappers and chili oil",
+    "shadows": "Soft, realistic contact shadows with natural depth",
+    "highlights": "Controlled appetizing specular reflections",
+    "atmosphere": "Subtle wisps of rising steam"
+  },
+  "camera": {
+    "style": "Luxury commercial food photography",
+    "lens": "85mm macro lens",
+    "aperture": "f/8",
+    "perspective": "Front-facing editorial composition with subtle three-dimensional perspective",
+    "focus": "Crisp hero food details and sharp readable typography",
+    "motion_capture": "High-speed frozen ingredient movement"
+  },
+  "rendering": {
+    "realism": "Extreme photorealism",
+    "resolution": "Ultra-high resolution, 8K detail",
+    "target_dimensions": "4320 × 7680 px",
+    "texture_quality": "Microscopic food surface details",
+    "color_grading": "Rich, controlled, warm and luxurious",
+    "finish": "Premium international culinary magazine cover",
+    "print_quality": "300 DPI target"
+  },
+  "negative_prompt": [
+    "Cartoonish rendering",
+    "Illustrated food",
+    "Plastic-looking textures",
+    "Artificial food surfaces",
+    "Unrealistic liquid physics",
+    "Excessive oil splashes",
+    "Distorted wontons",
+    "Malformed chopsticks",
+    "Unreadable typography",
+    "Misspelled words",
+    "Missing headline letters",
+    "Duplicated letters",
+    "Random text",
+    "Meaningless typography",
+    "Decorative dragons",
+    "Chinese lanterns",
+    "Unnecessary props",
+    "Cluttered composition",
+    "Excessive decoration",
+    "Harsh shadows",
+    "Oversaturated colors",
+    "Flat lighting",
+    "Watermarks",
+    "Brand logos",
+    "Borders",
+    "Low resolution",
+    "Blurry details"
+  ]
+}
+```
+
+</details>
+
+作者 [@Just_sharon7](https://x.com/Just_sharon7) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1850.md) (CC-BY-4.0) · [原帖](https://x.com/Just_sharon7/status/2135361995885187102) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 可编辑云架构流程图（活文字 SVG）
 
 <img src="../images/e64f0cda9f.webp" alt="可编辑云架构流程图（活文字 SVG）" width="420">
@@ -1456,6 +1663,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 《沙丘》浮世绘复古电影海报 | [@michaelrabone](https://x.com/michaelrabone) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/michaelrabone/status/2132054773616836926) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f0f16abe/README.md) |
 | 黑白时装封面人像 | [@dreamydigiarts](https://x.com/dreamydigiarts) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/dreamydigiarts/status/2131667875601809913) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-512e5cb7/README.md) |
 | ZIP 能量饮料全套品牌 VI 与精确 HEX 色板展示板 | @Bohsco | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Bohsco/status/2130507611695092069) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/zip-energy-drink-brand-identity-hex-board.md) |
+| 冷白生化机械风纳米无人机洁净实验室 3D 渲染 | [@RockGrokAI](https://x.com/RockGrokAI) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2133940766506463654) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0103) |
 | VIBE 杂志冬季封面分层可编辑活文字 SVG | Google Cloud | 可编辑 SVG、字体与 HEX 配色案例，涉及 图层, 多图参考, SVG，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3#editable-layered-svg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/devs-guide-vibe-layered-svg.md) |
 | MINI Cooper S「SMALL LOUD」汽车海报 | [@Just_sharon7](https://x.com/Just_sharon7) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 蒙版, 多图参考，完整提示词见原文。 | [原帖](https://x.com/Just_sharon7/status/2130750261769773226) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-bb71d5dc/README.md) |
 | 回到最初的蓝 | [@lemomo_ai](https://x.com/lemomo_ai) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/lemomo_ai/status/2130544286194385396) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f8b1f54d/README.md) |
@@ -1470,7 +1678,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | ODD 蓝橙运动袜九宫格广告 | [@ShamsAmin56](https://x.com/ShamsAmin56) | 可编辑 SVG、字体与 HEX 配色案例，涉及 8K, HEX 锁色, 多图参考，完整提示词见原文。 | [原帖](https://x.com/ShamsAmin56/status/2131756527656857734) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-46457d21/README.md) |
 | Rams play-call sheet restored from a blurry TV still | [@Petttte](https://x.com/Petttte) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Petttte/status/2132292522839769499) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rams-play-call-sheet-from-blurry-tv.md) |
 | 云海中的巨型香蕉海报 | [@SUPARLUXI](https://x.com/SUPARLUXI) | 可编辑 SVG、字体与 HEX 配色案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://x.com/SUPARLUXI/status/2130370260339675551) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-01709bfd/README.md) |
-| 橄榄绿山标背包改款 | [@eyishazyer](https://x.com/eyishazyer) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344063752503513) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-df761e10/README.md) |
+| 橄榄绿山标背包改款 | [@eyishazyer](https://x.com/eyishazyer) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344063752503513) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-df761e10/README.md) |
 | 红银方瓶香水设计 | [@ShamsAmin56](https://x.com/ShamsAmin56) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4faffb4/README.md) |
 | GTA 自由城超写实地铁线路图 | @thelensofpeet | 可编辑 SVG、字体与 HEX 配色案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/thelensofpeet/status/2130389700317721013) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md) |
 | 李白《将进酒》教材页 | @leo114119 | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/leo114119/status/2130164486854340878) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/li-bai-bring-in-the-wine.md) |
@@ -1483,7 +1691,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 耳机皮革精准换橙色 | [@maobao_ai](https://x.com/maobao_ai) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/maobao_ai/status/2130511732489797776) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-46) |
 | 让标题匹配参考字体 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 可编辑 SVG、字体与 HEX 配色案例，涉及 多图参考, 文字渲染，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#font-matching) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0022) |
 | 穿“Nano Banana 3”T 恤的机甲少女 | [@tirtaVEX](https://x.com/tirtaVEX) | 可编辑 SVG、字体与 HEX 配色案例，涉及 8K, HEX 锁色, 图层，完整提示词见原文。 | [原帖](https://x.com/tirtaVEX/status/2130360895830380781) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0010) |
-| 灰粉色《Lost in Time》黑胶唱片封套 | [@eyishazyer](https://x.com/eyishazyer) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/eyishazyer/status/2131344072560509064) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ecdf4549/README.md) |
+| 灰粉色《Lost in Time》黑胶唱片封套 | [@eyishazyer](https://x.com/eyishazyer) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344072560509064) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ecdf4549/README.md) |
 | 收藏认证卡的低角度微距 | [@AmirMushich](https://x.com/AmirMushich) | 可编辑 SVG、字体与 HEX 配色案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2130392130115850413) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-25a8ef29/README.md) |
 | Ottoman Turkish calligraphy in a framed illuminated panel | [@surucudev](https://x.com/surucudev) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/surucudev/status/2132407891684622782) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/ottoman-calligraphy-framed-artwork.md) |
 | 雪夜灯笼石桥网站首图（模型对照） | [@MengTo](https://x.com/MengTo) | 可编辑 SVG、字体与 HEX 配色案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/MengTo/status/2131343683006190064) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f4622269/README.md) |
@@ -1504,6 +1712,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3真能出透明底了，就是有点费硬盘 本来看到宣传直出透明背景还挺心动的，结果Reddit上有人导了张8K图直接飙到55MB，我还纳闷到底塞了啥…… 自己上Ge… | [@evanpunk2077](https://x.com/evanpunk2077) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/evanpunk2077/status/2130508987518861490) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/evanpunk2077-nano-banana-3-861490.md) |
 | 炭灰影棚三视图角色参考 | [@VibeEverything](https://x.com/VibeEverything) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 图层, SVG，完整提示词见原文。 | [原帖](https://x.com/VibeEverything/status/2133179304234398081) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-79828f09/README.md) |
 | 《怪形》与《八恶人》混搭电影海报 · 横版 | [@michaelrabone](https://x.com/michaelrabone) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/michaelrabone/status/2130603421812105249) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-59affead/README.md) |
+| 橘猫扑蝶手绘海报 | [@Just_sharon7](https://x.com/Just_sharon7) | 可编辑 SVG、字体与 HEX 配色案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-c2667fa0/README.md) |
 | 白色球鞋九宫格广告 | [@azed_ai](https://x.com/azed_ai) | 可编辑 SVG、字体与 HEX 配色案例，涉及 8K, 图层, 多图参考，完整提示词见原文。 | [原帖](https://x.com/azed_ai/status/2131387535943495824) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-e81d3e2e/README.md) |
 | If you see me in public, it's AI | [@icreatelife](https://x.com/icreatelife) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/icreatelife/status/2130439650581868843) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/icreatelife-nano-banana-3-public-ai-2130439650581868843.md) |
 | Branch HEX flavor variants and a squeezed can | [Google (Google Cloud Blog — The ultimate Nano Banana 3 prompting guide)](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-18) |
