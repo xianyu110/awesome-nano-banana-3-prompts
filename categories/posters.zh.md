@@ -402,9 +402,9 @@ Black-and-white architectural macro photograph of concert grand piano wound copp
 
 作者 [Robert Cavlovic (Unsplash)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#studio-8k-grand-piano-macro) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Poster design · Freedom
+### FREEDOM 粗体无衬线文字双曝光蓝天人像海报
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d83b0f9011.jpg" alt="Poster design · Freedom" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d83b0f9011.jpg" alt="FREEDOM 粗体无衬线文字双曝光蓝天人像海报" width="420">
 
 `蒙版` `文字渲染`
 
@@ -550,9 +550,9 @@ A high-fashion magazine cover for ELAN, featuring an elegant woman with sleek bl
 
 作者 [@Ozayrr_irl](https://x.com/Ozayrr_irl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1869.md) (CC-BY-4.0) · [原帖](https://x.com/Ozayrr_irl/status/2134216197520683023) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Rain poster · Let It Rain
+### LET IT RAIN：俯拍红伞裙舞者超现实法式复古海报（五组 HEX 色码 JSON）
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14497990d2.jpg" alt="Rain poster · Let It Rain" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14497990d2.jpg" alt="LET IT RAIN：俯拍红伞裙舞者超现实法式复古海报（五组 HEX 色码 JSON）" width="420">
 
 `HEX 锁色` `文字渲染`
 
@@ -1175,6 +1175,24 @@ Generate a poster image that captures the key themes of this video.
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#video-to-image) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-48) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Poster design · 35 mm
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/581b602646.jpg" alt="Poster design · 35 mm" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+exploded view poster of a 35mm film camera. every part floats apart along one diagonal axis, in the order it is assembled: lens glass, aperture ring, body shell, shutter, gears, screws.
+dark navy background, one soft studio light from the top left.
+thin white lines with short labels next to 8 main parts, no other text.
+real metal, glass and leather, photographed look, 4:5
+```
+
+</details>
+
+作者 [@necrophosalpha](https://x.com/necrophosalpha) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1944.md) (CC-BY-4.0) · [原帖](https://x.com/necrophosalpha/status/2135558000316174404) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Render Japanese magazine spread with text
 

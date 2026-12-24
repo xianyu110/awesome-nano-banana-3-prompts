@@ -876,6 +876,37 @@ Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper 
 
 By [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#six-panel-3am-bakery-cinematic-storyboard) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-panel layout · Seedance
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif" alt="Four-panel layout · Seedance" width="420">
+
+`8k` `multi-ref`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A horizontal cinematic film strip with 4 panels in one row, telling the magical continuation of a cute baby penguin's winter story.
+
+Strict Style Consistency for all panels:
+
+Ultra-cute 3D CGI animation, kawaii style, Pixar-like quality, fluffy baby penguin with big sparkling eyes, pink cheeks, wearing a cozy white knitted scarf with red snowflake pattern. Soft warm lighting, shallow depth of field, bokeh fairy lights, Christmas atmosphere, highly detailed fur texture, 8k resolution. ABSOLUTELY NO TEXT, NO LETTERS, NO SUBTITLES, NO WATERMARKS, NO WORDS anywhere in the image. Pure visual only.
+
+Panel Sequence:
+
+1. The Landing: The fluffy baby penguin gently floats down from the fading magical aurora, landing softly on a beautiful snowy clearing. In the center of the clearing stands a magnificent, brightly decorated Christmas tree with glowing golden and red ornaments, warm fairy lights, and a soft glow. The penguin looks at the tree with awe.
+
+2. The Friends Arrive: From behind the snowy pine trees and snowbanks, cute kawaii 3D CGI baby animals emerge: a fluffy white polar bear cub, a little red fox, and a tiny bunny. They are all smiling warmly and carrying brightly wrapped Christmas gift boxes with big bows. They walk toward the penguin.
+
+3. The Gifts: The animal friends gather around the penguin, happily offering their colorful gifts. The penguin looks delighted and surprised, holding a beautifully wrapped present in his flippers. The Christmas tree lights twinkle warmly in the background, casting a cozy glow on their faces.
+
+4. The Celebration: A joyful, heartwarming group scene. The penguin and his new animal friends are huddled together happily around the base of the Christmas tree. At the very top of the Christmas tree, the magical glowing golden star from the previous story shines brilliantly, illuminating the whole scene with warm, festive magic. Pure joy and Christmas spirit.
+```
+
+</details>
+
+By [@churvikv](https://x.com/churvikv) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2005.md) (CC-BY-4.0) · [Original post](https://x.com/churvikv/status/2135696105908113498) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Character consistency: profile view of a man
 
 <img src="../images/0f9942a6c9.webp" alt="Character consistency: profile view of a man" width="420">
@@ -1253,6 +1284,59 @@ Tight close-up of him sitting alone at a kitchen table after midnight, looking s
 
 By [@ozansihay](https://x.com/ozansihay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/compare-four-models-using-one-identity-reference-c101.md) (CC-BY-4.0) · [Original post](https://x.com/ozansihay/status/2130337478460469424) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Visual comparison · Muse 2.0
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bfa73dd16.jpg" alt="Visual comparison · Muse 2.0" width="420">
+
+`text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+SUBJECT: [type it, or write "the attached image"]
+
+[INSTRUCTION]
+Create one finished vertical 3:4 poster of SUBJECT. If an image is attached, it is the authority on identity, pose, proportions and markings. If SUBJECT is an idea or event, choose the one physical object that best embodies it and draw that.
+
+[READ THE SUBJECT FIRST, NEVER PRINT THIS]
+Axis: the natural line that divides it (nose bridge, spine, roofline, seam).
+Charge: what moves through or out of it (breath, steam, sound, light, traffic, thought).
+Parts: its five most recognizable features.
+
+[FUSION LAW]
+One sweeping S-curve runs from the top edge to the bottom edge, passing through the subject's axis. Everything that crosses it swaps black for cream.
+
+[COMPOSITION LOCK]
+One subject, centered, 70% of page height. Left of the curve: cream field, subject in black. Right of the curve: black field, subject in cream. Both halves align into one unbroken contour.
+
+[STYLE JOBS]
+- Body: flat geometric counterchange. Build the parts from circles, crescents, teardrops and long tapered curves. The two halves differ slightly in expression or state: open and closed, awake and asleep, lit and unlit.
+- Weight: bold stencil cutting. Solid masses separated by even, clean gaps. No outlines around the masses.
+- Energy: the charge leaves the subject as three broad, flat, overlapping ribbons in black and two greys. Where they curl, they fill with fine engraved spirals, scallops and dot constellations.
+- Precision: one hairline orbit behind the subject, two crosshairs, and one column of dots.
+
+[PALETTE]
+Black, warm cream, mid grey, pale grey. One terracotta vein travels inside the subject along the real path of its charge. Terracotta appears nowhere else.
+
+[TYPOGRAPHY]
+The subject's name once, small, widely spaced capitals at the bottom, inverting where the curve crosses it. No other text.
+
+[SURFACE]
+Flat, matte, crisp screen-print edges. No gradients, shadows or texture.
+
+[EXCLUSIONS]
+No second subject, panels, frames, straight center split or mirrored duplicate. Up  SECTION — 43%:
+Display the original uploaded subject image unchanged.
+Preserve its original identity, pose, posture, expression, orientation, viewing angle, colors, proportions, recognizable features, and spatial relationships.
+Do not restyle, simplify, recolor, abstract, or reinterpret the original image.
+Down  SECTION — 57%: transformation
+```
+
+</details>
+
+By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1980.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2135771161724338492) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Seated beach pose
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg" alt="Seated beach pose" width="420">
@@ -1362,6 +1446,55 @@ An office group photo of these people, they are making funny faces.
 </details>
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-46) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A second shadow
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f6e7bd7b3.jpg" alt="A second shadow" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+PAINTED INFLATABLES
+
+STYLE
+Stylised 3D illustration that looks hand-painted, vertical 4:5.
+
+SUBJECT
+[YOUR SUBJECT], absurdly inflated and quilted like a giant puffer coat, covered in rows of short brush dashes.
+Any character has a tiny head, long narrow face, sharp nose, thin legs and a flat, bored expression.
+
+THE SHADOW
+The shadow does not match the subject.
+It is a clear, dark silhouette of [WHAT IT SECRETLY FEELS].
+
+SETTING
+[PLAIN WALL or FULL INFLATED WORLD]
+
+CAMERA
+Low angle, bold shapes, calm empty space.
+
+COLOUR
+Electric ultramarine #1A22E0
+Deep red-orange #F03A0A
+Pure white
+Shadow in dark ultramarine #0B0F7A
+
+LIGHT
+One hard light, crisp shadow edges.
+
+TEXTURE
+Matte gouache brushwork, speckled grain, hand-painted edges.
+
+AVOID
+No text, no logos, no gloss, no pastel, no grey.
+```
+
+</details>
+
+By [@jey_jey_Japa](https://x.com/jey_jey_Japa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1982.md) (CC-BY-4.0) · [Original post](https://x.com/jey_jey_Japa/status/2135726306717221181) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Talking holiday cast
 
@@ -1492,6 +1625,59 @@ Generate @ image2 as a character reference sheet, matching the exact layout, pos
 
 By [@brestho](https://x.com/brestho) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-794.md) (CC-BY-4.0) · [Original post](https://x.com/brestho/status/2131395665515151542) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Character sheets · 4
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d6520fd3.jpg" alt="Character sheets · 4" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+【角色】 × Character Reference Sheet 角色設定卡 × Character Turnaround 三視圖 × Editorial Design 編輯設計。
+
+根據角色的原始設定，將其真人化為具有自然東亞女性美感的成年女性，準確還原具有辨識度的五官、髮型、身材比例、服飾、代表色、標誌性配件及個人氣質，製作兼具藝術審美與 AI 影片參考價值的專業角色設定卡。
+
+畫面分為三個主要區域：
+
+面部身份區
+
+約佔畫面50%，展示大幅高清正臉與頭部相對鏡頭水平轉向約55°的高清斜側臉特寫，正臉優先，斜側臉補充。
+
+斜側臉以側面結構為主，保留部分正面五官及遠側眼睛的可見性，充分呈現鼻樑、顴骨、嘴唇、下頜、耳部及髮型的立體結構。
+
+兩幅肖像均採用緊湊的頭肩特寫，完整呈現頭頂至下巴的頭部形態，保持一致的頭部尺度、自然中性表情及均勻柔光，雙眼自然睜開。
+
+身體三視圖區
+
+約佔畫面35%，依次展示正面、90°側面及180°背面。
+
+僅正面身體圖省略頭部，從頸部至腳底完整呈現身材與衣裝，保留原有頭身比例及頭部對應的留白。
+
+側面與背面均保留完整頭部、髮型及全身形態。
+
+三視圖保持相同的人體比例、觀察尺度、自然站姿及腳底基準線，準確呈現服飾的立體結構、完整髮長及髮型與衣裝之間的空間關係。
+
+標誌性細節區
+
+約佔畫面15%，根據角色原始設定，自由選擇3至4個最具辨識度的服飾結構、紋樣、首飾、髮飾、專屬道具或材質進行獨立放大展示，不重複展示面部五官。
+
+所有視角嚴格保持角色身份、五官、髮型、身材、衣裝、配件及色彩的一致性。
+
+統一採用真人攝影質感、中性背景與均勻柔光，保留真實皮膚紋理、自然髮絲及可信的服飾材質，清晰呈現輪廓與立體結構，避免強烈透視變形與遮擋。
+
+採用簡潔、專業且具有高級審美的角色設定集排版，根據角色特徵自由設計有限色盤。僅保留角色名稱、視角名稱及必要的簡短細節標註，確保手機端文字清晰可讀。
+
+4:5直式，獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=1
+```
+
+</details>
+
+By [@DeepBlueX0](https://x.com/DeepBlueX0) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1971.md) (CC-BY-4.0) · [Original post](https://x.com/DeepBlueX0/status/2135585801690104088) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 3-panel noir comic from a character image
 
 <img src="../images/a6f41fbcbc.webp" alt="3-panel noir comic from a character image" width="420">
@@ -1532,6 +1718,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 |---|---|---|---|
 | 日光下的像素风按摩浴池 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130983838427791651) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9af917d1/README.md) |
 | 橡木桌上的土豆与黄铜镜 | [@argofowl](https://x.com/argofowl) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/argofowl/status/2130490547102212158) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-4bde712c/README.md) |
+| 滨水工作室里的冰拿铁人像 | [@sammgrowth](https://x.com/sammgrowth) | Characters & multi-reference consistency case using layers, multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/sammgrowth/status/2131156494397870112) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adcf82d2/README.md) |
 | Multi-reference outfit on cardstock with a giant paperclip | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
 | 角色插画的水彩风转换 | [@munou_ac](https://x.com/munou_ac) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/munou_ac/status/2130619323387613452) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-954b72fe/README.md) |
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
@@ -1571,6 +1758,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
 | Reference image rendered as a blackwork calf tattoo | [@RockGrokAI](https://x.com/RockGrokAI) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
 | 3×3 brand identity grid in 8K | [@azed_ai](https://x.com/azed_ai) | Characters & multi-reference consistency case using 8k, multi-ref, svg - see the original for the full prompt. | [Original post](https://x.com/azed_ai/status/2130711561324945765) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0037) |
+| 虚构日本新闻节目四格截图 | [@SeasideExp](https://x.com/SeasideExp) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/SeasideExp/status/2130442245635821934) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-53aa3a74/README.md) |
 | 《尖帽子的魔法工房》旧城双页漫画 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504052832096673) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-56b80c8b/README.md) |
 | 凌晨两点的土豆与红色按钮 | [@argofowl](https://x.com/argofowl) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/argofowl/status/2130490555352432713) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-088e2484/README.md) |
 | Three-panel Y2K editorial photo collage | [@john_my07](https://x.com/john_my07) | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/john_my07/status/2130530293945929729) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0028) |

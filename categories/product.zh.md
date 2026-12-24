@@ -837,9 +837,9 @@ A professional close-up, rear-view product mockup photo of a woman wearing a two
 
 作者 [@heathergreen](https://x.com/heathergreen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-913.md) (CC-BY-4.0) · [原帖](https://x.com/heathergreen/status/2131841520492065183) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### History in four scenes
+### 改变历史的 4 天：1950s–60s 原子时代中世纪现代风商业插画（2×2）
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg" alt="History in four scenes" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg" alt="改变历史的 4 天：1950s–60s 原子时代中世纪现代风商业插画（2×2）" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
@@ -1196,6 +1196,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 口袋大小的模块合成器 | @halshin (hal-shin) | 产品与电商案例，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/08-modular-synth-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-08-modular-synth.md) |
 | 金属碗里的印度糖浆奶球 | @chaturvedikun | 产品与电商案例，完整提示词见原文。 | [原帖](https://x.com/chaturvedikun/status/2130504662990401626) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/gulab-jamun-served-in-a-metal-bowl.md) |
 | 2×2 宫格的跨界混合产品发明 | [@Gdgtify](https://x.com/Gdgtify) | 产品与电商案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131020609782235646) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0043) |
+| 调用已保存的 @accessory 风格重拍项链商品图 | [@google_gemini](https://note.com/google_gemini) | 产品与电商案例，完整提示词见原文（需要参考图）。 | [原帖](https://note.com/google_gemini/n/nc1568ff857f6#f6f1378e-8685-4821-8682-585856779c07) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0130) |
 | 3D 打印六键宏键盘的装配爆炸图 | @halshin (hal-shin) | 产品与电商案例，涉及 图层，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/40-3dprint-exploded-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-40-3dprint-exploded.md) |
 | Magenta Smooche color-changing foundation bottle | [@i](https://x.com/i) | 产品与电商案例，完整提示词见原文。 | [原帖](https://x.com/i/status/2132209268913029409) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/magenta-smooche-foundation-bottle.md) |
 | 老相机镜头里的海滨风景 | @Naiknelofar788 | 产品与电商案例，涉及 8K, SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Naiknelofar788/status/2130528977622311152) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/a-seaside-destination-framed-inside-a-camera-lens.md) |

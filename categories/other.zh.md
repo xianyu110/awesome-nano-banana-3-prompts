@@ -595,9 +595,9 @@ Ultra-wide desktop wallpaper of deep space: a glowing magenta and teal nebula dr
 
 作者 [@Baizhou_AI](https://x.com/Baizhou_AI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1323.md) (CC-BY-4.0) · [原帖](https://x.com/Baizhou_AI/status/2132847705135395277) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Beach snapshot · Bondi
+### 悉尼邦迪海滩圣诞暴雪赤脚冲浪者手机纪实抓拍
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a403d6cef.jpg" alt="Beach snapshot · Bondi" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a403d6cef.jpg" alt="悉尼邦迪海滩圣诞暴雪赤脚冲浪者手机纪实抓拍" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
@@ -667,6 +667,21 @@ Aspect ratio 4:5
 </details>
 
 作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1878.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134155201204597180) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Cat in a snow globe
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg" alt="Cat in a snow globe" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+この猫の模様を残して赤いマフラーを巻き、雪の舞うスノードームの中に。スマホ用の縦長の壁紙にして。上の3分の1は夜空だけ。時計や文字は描かないで
+```
+
+</details>
+
+作者 [@wakariayai](https://x.com/wakariayai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1989.md) (CC-BY-4.0) · [原帖](https://x.com/wakariayai/status/2135759574518927580) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Visualize an abstract English sentence
 
@@ -800,6 +815,43 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 </details>
 
 作者 [@eien_no_matoAA](https://x.com/eien_no_matoAA) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1709.md) (CC-BY-4.0) · [原帖](https://x.com/eien_no_matoAA/status/2134097267431010596) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Visual comparison · 4 + 3
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfc0dd03f7.jpg" alt="Visual comparison · 4 + 3" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+動漫遊戲成年女主角 × Silhouette Art 剪影藝術 × Impossible Reflection 不可能倒影 × Mirror Symmetry 鏡像對稱構圖。
+
+每張獨立抽取一位不同的成年動漫遊戲女主角，提取具有辨識度的髮型、側臉、經典衣裝輪廓及標誌性配件。
+
+根據角色的背景世界、象徵意象與個人氣質，自由設計具有詩意的月夜水域及人物姿態。
+
+以平靜水面作為畫面正中央的水平鏡像軸。
+
+水面上方，身穿完整經典衣裝的角色以巨大的滿月為背景，呈現具有角色辨識度與藝術美感的深色剪影。
+
+水中倒影呈現同一角色不帶衣裝線條的高度抽象人體藝術剪影，內部保持純暗色，不呈現私密部位及解剖細節。
+
+上下人物的髮型、頭部朝向、姿態、尺度及空間位置嚴格遵循上下翻轉的鏡像關係，唯有衣裝在倒影中消失。
+
+完整的滿月與月亮倒影分別位於上下空間，與人物剪影形成鮮明的明暗對比。
+
+利用巨月逆光、流暢剪影、細微漣漪、細膩色階與留白，營造空靈、神秘、含蓄而富有詩意的超現實藝術意境。
+
+1:3 極窄直式畫幅，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=3
+```
+
+</details>
+
+作者 [@DeepBlueX0](https://x.com/DeepBlueX0) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1973.md) (CC-BY-4.0) · [原帖](https://x.com/DeepBlueX0/status/2135720610223489444) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Toy material test
 

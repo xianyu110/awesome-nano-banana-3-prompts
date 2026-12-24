@@ -4,6 +4,23 @@
 
 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
+### Surface textures · TSL
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg" alt="Surface textures · TSL" width="420">
+
+`透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Game texture asset: a single anime hair card (hair strand alpha texture), flat front view, straight vertical locks. The hair fills the ENTIRE canvas edge to edge: roots are cut off by the full width of the top edge and are completely opaque; the locks run down and split into many thin pointed strands whose tips fade softly to transparent just above the bottom edge. No margin on the left, right or top. Painted in neutral light grey (so it can be tinted), subtle vertical strand lines, no outline, no lighting highlight, no background.
+```
+
+</details>
+
+作者 [@togethermisaka-ctrl](https://github.com/togethermisaka-ctrl) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1923.md) (CC-BY-4.0) · [原帖](https://github.com/togethermisaka-ctrl/TSL-PBR-NPR) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Studio portrait · 3D
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/724cf13f2a.jpg" alt="Studio portrait · 3D" width="420">
@@ -351,6 +368,24 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 
 作者 [@egeberkina](https://x.com/egeberkina) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [原帖](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Illustration
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb30064afa.jpg" alt="Illustration" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+[Select the color] distorsion. 
+People random. 
+Camera random. 
+Angel random.
+```
+
+</details>
+
+作者 [@luchoporlalocha](https://x.com/luchoporlalocha) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1974.md) (CC-BY-4.0) · [原帖](https://x.com/luchoporlalocha/status/2135583083554357599) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Anime seaside bike ride
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
@@ -521,5 +556,6 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Floating weather-bureau diorama (3D) | neshath | 3D、等距与插画案例，涉及 HEX 锁色, 图层, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | 把巴别塔重想成古代人工智能 | [@hanaponodata](https://x.com/hanaponodata) | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
 | 雨夜街角小酒馆 2.5D 剖面插画 | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
+| 把宠物照片变成壁炉旁的水彩圣诞贺卡 | [@google_gemini](https://note.com/google_gemini) | 3D、等距与插画案例，完整提示词见原文（需要参考图）。 | [原帖](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0128) |
 | 雨后便利店门口的日系动画场景 | [@cwww2332](https://x.com/cwww2332) | 3D、等距与插画案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | 冷门孔版印刷插画书内页 | [@offxaii](https://x.com/offxaii) | 3D、等距与插画案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

@@ -448,6 +448,34 @@ Edit the uploaded street-style portrait by isolating ONLY the model's outer jack
 
 By GetNanoBanana3 · Source [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/precision-editing.json#edit-multi-turn-fashion-lookbook) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A second shadow
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dbfb2f533.jpg" alt="A second shadow" width="420">
+
+`layers` `text-render` · 🖼️ ref
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Transform the uploaded photograph into a sophisticated conceptual editorial diptych poster in a vertical 3:4 aspect ratio. Divide the composition into two equal horizontal panels, each occupying exactly 50% of the canvas, seamlessly connected without borders, gaps, or dividing lines.
+Upper Panel — Reality
+Preserve the original uploaded photograph, maintaining the subject’s identity, natural proportions, environment, colors, lighting, shadows, and photographic authenticity. Apply subtle cinematic color grading, delicate film grain, and refined editorial composition. Keep this section entirely photographic, without typography or illustrations.
+Lower Panel — Hidden Identity
+Reimagine the original subject through a poetic, surreal visual metaphor that reveals its hidden personality, potential, dreams, power, or emotional depth.
+Recreate the subject as a sophisticated miniature editorial illustration, retaining its recognizable appearance and original pose. However, transform its shadow into something dramatically different, unexpected, and symbolically meaningful. The shadow should represent a more powerful, imaginative, majestic, or emotionally expressive version of the original subject.
+The transformed shadow must emerge naturally from the subject, maintaining believable directional lighting and visual continuity.
+Use a warm ivory textured paper background, delicate charcoal illustrations, muted natural colors inspired by the original photograph, subtle geometric shapes, fine architectural lines, understated botanical elements, and generous negative space.
+Add an elegant two-to-four-word conceptual title in thin, high-contrast luxury serif typography in the upper-left corner of the lower panel, accompanied by a small, widely spaced uppercase subtitle that complements the visual metaphor.
+Create a premium contemporary gallery aesthetic with poetic storytelling, minimalist art direction, subtle vintage print textures, and sophisticated visual symbolism.
+Avoid ordinary reflections, identical shadows, repetitive compositions, excessive decoration, cartoonish illustrations, overly saturated colors, watermarks, and unnecessary text.
+The lower panel must communicate a completely new conceptual meaning while remaining visually connected to the original photograph
+```
+
+</details>
+
+By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1847.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2134872087714013275) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)
 
 <img src="../images/da166005ad.webp" alt="Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)" width="420">
@@ -1353,34 +1381,6 @@ Important: Maintain the original person's exact identity. No face alteration, no
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1612.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2133982443141251157) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### A second shadow
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dbfb2f533.jpg" alt="A second shadow" width="420">
-
-`text-render`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Transform the uploaded photograph into a sophisticated conceptual editorial diptych poster in a vertical 3:4 aspect ratio. Divide the composition into two equal horizontal panels, each occupying exactly 50% of the canvas, seamlessly connected without borders, gaps, or dividing lines.
-Upper Panel — Reality
-Preserve the original uploaded photograph, maintaining the subject’s identity, natural proportions, environment, colors, lighting, shadows, and photographic authenticity. Apply subtle cinematic color grading, delicate film grain, and refined editorial composition. Keep this section entirely photographic, without typography or illustrations.
-Lower Panel — Hidden Identity
-Reimagine the original subject through a poetic, surreal visual metaphor that reveals its hidden personality, potential, dreams, power, or emotional depth.
-Recreate the subject as a sophisticated miniature editorial illustration, retaining its recognizable appearance and original pose. However, transform its shadow into something dramatically different, unexpected, and symbolically meaningful. The shadow should represent a more powerful, imaginative, majestic, or emotionally expressive version of the original subject.
-The transformed shadow must emerge naturally from the subject, maintaining believable directional lighting and visual continuity.
-Use a warm ivory textured paper background, delicate charcoal illustrations, muted natural colors inspired by the original photograph, subtle geometric shapes, fine architectural lines, understated botanical elements, and generous negative space.
-Add an elegant two-to-four-word conceptual title in thin, high-contrast luxury serif typography in the upper-left corner of the lower panel, accompanied by a small, widely spaced uppercase subtitle that complements the visual metaphor.
-Create a premium contemporary gallery aesthetic with poetic storytelling, minimalist art direction, subtle vintage print textures, and sophisticated visual symbolism.
-Avoid ordinary reflections, identical shadows, repetitive compositions, excessive decoration, cartoonish illustrations, overly saturated colors, watermarks, and unnecessary text.
-The lower panel must communicate a completely new conceptual meaning while remaining visually connected to the original photograph
-```
-
-</details>
-
-By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1847.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2134872087714013275) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ### Studio 2-Inch Professional ID Portrait With Formal Attire Swap
 
 <img src="../images/e1e5ecf718.webp" alt="Studio 2-Inch Professional ID Portrait With Formal Attire Swap" width="420">
@@ -2092,6 +2092,36 @@ By [@imzodev](https://x.com/imzodev) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 
 By [@konmari_tweet](https://x.com/konmari_tweet) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-422-replace-one-flower-and-one-logo-label.md) (CC-BY-4.0) · [Original post](https://x.com/konmari_tweet/status/2130816183071019269) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fashion editorial · 3:4
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca5620aa94.jpg" alt="Fashion editorial · 3:4" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A low-angle editorial photograph centers on a young man standing in a 45-degree turn with rotated shoulders, wearing dark rectangular sunglasses and a heavy charcoal-black wool overcoat with a popped collar over a shirt and tie, his short dark brown wavy hair tapered above the ears with a matte natural finish and slight wind-tousled flyaways. Looking candidly off-camera with a confident, neutral expression and slightly parted lips, his relaxed right hand rests naturally down at his side in a dark sleeve. He stands on a high-altitude snowy alpine summit where a pristine, grid-paneled mirrored roof overhang juts into the upper-left foreground, reflecting the uneven, wind-swept and foot-tracked white snowfield below, while jagged snow-covered mountain peaks stretch across the distant horizon beneath a smooth, cloudless deep cobalt blue sky. Bright, highly directional natural sunlight from the upper-left casts harsh, deep black shadows under his jawline, coat folds, and snow crevices, while cool sky fill and upward snow bounce preserve highlights across his right cheek, nose bridge, and shoulders, creating a crisp, sophisticated, high-contrast atmosphere dominated by deep cobalt blue, snow white, and charcoal black. Captured with tack-sharp focus, minimal digital noise, and deep depth of field using a 28mm to 35mm lens at f/8, ISO 100, and a fast shutter speed, the clean, realistic digital image blends high-fashion winter editorial style with architectural minimalism, finished with high contrast and preserved shadow detail, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1977.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2135651120735531248) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Successive edits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29cbe0b06.jpg" alt="Successive edits" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image: Put a witch hat on Dario Amodei’s horse and get him a job at OpenAI
+```
+
+</details>
+
+By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1978.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2135649879041138810) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Edit: flat lay to on-model photo
 
 <img src="https://banana3.pro/showcase/ec-sweater-on-model.webp" alt="Edit: flat lay to on-model photo" width="420">
@@ -2106,6 +2136,21 @@ Show this exact oatmeal cable-knit sweater worn by a woman in her twenties with 
 </details>
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#edit-flat-lay-to-on-model) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5bc5baf60.jpg" alt="Fashion editorial" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+adult Nigerian man, forest-green velvet blazer, cream turtleneck, inside giant hollow baobab library, lanterns, carved shelves, golden dust, cinematic, 3:4, no text/jewellery/women/animals.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1983.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2135723321966960673) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Fashion editorial on a salt flat
 
@@ -2387,3 +2432,4 @@ _These sources do not license prompt text for redistribution, so we only list th
 | High-CTR Tech YouTube Thumbnail | @halshin (hal-shin) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/03-youtube-thumbnail-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-03-youtube-thumbnail.md) |
 | 杂乱车库改成工具间 | [@eyishazyer](https://x.com/eyishazyer) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/eyishazyer/status/2131344059239424088) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-573fc923/README.md) |
 | Shanghai skyline in a photo and a miniature painting | @jixinzi | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/jixinzi/status/2130537025724142051) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/shanghai-skyline-in-a-photo-and-a-miniature-painting.md) |
+| 趴在背上的叠罗汉合照 | [@aisima2046](https://x.com/aisima2046) | Precision editing & masks case - see the original for the full prompt. | [Original post](https://x.com/aisima2046/status/2130471543574843728) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-9eddb0c2/README.md) |

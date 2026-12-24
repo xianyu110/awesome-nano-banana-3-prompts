@@ -306,6 +306,23 @@ A background in the style of a classic point-and-click adventure game like India
 
 By [@javilopen](https://x.com/javilopen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-395-point-and-click-adventure-game-background.md) (CC-BY-4.0) · [Original post](https://x.com/javilopen/status/2130805762167644368) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Layer separation · 6
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/368587d6b0.jpg" alt="Layer separation · 6" width="420">
+
+`layers`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+この絵の、頭巾だけを描いてください。それ以外は透明。元の輪郭からはみ出さないで
+```
+
+</details>
+
+By [@gembashift_jp](https://x.com/gembashift_jp) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1905.md) (CC-BY-4.0) · [Original post](https://x.com/gembashift_jp/status/2135568863207276831) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Bug cast for Game Planet
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif" alt="Bug cast for Game Planet" width="420">

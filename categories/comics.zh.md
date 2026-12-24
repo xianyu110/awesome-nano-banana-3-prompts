@@ -23,9 +23,9 @@ STYLE LOCK (attach Q01 and Q09 as style references): Aspect ratio: 16:9 widescre
 
 作者 [@iocarry](https://github.com/iocarry) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1813.md) (CC-BY-4.0) · [原帖](https://github.com/iocarry/sadre-storyboard) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Storyboard · 8
+### 原创 3D 动画短片《失落的风铃》双角色设定表与 8 格电影分镜开发板
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d0e8a02963.jpg" alt="Storyboard · 8" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d0e8a02963.jpg" alt="原创 3D 动画短片《失落的风铃》双角色设定表与 8 格电影分镜开发板" width="420">
 
 `多图参考` `透明`
 

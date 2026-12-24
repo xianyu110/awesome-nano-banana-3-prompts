@@ -46,9 +46,9 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 作者 [Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#city-name-landmark-typographic-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Food typography
+### 红油抄手美食 × 巨型衬线字体立体穿插商业海报（五组 HEX 色码 JSON）
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb2c13d800.jpg" alt="Food typography" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb2c13d800.jpg" alt="红油抄手美食 × 巨型衬线字体立体穿插商业海报（五组 HEX 色码 JSON）" width="420">
 
 `8K` `HEX 锁色` `图层` `文字渲染`
 
@@ -1679,6 +1679,9 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Rams play-call sheet restored from a blurry TV still | [@Petttte](https://x.com/Petttte) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Petttte/status/2132292522839769499) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/rams-play-call-sheet-from-blurry-tv.md) |
 | 云海中的巨型香蕉海报 | [@SUPARLUXI](https://x.com/SUPARLUXI) | 可编辑 SVG、字体与 HEX 配色案例，涉及 图层, 文字渲染, 透明，完整提示词见原文。 | [原帖](https://x.com/SUPARLUXI/status/2130370260339675551) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-01709bfd/README.md) |
 | 橄榄绿山标背包改款 | [@eyishazyer](https://x.com/eyishazyer) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色，完整提示词见原文（需要参考图）。 | [原帖](https://x.com/eyishazyer/status/2131344063752503513) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-df761e10/README.md) |
+| 文具店半年销售图表与单月峰值标注 | [@clever_poppy42](https://note.com/clever_poppy42) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://note.com/clever_poppy42/n/n37ce31c949d4#a31bc78a-2db4-42b4-83c3-f23473059042) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0122) |
+| Ship on Fresh Powder 滑雪海报 | [@vercel_dev](https://x.com/vercel_dev) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/vercel_dev/status/2130401456436171011) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-6782e593/README.md) |
+| 新员工费用报销五步图解 | [@clever_poppy42](https://note.com/clever_poppy42) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://note.com/clever_poppy42/n/n37ce31c949d4#7229d310-f56a-405a-bbf1-12208e6d91b4) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0121) |
 | 红银方瓶香水设计 | [@ShamsAmin56](https://x.com/ShamsAmin56) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4faffb4/README.md) |
 | GTA 自由城超写实地铁线路图 | @thelensofpeet | 可编辑 SVG、字体与 HEX 配色案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/thelensofpeet/status/2130389700317721013) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/liberty-city-subway-map.md) |
 | 李白《将进酒》教材页 | @leo114119 | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/leo114119/status/2130164486854340878) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/li-bai-bring-in-the-wine.md) |
@@ -1696,8 +1699,10 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Ottoman Turkish calligraphy in a framed illuminated panel | [@surucudev](https://x.com/surucudev) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/surucudev/status/2132407891684622782) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/ottoman-calligraphy-framed-artwork.md) |
 | 雪夜灯笼石桥网站首图（模型对照） | [@MengTo](https://x.com/MengTo) | 可编辑 SVG、字体与 HEX 配色案例，涉及 SVG, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/MengTo/status/2131343683006190064) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-f4622269/README.md) |
 | NanoBanana3試してみた。線画がすごくきれいに出る。 https://t.co/n2XvuMSQWS | [@Alone1Moon](https://x.com/Alone1Moon) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Alone1Moon/status/2130555134413603101) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/alone1moon-nano-banana-3-603101.md) |
+| 橙色影棚里的广角俯拍人像 | [@AiwithBloodline](https://x.com/AiwithBloodline) | 可编辑 SVG、字体与 HEX 配色案例，涉及 8K, HEX 锁色，完整提示词见原文。 | [原帖](https://x.com/AiwithBloodline/status/2130640589880492152) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-7f2bc32d/README.md) |
 | "BANANA" in six materials (3D typography) | neshath | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#4-banana-in-six-materials-3d-typography) |
 | 泡泡字玩具场景：消逝的古文明 | [@Gdgtify](https://x.com/Gdgtify) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2132332000564388188) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0063) |
+| 中国二十四节气「冬至」× 宋锦织造 × 宋画留白东方文字海报 | [@DeepBlueX0](https://x.com/DeepBlueX0) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/DeepBlueX0/status/2135305090336788579) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0118) |
 | 半透明机械足球鞋海报 | [@Motion_Viz](https://x.com/Motion_Viz) | 可编辑 SVG、字体与 HEX 配色案例，涉及 蒙版, SVG，完整提示词见原文。 | [原帖](https://x.com/Motion_Viz/status/2130669400462389655) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b528637c/README.md) |
 | 三色孔版印刷的唱片店小志 | @halshin (hal-shin) | 可编辑 SVG、字体与 HEX 配色案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/20-risograph-record-shop-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-20-risograph-record-shop.md) |
 | 带可编辑 SVG 文字的广告图 | [@khulandav](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) | 可编辑 SVG、字体与 HEX 配色案例，涉及 HEX 锁色, 图层, SVG，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana#layered-svg) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0020) |

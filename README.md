@@ -16,13 +16,13 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-[![Cases](https://img.shields.io/badge/cases-1022-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-1060-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, auto-updated collection of the best **Nano Banana 3** (Google `gemini-nano-banana-3`, released 2026-12-08) prompts and cases, merged from every public NB3 prompt library on GitHub - deduplicated, categorized and credited. A GitHub Action pulls new cases from each source every day.
 
 > 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
-_1022 cases · 654 with full prompts · 16 sources · updated 2026-12-23_
+_1060 cases · 674 with full prompts · 16 sources · updated 2026-12-24_
 
 ## What's new in Nano Banana 3
 
@@ -39,20 +39,20 @@ _1022 cases · 654 with full prompts · 16 sources · updated 2026-12-23_
 
 | Category | Cases |
 |---|---|
-| [🧩 Layer decomposition](categories/layers.md) | 93 |
-| [🫧 Transparent PNG & stickers](categories/transparent.md) | 51 |
-| [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) | 116 |
-| [🎯 Precision editing & masks](categories/editing.md) | 125 |
-| [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) | 80 |
-| [🖼️ Posters & editorial](categories/posters.md) | 50 |
-| [🛍️ Product & e-commerce](categories/product.md) | 40 |
-| [📊 Infographics, UI & diagrams](categories/infographics-ui.md) | 69 |
-| [📷 Photography & portraits](categories/photography.md) | 202 |
-| [🧊 3D, isometric & illustration](categories/illustration-3d.md) | 45 |
-| [🎮 Game assets & Live2D](categories/game-assets.md) | 32 |
+| [🧩 Layer decomposition](categories/layers.md) | 96 |
+| [🫧 Transparent PNG & stickers](categories/transparent.md) | 54 |
+| [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) | 121 |
+| [🎯 Precision editing & masks](categories/editing.md) | 129 |
+| [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) | 86 |
+| [🖼️ Posters & editorial](categories/posters.md) | 51 |
+| [🛍️ Product & e-commerce](categories/product.md) | 41 |
+| [📊 Infographics, UI & diagrams](categories/infographics-ui.md) | 70 |
+| [📷 Photography & portraits](categories/photography.md) | 210 |
+| [🧊 3D, isometric & illustration](categories/illustration-3d.md) | 48 |
+| [🎮 Game assets & Live2D](categories/game-assets.md) | 33 |
 | [💬 Comics & storyboards](categories/comics.md) | 41 |
 | [🔭 8K & upscaling](categories/upscale-8k.md) | 9 |
-| [✨ More cases](categories/other.md) | 69 |
+| [✨ More cases](categories/other.md) | 71 |
 
 ## Featured cases
 
@@ -2553,441 +2553,293 @@ By [@aniyaintel](https://x.com/aniyaintel) · Source [EvoLinkAI/Awesome-Nano-Ban
 
 ## Latest additions
 
-### Street photography · 1990s
+### Mirror selfie
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414b1edaa9.jpg" alt="Street photography · 1990s" width="420">
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A hyper-realistic archival street photograph taken in a 
-typical Polish residential housing estate in November 1997, 
-during a cold, rainy afternoon.
-
-In the background, enormous ten-story prefabricated concrete 
-apartment blocks built during the communist era, with faded 
-gray facades, weathered concrete panels, mismatched balcony 
-enclosures, lace curtains and old wooden window frames.
-
-In the foreground, a modest bus stop shelter made of painted 
-metal and scratched glass. Several ordinary Polish residents 
-wait for the bus, wearing period-accurate winter jackets, 
-wool hats and worn leather shoes.
-
-An elderly woman carries a plastic shopping bag. A teenage 
-boy wears a loose tracksuit and a backpack. A man stands 
-under a black umbrella, smoking a cigarette.
-
-An old red-and-cream Jelcz M11 city bus approaches the stop 
-along a wet, uneven asphalt road. A parked beige Fiat 126p 
-and a dark green FSO Polonez are visible in the background.
-
-Beside the bus stop stands a small green newspaper kiosk 
-with a weathered sign reading "RUCH". At the ground level 
-of an apartment block, a small grocery shop displays a 
-hand-painted sign reading "SKLEP SPOŻYWCZY".
-
-Rain-soaked concrete pavement, muddy puddles, fallen brown 
-leaves, bare trees, rusty metal railings and neglected lawns.
-
-Flat, gray overcast daylight, muted natural colors, subtle 
-35mm consumer film grain, slightly soft focus, imperfect 
-exposure and modest photographic contrast.
-
-Captured on an inexpensive 1990s compact analog camera 
-using consumer color negative film. An ordinary family 
-album photograph, not a professional editorial image.
-
-Historically accurate Polish everyday life in 1997. 
-No modern cars, smartphones, LED advertising screens, 
-contemporary clothing or renovated apartment facades.
-
-No cinematic color grading, no artificial glow, no exaggerated 
-vintage filter, no sepia, no stylization, no CGI appearance.
-
-Authentic, mundane, gritty documentary realism.
-
-Wide horizontal composition, 16:9 aspect ratio.
-```
-
-</details>
-
-By [@swiat_ai](https://x.com/swiat_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1842.md) (CC-BY-4.0) · [Original post](https://x.com/swiat_ai/status/2134987936210833610) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Tram backdrop
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89955240e7.jpg" alt="Tram backdrop" width="420">
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Photorealistic portrait of a Nigerian man in a rust-orange linen shirt on a sunlit Lisbon cobblestone street, vintage yellow tram behind, golden-hour light, 3:4, no text
-```
-
-</details>
-
-By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1895.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2135000256265736327) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Extreme long shot
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19bc92e951.jpg" alt="Extreme long shot" width="420">
-
-`layers`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-EXTREME LONG SHOT taken from a hillside about 300 metres away. The woman is a tiny figure, less than 3% of the frame, walking alone along a dirt path in the lower third. An old village of stone houses on a mountainside, a valley full of morning mist, layers of ridges, first sun on the peaks. Her mustard scarf is the only warm accent, so the eye finds her. Static camera, deep focus. Cinematic, anamorphic.
-```
-
-</details>
-
-By [@lugarzen](https://x.com/lugarzen) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1893.md) (CC-BY-4.0) · [Original post](https://x.com/lugarzen/status/2134299951454671329) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Coat portrait · 3 × 4 · 45°
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ef8984688.jpg" alt="Coat portrait · 3 × 4 · 45°" width="420">
-
-`layers`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A lean man wearing an oversized charcoal-black wool coat, a black collared shirt, and dark rectangular sunglasses sits relaxed at a 45-degree angle on the right side of the frame, his medium-short tousled dark brown wavy hair falling to the tops of his ears with a matte finish, slight flyaways, and an informal off-center part, while his serious, candid expression features relaxed eyebrows, closed neutral lips, and a gaze turned away toward the right. Seated in a lightly worn beige tubular bistro chair at an outdoor European sidewalk cafe, he is positioned behind a foreground black slatted folding table with X-legs holding a pristine clear glass latte with layered foam on a white saucer, a flat black smartphone, and a short water tumbler, all set over muted gray-beige grid-patterned floor tiles against a softly blurred, aged matte warm beige plaster facade with classical recessed paneling, horizontal molding, and a recessed wooden doorway. Soft, low-intensity overcast daylight from the front-left casts diffused ambient fill and short, deep black shadows beneath the table and within his coat folds, catching subtle highlights along his sunglasses, glassware, and table edge across a desaturated, monochromatic palette of charcoal black, warm taupe beige, muted slate gray, and warm amber accents that evokes a quiet, sophisticated urban mood. Captured straight-on in the style of minimalist European street editorial photography with an 85mm lens at f/2.8, ISO 400, and 1/250s, the realistic digital photograph features medium depth of field, slightly soft sharpness, lifted matte blacks, cool-neutral shadows, and light film grain, framed in a 3:4 vertical portrait aspect ratio.
-```
-
-</details>
-
-By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1899.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2135288733322596701) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Coat portrait · 45°
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8a912aa66.jpg" alt="Coat portrait · 45°" width="420">
-
-`layers` `transparent`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-Centered in a full-length posed stance, a young handsome man leans lightly against a low stone ledge at a 45-degree angle with relaxed hands tucked in his coat pockets, wearing an all-black oversized layered shirt, double-breasted jacket, overcoat, wide-leg trousers, and glossy loafers, his head turned in a serious left-profile gaze with closed lips and a matte dark brown-black short wavy crop showing uneven curls and minor flyaways reaching mid-ear and above the brows. He stands on curved charcoal-gray and reddish-brown granite cobblestones along a European street, asymmetrically framed by an ornate black cast-iron lamppost on a left plinth, a glossy black Porsche 911 on the right, a center-right globe lamp, and a cropped pedestrian exiting right, backed by a weathered matte cream-beige rusticated limestone facade with cool gray undertones, rain streaks, sash windows, chestnut-brown wooden double doors, a small security dome, and an upper-left boxwood-and-ivy planter. Soft overcast overhead daylight with stone ambient fill casts short soft-edged gray shadows and specular highlights across the car, ironwork, loafers, and cheekbones, shaping a desaturated, high-contrast neutral palette of limestone beige, jet black, cobble gray, and chestnut brown with a calm, sophisticated mood. Shot straight-on as a tack-sharp street-editorial digital photograph on a 35mm lens at f/5.6, 1/250s, and ISO 200 with deep focus, low noise, and cool-neutral grading featuring deepened blacks and subtle clarity, the image is framed in a 3:4 vertical portrait aspect ratio.
-```
-
-</details>
-
-By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1885.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2134563957553676708) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Blue hour by the sea
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7680e28249.jpg" alt="Blue hour by the sea" width="420">
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-9:16 candid couple portrait, woman from ref image (long dark brown hair, charcoal wool coat) close with a man in a navy coat on a stone sea promenade at blue hour, warm lamp glow, 85mm f/1.8, real skin, clean, no grain.
-```
-
-</details>
-
-By [@nansolooo](https://x.com/nansolooo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1887.md) (CC-BY-4.0) · [Original post](https://x.com/nansolooo/status/2134647199212679227) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Rain poster · Let It Rain
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14497990d2.jpg" alt="Rain poster · Let It Rain" width="420">
-
-`hex-lock` `text-render`
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58edd06e37.jpg" alt="Mirror selfie" width="420">
 
 <details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
 {
-  "title": "LET IT RAIN",
-  "aspect_ratio": "3:4",
-  "orientation": "Vertical",
-  "style": [
-    "Surreal conceptual photography",
-    "Bold European cultural poster design",
-    "Swiss typography",
-    "Vintage French advertising aesthetics",
-    "Mid-century editorial photography"
-  ],
-  "concept": {
-    "theme": "A sophisticated optical illusion with a humorous second meaning",
-    "first_impression": "Seven open red umbrellas scattered across a mustard-yellow surface",
-    "hidden_meaning": "Seven female dancers wearing sculptural umbrella-shaped dresses"
+  "prompt_type": "photorealistic_mirror_selfie",
+  "objective": "An adult woman taking a bathroom mirror selfie to show off a fresh blowout. Candid, warm, slightly grainy, like a real camera-roll photo.",
+  "canvas": {
+    "orientation": "portrait",
+    "aspect_ratio": "2:3",
+    "framing": "from top of head to waist, subject centered",
+    "perspective": "mirror reflection, phone held at the right edge of the frame and partly cropped"
   },
-  "subjects": {
-    "count": 7,
-    "description": "Adult female dancers captured in dynamic movement",
-    "costume": {
-      "dress": "Enormous circular, gently pleated scarlet-red dresses",
-      "details": "Thin radial seams, realistic fabric tension and sculptural silhouettes",
-      "headwear": "Tiny raised central hats resembling umbrella tips",
-      "stockings": "Black stockings",
-      "footwear": "Polished black dance heels"
-    },
-    "visible_details": [
-      "Exposed arms",
-      "Outstretched legs",
-      "Occasional glimpses of faces",
-      "Natural hand gestures",
-      "Flowing fabric"
-    ]
+  "subject": {
+    "age_appearance": "mid 20s",
+    "pose": "body facing the mirror, head turned to her left in profile, eyes looking down at the phone screen",
+    "expression": "relaxed, lips closed, slightly pouty",
+    "face": "soft round cheeks, small straight nose, full lips, dark defined brows",
+    "skin": "warm light-olive tone, natural texture, a few tiny freckles on the shoulder, no retouching"
   },
-  "environment": {
-    "background": "Highly saturated monochromatic mustard-yellow floor",
-    "props": "Several oversized elongated glossy cobalt-blue raindrop-shaped objects scattered across the floor",
-    "atmosphere": "Playful, sophisticated, whimsical and visually unexpected"
+  "hair": {
+    "color": "very dark brown with subtle warm caramel face-framing pieces",
+    "length": "long, past the chest",
+    "style": "voluminous salon blowout, big brushed-out curls flipped away from the face, side part",
+    "finish": "glossy, soft highlights from the ceiling light"
   },
-  "composition": {
-    "camera_angle": "Perfectly overhead, 90-degree bird's-eye view",
-    "movement": "Dancers rushing in different directions through an invisible rainstorm",
-    "arrangement": [
-      "Dramatic diagonal movement",
-      "Overlapping circular silhouettes",
-      "Asymmetrical edge cropping",
-      "Balanced negative space",
-      "Deliberately irregular spacing"
-    ]
+  "wardrobe": {
+    "top": "plain white ribbed tank top with thin straps and a scoop neck"
+  },
+  "hands_and_phone": {
+    "hand": "left hand raised at the right edge holding the phone, fingers relaxed, short natural nails",
+    "phone": "black smartphone seen from the back, only partly in frame"
+  },
+  "scene": {
+    "location": "small apartment bathroom",
+    "walls": "glossy cream-white subway tile",
+    "details": ["chrome shower head on the back wall", "metal shower curtain rod across the top", "chrome towel bar", "single flush ceiling light"]
   },
   "lighting": {
-    "type": "Strong directional studio lighting",
-    "shadows": "Long, sharply defined burnt-orange shadows",
-    "highlights": "Glossy reflections on raindrops and subtle fabric highlights"
+    "type": "one warm overhead ceiling light",
+    "color_temperature": "yellow-warm, around 2900K",
+    "quality": "soft top light, gentle shadows under chin and hair, warm glare on the tiles"
   },
-  "color_palette": {
-    "scarlet_red": "#E32119",
-    "mustard_yellow": "#F2BC24",
-    "cobalt_blue": "#1648D8",
-    "burnt_orange": "#B85016",
-    "deep_black": "#101010"
+  "camera": {
+    "device": "smartphone rear camera shot into a mirror",
+    "focus": "sharp on hair and face",
+    "processing": "slight noise, warm white balance left uncorrected, no filter"
   },
-  "typography": {
-    "style": "Oversized condensed Swiss sans-serif",
-    "color": "Deep black",
-    "layout": "Diagonal typography flowing through negative space, echoing the direction of falling rain",
-    "hierarchy": {
-      "headline": "LET IT RAIN",
-      "subheadline": "An Unexpected Forecast",
-      "editorial_text": "A little rain never stopped the dance."
-    },
-    "requirements": [
-      "Precise spelling",
-      "Bold editorial hierarchy",
-      "Seamless integration with the composition",
-      "Clean and highly legible letterforms"
-    ]
-  },
-  "finishing": [
-    "Photorealistic materials",
-    "Subtle analog film grain",
-    "Tactile vintage paper texture",
-    "Slightly imperfect ink registration",
-    "Rich saturated colors",
-    "Premium art direction"
-  ],
-  "negative_prompt": [
-    "Actual umbrellas",
-    "Literal rainfall",
-    "Cartoon illustration",
-    "Plastic-looking fabric",
-    "Excessive CGI",
-    "Distorted anatomy",
-    "Extra limbs",
-    "Incorrect spelling",
-    "Cluttered composition",
-    "Watermarks",
-    "Brand logos",
-    "Borders"
-  ]
+  "negative_prompt": ["ring light", "studio", "face filter", "smooth plastic skin", "text", "watermark", "logo on phone", "extra fingers", "second person", "CGI", "anime"],
+  "final_generation_instruction": "Generate one photorealistic vertical mirror selfie. The hair is the hero: big glossy blowout with real flyaways. Keep the warm yellow bathroom light, the tile reflections and the phone half cropped at the right edge. It must look like an everyday photo, not an ad."
 }
 ```
 
 </details>
 
-By [@Just_sharon7](https://x.com/Just_sharon7) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1845.md) (CC-BY-4.0) · [Original post](https://x.com/Just_sharon7/status/2135410392419451222) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+By [@kumo0x](https://x.com/kumo0x) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1970.md) (CC-BY-4.0) · [Original post](https://x.com/kumo0x/status/2135709448031113318) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Poster design · Elan
+### Four-panel layout · Seedance
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565e8d9e24.jpg" alt="Poster design · Elan" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif" alt="Four-panel layout · Seedance" width="420">
 
-`8k` `layers`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A high-fashion magazine cover for ELAN, featuring an elegant woman with sleek black hair in a low bun, wearing an emerald green tailored blazer with gold buttons and layered gold necklaces. The background is a solid deep emerald green with the text GOLDEN HOUR in large bold gold serif font. A torn-paper collage effect in the middle reveals a close-up of her eyes and partial face. The masthead ELAN is at the top in white serif letters, small cover lines on the sides, a barcode at the bottom corner. Studio lighting, 8k, ultra-detailed, editorial photography, vertical 4:5 format.
-```
-
-</details>
-
-By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1869.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2134216197520683023) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Fashion editorial · Noël
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b1c4a9592.jpg" alt="Fashion editorial · Noël" width="420">
-
-`8k`
+`8k` `multi-ref`
 
 <details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
-Cinematic Christmas editorial portrait of a young woman with wavy brunette hair and natural freckles, warm golden fairy lights bokeh in the background, soft candlelight glow on her skin, cream knit sweater, gentle smile looking directly into the camera, hyperrealistic skin texture with visible pores, cozy luxury holiday magazine photography, shot on an 85mm lens, shallow depth of field, ultra detailed, 8K.
+A horizontal cinematic film strip with 4 panels in one row, telling the magical continuation of a cute baby penguin's winter story.
+
+Strict Style Consistency for all panels:
+
+Ultra-cute 3D CGI animation, kawaii style, Pixar-like quality, fluffy baby penguin with big sparkling eyes, pink cheeks, wearing a cozy white knitted scarf with red snowflake pattern. Soft warm lighting, shallow depth of field, bokeh fairy lights, Christmas atmosphere, highly detailed fur texture, 8k resolution. ABSOLUTELY NO TEXT, NO LETTERS, NO SUBTITLES, NO WATERMARKS, NO WORDS anywhere in the image. Pure visual only.
+
+Panel Sequence:
+
+1. The Landing: The fluffy baby penguin gently floats down from the fading magical aurora, landing softly on a beautiful snowy clearing. In the center of the clearing stands a magnificent, brightly decorated Christmas tree with glowing golden and red ornaments, warm fairy lights, and a soft glow. The penguin looks at the tree with awe.
+
+2. The Friends Arrive: From behind the snowy pine trees and snowbanks, cute kawaii 3D CGI baby animals emerge: a fluffy white polar bear cub, a little red fox, and a tiny bunny. They are all smiling warmly and carrying brightly wrapped Christmas gift boxes with big bows. They walk toward the penguin.
+
+3. The Gifts: The animal friends gather around the penguin, happily offering their colorful gifts. The penguin looks delighted and surprised, holding a beautifully wrapped present in his flippers. The Christmas tree lights twinkle warmly in the background, casting a cozy glow on their faces.
+
+4. The Celebration: A joyful, heartwarming group scene. The penguin and his new animal friends are huddled together happily around the base of the Christmas tree. At the very top of the Christmas tree, the magical glowing golden star from the previous story shines brilliantly, illuminating the whole scene with warm, festive magic. Pure joy and Christmas spirit.
 ```
 
 </details>
 
-By [@Ozayrr_irl](https://x.com/Ozayrr_irl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1884.md) (CC-BY-4.0) · [Original post](https://x.com/Ozayrr_irl/status/2134587020307751248) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+By [@churvikv](https://x.com/churvikv) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2005.md) (CC-BY-4.0) · [Original post](https://x.com/churvikv/status/2135696105908113498) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Surreal diptych · JSON
+### Layer separation · 6
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b87bf2b2bd.jpg" alt="Surreal diptych · JSON" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/368587d6b0.jpg" alt="Layer separation · 6" width="420">
 
-`text-render`
+`layers`
 
 <details open>
 <summary><b>📋 Prompt</b></summary>
 
 ```text
-{
-  "task": "Transform the uploaded photograph into an experimental surrealist diptych poster.",
-  "output": {
-    "format": "Single finished poster",
-    "aspect_ratio": "3:4",
-    "orientation": "Vertical",
-    "style": "Contemporary surrealist pop-art editorial illustration",
-    "quality": "Refined international photography exhibition aesthetic"
-  },
-  "composition": {
-    "layout": "Two-part vertical diptych",
-    "division": {
-      "direction": "Horizontal centerline",
-      "upper_section": "50%",
-      "lower_section": "50%"
-    },
-    "seam": "Seamless connection without borders, white lines, or visible transitions"
-  },
-  "upper_half": {
-    "treatment": "Preserve the original uploaded photograph faithfully.",
-    "preserve": [
-      "Original subject and identity",
-      "Background",
-      "Original colors",
-      "Natural proportions",
-      "Lighting and shadows",
-      "Photographic details"
-    ],
-    "allowed_adjustments": [
-      "Minor tonal corrections",
-      "Natural background extensions"
-    ],
-    "text": "No text"
-  },
-  "lower_half": {
-    "treatment": "Completely reinterpret the original subject as a bold surreal pop-art caricature.",
-    "artistic_direction": [
-      "Dramatically exaggerated distinctive features",
-      "Expressive asymmetrical shapes",
-      "Oversized details",
-      "Unexpected organic forms",
-      "Playful visual distortions",
-      "Elongated silhouettes",
-      "Unconventional anatomy",
-      "Striking facial expressions",
-      "Subtle visual resemblance to the original subject"
-    ],
-    "visual_style": {
-      "surfaces": "Smooth illustrated surfaces",
-      "contours": "Crisp graphic contours",
-      "shadows": "Bold graphic shadows",
-      "highlights": "Selective glossy highlights",
-      "color_palette": "Limited but vibrant colors inspired by the original photograph",
-      "background": "Clean single-color background strongly contrasting with the subject"
-    },
-    "composition": {
-      "arrangement": "Compact and visually striking",
-      "negative_space": "Generous",
-      "visual_identity": "Mischievous, experimental, and contemporary"
-    }
-  },
-  "typography": {
-    "title": {
-      "language": "English",
-      "word_count": "2-4 words",
-      "generation": "Create an original artistic title inspired by the photograph's atmosphere"
-    },
-    "subtitle": "Short complementary subtitle",
-    "microtext": "Small amount of editorial-style microtext",
-    "font_styles": [
-      "Elegant Didone-style serif",
-      "Modern sans-serif",
-      "Experimental Swiss-style typography"
-    ],
-    "layout": [
-      "Asymmetrical balance",
-      "Spatial rhythm",
-      "Visual tension",
-      "Sophisticated editorial hierarchy"
-    ]
-  },
-  "art_direction": {
-    "overall_feel": [
-      "Refined",
-      "Restrained",
-      "Highly artistic",
-      "Surreal",
-      "Experimental",
-      "Editorial",
-      "Exhibition-quality"
-    ],
-    "inspiration": "International contemporary photography exhibition poster"
-  },
-  "negative_prompt": [
-    "Photographic replication in the lower half",
-    "Realistic proportions",
-    "Ordinary cartoon filters",
-    "Complex backgrounds",
-    "Unnecessary objects",
-    "Fragmented geometry",
-    "Excessive textures",
-    "Decorative clutter",
-    "Borders",
-    "White dividing lines",
-    "Visible transitions",
-    "Unbalanced typography"
-  ],
-  "final_instruction": "Generate exactly one finished, cohesive diptych exhibition poster. Preserve the original photograph in the upper half and create a dramatically reimagined surreal pop-art caricature in the lower half. Ensure the typography, composition, colors, and artistic direction feel like one professionally designed international exhibition artwork."
-}
+この絵の、頭巾だけを描いてください。それ以外は透明。元の輪郭からはみ出さないで
 ```
 
 </details>
 
-By [@Noray1_](https://x.com/Noray1_) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1849.md) (CC-BY-4.0) · [Original post](https://x.com/Noray1_/status/2134704294842794417) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+By [@gembashift_jp](https://x.com/gembashift_jp) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1905.md) (CC-BY-4.0) · [Original post](https://x.com/gembashift_jp/status/2135568863207276831) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5bc5baf60.jpg" alt="Fashion editorial" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+adult Nigerian man, forest-green velvet blazer, cream turtleneck, inside giant hollow baobab library, lanterns, carved shelves, golden dust, cinematic, 3:4, no text/jewellery/women/animals.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1983.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2135723321966960673) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Successive edits
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29cbe0b06.jpg" alt="Successive edits" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an image: Put a witch hat on Dario Amodei’s horse and get him a job at OpenAI
+```
+
+</details>
+
+By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1978.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2135649879041138810) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A second shadow
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f6e7bd7b3.jpg" alt="A second shadow" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+PAINTED INFLATABLES
+
+STYLE
+Stylised 3D illustration that looks hand-painted, vertical 4:5.
+
+SUBJECT
+[YOUR SUBJECT], absurdly inflated and quilted like a giant puffer coat, covered in rows of short brush dashes.
+Any character has a tiny head, long narrow face, sharp nose, thin legs and a flat, bored expression.
+
+THE SHADOW
+The shadow does not match the subject.
+It is a clear, dark silhouette of [WHAT IT SECRETLY FEELS].
+
+SETTING
+[PLAIN WALL or FULL INFLATED WORLD]
+
+CAMERA
+Low angle, bold shapes, calm empty space.
+
+COLOUR
+Electric ultramarine #1A22E0
+Deep red-orange #F03A0A
+Pure white
+Shadow in dark ultramarine #0B0F7A
+
+LIGHT
+One hard light, crisp shadow edges.
+
+TEXTURE
+Matte gouache brushwork, speckled grain, hand-painted edges.
+
+AVOID
+No text, no logos, no gloss, no pastel, no grey.
+```
+
+</details>
+
+By [@jey_jey_Japa](https://x.com/jey_jey_Japa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1982.md) (CC-BY-4.0) · [Original post](https://x.com/jey_jey_Japa/status/2135726306717221181) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Visual comparison · 4 + 3
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfc0dd03f7.jpg" alt="Visual comparison · 4 + 3" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+動漫遊戲成年女主角 × Silhouette Art 剪影藝術 × Impossible Reflection 不可能倒影 × Mirror Symmetry 鏡像對稱構圖。
+
+每張獨立抽取一位不同的成年動漫遊戲女主角，提取具有辨識度的髮型、側臉、經典衣裝輪廓及標誌性配件。
+
+根據角色的背景世界、象徵意象與個人氣質，自由設計具有詩意的月夜水域及人物姿態。
+
+以平靜水面作為畫面正中央的水平鏡像軸。
+
+水面上方，身穿完整經典衣裝的角色以巨大的滿月為背景，呈現具有角色辨識度與藝術美感的深色剪影。
+
+水中倒影呈現同一角色不帶衣裝線條的高度抽象人體藝術剪影，內部保持純暗色，不呈現私密部位及解剖細節。
+
+上下人物的髮型、頭部朝向、姿態、尺度及空間位置嚴格遵循上下翻轉的鏡像關係，唯有衣裝在倒影中消失。
+
+完整的滿月與月亮倒影分別位於上下空間，與人物剪影形成鮮明的明暗對比。
+
+利用巨月逆光、流暢剪影、細微漣漪、細膩色階與留白，營造空靈、神秘、含蓄而富有詩意的超現實藝術意境。
+
+1:3 極窄直式畫幅，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=3
+```
+
+</details>
+
+By [@DeepBlueX0](https://x.com/DeepBlueX0) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1973.md) (CC-BY-4.0) · [Original post](https://x.com/DeepBlueX0/status/2135720610223489444) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fashion editorial · 3:4
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca5620aa94.jpg" alt="Fashion editorial · 3:4" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A low-angle editorial photograph centers on a young man standing in a 45-degree turn with rotated shoulders, wearing dark rectangular sunglasses and a heavy charcoal-black wool overcoat with a popped collar over a shirt and tie, his short dark brown wavy hair tapered above the ears with a matte natural finish and slight wind-tousled flyaways. Looking candidly off-camera with a confident, neutral expression and slightly parted lips, his relaxed right hand rests naturally down at his side in a dark sleeve. He stands on a high-altitude snowy alpine summit where a pristine, grid-paneled mirrored roof overhang juts into the upper-left foreground, reflecting the uneven, wind-swept and foot-tracked white snowfield below, while jagged snow-covered mountain peaks stretch across the distant horizon beneath a smooth, cloudless deep cobalt blue sky. Bright, highly directional natural sunlight from the upper-left casts harsh, deep black shadows under his jawline, coat folds, and snow crevices, while cool sky fill and upward snow bounce preserve highlights across his right cheek, nose bridge, and shoulders, creating a crisp, sophisticated, high-contrast atmosphere dominated by deep cobalt blue, snow white, and charcoal black. Captured with tack-sharp focus, minimal digital noise, and deep depth of field using a 28mm to 35mm lens at f/8, ISO 100, and a fast shutter speed, the clean, realistic digital image blends high-fashion winter editorial style with architectural minimalism, finished with high contrast and preserved shadow detail, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1977.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2135651120735531248) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Monochrome portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21bf61b05b.jpg" alt="Monochrome portrait" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A young woman, likely in her late teens to early 20s, is captured in a striking black-and-white studio shot. She crouches low, knees bent, hands resting on the floor between her legs with fingers splayed and arms crossed at the wrists. Her body is slender and toned, with smooth, elongated limbs. She wears a form-fitting, sleeveless black top, opaque stockings, and glossy high-heeled pumps—her posture accentuates her silhouette. Her hair is slicked back into a sharp, center-parted style, framing a face with bold makeup: dark lips, defined eyes, and minimalistic earrings. Her gaze is direct, intense, and unflinching, engaging the viewer with confidence and mystery. Dramatic lighting casts deep shadows that emphasize contours and texture, while the plain background isolates her as the sole focus. The overall aesthetic is minimalist, elegant, and fashion-forward, evoking sophistication and power through restraint and poise.
+```
+
+</details>
+
+By [@Aiwitholiviaa](https://x.com/Aiwitholiviaa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1979.md) (CC-BY-4.0) · [Original post](https://x.com/Aiwitholiviaa/status/2135781790594064452) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c9bdec08f.jpg" alt="Portrait" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Scene & Composition: A Top-Down Portrait Shot From Above (Bird's-Eye Viewi.
+The Woman Is Standing Outdoors In A Snowy Winter Environment, Surrounded By Soft Untouched Snow. She Looks Up Directly Into The Camera With A Calm, Slightly Vulnerable Expression. Her Lips Are Gently Parted, Breath Barely Visible In The Cold Air. Styling & Outfit: She Is Wearing A Lavender-Colored Winter Outfit: - Soft Lavender Wool Or Faux-Fur Coat - Matching Lavender Knit Hat And Scarf The Fabric Is Lightly Covered With Frost And Tiny Snow Crystals. Snowflakes Rest Naturally On The Clothing And Hair. Makeup & Beauty: Natural Winter Skin With Soft Cold Flush On Cheeks And Nose - Nude Peach Lipstick (Soft, Warm, Natural Tone) - Minimal Eye Makeup - Delicate Frost And Ice Crystals On Eyelashes And Brows - Skin Texture Visible, No Heavy Retouching Hair: Hair Styled Naturally, Slightly Tousled By Winter Air, Fine Strands Catching Snow And Frost. Lighting:- Natural Winter Daylight - Soft. Diffused. Cold-Toned Light - Subtle Glow Reflected From Snow - No Harsh Shadows Mood & Aesthetic: Ethereal Winter Beauty, Quiet, Poetic, Intimate. A Feeling Of Cold Silence, Fragility, And Stillness. Photorealistic, Cinematic Fashion Portrait. Technical Style: - Ultra-Realistic Photography - High Resolution Shallow Depth Of Field - Fine Skin Texture - Natural Color Grading - No Stylization, No Illustration, No Anime
+```
+
+</details>
+
+By [@Ziha_ai](https://x.com/Ziha_ai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1969.md) (CC-BY-4.0) · [Original post](https://x.com/Ziha_ai/status/2135642704449339579) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## Quick navigation
 
-- [🧩 Layer decomposition](categories/layers.md) - All 93 cases in this category →
-- [🫧 Transparent PNG & stickers](categories/transparent.md) - All 51 cases in this category →
-- [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) - All 116 cases in this category →
-- [🎯 Precision editing & masks](categories/editing.md) - All 125 cases in this category →
-- [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) - All 80 cases in this category →
-- [🖼️ Posters & editorial](categories/posters.md) - All 50 cases in this category →
-- [🛍️ Product & e-commerce](categories/product.md) - All 40 cases in this category →
-- [📊 Infographics, UI & diagrams](categories/infographics-ui.md) - All 69 cases in this category →
-- [📷 Photography & portraits](categories/photography.md) - All 202 cases in this category →
-- [🧊 3D, isometric & illustration](categories/illustration-3d.md) - All 45 cases in this category →
-- [🎮 Game assets & Live2D](categories/game-assets.md) - All 32 cases in this category →
+- [🧩 Layer decomposition](categories/layers.md) - All 96 cases in this category →
+- [🫧 Transparent PNG & stickers](categories/transparent.md) - All 54 cases in this category →
+- [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) - All 121 cases in this category →
+- [🎯 Precision editing & masks](categories/editing.md) - All 129 cases in this category →
+- [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) - All 86 cases in this category →
+- [🖼️ Posters & editorial](categories/posters.md) - All 51 cases in this category →
+- [🛍️ Product & e-commerce](categories/product.md) - All 41 cases in this category →
+- [📊 Infographics, UI & diagrams](categories/infographics-ui.md) - All 70 cases in this category →
+- [📷 Photography & portraits](categories/photography.md) - All 210 cases in this category →
+- [🧊 3D, isometric & illustration](categories/illustration-3d.md) - All 48 cases in this category →
+- [🎮 Game assets & Live2D](categories/game-assets.md) - All 33 cases in this category →
 - [💬 Comics & storyboards](categories/comics.md) - All 41 cases in this category →
 - [🔭 8K & upscaling](categories/upscale-8k.md) - All 9 cases in this category →
-- [✨ More cases](categories/other.md) - All 69 cases in this category →
+- [✨ More cases](categories/other.md) - All 71 cases in this category →
 
 ## Sources & credits
 
@@ -2997,15 +2849,15 @@ By [@Noray1_](https://x.com/Noray1_) · Source [EvoLinkAI/Awesome-Nano-Banana-3-
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | full | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | full | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | full | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | full | 351 / 0 |
-| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | full + link-only | 8 / 83 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | full | 371 / 0 |
+| [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | full + link-only | 8 / 89 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | full + link-only | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | full + link-only | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | link-only | 0 / 48 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | link-only | 0 / 59 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | link-only | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | link-only | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | link-only | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | link-only | 0 / 50 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | link-only | 0 / 51 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | link-only | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | link-only | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | full | 0 |

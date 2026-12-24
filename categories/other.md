@@ -668,6 +668,21 @@ Aspect ratio 4:5
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1878.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2134155201204597180) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Cat in a snow globe
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg" alt="Cat in a snow globe" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+この猫の模様を残して赤いマフラーを巻き、雪の舞うスノードームの中に。スマホ用の縦長の壁紙にして。上の3分の1は夜空だけ。時計や文字は描かないで
+```
+
+</details>
+
+By [@wakariayai](https://x.com/wakariayai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1989.md) (CC-BY-4.0) · [Original post](https://x.com/wakariayai/status/2135759574518927580) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Visualize an abstract English sentence
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg" alt="Visualize an abstract English sentence" width="420">
@@ -800,6 +815,43 @@ By [@auriga_channel](https://x.com/auriga_channel) · Source [EvoLinkAI/Awesome-
 </details>
 
 By [@eien_no_matoAA](https://x.com/eien_no_matoAA) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1709.md) (CC-BY-4.0) · [Original post](https://x.com/eien_no_matoAA/status/2134097267431010596) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Visual comparison · 4 + 3
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfc0dd03f7.jpg" alt="Visual comparison · 4 + 3" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+動漫遊戲成年女主角 × Silhouette Art 剪影藝術 × Impossible Reflection 不可能倒影 × Mirror Symmetry 鏡像對稱構圖。
+
+每張獨立抽取一位不同的成年動漫遊戲女主角，提取具有辨識度的髮型、側臉、經典衣裝輪廓及標誌性配件。
+
+根據角色的背景世界、象徵意象與個人氣質，自由設計具有詩意的月夜水域及人物姿態。
+
+以平靜水面作為畫面正中央的水平鏡像軸。
+
+水面上方，身穿完整經典衣裝的角色以巨大的滿月為背景，呈現具有角色辨識度與藝術美感的深色剪影。
+
+水中倒影呈現同一角色不帶衣裝線條的高度抽象人體藝術剪影，內部保持純暗色，不呈現私密部位及解剖細節。
+
+上下人物的髮型、頭部朝向、姿態、尺度及空間位置嚴格遵循上下翻轉的鏡像關係，唯有衣裝在倒影中消失。
+
+完整的滿月與月亮倒影分別位於上下空間，與人物剪影形成鮮明的明暗對比。
+
+利用巨月逆光、流暢剪影、細微漣漪、細膩色階與留白，營造空靈、神秘、含蓄而富有詩意的超現實藝術意境。
+
+1:3 極窄直式畫幅，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=3
+```
+
+</details>
+
+By [@DeepBlueX0](https://x.com/DeepBlueX0) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1973.md) (CC-BY-4.0) · [Original post](https://x.com/DeepBlueX0/status/2135720610223489444) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Toy material test
 

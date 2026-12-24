@@ -4,6 +4,23 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Surface textures · TSL
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg" alt="Surface textures · TSL" width="420">
+
+`transparent`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Game texture asset: a single anime hair card (hair strand alpha texture), flat front view, straight vertical locks. The hair fills the ENTIRE canvas edge to edge: roots are cut off by the full width of the top edge and are completely opaque; the locks run down and split into many thin pointed strands whose tips fade softly to transparent just above the bottom edge. No margin on the left, right or top. Painted in neutral light grey (so it can be tinted), subtle vertical strand lines, no outline, no lighting highlight, no background.
+```
+
+</details>
+
+By [@togethermisaka-ctrl](https://github.com/togethermisaka-ctrl) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1923.md) (CC-BY-4.0) · [Original post](https://github.com/togethermisaka-ctrl/TSL-PBR-NPR) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Studio portrait · 3D
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/724cf13f2a.jpg" alt="Studio portrait · 3D" width="420">
@@ -351,6 +368,24 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 
 By [@egeberkina](https://x.com/egeberkina) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [Original post](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Illustration
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb30064afa.jpg" alt="Illustration" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+[Select the color] distorsion. 
+People random. 
+Camera random. 
+Angel random.
+```
+
+</details>
+
+By [@luchoporlalocha](https://x.com/luchoporlalocha) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1974.md) (CC-BY-4.0) · [Original post](https://x.com/luchoporlalocha/status/2135583083554357599) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Anime seaside bike ride
 
 <img src="https://banana3.pro/showcase/anime.webp" alt="Anime seaside bike ride" width="420">
@@ -521,5 +556,6 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Floating weather-bureau diorama (3D) | neshath | 3D, isometric & illustration case using hex-lock, layers, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | Tower of Babel reimagined as ancient AI | [@hanaponodata](https://x.com/hanaponodata) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
 | 2.5D cutaway of a corner bistro at night | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
+| Turn a pet photo into a watercolor Christmas card | [@google_gemini](https://note.com/google_gemini) | 3D, isometric & illustration case - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0128) |
 | Anime after-school scene at a convenience store | [@cwww2332](https://x.com/cwww2332) | 3D, isometric & illustration case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | A page from an unusual risograph illustration book | [@offxaii](https://x.com/offxaii) | 3D, isometric & illustration case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |
