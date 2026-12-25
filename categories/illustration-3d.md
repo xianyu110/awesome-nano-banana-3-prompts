@@ -4,6 +4,62 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Illustration · Velvet Chrome
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg" alt="Illustration · Velvet Chrome" width="420">
+
+`hex-lock` `mask`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+VELVET CHROME
+
+STYLE
+Surreal 2.5D airbrush illustration, vertical 4:5.
+Razor-sharp shapes, each filled with a smooth, glowing gradient from bright white into deep colour and then into pure black.
+Polished, glassy and three-dimensional, like sculpted chrome and satin.
+
+SUBJECT
+[YOUR CHARACTER OR OBJECT], large in the frame, calm and completely unbothered.
+Any person has a long, sculpted, mask-like face, sharp angular nose, heavy half-closed eyelids, thin arched eyebrows and big glossy orange lips.
+Each face falls from cobalt blue and black on one side to hot orange and pure white on the other.
+Black ribbed high collar, long black gloves.
+
+THE CHAOS
+A giant, ornate, pure white [CREATURE] crowds in from every side, covered in sculpted curls, shells and frills.
+One part of it is warped liquid chrome.
+
+STORY DETAIL
+[ONE SMALL, FUNNY, CALM THING HAPPENING IN THE MIDDLE OF IT ALL]
+
+SETTING
+[FLAT ORANGE SKY WITH A BLACK SMOKY CURVE, or A FULL NIGHT CITY SCENE]
+
+CAMERA
+Close, wide-angle distortion, strong diagonal, no symmetry.
+
+COLOUR
+Solid black
+Deep cobalt blue #1537D1
+Hot orange-red #FF4A2B
+Pure, bright white
+
+LIGHT
+Hard, dramatic light, thin white rim light, deep black shadows.
+
+TEXTURE
+Perfectly smooth airbrush gradients, fine film grain.
+
+AVOID
+No flat 2D look, no natural skin, no brush strokes, no black outlines, no text, no logos, no pastel, no brown, no grey.
+```
+
+</details>
+
+By [@jey_jey_Japa](https://x.com/jey_jey_Japa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2089.md) (CC-BY-4.0) · [Original post](https://x.com/jey_jey_Japa/status/2136091420683374660) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Surface textures · TSL
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg" alt="Surface textures · TSL" width="420">
@@ -213,6 +269,39 @@ CRITICAL technical requirements for PBR relighting albedo texture:
 </details>
 
 By [@vipi-n](https://github.com/vipi-n) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md) (CC-BY-4.0) · [Original post](https://github.com/vipi-n/pbr-relight-studio) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Architectural study · 4:5
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg" alt="Architectural study · 4:5" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+an architect's floor plan printed on white paper, photographed from above at an angle. the apartment rises out of the drawing as a 3D cutaway model, every wall standing exactly on its printed line.
+living room, kitchen, bedroom, bathroom and hallway, all furnished, no roof.
+the left third of the plan is still flat black ink lines.
+oak floors, white plaster walls, warm evening light, no text except the five room names on the paper, 4:5
+```
+
+</details>
+
+By [@necrophosalpha](https://x.com/necrophosalpha) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2047.md) (CC-BY-4.0) · [Original post](https://x.com/necrophosalpha/status/2135918925426659770) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Architectural study · Blender
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Turn this 3D render into a real photograph of the same room. Keep camera, geometry and every piece of furniture. Only make materials and light real.
+```
+
+</details>
+
+By [@Aykutuces](https://x.com/Aykutuces) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2046.md) (CC-BY-4.0) · [Original post](https://x.com/Aykutuces/status/2136157249617756252) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Fox illustration · Magnific
 
@@ -547,7 +636,9 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | Miniature suburban neighborhood at golden hour | [@RockGrokAI](https://x.com/RockGrokAI) | 3D, isometric & illustration case using 8k - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D, isometric & illustration case - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
+| Four dancers under a full moon in a stippled storybook illustration | [@DeepBlueX0](https://x.com/DeepBlueX0) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DeepBlueX0/status/2136307474101915789) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0139) |
 | Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
+| A squishy toy imagined by Jeffrey Emanuel’s daughter | [@doodlestein](https://x.com/doodlestein) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D, isometric & illustration case using text-render - see the original for the full prompt. | [Original post](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | Kids' coloring page with a colored key | [@woleswoosh](https://x.com/woleswoosh) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |

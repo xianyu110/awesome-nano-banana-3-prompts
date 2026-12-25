@@ -4,6 +4,62 @@
 
 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
+### Illustration · Velvet Chrome
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg" alt="Illustration · Velvet Chrome" width="420">
+
+`HEX 锁色` `蒙版`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+VELVET CHROME
+
+STYLE
+Surreal 2.5D airbrush illustration, vertical 4:5.
+Razor-sharp shapes, each filled with a smooth, glowing gradient from bright white into deep colour and then into pure black.
+Polished, glassy and three-dimensional, like sculpted chrome and satin.
+
+SUBJECT
+[YOUR CHARACTER OR OBJECT], large in the frame, calm and completely unbothered.
+Any person has a long, sculpted, mask-like face, sharp angular nose, heavy half-closed eyelids, thin arched eyebrows and big glossy orange lips.
+Each face falls from cobalt blue and black on one side to hot orange and pure white on the other.
+Black ribbed high collar, long black gloves.
+
+THE CHAOS
+A giant, ornate, pure white [CREATURE] crowds in from every side, covered in sculpted curls, shells and frills.
+One part of it is warped liquid chrome.
+
+STORY DETAIL
+[ONE SMALL, FUNNY, CALM THING HAPPENING IN THE MIDDLE OF IT ALL]
+
+SETTING
+[FLAT ORANGE SKY WITH A BLACK SMOKY CURVE, or A FULL NIGHT CITY SCENE]
+
+CAMERA
+Close, wide-angle distortion, strong diagonal, no symmetry.
+
+COLOUR
+Solid black
+Deep cobalt blue #1537D1
+Hot orange-red #FF4A2B
+Pure, bright white
+
+LIGHT
+Hard, dramatic light, thin white rim light, deep black shadows.
+
+TEXTURE
+Perfectly smooth airbrush gradients, fine film grain.
+
+AVOID
+No flat 2D look, no natural skin, no brush strokes, no black outlines, no text, no logos, no pastel, no brown, no grey.
+```
+
+</details>
+
+作者 [@jey_jey_Japa](https://x.com/jey_jey_Japa) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2089.md) (CC-BY-4.0) · [原帖](https://x.com/jey_jey_Japa/status/2136091420683374660) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Surface textures · TSL
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg" alt="Surface textures · TSL" width="420">
@@ -213,6 +269,39 @@ CRITICAL technical requirements for PBR relighting albedo texture:
 </details>
 
 作者 [@vipi-n](https://github.com/vipi-n) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1680.md) (CC-BY-4.0) · [原帖](https://github.com/vipi-n/pbr-relight-studio) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Architectural study · 4:5
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg" alt="Architectural study · 4:5" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+an architect's floor plan printed on white paper, photographed from above at an angle. the apartment rises out of the drawing as a 3D cutaway model, every wall standing exactly on its printed line.
+living room, kitchen, bedroom, bathroom and hallway, all furnished, no roof.
+the left third of the plan is still flat black ink lines.
+oak floors, white plaster walls, warm evening light, no text except the five room names on the paper, 4:5
+```
+
+</details>
+
+作者 [@necrophosalpha](https://x.com/necrophosalpha) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2047.md) (CC-BY-4.0) · [原帖](https://x.com/necrophosalpha/status/2135918925426659770) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Architectural study · Blender
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Turn this 3D render into a real photograph of the same room. Keep camera, geometry and every piece of furniture. Only make materials and light real.
+```
+
+</details>
+
+作者 [@Aykutuces](https://x.com/Aykutuces) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2046.md) (CC-BY-4.0) · [原帖](https://x.com/Aykutuces/status/2136157249617756252) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Fox illustration · Magnific
 
@@ -547,7 +636,9 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | 黄金时刻的微缩郊区街区 | [@RockGrokAI](https://x.com/RockGrokAI) | 3D、等距与插画案例，涉及 8K，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D、等距与插画案例，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
+| 满月下四人环舞的粉彩点绘故事书插画 | [@DeepBlueX0](https://x.com/DeepBlueX0) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/DeepBlueX0/status/2136307474101915789) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0139) |
 | 漂流木拼出的历史瞬间微缩场景 | [@Gdgtify](https://x.com/Gdgtify) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
+| Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具 | [@doodlestein](https://x.com/doodlestein) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D、等距与插画案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | 儿童涂色卡（附彩色参考小图） | [@woleswoosh](https://x.com/woleswoosh) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |

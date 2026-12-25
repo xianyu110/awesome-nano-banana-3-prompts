@@ -597,6 +597,34 @@ Edit the attached illustration. Output the SAME canvas: identical framing, ident
 
 作者 [@AI_swwww](https://x.com/AI_swwww) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1331.md) (CC-BY-4.0) · [原帖](https://x.com/AI_swwww/status/2133306292429369768) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Map illustrations · 江南
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg" alt="Map illustrations · 江南" width="420">
+
+`透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Image 1 is one crop of a huge Chinese scroll painting in ink and mineral colours on silk, of an old Chinese water town, in the fine-line gongbi tradition of "Along the River During the Qingming Festival" (Zhang Zeduan) and Qiu Ying. The place is old China, south of the Yangtze. It shows {where}. Image 2 shows only how Chinese gongbi painters draw faces, clothes and line: never copy its people or buildings.
+
+Edit Image 1 as a strict local inpaint. Same camera, same framing, same zoom, same buildings in the same place, same colours. Keep a band of about 7% along all four edges exactly as it is. Keep every person, animal and object that is already there.
+
+Add these {n} separate small scenes. Each one must be complete, readable at a glance, and acted out literally:
+{items}
+
+Composition: spread the scenes over the whole crop at natural, irregular places on the ground, on roofs, in windows, on water or in the sky as each one needs. Not in rows, not in a grid. Let them overlap in depth a little, some partly behind walls, carts or other people, as in a crowded genre picture. Do not merge two scenes in one, do not leave one out, do not paint one twice.
+Scale: a standing adult is about {pct}% of the image height, a bit smaller higher up in the picture. Scenes stand close together and fill the ground: little bare earth stays between scenes, yet every scene still reads separately.
+Proportions matter: people at the same depth have the same height; people higher up in the picture (further away) are smaller; an adult is never taller than a normal door of the nearest house and must fit through it; match the size of people who are already painted at that depth; children are clearly smaller; horses, cows, dogs, cats, hens and tools have true natural size next to a person unless the scene says giant or tiny.
+Style: Chinese townspeople of the Song and Ming dynasties: cross-collared hemp jackets and trousers tied at the shin, long scholar robes with wide sleeves, black gauze caps, cloth headwraps, topknots, straw hats and straw rain capes, women in long pleated skirts with hair in buns and pins, officials in round-collared robes, straw sandals and cloth shoes; never kimono, never hanbok, no shaved foreheads or pigtails; expressive, funny, warm faces; fine even ink outlines with transparent washes of malachite, azurite, vermilion, ochre and shell white on honey-coloured silk, even soft light, almost no cast shadows, the same line weight as in Image 1.
+No text, no Chinese characters, no letters, no labels, no numbers, no red seals, all signs, banners, books and papers blank, no frame, nothing modern.
+```
+
+</details>
+
+作者 [@sliday](https://github.com/sliday) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2022.md) (CC-BY-4.0) · [原帖](https://github.com/sliday/proverbs) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 涂鸦生成深度图再变成风景
 
 <img src="https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg" alt="涂鸦生成深度图再变成风景" width="420">
@@ -788,6 +816,21 @@ a birdview photo of https://t.co/7qFctHmAU3
 </details>
 
 作者 [@GoranMitic](https://x.com/GoranMitic) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-364-generate-an-avala-tower-image-from-a-map-link.md) (CC-BY-4.0) · [原帖](https://x.com/GoranMitic/status/2130792479515431064) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Parallax · First Light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg" alt="Parallax · First Light" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+["sky and distant blue mountain ranges", "sunlit limestone peak", "pine forest across the valley", "foreground rock ledge with the orange jacket hiker standing on it"]
+```
+
+</details>
+
+作者 [@tylerprogramming](https://github.com/tylerprogramming) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2019.md) (CC-BY-4.0) · [原帖](https://github.com/tylerprogramming/tylerai-youtube) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Build a browser dungeon game with generated assets
 

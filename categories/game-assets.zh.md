@@ -136,6 +136,43 @@ STRICT RULES:
 
 作者 [@cayden970207](https://github.com/cayden970207) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1095.md) (CC-BY-4.0) · [原帖](https://github.com/cayden970207/nb3-pixel-character-craft) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Multiple views · 3×3
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c7b43a275.jpg" alt="Multiple views · 3×3" width="420">
+
+`HEX 锁色`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Reference image by filename: "front_crop.png" is the exact 2D anime character design, art style, lineart weight, shading, color palette, hairstyle, [HAT / HAIR ORNAMENTS], [EARS], and [EYES] of [CHARACTER].
+Create a clean, ultra-precise 3x3 Live2D 9-axis head rotation reference sheet (3 rows by 3 columns, 9 equally sized portrait cells arranged in a strict 3x3 grid on a uniform pale lavender-grey background #E8E6EE, with NO grid lines, NO borders, NO text, NO labels, NO numbers).
+The character's identity, art style, painterly anime shading, soft colored lineart, [HAIR], [HAT, with the side each ornament is on, "on viewer's left"], [EARS], [NECKWEAR], collar, and [BROOCH] MUST remain 100% identical to "front_crop.png" in all 9 views. Same [EXPRESSION OF THE FRONT VIEW] in all 9 views. Zero head tilt/roll (angleZ = 0) in every single cell. Same head scale, camera distance, and neck/shoulder anchor position across all 9 cells (the neck and shoulders stay fixed facing forward while ONLY the head rotates naturally on the neck pivot).
+Strict 3x3 grid layout (exact ±30 degree yaw and ±30 degree pitch, natural appealing 2D anime face anatomy at every angle):
+Top row (looking UP +30 degrees pitch):
+1. Top-Left: Head turned 30 degrees to viewer's left AND tilted UP 30 degrees.
+2. Top-Center: Head facing straight forward (0° yaw) AND tilted UP 30 degrees.
+3. Top-Right: Head turned 30 degrees to viewer's right AND tilted UP 30 degrees.
+Middle row (eye-level 0 degrees pitch):
+4. Middle-Left: Head turned 30 degrees to viewer's left, level pitch (0°).
+5. Middle-Center: Exact straight-on front view (0° yaw, 0° pitch), matching "front_crop.png" 1:1.
+6. Middle-Right: Head turned 30 degrees to viewer's right, level pitch (0°).
+Bottom row (looking DOWN -30 degrees pitch):
+7. Bottom-Left: Head turned 30 degrees to viewer's left AND tilted DOWN 30 degrees.
+8. Bottom-Center: Head facing straight forward (0° yaw) AND tilted DOWN 30 degrees.
+9. Bottom-Right: Head turned 30 degrees to viewer's right AND tilted DOWN 30 degrees.
+Critical anime facial anatomy rules (every single cell must look like a naturally hand-drawn anime character close-up):
+Keep the chin small, cute, delicate, and softly rounded at all angles—NEVER stretch, flatten, or elongate the lower jaw/chin into a blocky or banana-like shape when looking up.
+Keep the eyes, eyebrows, nose, and mouth cohesively anchored to the 3D facial plane with natural anime perspective foreshortening; keep the [EARS] firmly attached to the sides of the head behind the jaw/cheekbone.
+Keep the neck, [NECKWEAR], and collar anchored steadily upright without twisting or stretching sideways.
+Keep the bangs, side curls, back hair, and [HAT] wrapping naturally in 3D around the cranium at every 30-degree angle.
+```
+
+</details>
+
+作者 [@144151](https://github.com/144151) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2012.md) (CC-BY-4.0) · [原帖](https://github.com/144151/nine-faces) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Six-layer side scroller
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/b87e51a4-013435.gif" alt="Six-layer side scroller" width="420">

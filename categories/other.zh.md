@@ -28,6 +28,23 @@ Negative: [equal-sized parts, wrong proportions, missing components, broken silh
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1548.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2133541721619468514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 金色阳光下的皮夹克街拍
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="金色阳光下的皮夹克街拍" width="420">
+
+`图层` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2133839181575291290) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 广角直闪抓拍·跃起的虎斑猫
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="420">
@@ -138,23 +155,6 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 </details>
 
 作者 [@hanaponodata](https://x.com/hanaponodata) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [原帖](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### A 45-degree lean
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="A 45-degree lean" width="420">
-
-`图层`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.
-```
-
-</details>
-
-作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2133839181575291290) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 烧杯里的半颗土豆（模型对照）
 
@@ -1140,6 +1140,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3 独房入室前 https://t.co/Blmikgp1ZR | [@AiPrison](https://x.com/AiPrison) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/AiPrison/status/2130556952589803612) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-803612.md) |
 | Pixel study-room scene with depth and occlusion | [@Cayden970207](https://x.com/Cayden970207) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/Cayden970207/status/2132164349829738788) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pixel-study-room-nano-banana-3.md) |
 | NEW Nano Banana3のお試し | [@shimadauro](https://x.com/shimadauro) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/shimadauro/status/2130495146332745820) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/shimadauro-nano-banana-3-745820.md) |
+| Underwater Pixel-World Scenes, Including a Mother Whale and Calf | [@Cayden970207](https://x.com/Cayden970207) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/Cayden970207/status/2135967764011753803) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/underwater-pixel-world-scenes-nano-banana-3.md) |
 | Official Nano Banana 3 intro reel | [@NanoBanana](https://x.com/NanoBanana) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/NanoBanana/status/2130347878157889653) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nanobanana-nano-banana-3-intro-2130347878157889653.md) |
 | 从视频中提取搜索词生成浅蓝白信息图 | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 更多案例案例，涉及 搜索增强，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |
 | Reply showcase: made with Nano Banana 3 | [@kapilv3rma](https://x.com/kapilv3rma) | 更多案例案例，完整提示词见原文。 | [原帖](https://x.com/kapilv3rma/status/2130368188387053933) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kapilv3rma-nano-banana-3-reply-2130368188387053933.md) |

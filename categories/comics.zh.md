@@ -160,6 +160,21 @@ t      :: "____________"          ← the only thing you ever write
 
 作者 [@yukky_lucky_3](https://x.com/yukky_lucky_3) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-757.md) (CC-BY-4.0) · [原帖](https://x.com/yukky_lucky_3/status/2131550207108399502) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Storyboard · 3×
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8c19c0362.gif" alt="Storyboard · 3×" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+replace [paste link] with a direct public HTTPS photo URL, ask for a visual brief first for 3 vertical shots (splash, pull-tab, sunset), keep the label identical.
+```
+
+</details>
+
+作者 [@beatapiHQ](https://x.com/beatapiHQ) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2050.md) (CC-BY-4.0) · [原帖](https://x.com/beatapiHQ/status/2136092870503538972) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### News cartoon grid
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/8d425e9f-124477.jpg" alt="News cartoon grid" width="420">

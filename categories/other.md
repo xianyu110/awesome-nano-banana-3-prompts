@@ -28,6 +28,23 @@ Negative: [equal-sized parts, wrong proportions, missing components, broken silh
 
 By [@Gdgtify](https://x.com/Gdgtify) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1548.md) (CC-BY-4.0) · [Original post](https://x.com/Gdgtify/status/2133541721619468514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A 45-degree lean
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="A 45-degree lean" width="420">
+
+`layers` `transparent`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.
+```
+
+</details>
+
+By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2133839181575291290) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Flash and a flying cat
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg" alt="Flash and a flying cat" width="420">
@@ -138,23 +155,6 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 </details>
 
 By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### A 45-degree lean
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg" alt="A 45-degree lean" width="420">
-
-`layers`
-
-<details open>
-<summary><b>📋 Prompt</b></summary>
-
-```text
-A candid medium shot centers a young man leaning back at a 45-degree angle against a weathered charcoal X-braced metal guardrail along a European boulevard. He wears an open jet-black leather jacket, black tee, dark pinstripe pleated trousers, slim black rectangular sunglasses, and a thin chain, his matte dark brown-black layered crop parted slightly off-center with temple flyaways. Looking off-camera left with neutral lips and relaxed brows, he loosely holds a cork espresso cup in his ringed left hand while resting his right hand on the railing. Behind him, a slate-gray asphalt avenue with dashed white lines carries a black Mercedes-Benz minivan and sedans past pale flowerbeds, a weathered stone curb, wrought-iron park fencing, Italian cypresses, bare winter plane trees, and curved streetlights. Hard golden front-left sunlight creates specular highlights on leather and skin against sharp deep-black shadows and cool sky fill across a high-contrast black, slate, brown, tan, and clear-blue palette. Captured as realistic digital street-editorial photography at a slight low angle on a 35mm–50mm lens at f/4–f/5.6 with tack-sharp focus, medium-deep depth of field, subtle grain, and crushed blacks, framed in a 3:4 vertical aspect ratio.
-```
-
-</details>
-
-By [@pictsbyai](https://x.com/pictsbyai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1630.md) (CC-BY-4.0) · [Original post](https://x.com/pictsbyai/status/2133839181575291290) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Compare two models on a potato still life
 
@@ -1140,6 +1140,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nano Banana 3 独房入室前 https://t.co/Blmikgp1ZR | [@AiPrison](https://x.com/AiPrison) | More cases case - see the original for the full prompt. | [Original post](https://x.com/AiPrison/status/2130556952589803612) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-803612.md) |
 | Pixel study-room scene with depth and occlusion | [@Cayden970207](https://x.com/Cayden970207) | More cases case - see the original for the full prompt. | [Original post](https://x.com/Cayden970207/status/2132164349829738788) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pixel-study-room-nano-banana-3.md) |
 | NEW Nano Banana3のお試し | [@shimadauro](https://x.com/shimadauro) | More cases case - see the original for the full prompt. | [Original post](https://x.com/shimadauro/status/2130495146332745820) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/shimadauro-nano-banana-3-745820.md) |
+| Underwater Pixel-World Scenes, Including a Mother Whale and Calf | [@Cayden970207](https://x.com/Cayden970207) | More cases case - see the original for the full prompt. | [Original post](https://x.com/Cayden970207/status/2135967764011753803) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/underwater-pixel-world-scenes-nano-banana-3.md) |
 | Official Nano Banana 3 intro reel | [@NanoBanana](https://x.com/NanoBanana) | More cases case - see the original for the full prompt. | [Original post](https://x.com/NanoBanana/status/2130347878157889653) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/nanobanana-nano-banana-3-intro-2130347878157889653.md) |
 | Search-query graphic from a YouTube video | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | More cases case using search-grounding - see the original for the full prompt (needs a reference image). | [Original post](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-26) |
 | Reply showcase: made with Nano Banana 3 | [@kapilv3rma](https://x.com/kapilv3rma) | More cases case - see the original for the full prompt. | [Original post](https://x.com/kapilv3rma/status/2130368188387053933) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kapilv3rma-nano-banana-3-reply-2130368188387053933.md) |

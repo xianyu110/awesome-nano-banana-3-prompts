@@ -684,6 +684,26 @@ A cinematic low-angle 35mm street-level photograph of a lone cybernetic courier 
 
 作者 [@RockGrokAI](https://x.com/RockGrokAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-793.md) (CC-BY-4.0) · [原帖](https://x.com/RockGrokAI/status/2131414957862654226) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 35 毫米胶片相机爆炸图海报
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/581b602646.jpg" alt="35 毫米胶片相机爆炸图海报" width="420">
+
+`文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+exploded view poster of a 35mm film camera. every part floats apart along one diagonal axis, in the order it is assembled: lens glass, aperture ring, body shell, shutter, gears, screws.
+dark navy background, one soft studio light from the top left.
+thin white lines with short labels next to 8 main parts, no other text.
+real metal, glass and leather, photographed look, 4:5
+```
+
+</details>
+
+作者 [@necrophosalpha](https://x.com/necrophosalpha) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1944.md) (CC-BY-4.0) · [原帖](https://x.com/necrophosalpha/status/2135558000316174404) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Design magazine cover
 
 <img src="https://banana3.pro/prompts/design-magazine-cover.webp" alt="Design magazine cover" width="420">
@@ -1175,24 +1195,6 @@ Generate a poster image that captures the key themes of this video.
 </details>
 
 作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#video-to-image) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-48) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Poster design · 35 mm
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/581b602646.jpg" alt="Poster design · 35 mm" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-exploded view poster of a 35mm film camera. every part floats apart along one diagonal axis, in the order it is assembled: lens glass, aperture ring, body shell, shutter, gears, screws.
-dark navy background, one soft studio light from the top left.
-thin white lines with short labels next to 8 main parts, no other text.
-real metal, glass and leather, photographed look, 4:5
-```
-
-</details>
-
-作者 [@necrophosalpha](https://x.com/necrophosalpha) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1944.md) (CC-BY-4.0) · [原帖](https://x.com/necrophosalpha/status/2135558000316174404) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Render Japanese magazine spread with text
 
