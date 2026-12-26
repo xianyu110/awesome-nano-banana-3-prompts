@@ -23,6 +23,38 @@ Design a clean vector SVG 3-step workflow infographic with editable live text an
 
 作者 GetNanoBanana3 · 来源 [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts/blob/main/data/prompts/live-text-svg.json#svg-multilingual-infographic-card) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Lettering · 2×2
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg" alt="Lettering · 2×2" width="420">
+
+`8K` `SVG` `文字渲染` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+2x2 grid, 16:9, do this for 4 holiday nightmares: -- TYPE SIGNATURE & SEMANTIC CONTAINER
+render :: (Text: "$SUBJECT", StyleA: TypographicPun, StyleB: GeometricStencil) -> Logo
+
+CONSTRAINTS = {
+    "Canvas": "Pure stark white background, pure pitch black ink. Zero grays.",
+    "Macro_Form: "Massive, heavy, chunky black letters spelling '$SUBJECT'. The strokes of the letters warp to form iconic facial/cultural motifs related to '$SUBJECT' (such as a staring eye with pupil, sweeping moustache curve, tilted hat, spiral ear, or floral petals).",
+    "Central_Anchor ": "Integrated into the middle of the wordmark is a symmetrical, sharp-angled geometric face: heavy block eyebrows, geometric nose, triangular pointed chin/collar, flanked by jagged lightning-bolt zigzags.",
+    "Negative_Space": "White cutouts inside the black letters form eyes, highlights, and collars with razor-sharp precision."
+}
+
+INSTRUCTION:
+Render a pure 1-bit black-and-white emblem for "$SUBJECT".
+Fuse a heavy, custom typographic wordmark where the letters morph into literal iconic features of "$SUBJECT"  with a sharp, symmetrical geometric stencil face (heavy brows, triangular chin, lightning squiggles on the sides -.
+No extra background clutter. Pure black on pure white.
+
+OUTPUT: 8K vector, razor-sharp negative space, iconic logo.
+```
+
+</details>
+
+作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2182.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2136492176200921126) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 巨型城市名地标融合扁平矢量旅行海报
 
 <img src="../images/421a5610c2.webp" alt="巨型城市名地标融合扁平矢量旅行海报" width="420">

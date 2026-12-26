@@ -136,6 +136,23 @@ STRICT RULES:
 
 作者 [@cayden970207](https://github.com/cayden970207) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1095.md) (CC-BY-4.0) · [原帖](https://github.com/cayden970207/nb3-pixel-character-craft) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Layer separation · 46
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif" alt="Layer separation · 46" width="420">
+
+`图层` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Illustrate a transparent PNG Live2D separated asset sheet for this exact cat. Match shapes colors clean smooth dark chocolate outlines and shading exactly. Redraw only listed components with hidden areas fully painted. Space apart, no overlap, no labels, no shadows, no borders.
+```
+
+</details>
+
+作者 [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2111.md) (CC-BY-4.0) · [原帖](https://x.com/hAru_mAki_ch/status/2136424331454582817) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Multiple views · 3×3
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c7b43a275.jpg" alt="Multiple views · 3×3" width="420">
@@ -325,6 +342,23 @@ Create one image: hi-bit 16-bit pixel art character sprite of KAIRI, a chubby bl
 </details>
 
 作者 [@kevinwithay](https://github.com/kevinwithay) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1675.md) (CC-BY-4.0) · [原帖](https://github.com/kevinwithay/cat-chaos-cleanup) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Layer separation · PNG
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif" alt="Layer separation · PNG" width="420">
+
+`图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+頭と髪を全部外した体を1枚で返して 首は のりしろを長めに取って あごがあった所より上まで描いて 髪に隠れていた えりと肩も描いて
+```
+
+</details>
+
+作者 [@gemini_ut_lab](https://x.com/gemini_ut_lab) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2114.md) (CC-BY-4.0) · [原帖](https://x.com/gemini_ut_lab/status/2136272499176607992) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### 地下神庙像素冒险场景
 

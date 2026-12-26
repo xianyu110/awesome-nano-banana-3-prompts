@@ -136,6 +136,23 @@ STRICT RULES:
 
 By [@cayden970207](https://github.com/cayden970207) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1095.md) (CC-BY-4.0) · [Original post](https://github.com/cayden970207/nb3-pixel-character-craft) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Layer separation · 46
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif" alt="Layer separation · 46" width="420">
+
+`layers` `transparent`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Illustrate a transparent PNG Live2D separated asset sheet for this exact cat. Match shapes colors clean smooth dark chocolate outlines and shading exactly. Redraw only listed components with hidden areas fully painted. Space apart, no overlap, no labels, no shadows, no borders.
+```
+
+</details>
+
+By [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2111.md) (CC-BY-4.0) · [Original post](https://x.com/hAru_mAki_ch/status/2136424331454582817) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Multiple views · 3×3
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c7b43a275.jpg" alt="Multiple views · 3×3" width="420">
@@ -325,6 +342,23 @@ Create one image: hi-bit 16-bit pixel art character sprite of KAIRI, a chubby bl
 </details>
 
 By [@kevinwithay](https://github.com/kevinwithay) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1675.md) (CC-BY-4.0) · [Original post](https://github.com/kevinwithay/cat-chaos-cleanup) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Layer separation · PNG
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif" alt="Layer separation · PNG" width="420">
+
+`layers`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+頭と髪を全部外した体を1枚で返して 首は のりしろを長めに取って あごがあった所より上まで描いて 髪に隠れていた えりと肩も描いて
+```
+
+</details>
+
+By [@gemini_ut_lab](https://x.com/gemini_ut_lab) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2114.md) (CC-BY-4.0) · [Original post](https://x.com/gemini_ut_lab/status/2136272499176607992) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Point-and-click adventure game background
 

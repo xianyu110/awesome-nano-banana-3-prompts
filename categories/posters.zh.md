@@ -1256,6 +1256,21 @@ Santa Claus speeding down a snowy, pine tree-lined road at night in a wildly exa
 
 作者 [@heathergreen](https://x.com/heathergreen) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1854.md) (CC-BY-4.0) · [原帖](https://x.com/heathergreen/status/2135450304921420109) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Poster design · 🎬
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd36d73c7d.jpg" alt="Poster design · 🎬" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a prompt for a movie poster based on my life, drawing from our correspondence. Choose the genre and title yourself. All text should be in English.
+```
+
+</details>
+
+作者 [@Colorinmyspirit](https://x.com/Colorinmyspirit) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2177.md) (CC-BY-4.0) · [原帖](https://x.com/Colorinmyspirit/status/2136370819320209895) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Social cover hierarchy
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg" alt="Social cover hierarchy" width="420">

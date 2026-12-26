@@ -282,6 +282,21 @@ Nano Banana 3でランダムに画像を10枚生成してください。
 
 作者 [@Suzukiphill](https://x.com/Suzukiphill) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-446-batch-generate-varied-images-with-one-instruction.md) (CC-BY-4.0) · [原帖](https://x.com/Suzukiphill/status/2130829856426561640) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Visual comparison · 🕯
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ac7fa00b5.jpg" alt="Visual comparison · 🕯" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Keep her face and the orange at opposite ends of the wide frame.
+```
+
+</details>
+
+作者 [@ElevenCreative](https://x.com/ElevenCreative) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2157.md) (CC-BY-4.0) · [原帖](https://x.com/ElevenCreative/status/2136541282537505001) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Four models interpret crowded reference sheets
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d7266061f.jpg" alt="Four models interpret crowded reference sheets" width="420">

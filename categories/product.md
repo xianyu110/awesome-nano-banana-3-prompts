@@ -1149,6 +1149,21 @@ Fragrance campaign still life of a heavy faceted glass perfume bottle filled wit
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#amber-perfume-desert-light) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fabric detail · 3:4
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg" alt="Fabric detail · 3:4" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic portrait of a man in a deep plum kaftan with gold embroidery in a perfume atelier, holding an amber bottle to the light, brass still and amber bottles behind him, golden scent ribbons in the air, vertical 3:4, no text.
+```
+
+</details>
+
+By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2178.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2136448753955401929) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Studio product shot of a matte black ceramic mug
 
 <img src="../images/f603e85ae4.webp" alt="Studio product shot of a matte black ceramic mug" width="420">

@@ -4,6 +4,48 @@
 
 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
+### Illustration · ✏
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97839f04c1.jpg" alt="Illustration · ✏" width="420">
+
+`hex-lock` `text-render`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a semi-realistic, hand-drawn caricature portrait based on the reference photograph, faithfully preserving the identity and recognizable facial characteristics of the same cheerful Italian woman.
+
+Character & Expression
+Wavy chestnut-brown hair loosely gathered in a casual updo, with natural flyaways and delicate wispy strands.
+White button-up shirt paired with a knotted forest-green silk neckerchief.
+Preserve the distinctive playful head tilt, one slightly raised eyebrow, and mischievous closed-lip smirk.
+Gently amplify her personality through expressive proportions, a subtly enlarged head, and slightly exaggerated facial features without compromising her likeness.
+Maintain her warm, confident, lively personality.
+Illustration Technique
+A sophisticated blend of semi-realistic painting and expressive caricature. Use fine, dark ink contours, delicate sketch-like pencil marks around the hair and shoulders, and soft painterly shading. Introduce natural skin texture, subtle character details, warm rosy accents across the cheeks and nose, and dimensional highlights. Keep the rendering organic, tactile, and distinctly hand-illustrated rather than digitally airbrushed.
+Composition & Framing
+Head-and-shoulders portrait, perfectly centered.
+Landscape 4:3 aspect ratio.
+Head positioned close to the upper edge with a small breathing margin.
+Shoulders extending naturally to the bottom edge.
+Preserve the original pose and overall silhouette.
+Background & Color Palette
+Use a full-bleed warm cream paper background in the exact shade #EDE3D6. Add understated diagonal dry-brush strokes in warm beige behind the subject, creating subtle movement and an artisanal paper texture. Keep the background understated so the character remains the unmistakable focal point.
+Overall Art Direction
+An expressive, personality-rich editorial caricature with the charm of traditional ink-and-gouache illustration, the softness of contemporary digital painting, and the character of a carefully crafted illustrated magazine portrait.
+Strict Output Requirements
+Edge-to-edge artwork, with no border or frame.
+No text, typography, letters, signatures, watermarks, or logos.
+No additional objects or decorative elements.
+No changes to the woman’s recognizable identity, outfit, or signature expression.
+Maintain the original reference pose and composition.
+```
+
+</details>
+
+By [@weiinberg](https://x.com/weiinberg) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2241.md) (CC-BY-4.0) · [Original post](https://x.com/weiinberg/status/2136332343505981523) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Illustration · Velvet Chrome
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg" alt="Illustration · Velvet Chrome" width="420">
@@ -193,6 +235,56 @@ By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/
 
 By [@abiao1073258791-ship-it](https://github.com/abiao1073258791-ship-it) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1726.md) (CC-BY-4.0) · [Original post](https://github.com/abiao1073258791-ship-it/AbiaoWorld) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Illustration · Ink Plush
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eea8f4a37d.jpg" alt="Illustration · Ink Plush" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+INK PLUSH
+
+STYLE
+Hand-inked illustration with a vintage print feel, vertical 4:5.
+Rounded, chunky, toy-like forms with thick, confident dark green outlines.
+All shading is built from tiny ink dots, short dashes and fine hatching that wrap around the forms.
+
+SUBJECT
+[YOUR CHARACTER, OBJECT OR ROOM], large in the frame.
+Any person has an oversized head, heavy lowered brows, a deadly serious stare, a shaggy hot pink fur coat and chunky green footwear.
+
+STORY DETAIL
+[ONE SMALL, QUIET DETAIL PEOPLE NOTICE LATE]
+
+SETTING
+[PLAIN PINK OR YELLOW BACKGROUND, or A FULL HOLIDAY WORLD]
+
+CAMERA
+[LOW ANGLE FOR A CHARACTER, or SLIGHTLY FROM ABOVE FOR A ROOM]
+Calm empty space at the top.
+
+COLOUR
+Hot pink #FF2E88
+Bottle green #006B3C for all ink and outlines
+Lemon yellow #FFDD00
+Warm white #FFF6E0 for skin and light stripes
+
+TEXTURE
+Shaggy inked fur, rough dots and fine print grain.
+
+AVOID
+No blue, no orange, no brown, no grey, no black, no pastel.
+No 3D render, no photorealism, no smooth plastic.
+No border, no text, no logos.
+```
+
+</details>
+
+By [@jey_jey_Japa](https://x.com/jey_jey_Japa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2185.md) (CC-BY-4.0) · [Original post](https://x.com/jey_jey_Japa/status/2136469621611839900) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Storefront reconstruction
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif" alt="Storefront reconstruction" width="420">
@@ -288,6 +380,21 @@ oak floors, white plaster walls, warm evening light, no text except the five roo
 
 By [@necrophosalpha](https://x.com/necrophosalpha) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2047.md) (CC-BY-4.0) · [Original post](https://x.com/necrophosalpha/status/2135918925426659770) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Panorama · 360°
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab49b9c36.gif" alt="Panorama · 360°" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+画像のキャラクターや背景のタッチを完全に維持したまま、この空間の 360 度全天球パノラマ画像（equirectangular projection,360 degree view）を作成してください。カメラは元の視点の位置にあり、左右の端がシームレスにつながるように周囲 360 度・上下 180 度の風景を補完してください。アスペクト比は 2:1 の横長にしてください。
+```
+
+</details>
+
+By [@googlejapan](https://x.com/googlejapan) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2201.md) (CC-BY-4.0) · [Original post](https://x.com/googlejapan/status/2136409161386668180) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Architectural study · Blender
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
@@ -332,6 +439,27 @@ Create Isometric view from my queesntown balcony pano
 </details>
 
 By [@NekDenis](https://x.com/NekDenis) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1078.md) (CC-BY-4.0) · [Original post](https://x.com/NekDenis/status/2132020806805000571) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four dancers under a full moon in a stippled storybook illustration
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/966748e854.jpg" alt="Four dancers under a full moon in a stippled storybook illustration" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Four elegant adult women dancing hand in hand beneath a luminous full moon, romantic vintage storybook illustration, fine stardust stippling, soft pastel painting, delicate airbrush blending, graceful simplified facial features, subtle rosy cheeks, flowing hair, silver, ivory and dusty-blue evening gowns adorned with pearls and delicate embroidery.
+
+Fine pigment stippling follows the tonal structure of the painted forms, powdery pastel skin, softly blended contours, delicate pearlescent highlights concentrated on jewelry and embroidered fabrics.
+
+Deep midnight indigo sky with scattered tiny stars, soft moonlit glow, muted harmonious colors, graceful circular movement, overlapping foreground figures, spacious upper composition, dreamy and poetic atmosphere.
+
+A small deep-blue dot followed by ultra-thin white text “DeepBlue” in the bottom-left corner. --ar 3:4
+```
+
+</details>
+
+By [@DeepBlueX0](https://x.com/DeepBlueX0) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2246.md) (CC-BY-4.0) · [Original post](https://x.com/DeepBlueX0/status/2136307474101915789) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Storybook hedgehog picnic
 
@@ -535,6 +663,21 @@ This is one mannequin seen from the front, the side and the back. Dress it in th
 
 By [@AlpaguYavuz](https://x.com/AlpaguYavuz) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1816.md) (CC-BY-4.0) · [Original post](https://x.com/AlpaguYavuz/status/2134071117996503518) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Miniature landmarks · 3D
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72cc28b519.jpg" alt="Miniature landmarks · 3D" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Turn this photo into a magical “Mini Me” world where tiny animated versions of yourself come to life around you. These cute 3D-style mini characters interact with your everyday surroundings — climbing onto your shoulders, sitting on your bag, waving, playing, and copying your poses — creating a playful yet emotional social media story-worthy scene full of personality and story. The original photo remains untouched while the tiny characters bring the image to life with depth, movement, realistic shadows, and a soft aesthetic vibe.
+```
+
+</details>
+
+By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2173.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2136495255889531149) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Miniature winter train station diorama
 
 <img src="https://banana3.pro/prompts/winter-train-station-diorama.webp" alt="Miniature winter train station diorama" width="420">
@@ -595,6 +738,21 @@ Isometric 3D miniature diorama of a tiny banana-yellow tram stop on a cobbleston
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#tram-stop-diorama) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Multiple views · Boar
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg" alt="Multiple views · Boar" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A technical model sheet for a realistic 3D game animal: one [adult male European wild boar (Sus scrofa)], photorealistic, the same animal in four views on one plain neutral mid-grey background. From left to right, in one row, all at exactly the same scale and standing on the same ground line: 1) exact side view, facing left, orthographic, no perspective; 2) exact front view; 3) exact rear view; 4) exact top view seen from straight above, body horizontal, head to the left. The animal stands still in a neutral pose: four legs vertical and straight under the body, the near and far legs slightly offset so that all four can be seen, head carried naturally low and level, mouth closed, tail hanging. True anatomy: [massive high shoulders, short thick neck, long straight snout ending in a flat disc, slim lower legs, two toes and two dew claws]. Coat: [coarse dark grey-brown bristles with paler tips, a crest along the spine, almost black legs]. Under the row, three square close-ups of the coat: [shoulder bristles, flank bristles, lower leg with the hoof]. Flat, soft, even studio lighting from all sides, no cast shadows, no dark underside, natural colours, sharp focus everywhere, every hair clump readable. No text, no lines, no labels, no other object.
+```
+
+</details>
+
+By [@ctacquet](https://github.com/ctacquet) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2138.md) (CC-BY-4.0) · [Original post](https://github.com/ctacquet/forge) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Four-view texturing
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif" alt="Four-view texturing" width="420">
@@ -636,7 +794,6 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | Miniature suburban neighborhood at golden hour | [@RockGrokAI](https://x.com/RockGrokAI) | 3D, isometric & illustration case using 8k - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D, isometric & illustration case - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
-| Four dancers under a full moon in a stippled storybook illustration | [@DeepBlueX0](https://x.com/DeepBlueX0) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DeepBlueX0/status/2136307474101915789) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0139) |
 | Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | A squishy toy imagined by Jeffrey Emanuel’s daughter | [@doodlestein](https://x.com/doodlestein) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D, isometric & illustration case using text-render - see the original for the full prompt. | [Original post](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
