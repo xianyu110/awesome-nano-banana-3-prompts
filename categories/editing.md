@@ -2357,6 +2357,31 @@ Photorealistic portrait of a man in a deep purple agbada with gold embroidery, s
 
 By [@createwithabs](https://x.com/createwithabs) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2074.md) (CC-BY-4.0) · [Original post](https://x.com/createwithabs/status/2136085949985800324) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Morning light
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68e48fada0.jpg" alt="Morning light" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create an ultra-photorealistic cinematic fashion editorial portrait of a stunning, alluring adult woman in her mid-twenties, captured in the warm, intimate morning light of a secluded Mediterranean villa terrace. The atmosphere radiates effortless sensuality, raw natural allure, and the provocative elegance of a high-end European fashion magazine spread. The image must resemble an authentic, unretouched candid 35mm film photograph, never CGI or digital art.
+
+ Woman and Facial Features: A captivating woman with luminous, sun-kissed golden skin, prominent delicate collarbones, sculpted cheekbones, and magnetic dark-brown eyes. Her naturally full lips are softly parted with a sheer natural sheen, paired with brushed-up brows and a faint sun-warmed flush on her cheeks. Her expression is sultry, unguarded, and subtly teasing as she gazes directly into the lens. Preserve realistic skin pores, fine natural body texture, faint freckles, and authentic facial asymmetry.     
+
+ Hair: Voluminous, effortlessly tousled honey-brunette waves with subtle sunlit strands, falling loosely over her bare shoulder and framing her face with a natural, just-woken-up texture.
+
+ Outfit and Accessories: She wears an unbuttoned, slightly sheer oversized crisp white linen shirt slipping loosely off one shoulder, revealing a minimalist black lace triangle bralette and delicate high-cut tie-side bottoms underneath. A fine, delicate gold necklace rests along her collarbone and sternum, paired with tiny gold hoop earrings. 
+
+ Pose and Composition: She leans casually back against a sun-warmed rustic stone railing, her body angled slightly to accentuate her natural silhouette. One hand rests lightly near her collarbone, fingers grazing the open edge of the linen shirt, while the other hand supports her weight behind her. Her head is tilted slightly back with a relaxed, confident posture. Framed from head to mid-thigh.     
+
+ Environment and Photography: A sunlit coastal villa terrace with softly billowing sheer white curtains, weathered limestone walls, and a softly blurred glimpse of the sparkling sea in the background. Warm directional morning sunlight casting soft natural shadows across her skin and linen fabric, rich organic contrast, muted warm analog tones, and authentic Kodak Gold 200 film grain. Shot on a 50mm f/1.8 lens with shallow depth of field. Raw luxury summer morning aesthetic, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
+```
+
+</details>
+
+By [@jiraiyaai](https://x.com/jiraiyaai) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2328.md) (CC-BY-4.0) · [Original post](https://x.com/jiraiyaai/status/2136814330792276472) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Sunlit sunscreen still
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif" alt="Sunlit sunscreen still" width="420">

@@ -752,6 +752,41 @@ Design a vertical vintage two-tone screenprint event poster titled "CRATE DIGGER
 
 作者 [YouArt Open Source](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#crate-diggers-vintage-screenprint-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 3D lettering
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b857fb341f.jpg" alt="3D lettering" width="420">
+
+`HEX 锁色` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Use my uploaded photo to create a premium 3D letter portrait, 4:5 vertical.
+
+BACKGROUND: Seamless, clean, pale blue-grey studio wall (#D3DDE4), slightly lighter in the center, smooth matte, no texture.
+
+LETTER: A giant "[YOUR LETTER]" in a classic high-contrast serif with sharp, gently flared serifs. It has thick 3D depth, a rich deep-teal satin face (#06485A) with a soft glossy highlight, and a thin champagne-gold inner rim along every edge. It fills about 70% of the height, centered.
+
+SHADOW: Soft light from the upper right. The letter casts a smooth, diffused shadow to the left and below, as if mounted slightly off the wall.
+
+PORTRAIT: Place me from the waist up inside the letter, large and centered, with my face clearly visible. My body sits behind some edges and in front of others, blended naturally. The bottom of my body fades softly into mist.
+
+IDENTITY: Keep my exact face, skin tone, hairstyle, outfit, accessories and proportions. No face changes or beautifying.
+
+TYPOGRAPHY: Both lines use the same tall, elegant Didot-style serif: regular weight, never bold, thin fine strokes, all uppercase, extra-wide letter spacing, dark teal (#123F4F).
+
+Top: "[TOP LINE]", centered above the letter with generous space.
+
+Bottom: "[BOTTOM LINE]", centered below the letter, same font and size.
+
+STYLE: Photorealistic, crisp, clean, minimal luxury editorial poster. No other text, logos or watermarks.
+```
+
+</details>
+
+作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2284.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2136781305501364705) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 高奢植物调香水商业棚拍静物摄影（焦散光影）
 
 <img src="../images/271fa5b18a.webp" alt="高奢植物调香水商业棚拍静物摄影（焦散光影）" width="420">

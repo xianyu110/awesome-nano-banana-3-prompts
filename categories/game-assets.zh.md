@@ -234,6 +234,46 @@ Border: The image should have a decorative border composed of Traditional Japane
 
 作者 [MANISH1027512](https://x.com/MANISH1027512) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#ukiyoe-holographic-trading-card-series) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Scene concepts
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2f4ea805f.gif" alt="Scene concepts" width="420">
+
+`图层`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+This is a screenshot from my game. Show me the exact same frame after a top-tier art and lighting overhaul.
+
+First study the screenshot: its art style, its mood, where the light comes from, and the five things that make it look weakest. Look for flat light, plain or repeating surfaces, objects without texture or contact shadows, stiff plants, hair or cloth, effects that look like simple shapes, and backgrounds that compete with the characters. Then rebuild the frame and fix exactly those things. The difference must be obvious at first glance. A filter, more contrast or a light retouch is not enough.
+
+KEEP EXACTLY THE SAME
+- Camera position, angle, framing and crop.
+- Every character: place, size, pose, face, hair style, costume, equipment and main colors.
+- The layout of the world: buildings, trees, props, paths and light sources.
+- The interface, if there is one: every icon, bar, number and word. If there is none, do not add one.
+- The art style. Stylized stays stylized, pixel art stays pixel art with the same pixel size, realistic stays realistic.
+- Do not add or remove characters, buildings or important objects. No new text, logo or border.
+
+IMPROVE
+- Light: one clear main light that fits the scene, soft fill, real contact shadows, a fine rim of light on the characters. Lamps, fires and glowing things light what is near them.
+- Focus: the player and the most important target stand out at first glance.
+- Materials: metal, cloth, skin, wood, stone and water each look clearly different, with believable wear and fine detail.
+- Ground: real depth and variation, natural transitions, no visible tiling.
+- Plants, hair and cloth: natural shapes with fine, irregular edges.
+- Air and distance: soft layers of depth, the background calmer than the foreground.
+- Effects: thin, precise and lit like part of the scene. They never hide the action.
+- Color: a controlled palette that strengthens the mood the scene already has.
+
+RESULT
+One sharp frame that looks like the same game running in real time with a much better art team. Not a painting, not a photograph, not a poster.
+```
+
+</details>
+
+作者 [@majidmanzarpour](https://x.com/majidmanzarpour) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2329.md) (CC-BY-4.0) · [原帖](https://x.com/majidmanzarpour/status/2136708208836460749) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Search-grounded Arsenal Champions League graphic
 
 <img src="../images/7e748b1f93.webp" alt="Search-grounded Arsenal Champions League graphic" width="420">

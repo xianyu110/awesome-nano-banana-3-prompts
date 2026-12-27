@@ -16,13 +16,13 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-[![Cases](https://img.shields.io/badge/cases-1134-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-1154-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
-_共 1134 个案例 · 735 个含完整提示词 · 16 个来源 · 更新于 2026-12-26_
+_共 1154 个案例 · 755 个含完整提示词 · 16 个来源 · 更新于 2026-12-27_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -41,18 +41,18 @@ _共 1134 个案例 · 735 个含完整提示词 · 16 个来源 · 更新于 20
 |---|---|
 | [🧩 图层拆分](categories/layers.zh.md) | 99 |
 | [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 56 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 126 |
-| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 146 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 86 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 127 |
+| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 147 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 87 |
 | [🖼️ 海报与版式](categories/posters.zh.md) | 52 |
 | [🛍️ 产品与电商](categories/product.zh.md) | 42 |
 | [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 72 |
-| [📷 摄影与人像](categories/photography.zh.md) | 237 |
+| [📷 摄影与人像](categories/photography.zh.md) | 250 |
 | [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 58 |
-| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 36 |
-| [💬 漫画与分镜](categories/comics.zh.md) | 42 |
+| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 37 |
+| [💬 漫画与分镜](categories/comics.zh.md) | 44 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 9 |
-| [✨ 更多案例](categories/other.zh.md) | 73 |
+| [✨ 更多案例](categories/other.zh.md) | 74 |
 
 ## 精选案例
 
@@ -2568,49 +2568,116 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 ## 最新收录
 
-### Visual comparison · 🏇
+### Outdoor fashion
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1648cb46b9.jpg" alt="Visual comparison · 🏇" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa3bf158c4.jpg" alt="Outdoor fashion" width="420">
 
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, riding a magnificent ivory-white horse inside a secluded European estate courtyard. The atmosphere evokes ethereal femininity, romantic freedom, aristocratic elegance, and the timeless beauty of fairytale-inspired equestrian fashion editorials. The image must resemble an authentic luxury analog photograph, never CGI or digital artwork.
-
-Woman and Facial Features: A graceful woman with luminous sun-kissed ivory-peach skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped blue-green eyes. Her makeup features softly defined brows, delicate mascara, naturally flushed cheeks, and muted rosy lipstick. Her expression is serene, dreamy, and contemplative as she gazes into the distance. Preserve realistic skin pores, faint freckles, and natural facial asymmetry.
-
-Hair: Her extraordinarily long, thick golden-blonde hair cascades past her chest in magnificent, voluminous natural waves. Delicate honey and champagne highlights, wispy bangs, and windblown strands glow beneath the warm sunlight.
-
-Outfit: She wears an exquisite antique ivory off-the-shoulder gown featuring delicate floral lace, softly ruffled edges, a fitted corset-inspired bodice, and a flowing floor-length skirt. The luxurious fabric cascades gracefully across the horse’s back in delicate folds.
-
-Pose and Composition: She sits elegantly atop the white horse, shoulders relaxed, with one hand gently holding the dark leather reins. Her flowing gown and windswept hair create a romantic, naturally expressive silhouette.
-
-Environment and Photography: A picturesque estate courtyard featuring weathered stone walls, cobblestone pathways, and distant dark green foliage. Warm golden-hour backlighting creates a luminous halo around her blonde hair, delicate champagne highlights, soft cinematic shadows, and dreamy atmospheric depth. Realistic horse anatomy, intricate lace textures, organic 35mm film grain, and subtle lens bloom. Shot on Kodak Portra 400 with an 85mm portrait lens at f/2.8. Romantic equestrian princess aesthetic, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
-```
-
-</details>
-
-作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2191.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136358203604517312) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Multiple views · Boar
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg" alt="Multiple views · Boar" width="420">
+`文字渲染`
 
 <details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-A technical model sheet for a realistic 3D game animal: one [adult male European wild boar (Sus scrofa)], photorealistic, the same animal in four views on one plain neutral mid-grey background. From left to right, in one row, all at exactly the same scale and standing on the same ground line: 1) exact side view, facing left, orthographic, no perspective; 2) exact front view; 3) exact rear view; 4) exact top view seen from straight above, body horizontal, head to the left. The animal stands still in a neutral pose: four legs vertical and straight under the body, the near and far legs slightly offset so that all four can be seen, head carried naturally low and level, mouth closed, tail hanging. True anatomy: [massive high shoulders, short thick neck, long straight snout ending in a flat disc, slim lower legs, two toes and two dew claws]. Coat: [coarse dark grey-brown bristles with paler tips, a crest along the spine, almost black legs]. Under the row, three square close-ups of the coat: [shoulder bristles, flank bristles, lower leg with the hoof]. Flat, soft, even studio lighting from all sides, no cast shadows, no dark underside, natural colours, sharp focus everywhere, every hair clump readable. No text, no lines, no labels, no other object.
+A full-body editorial photograph captures a young man standing in a relaxed, candid 45-degree turn on the left third of the frame, wearing a dark brown Mandarin-collar pleated shirt, loose off-white linen trousers, and white sneakers. His short dark brown wavy hair is tapered above the ears and fuller on top with a natural matte finish and minor flyaways, while his relaxed, confident expression features closed lips, relaxed eyebrows, and a gaze directed off-camera to the left, with his left hand hanging loosely at his side and his right hand tucked into his trouser pocket. He stands on a deep green Mediterranean cliffside lawn lined with weathered light-gray stone stepping pavers in the foreground and bordered by a low, rough-textured, warm beige-gray stone retaining wall. In the midground to the right, a pristine matte charcoal-black helicopter with subtle white lettering and vertical Japanese characters sits beneath the dense umbrella canopy of a thriving, curved Mediterranean stone pine, opening to a deep background of slate-blue sea dotted with white yachts and a steep, hazy mountainous coastline. Soft, moderately directional golden-hour sunlight from the back-right casts long, soft-edged gray shadows across the grass and highlights the right side of his face, the tree edges, and the warm pale-gold horizon, balanced by cool ambient sky fill across a complementary, moderately saturated palette. Shot straight-on with a 35mm full-frame camera and 28mm wide-angle lens at f/8, 1/500s, and ISO 200, the tack-sharp digital photograph features deep depth of field, subtle warm highlight toning, preserved shadow detail, and natural filmic contrast, framed in a 3:4 aspect ratio.
 ```
 
 </details>
 
-作者 [@ctacquet](https://github.com/ctacquet) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2138.md) (CC-BY-4.0) · [原帖](https://github.com/ctacquet/forge) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2304.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2136738284655259961) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Fashion editorial · 🪻
+### Brass orrery
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58c3fb7cd0.jpg" alt="Fashion editorial · 🪻" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a5c2d110.jpg" alt="Brass orrery" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Portrait of a man in navy kaftan with gold stars holding a brass orrery with glowing planets, Milky Way over dunes, cinematic light, no jewellery, no text.
+```
+
+</details>
+
+作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2310.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2136813079681724575) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Christmas portraits · 1
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6aea656.jpg" alt="Christmas portraits · 1" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extraordinarily photorealistic cinematic Christmas beauty portrait of a beautiful adult woman in her mid-twenties, reclining gracefully on a luxurious ivory faux-fur rug surrounded by sparkling festive ornaments. The atmosphere evokes romantic femininity, glamorous winter elegance, festive warmth, and the timeless sophistication of luxury Christmas beauty editorials. The image must resemble an authentic professional photograph of a real woman, never CGI or digital artwork.
+
+Woman and Facial Features: A graceful woman with luminous warm ivory-peach skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full crimson-red lips, and expressive almond-shaped hazel-brown eyes. Her makeup features beautifully defined brows, soft champagne eyeshadow, delicate winged eyeliner, long eyelashes, subtle rosy blush, and rich matte scarlet lipstick. Her expression is serene, confident, and quietly captivating as she gazes directly toward the camera. Preserve realistic skin pores and natural facial asymmetry.
+
+Hair: Her extraordinarily long, thick chocolate-brown hair spreads across the ivory rug in magnificent, voluminous natural waves. Rich caramel highlights and softly sculpted curls intertwine with miniature golden stars, delicate snowflake decorations, and crimson Christmas baubles.
+
+Outfit and Accessories: She wears an exquisite crimson-red cable-knit sweater featuring a softly rounded neckline, oversized long sleeves, ribbed cuffs, and luxurious wool textures. A delicate gold beaded necklace and elegant almond-shaped nude-pink manicure complete her sophisticated festive appearance.
+
+Pose and Composition: Capture an intimate overhead portrait as she lies comfortably on her back, both hands delicately holding a crimson Christmas ornament decorated with intricate golden snowflakes beside her face. Her cascading hair creates an elaborate, naturally flowing composition.
+
+Environment and Photography: Plush ivory faux fur, scattered glossy red baubles, glittering champagne-gold ornaments, and miniature metallic snowflakes. Soft diffused studio lighting, luminous skin highlights, rich festive colors, realistic knit textures, delicate shadows, and subtle film grain. Shot with an 85mm portrait lens at f/2.8. Vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
+```
+
+</details>
+
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2323.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136784228436300120) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Bedroom light · 1
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/811409f7b5.jpg" alt="Bedroom light · 1" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extraordinarily photorealistic cinematic lifestyle beauty portrait of a beautiful adult woman in her mid-twenties, sitting gracefully on a softly rumpled bed inside a warmly illuminated minimalist bedroom. The atmosphere evokes natural femininity, romantic softness, quiet confidence, and the understated sophistication of luxury beauty editorials. The image must resemble an authentic professional photograph of a real woman, never CGI or digital artwork.
+
+Woman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, and naturally full dusty-rose lips. Her makeup features beautifully defined dark brows, delicate black winged eyeliner, subtle taupe eyeshadow, soft peach blush, and muted mauve-pink lipstick. Her eyes are gently lowered toward her shoulder, conveying dreamy serenity. Preserve realistic skin pores and natural facial asymmetry.
+
+Hair: Her extraordinarily long, thick espresso-black hair cascades beyond her waist in magnificent, densely defined natural curls. Intricate ringlets frame her face and shoulders, with subtle chocolate-brown highlights, delicate frizz, and realistic flyaway strands. Preserve authentic curl patterns, extraordinary volume, and natural hair texture.
+
+Outfit: She wears an oversized ivory-white cotton button-down shirt featuring a relaxed collar, long loose sleeves, delicate woven textures, and softly gathered cuffs. The shirt drapes casually off one shoulder, creating an effortlessly romantic silhouette. Minimalist ivory lounge shorts complete her appearance.
+
+Pose and Composition: She sits comfortably on the bed with one knee gently raised, her shoulders angled sideways and her head tilted downward. Her cascading curls flow naturally across her torso and back. Capture an intimate three-quarter portrait from head to mid-thigh.
+
+Environment and Photography: Soft ivory bedding, muted taupe walls, a dark wooden bedside table, a glowing candle, and a vase of delicate baby’s breath flowers. Warm diffused ambient lighting, luminous hair highlights, soft caramel shadows, realistic cotton textures, and subtle analog film grain. Shot with an 85mm portrait lens at f/1.8. Romantic natural beauty editorial, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.
+```
+
+</details>
+
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2319.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136862646146416761) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Fabric in water
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ff600b33.jpg" alt="Fabric in water" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, floating gracefully upon the surface of a deep emerald ocean. The atmosphere evokes celestial femininity, ethereal elegance, romantic mysticism, and the haunting beauty of mythical ocean goddesses. The image must resemble an authentic luxury fashion photograph of a real woman, never CGI or digital artwork.
+
+Woman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full rose-pink lips. Her eyes are gently closed, with her head turned sideways, conveying peaceful surrender and dreamy serenity. Preserve realistic skin pores and natural facial asymmetry.
+
+Hair: Her extraordinarily long, thick chestnut-brown hair features delicate honey-gold highlights, spreading organically across the water in flowing, naturally tousled wet waves.
+
+Outfit: She wears an exquisite ivory-pearl couture gown featuring a structured sweetheart neckline, intricate pearl-encrusted corset detailing, and delicate off-the-shoulder strands of miniature pearls. Hundreds of cascading pearl chains drape gracefully around her waist and hips, forming an elaborate asymmetrical skirt with a thigh-high slit. Flowing translucent tulle overlays a fitted lining, trailing elegantly through the surrounding water.
+
+Pose and Composition: Capture her entire figure from a perfectly overhead perspective as she floats on her back, both arms extended loosely outward, one knee gently bent and the opposite leg elongated beneath the water. Her flowing gown and pearl strands drift naturally with the ocean currents.
+
+Environment and Photography: Deep emerald-green and midnight-teal seawater surrounds her, with delicate white seafoam, swirling currents, shimmering ripples, and realistic underwater refraction. Soft diffused daylight creates luminous pearl reflections, muted champagne highlights, deep aquatic shadows, and atmospheric depth. Subtle analog film grain, realistic wet fabric textures, cinematic chiaroscuro, and ethereal oceanic color harmony. Luxury sea-goddess couture editorial, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
+```
+
+</details>
+
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2326.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136857041180512563) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Gift wrap
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b7256771b.jpg" alt="Gift wrap" width="420">
 
 `图层`
 
@@ -2618,51 +2685,51 @@ A technical model sheet for a realistic 3D game animal: one [adult male European
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, reclining gracefully on an antique bed inside a sunlit vintage European bedroom. The atmosphere evokes ethereal femininity, romantic nostalgia, quiet vulnerability, and the timeless sophistication of classical fine-art fashion editorials. The image must resemble an authentic analog photograph with delicate painterly softness, never CGI or digital artwork.
+Create an extraordinarily photorealistic cinematic Christmas fashion portrait of a beautiful adult woman in her mid-twenties, styled as an extravagant luxury Christmas gift against a pristine ivory-white studio backdrop. The atmosphere evokes playful femininity, festive glamour, romantic sophistication, and the imaginative elegance of contemporary holiday couture campaigns. The image must resemble an authentic professional photograph of a real woman, never CGI or digital artwork.
 
-Woman and Facial Features: A graceful woman with luminous porcelain-ivory skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, and naturally full muted rose-pink lips. Her makeup features softly defined brows, delicate eyeliner, subtle rosy blush, and natural lipstick. Her expression is dreamy and contemplative as she gazes toward the sunlit window. Preserve realistic skin pores and natural facial asymmetry.
+Woman and Facial Features: A graceful woman with luminous warm ivory-olive skin, delicately sculpted cheekbones, an elegant facial profile, a refined nose, and naturally full crimson-rose lips. Her makeup features softly defined brows, shimmering champagne eyeshadow, delicate winged eyeliner, long eyelashes, and rich scarlet lipstick. Her eyes are gently closed, conveying dreamy serenity and playful confidence. Preserve realistic skin pores and natural facial asymmetry.
 
-Hair: Her extraordinarily long, thick midnight-black hair cascades past her waist in magnificent, loosely defined natural waves. A relaxed side part and delicate face-framing strands create effortless romantic elegance.
+Hair: Her extraordinarily long, thick midnight-black hair spreads naturally beside her head in silky, flowing layers. Delicate loose strands complement her sophisticated festive appearance.
 
-Outfit and Accessories: She wears an exquisite dusty-lavender chiffon slip gown featuring delicate spaghetti straps, a softly draped V-shaped neckline, romantic floral motifs, and flowing translucent layers over a matching lining. An exceptionally long strand of miniature ivory pearls drapes gracefully across her torso. Delicate silver bracelets complete her vintage appearance.
+Outfit and Accessories: She wears an exquisite crimson-red couture bodysuit featuring delicate floral lace detailing and slender shoulder straps. A magnificent oversized scarlet silk satin bow is positioned across her torso and waist, featuring dramatically sculpted loops, intricate gathered folds, and luxurious cascading ribbon tails. Miniature gold earrings complete her minimalist styling.
 
-Pose and Composition: She reclines sideways against embroidered ivory cushions, supporting herself with one arm while the other delicately holds a small bouquet of lavender-purple carnations. Her face turns toward the sunlight, creating an intimate, poetic composition.
+Pose and Composition: She reclines gracefully on her back, both arms curved above her head with delicately crossed wrists. Her legs extend downward, one knee gently bent and crossed over the other, with naturally pointed bare feet. Capture her entire figure from a perfectly overhead perspective.
 
-Environment and Photography: Antique emerald-green damask wallpaper, a black wrought-iron headboard, luxurious ivory bedding, ornate embroidered cushions, and a tall vintage window overlooking lush greenery. Strong directional afternoon sunlight creates luminous champagne highlights, deep botanical shadows, muted lavender reflections, and nostalgic analog softness. Shot on Kodak Portra 400 with a 50mm portrait lens. Subtle film grain, realistic chiffon textures, romantic vintage editorial aesthetic, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
+Environment and Photography: A seamless ivory-white studio floor decorated with exceptionally wide crimson satin ribbons arranged in a symmetrical cross, resembling luxurious gift wrapping. Soft high-key studio lighting, luminous scarlet reflections, realistic satin textures, delicate shadows, and subtle photographic grain. Premium Christmas campaign aesthetic, striking red-and-white color harmony, natural anatomy, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
 ```
 
 </details>
 
-作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2189.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136412692357472651) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2327.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136823439193440559) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Portrait · 🎁
+### Morning light
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10eaf1fb7.jpg" alt="Portrait · 🎁" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68e48fada0.jpg" alt="Morning light" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Create an extraordinarily photorealistic cinematic Christmas lifestyle portrait of a beautiful adult woman in her mid-twenties, lying playfully on a soft carpet beside a magnificently illuminated Christmas tree. The atmosphere evokes cozy femininity, festive nostalgia, childhood wonder, and the enchanting warmth of magical winter evenings. The image must resemble an authentic professional photograph, never CGI or digital artwork.
+Create an ultra-photorealistic cinematic fashion editorial portrait of a stunning, alluring adult woman in her mid-twenties, captured in the warm, intimate morning light of a secluded Mediterranean villa terrace. The atmosphere radiates effortless sensuality, raw natural allure, and the provocative elegance of a high-end European fashion magazine spread. The image must resemble an authentic, unretouched candid 35mm film photograph, never CGI or digital art.
 
-Woman and Facial Features: A graceful woman with luminous fair ivory-peach skin, delicately sculpted cheekbones, an elegant oval face, a refined nose, naturally full rose-pink lips, and expressive almond-shaped blue-gray eyes. Her makeup features softly defined brows, delicate mascara, subtle rosy blush, and natural pink lipstick. Her expression is dreamy, affectionate, and quietly playful as she gazes directly into the camera. Preserve realistic skin pores and natural facial asymmetry.
+ Woman and Facial Features: A captivating woman with luminous, sun-kissed golden skin, prominent delicate collarbones, sculpted cheekbones, and magnetic dark-brown eyes. Her naturally full lips are softly parted with a sheer natural sheen, paired with brushed-up brows and a faint sun-warmed flush on her cheeks. Her expression is sultry, unguarded, and subtly teasing as she gazes directly into the lens. Preserve realistic skin pores, fine natural body texture, faint freckles, and authentic facial asymmetry.     
 
-Hair: Her thick, silky champagne-blonde hair features subtle honey-gold highlights and darker roots, loosely gathered behind her head. Soft face-framing strands glow beautifully beneath the warm Christmas lights.
+ Hair: Voluminous, effortlessly tousled honey-brunette waves with subtle sunlit strands, falling loosely over her bare shoulder and framing her face with a natural, just-woken-up texture.
 
-Outfit: She wears an adorable red-and-black buffalo-plaid flannel pajama set featuring long relaxed sleeves, soft cotton textures, and comfortable festive tailoring. A delicate silver pendant necklace completes her cozy Christmas appearance.
+ Outfit and Accessories: She wears an unbuttoned, slightly sheer oversized crisp white linen shirt slipping loosely off one shoulder, revealing a minimalist black lace triangle bralette and delicate high-cut tie-side bottoms underneath. A fine, delicate gold necklace rests along her collarbone and sternum, paired with tiny gold hoop earrings. 
 
-Pose and Composition: She lies comfortably on her side, resting her cheek against one folded arm while extending her other hand playfully toward the camera. Glowing fairy-light strands surround her figure and weave loosely across her pajamas. Capture an intimate floor-level perspective, keeping her expressive eyes sharply focused while her extended hand dissolves into foreground bokeh.
+ Pose and Composition: She leans casually back against a sun-warmed rustic stone railing, her body angled slightly to accentuate her natural silhouette. One hand rests lightly near her collarbone, fingers grazing the open edge of the linen shirt, while the other hand supports her weight behind her. Her head is tilted slightly back with a relaxed, confident posture. Framed from head to mid-thigh.     
 
-Environment and Photography: A cozy nighttime living room featuring a magnificent white Christmas tree decorated with crimson and black ornaments. Warm amber fairy lights contrast beautifully against saturated cyan-blue ambient lighting. Oversized foreground light orbs, dreamy lens bloom, rich festive colors, delicate shadows, and subtle analog film grain. Shot with a 50mm lens at f/1.4. Magical Christmas editorial, vertical 9:16 composition. No text, logos, watermarks, or interface elements.
+ Environment and Photography: A sunlit coastal villa terrace with softly billowing sheer white curtains, weathered limestone walls, and a softly blurred glimpse of the sparkling sea in the background. Warm directional morning sunlight casting soft natural shadows across her skin and linen fabric, rich organic contrast, muted warm analog tones, and authentic Kodak Gold 200 film grain. Shot on a 50mm f/1.8 lens with shallow depth of field. Raw luxury summer morning aesthetic, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
 ```
 
 </details>
 
-作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2190.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136436545502535897) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@jiraiyaai](https://x.com/jiraiyaai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2328.md) (CC-BY-4.0) · [原帖](https://x.com/jiraiyaai/status/2136814330792276472) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Portrait · CG
+### Balcony portrait
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43b24b48fa.jpg" alt="Portrait · CG" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d47e7da672.jpg" alt="Balcony portrait" width="420">
 
 `图层`
 
@@ -2670,42 +2737,26 @@ Environment and Photography: A cozy nighttime living room featuring a magnificen
 <summary><b>📋 提示词</b></summary>
 
 ```text
-[主体]
-A tightly cropped 2:3 vertical cinematic close-up portrait capturing the intoxicating, mesmerizing charm of a dark Succubus, exuding an irresistibly hypnotic, dangerous allure that pulls the viewer in. She leans subtly forward and closer into the lens, head tilted playfully on a diagonal axis, striking an intimate, spellbinding pose. Her face is the absolute focus: bedroom eyes half-lidded, drowsy with sultry intent, gazing directly into the viewer's eyes with molten honey-amber irises that subtly glow from within, framed by heavy dark eyelashes casting seductive shadows and brushed with smoky plum eyeshadow. Her expression is an effortless, knowing tease—lips slightly parted, moist with deep berry-red gloss, curved in a quiet, provocative half-smile that subtly hints at a tiny sharp canine fang resting on her lower lip. Her complexion is luminous pale porcelain with a soft, flushed, warm undertone blooming across her cheeks, nose bridge, and exposed collarbone, radiating a tactile warmth. Cascading, wild raven-black hair with deep wine-red and violet undertones tumbles in rich, messy waves past her shoulders, with delicate stray tendrils catching backlighting and winding across her neck. From her temples curve two ornate, ribbed obsidian horns etched with faint, softly pulsing crimson-violet glyphs. One slender hand with dark, elongated stiletto nails and delicate silver ring-chains rises from the lower-left foreground, casually twirling a lock of her dark hair near her neck, fingertips hovering in featherlight tension mere millimeters from her flushed skin without making direct contact. Framing her lower-right foreground is her bare, flushed shoulder draped in falling off-the-shoulder sheer black lace and dark velvet, accented with a blood-garnet choker nestled in her clavicle. Jagged, membrane-veined dark bat wings with delicate bone spurs curve softly in the out-of-focus upper background, enclosing her in a private, intimate space. The background dissolves into the smoky, dimly lit shadows of a gothic boudoir, scattered with glowing amber candlelight, flickering embers, and hazy violet bokeh.
+Create an extraordinarily photorealistic cinematic ethnic fashion portrait of a beautiful adult Indian woman in her mid-twenties, posing gracefully on an elegantly decorated apartment balcony at night. The atmosphere evokes romantic femininity, mysterious glamour, festive sophistication, and the timeless elegance of contemporary Indian couture editorials. The image must resemble an authentic professional photograph of a real woman, never CGI or digital artwork.
 
-[特效层]
-Sultry, low-angle candlelight and flickering amber-crimson embers cast a warm, intimate glow upward onto her chin, lips, and clavicle, paired with deep violet and magenta rim lighting that traces the delicate curves of her horns, hair strands, and wing ridges. Whisps of faint purple-tinted smoke and drifting glowing ember sparks float across multiple depth planes, with subtle specular highlights glinting off the wet sheen of her parted lips, the garnet gems, and her luminous golden eyes. A delicate, warm optical haze subtly softens the peripheral edges while leaving her eyes, eyelashes, and lip texture tack-sharp and distinct.
+Woman and Physical Features: A graceful woman with luminous warm ivory-peach skin, delicately defined collarbones, elegant shoulders, and natural feminine proportions. Her face remains playfully concealed behind one hand, creating a mysterious, effortlessly charming appearance. Preserve realistic skin pores and natural anatomical contours.
 
-【锁定·不改变】
-PRESERVE - Maintain the intensely seductive, hypnotic dark Succubus archetype, heavy-lidded sultry half-smile, glowing molten-amber eyes, slight canine fang hint, messy tumbling raven-violet hair, curved ribbed obsidian horns, dark bat wings, off-the-shoulder black lace and velvet bodice, blood-garnet choker, flushed porcelain skin, intimacy of the close-up framing, and the spellbinding romantic-predatory allure.
-CONSTRAINTS - Exactly one female succubus character with curved dark horns and bat wings framing the edges. Head tilted diagonally leaning slightly toward the lens. Her hand enters from bottom-left playing with hair, hovering near the neck with a visible gap—no facial touch. Preserve the tight 2:3 vertical crop, overlapping cinematic layers, shallow depth of field, and refined semi-realistic 3D CG fantasy aesthetic.
+Hair: Her extraordinarily long, thick chocolate-brown hair cascades toward her waist in magnificent, voluminous natural waves. Rich caramel highlights, a relaxed center part, and softly feathered face-framing layers create effortless romantic glamour.
 
-【PHOTOGRAPHIC TONE】
-An intimate, sultry, and cinematic dark fantasy twilight atmosphere, prioritizing heavy chiaroscuro, warm candlelit skin tones, and rich nocturnal contrast. Primary lighting is soft, warm candlelight rising from below, creating luminous, touchable highlights across her flushed skin and lips, balanced by cold deep-violet and crimson rim light that carves fine edges along her jaw, hair, and wings. Shadows are velvety and uncrushed, lifting deep blacks into smoky charcoal, indigo, and deep plum tones. Saturated accents are tightly controlled: molten gold eyes, flushed cheeks, and berry-red lips forming vivid, magnetic focal points amid a base of obsidian, dark violet, and warm amber. Subsurface scattering softens her earlobes, fingertips, and neck; anisotropic tresses gleam with violet sheen; wet specular highlights shimmer on her lips and garnets. Captured on a cinematic 85mm lens at a shallow aperture, locking tack-sharp focus on her eyes, lips, and the nearby hand while softly dissolving the background into rich, smoky, candlelit bokeh in the style of refined semi-realistic CG cinematography.
+Outfit and Accessories: She wears an exquisite metallic rose-gold saree crafted from luxurious liquid-lamé fabric, featuring magnificent champagne-bronze reflections, intricate diagonal pleats, and a beautifully draped silhouette. A matching fitted sleeveless blouse complements the shimmering saree, while its elongated pallu cascades gracefully from one shoulder toward the floor. Ornate antique-gold jhumka earrings, stacked metallic bangles, delicate rings, and a refined nude-pink manicure complete her sophisticated ensemble.
+
+Pose and Composition: She stands sideways beside a polished black marble balcony railing, one palm resting naturally upon its surface while the other hand gently covers her face. Her hips angle subtly sideways, creating an elegant, spontaneous silhouette. Capture her entire figure.
+
+Environment and Photography: A luxurious apartment balcony featuring cream-colored pillars, cascading warm-white fairy lights, flowering white jasmine plants, and distant illuminated residential buildings. Soft direct camera flash blends with warm amber ambient lighting, creating luminous metallic reflections, delicate shadows, realistic fabric textures, and subtle analog film grain. Shot with a 50mm portrait lens. Luxury festive saree editorial, vertical 9:16 composition. No text, logos, watermarks, or artificial skin smoothing.
 ```
 
 </details>
 
-作者 [@John3hdx](https://x.com/John3hdx) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2221.md) (CC-BY-4.0) · [原帖](https://x.com/John3hdx/status/2136457021197332760) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2322.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136882949249523799) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Fabric detail · 3:4
+### Scene concepts
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg" alt="Fabric detail · 3:4" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Photorealistic portrait of a man in a deep plum kaftan with gold embroidery in a perfume atelier, holding an amber bottle to the light, brass still and amber bottles behind him, golden scent ribbons in the air, vertical 3:4, no text.
-```
-
-</details>
-
-作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2178.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2136448753955401929) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Layer separation · PNG
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif" alt="Layer separation · PNG" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2f4ea805f.gif" alt="Scene concepts" width="420">
 
 `图层`
 
@@ -2713,79 +2764,75 @@ Photorealistic portrait of a man in a deep plum kaftan with gold embroidery in a
 <summary><b>📋 提示词</b></summary>
 
 ```text
-頭と髪を全部外した体を1枚で返して 首は のりしろを長めに取って あごがあった所より上まで描いて 髪に隠れていた えりと肩も描いて
+This is a screenshot from my game. Show me the exact same frame after a top-tier art and lighting overhaul.
+
+First study the screenshot: its art style, its mood, where the light comes from, and the five things that make it look weakest. Look for flat light, plain or repeating surfaces, objects without texture or contact shadows, stiff plants, hair or cloth, effects that look like simple shapes, and backgrounds that compete with the characters. Then rebuild the frame and fix exactly those things. The difference must be obvious at first glance. A filter, more contrast or a light retouch is not enough.
+
+KEEP EXACTLY THE SAME
+- Camera position, angle, framing and crop.
+- Every character: place, size, pose, face, hair style, costume, equipment and main colors.
+- The layout of the world: buildings, trees, props, paths and light sources.
+- The interface, if there is one: every icon, bar, number and word. If there is none, do not add one.
+- The art style. Stylized stays stylized, pixel art stays pixel art with the same pixel size, realistic stays realistic.
+- Do not add or remove characters, buildings or important objects. No new text, logo or border.
+
+IMPROVE
+- Light: one clear main light that fits the scene, soft fill, real contact shadows, a fine rim of light on the characters. Lamps, fires and glowing things light what is near them.
+- Focus: the player and the most important target stand out at first glance.
+- Materials: metal, cloth, skin, wood, stone and water each look clearly different, with believable wear and fine detail.
+- Ground: real depth and variation, natural transitions, no visible tiling.
+- Plants, hair and cloth: natural shapes with fine, irregular edges.
+- Air and distance: soft layers of depth, the background calmer than the foreground.
+- Effects: thin, precise and lit like part of the scene. They never hide the action.
+- Color: a controlled palette that strengthens the mood the scene already has.
+
+RESULT
+One sharp frame that looks like the same game running in real time with a much better art team. Not a painting, not a photograph, not a poster.
 ```
 
 </details>
 
-作者 [@gemini_ut_lab](https://x.com/gemini_ut_lab) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2114.md) (CC-BY-4.0) · [原帖](https://x.com/gemini_ut_lab/status/2136272499176607992) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@majidmanzarpour](https://x.com/majidmanzarpour) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2329.md) (CC-BY-4.0) · [原帖](https://x.com/majidmanzarpour/status/2136708208836460749) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Portrait · 85 mm
+### Bedroom light · 3
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/365dc05023.jpg" alt="Portrait · 85 mm" width="420">
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8a1f0dd8.jpg" alt="Bedroom light · 3" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-9:16 candid couple portrait, woman (ref, long dark brown hair, cream knit) &amp; man (ref, slate overshirt) close on a golden-hour olive path, she looks into his eyes, he looks into her eyes, neither looks at camera, 85mm, real skin, no grain.
+Create an extraordinarily photorealistic cinematic fine-art fashion portrait of a beautiful adult woman in her mid-twenties, reclining gracefully on a softly rumpled champagne-colored bed inside a warmly illuminated vintage bedroom. The atmosphere evokes romantic femininity, understated sensuality, nostalgic elegance, and the timeless sophistication of luxury European sleepwear editorials. The image must resemble an authentic analog photograph of a real woman, never CGI or digital artwork.
+
+Woman and Physical Features: A graceful woman with luminous warm ivory-peach skin, delicately defined collarbones, elegant shoulders, slender arms, and natural feminine proportions. Her face remains outside the frame, creating an anonymous, garment-focused editorial composition. Preserve realistic skin pores, subtle natural imperfections, and delicate anatomical contours.
+
+Outfit and Accessories: She wears an exquisite dusty-rose satin slip dress featuring exceptionally delicate spaghetti straps, a structured sweetheart neckline, intricately embroidered floral lace, and scalloped decorative edges. The vintage corset-inspired bodice transitions into luxurious rosewood-colored satin, falling naturally across her waist and thighs in soft, luminous folds. Delicate champagne highlights emphasize the silky fabric. A fine gold necklace with a miniature pearl pendant and understated gold rings complete her romantic appearance.
+
+Pose and Composition: She reclines diagonally against oversized pillows, her shoulders relaxed and torso gently angled toward the camera. One arm rests naturally beside her body, with her fingertips lightly touching the satin fabric. Capture an intimate, slightly elevated perspective from her collarbones to her upper thighs.
+
+Environment and Photography: An elegant vintage bedroom featuring champagne-beige linen bedding, softly textured pillows, and muted caramel undertones. Warm diffused afternoon sunlight creates luminous golden highlights, delicate satin reflections, soft sepia shadows, and dreamy atmospheric depth. Subtle lens diffusion, organic 35mm film grain, realistic lace embroidery, and nostalgic photographic softness. Shot on Kodak Portra 400 with a 50mm portrait lens at f/1.8. Romantic vintage sleepwear editorial, vertical 9:16 composition. No text, logos, watermarks, interface elements, or artificial skin smoothing.
 ```
 
 </details>
 
-作者 [@nansolooo](https://x.com/nansolooo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2186.md) (CC-BY-4.0) · [原帖](https://x.com/nansolooo/status/2136460976845156405) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Coat portrait · 🌲
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/133a8b2f08.jpg" alt="Coat portrait · 🌲" width="420">
-
-`8K`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A stylish, handsome young man standing in a breathtaking winter wonderland, surrounded by beautiful fresh white snow and snow-covered pine trees. Wearing a luxurious, perfectly tailored winter outfit — elegant long wool overcoat, premium turtleneck sweater, fitted trousers, leather winter boots, and stylish sunglasses. Natural confident pose, sophisticated European winter fashion, gentle snowfall, majestic snow-covered mountains in the background, soft cinematic winter lighting, photorealistic skin texture, luxury fashion editorial photography, ultra-detailed, 8K, professional DSLR photography, full-body composition, 9:16 vertical.
-Face: Use the uploaded reference image and preserve the exact facial identity, skin tone, hairstyle, beard and natural features. No face alteration.
-```
-
-</details>
-
-作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2183.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2136360262861266960) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Layer separation · 46
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif" alt="Layer separation · 46" width="420">
-
-`图层` `透明`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Illustrate a transparent PNG Live2D separated asset sheet for this exact cat. Match shapes colors clean smooth dark chocolate outlines and shading exactly. Redraw only listed components with hidden areas fully painted. Space apart, no overlap, no labels, no shadows, no borders.
-```
-
-</details>
-
-作者 [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2111.md) (CC-BY-4.0) · [原帖](https://x.com/hAru_mAki_ch/status/2136424331454582817) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@punkhuri1](https://x.com/punkhuri1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2321.md) (CC-BY-4.0) · [原帖](https://x.com/punkhuri1/status/2136819499630481712) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ## 分类导航
 
 - [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 99 个案例 →
 - [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 56 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 126 个案例 →
-- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 146 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 86 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 127 个案例 →
+- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 147 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 87 个案例 →
 - [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 52 个案例 →
 - [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 42 个案例 →
 - [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 72 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 237 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 250 个案例 →
 - [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 58 个案例 →
-- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 36 个案例 →
-- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 42 个案例 →
+- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 37 个案例 →
+- [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 44 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 9 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 73 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 74 个案例 →
 
 ## 来源与致谢
 
@@ -2795,7 +2842,7 @@ Illustrate a transparent PNG Live2D separated asset sheet for this exact cat. Ma
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 432 / 0 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 452 / 0 |
 | [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 92 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |

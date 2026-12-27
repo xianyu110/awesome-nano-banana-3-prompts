@@ -156,6 +156,23 @@ Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist
 
 By [@hanaponodata](https://x.com/hanaponodata) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1054.md) (CC-BY-4.0) · [Original post](https://x.com/hanaponodata/status/2132231458471518514) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Website hero
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9bed33600.jpg" alt="Website hero" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+A single physical record button, a glossy domed disc of deep red glass (#dc2626) the size of a coin, set flush in a machined charcoal-black anodised metal console, glowing softly from within. From the button a thin ribbon of red light runs across the metal surface toward the right, then lifts off and splits into six fine cool-blue (#4c8dff) light trails that fan out into the darkness. The scene is a quiet, near-black studio (#111318) with a faint cool haze. Wide cinematic composition from a low three-quarter angle: the button sits in the lower centre-left third, the light trails sweep to the right, and the entire upper left and left half is calm, smooth, empty near-black space. Captured on a Phase One IQ4 with a 120mm macro lens at f/4, one large softbox grazing from the rear left to draw a crisp highlight along the metal edge, fine brushed-metal grain and tiny dust specks visible on the glass. Restrained industrial product photography in the manner of a Bang & Olufsen campaign and a WIRED magazine feature opener. The surface is blank and text-free. NEVER include any text, letters, numbers, logos, icons or watermarks.
+```
+
+</details>
+
+By [@HarrisonAlexander](https://github.com/HarrisonAlexander) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2291.md) (CC-BY-4.0) · [Original post](https://github.com/HarrisonAlexander/Step-Recorder) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Compare two models on a potato still life
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130490543255998889/image-1.jpg" alt="Compare two models on a potato still life" width="420">

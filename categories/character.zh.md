@@ -1580,6 +1580,29 @@ Vertical composition, 4:5 aspect ratio.
 
 作者 [@Gdgtify](https://x.com/Gdgtify) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1309.md) (CC-BY-4.0) · [原帖](https://x.com/Gdgtify/status/2132830283892236357) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Character sheets
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36cf9fd022.gif" alt="Character sheets" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Character reference sheet for a handmade 2D animated short film. Contemporary European picture-book illustration: scratchy uneven dry-ink lines, gouache and coloured pencil texture, visible paper grain, slightly naive and imperfect proportions, long thin limbs, large heads, muted earthy colours. Plain warm off-white paper background.
+
+Left side: a woman in her early thirties. Short messy black curly hair with a few loose scribbled curls, long pale face, large tired hazel eyes with soft shadows under them, small rounded pink nose, thin dark eyebrows, tiny mouth, light blush on her cheeks. She wears a long brick-red wool cardigan, a cream blouse buttoned to the neck, a dark green ankle-length skirt and grey wool socks. Shown full body from the front, full body from the side, and three head close-ups: sad looking down, peaceful with closed eyes, hesitant with watery eyes.
+
+Right side: a tall thin man in his mid thirties. Short brown beard, messy chestnut hair, long nose, kind small dark eyes, slightly hunched shy posture. He wears a long navy coat, a grey scarf and old brown shoes. Shown full body from the front, full body from the side, and one head close-up with a shy smile.
+
+Between them, one small prop: a simple blue ceramic cup.
+
+The man is one head taller than the woman. Same design, colours and clothes in every view. Clean spacing between the figures. No text, no labels, no logos.
+```
+
+</details>
+
+作者 [@Nexustechai1](https://x.com/Nexustechai1) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2277.md) (CC-BY-4.0) · [原帖](https://x.com/Nexustechai1/status/2136953927673249960) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Christmas haircut reveal
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif" alt="Christmas haircut reveal" width="420">

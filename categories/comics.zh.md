@@ -88,6 +88,63 @@ NARRATION BOX (bottom right): "Aneh. Tidak ada suara kota sama sekali."
 
 作者 [@nnnarendra](https://github.com/nnnarendra) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1742.md) (CC-BY-4.0) · [原帖](https://github.com/nnnarendra/nair-komik-skill) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Four-panel layout
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a431dc58.jpg" alt="Four-panel layout" width="420">
+
+`HEX 锁色`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+BLUSH HOUR
+
+STYLE
+2.5D airbrushed poster painting, vertical 4:5.
+Exactly halfway between a flat painting and a sculpted 3D figure.
+Faces, hands and objects are round and velvety, shaped with smooth airbrushed gradients and fine speckled grain.
+Clothes, walls and shadows are bold, flat, sharp-edged shapes of pure colour.
+
+SUBJECT
+[YOUR CHARACTER OR ROOM], large in the frame.
+Any person has a strange, simple head shape like [A TEARDROP, AN EGG or A COLUMN], small sleepy eyes set far apart, a very long soft nose, a tiny mouth, a long neck and enormous round ears.
+Rich lilac skin with freckles, and a hot red blush across the nose, cheeks and ears.
+White hair in one bold, simple shape.
+A gigantic, fuzzy striped jumper with a tall, stiff violet collar.
+Deadly serious.
+
+THE SMALL MOMENT
+[ONE SHY, EVERYDAY ACTION]
+
+STORY DETAIL
+[ONE QUIET DETAIL PEOPLE NOTICE LATE]
+
+SETTING
+[A FLAT RED OR GREEN WALL, or A FULL ROOM OR PARTY]
+One huge, flat, deep violet palm shadow cuts across everything.
+
+COLOUR
+Bright tomato red #E5301A
+Grass green #0E8A3E
+Rich lilac #A985DB
+Deep violet #35128F for every shadow
+Clean, pure white
+
+LIGHT
+Hard midday sun, with flat, sharp-edged shadows.
+
+AVOID
+No realistic 3D render, no black outlines, no loose brush strokes.
+No smiling, no big cute eyes, no scary look.
+No brown, no cream, no grey, no faded colour.
+No text, no logos.
+```
+
+</details>
+
+作者 [@jey_jey_Japa](https://x.com/jey_jey_Japa) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2309.md) (CC-BY-4.0) · [原帖](https://x.com/jey_jey_Japa/status/2136807792195375197) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Noir ink comic panel
 
 <img src="https://banana3.pro/prompts/ink-noir-comic-panel.webp" alt="Noir ink comic panel" width="420">
@@ -104,6 +161,26 @@ Single black-and-white comic book panel drawn in bold ink with heavy blacks, cro
 </details>
 
 作者 xianzhi2023 · 来源 [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#ink-noir-comic-panel) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Storyboard
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3740cc322e.gif" alt="Storyboard" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A clean character design sheet for an original 3D animated family film, wide 16:9, plain light grey studio background. High-end 3D computer animation: soft glowing skin, very large expressive eyes, rounded shapes, richly detailed hair, fur and cloth.
+Left to right, each one full body, standing, facing us:
+1. [NAME: age or size, face, skin, hair or fur, eyes, clothes with colours, the one object they always carry]
+2. [...]
+Below, smaller: [the important object] from the side.
+[N] characters only, shown at their true sizes next to each other. Everyone is clearly different in shape, height and main colour. Completely original designs that resemble no existing film, series or game character. No text, no letters, no numbers, no logos, no watermark.
+```
+
+</details>
+
+作者 [@deenukhan](https://github.com/deenukhan) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2301.md) (CC-BY-4.0) · [原帖](https://github.com/deenukhan/deenu-3d-story) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Four-panel school comic
 
