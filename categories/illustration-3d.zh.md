@@ -395,6 +395,21 @@ oak floors, white plaster walls, warm evening light, no text except the five roo
 
 作者 [@googlejapan](https://x.com/googlejapan) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2201.md) (CC-BY-4.0) · [原帖](https://x.com/googlejapan/status/2136409161386668180) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Illustration · Space Station V
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574af7fd37.jpg" alt="Illustration · Space Station V" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a resplendent, richly colored, softly highlighted, unforgettable portrait of "Space Station V" from the movie "2001: A Space Odyssey".
+```
+
+</details>
+
+作者 [@MillenniumTwain](https://x.com/MillenniumTwain) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2402.md) (CC-BY-4.0) · [原帖](https://x.com/MillenniumTwain/status/2137005940704792635) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Architectural study · Blender
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
@@ -584,6 +599,21 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 </details>
 
 作者 [@egeberkina](https://x.com/egeberkina) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [原帖](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Illustration · 04
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dedb6c3179.jpg" alt="Illustration · 04" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+can you draw me a picture of an ai in the style of josephine wall
+```
+
+</details>
+
+作者 [@BTCKitty](https://x.com/BTCKitty) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2437.md) (CC-BY-4.0) · [原帖](https://x.com/BTCKitty/status/2136989081800425947) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Illustration
 
@@ -793,6 +823,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 金色沙漠中的外星帝国都城 | [@Alin_Reaper05](https://x.com/Alin_Reaper05) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Alin_Reaper05/status/2131010870956404897) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038) |
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | 黄金时刻的微缩郊区街区 | [@RockGrokAI](https://x.com/RockGrokAI) | 3D、等距与插画案例，涉及 8K，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
+| 把咖啡馆插画变成微缩场景，搭配 PVC 宇航员和羊毛毡猫 | [@npaka](https://note.com/npaka) | 3D、等距与插画案例，完整提示词见原文（需要参考图）。 | [原帖](https://note.com/npaka/n/n01371ef3df28#0c3f0f67-3f1d-4a92-b2a0-800f76e26aa4) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0155) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D、等距与插画案例，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
 | 漂流木拼出的历史瞬间微缩场景 | [@Gdgtify](https://x.com/Gdgtify) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具 | [@doodlestein](https://x.com/doodlestein) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
@@ -801,9 +832,12 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |
 | Chain reaction, frozen mid-action (3D + cause and effect) | neshath | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#5-chain-reaction-frozen-mid-action-3d--cause-and-effect) |
 | 宋代工笔画表现郑愁予《错误》意境 | [@jiangding01](https://x.com/jiangding01) | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/jiangding01/status/2130520650330878218) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034) |
+| 飞船驶向木星轨道上的巨型空间站 | [@lively_crane5180](https://note.com/lively_crane5180) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://note.com/lively_crane5180/n/nb48f18c3b00c) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0156) |
 | Floating weather-bureau diorama (3D) | neshath | 3D、等距与插画案例，涉及 HEX 锁色, 图层, 文字渲染，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | 把巴别塔重想成古代人工智能 | [@hanaponodata](https://x.com/hanaponodata) | 3D、等距与插画案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
 | 雨夜街角小酒馆 2.5D 剖面插画 | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
+| 黄昏港镇的石板坡道上，一只猫望向海湾的水彩画 | [@dondonudonjp](https://note.com/dondonudonjp) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-4b0f-a132-c37401201535) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0158) |
+| 蛋糕店橱窗前指向草莓蛋糕的女孩，赛璐璐动画风格 | [@alive_mango4490](https://note.com/alive_mango4490) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://note.com/alive_mango4490/n/ndc4ed20035af#49da217d-1a42-4624-842e-1cfef01ff1ef) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0145) |
 | 把宠物照片变成壁炉旁的水彩圣诞贺卡 | [@google_gemini](https://note.com/google_gemini) | 3D、等距与插画案例，完整提示词见原文（需要参考图）。 | [原帖](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0128) |
 | 雨后便利店门口的日系动画场景 | [@cwww2332](https://x.com/cwww2332) | 3D、等距与插画案例，涉及 图层, 透明，完整提示词见原文。 | [原帖](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | 冷门孔版印刷插画书内页 | [@offxaii](https://x.com/offxaii) | 3D、等距与插画案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

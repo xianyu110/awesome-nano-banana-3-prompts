@@ -395,6 +395,21 @@ By [@necrophosalpha](https://x.com/necrophosalpha) · Source [EvoLinkAI/Awesome-
 
 By [@googlejapan](https://x.com/googlejapan) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2201.md) (CC-BY-4.0) · [Original post](https://x.com/googlejapan/status/2136409161386668180) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Illustration · Space Station V
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574af7fd37.jpg" alt="Illustration · Space Station V" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a resplendent, richly colored, softly highlighted, unforgettable portrait of "Space Station V" from the movie "2001: A Space Odyssey".
+```
+
+</details>
+
+By [@MillenniumTwain](https://x.com/MillenniumTwain) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2402.md) (CC-BY-4.0) · [Original post](https://x.com/MillenniumTwain/status/2137005940704792635) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Architectural study · Blender
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
@@ -584,6 +599,21 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 </details>
 
 By [@egeberkina](https://x.com/egeberkina) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [Original post](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Illustration · 04
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dedb6c3179.jpg" alt="Illustration · 04" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+can you draw me a picture of an ai in the style of josephine wall
+```
+
+</details>
+
+By [@BTCKitty](https://x.com/BTCKitty) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2437.md) (CC-BY-4.0) · [Original post](https://x.com/BTCKitty/status/2136989081800425947) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Illustration
 
@@ -793,6 +823,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Extraterrestrial imperial capital in the desert | [@Alin_Reaper05](https://x.com/Alin_Reaper05) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Alin_Reaper05/status/2131010870956404897) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0038) |
 | Nano Banana 3 把单张图片重建成可交互、可重新打光的三维场景 | [@MinLiBuilds](https://x.com/MinLiBuilds) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/MinLiBuilds/status/2130462604493734246) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/minlibuilds-nano-banana-3-3d-scene-reconstruction.md) |
 | Miniature suburban neighborhood at golden hour | [@RockGrokAI](https://x.com/RockGrokAI) | 3D, isometric & illustration case using 8k - see the original for the full prompt. | [Original post](https://x.com/RockGrokAI/status/2131103404835451378) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0045) |
+| A miniature café with a PVC astronaut figurine and a felt cat | [@npaka](https://note.com/npaka) | 3D, isometric & illustration case - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/npaka/n/n01371ef3df28#0c3f0f67-3f1d-4a92-b2a0-800f76e26aa4) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0155) |
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D, isometric & illustration case - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
 | Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | A squishy toy imagined by Jeffrey Emanuel’s daughter | [@doodlestein](https://x.com/doodlestein) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
@@ -801,9 +832,12 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |
 | Chain reaction, frozen mid-action (3D + cause and effect) | neshath | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#5-chain-reaction-frozen-mid-action-3d--cause-and-effect) |
 | Song-dynasty gongbi painting of a modern poem | [@jiangding01](https://x.com/jiangding01) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/jiangding01/status/2130520650330878218) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0034) |
+| A spacecraft approaching a vast station in orbit around Jupiter | [@lively_crane5180](https://note.com/lively_crane5180) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/lively_crane5180/n/nb48f18c3b00c) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0156) |
 | Floating weather-bureau diorama (3D) | neshath | 3D, isometric & illustration case using hex-lock, layers, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | Tower of Babel reimagined as ancient AI | [@hanaponodata](https://x.com/hanaponodata) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
 | 2.5D cutaway of a corner bistro at night | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
+| A cat on a cobbled hill above a harbor at dusk, in watercolor | [@dondonudonjp](https://note.com/dondonudonjp) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-4b0f-a132-c37401201535) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0158) |
+| A cel-shaded bakery scene with a girl pointing at strawberry shortcake | [@alive_mango4490](https://note.com/alive_mango4490) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/alive_mango4490/n/ndc4ed20035af#49da217d-1a42-4624-842e-1cfef01ff1ef) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0145) |
 | Turn a pet photo into a watercolor Christmas card | [@google_gemini](https://note.com/google_gemini) | 3D, isometric & illustration case - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/google_gemini/n/n087053bd9ba7#1bb95c9a-89f9-4b8f-b01c-0bdcf2a150a2) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0128) |
 | Anime after-school scene at a convenience store | [@cwww2332](https://x.com/cwww2332) | 3D, isometric & illustration case using layers, transparent - see the original for the full prompt. | [Original post](https://x.com/cwww2332/status/2130448002989064531) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0012) |
 | A page from an unusual risograph illustration book | [@offxaii](https://x.com/offxaii) | 3D, isometric & illustration case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/offxaii/status/2130545211311030473) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0030) |

@@ -2498,6 +2498,35 @@ Create a professional photograph of a sporty car with anime-style character artw
 
 作者 [riddi0908](https://x.com/riddi0908) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#custom-anime-itasha-sports-car-wrap) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Fashion editorial · 01
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b76ef5be98.jpg" alt="Fashion editorial · 01" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+A woman stands in a flowing pose holding the edges of her skirt with both hands.
+
+Subject: A woman with long dark hair and prominent eyes looking slightly upward.
+
+Clothing: She wears an elaborate strapless gown featuring a sheer bodice with heavy red floral embroidery, a textured dusty pink corset-style midsection, and a full pleated skirt adorned with intricate vertical floral patterns in shades of pink and maroon.
+
+Action: Her arms are extended outward holding the fabric of her skirt which billows around her, creating a dynamic sense of movement.
+
+Environment: The background is a plain, neutral off-white studio backdrop that keeps the focus entirely on the subject.
+
+Camera: A medium shot capturing the subject from the thighs up with a shallow depth of field that softly blurs the background.
+
+Lighting: Soft, diffused studio lighting illuminates the scene evenly, highlighting the textures of the fabric and the sheen on her skin without harsh shadows.
+
+Style Details: High-resolution fashion photography with a focus on rich color saturation and detailed textile textures.
+```
+
+</details>
+
+作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2413.md) (CC-BY-4.0) · [原帖](https://x.com/dreamydigiarts/status/2137103691891286401) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Successive edits · 🎧
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa3c560c34.jpg" alt="Successive edits · 🎧" width="420">

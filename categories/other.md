@@ -805,6 +805,21 @@ Right index finger touching the right cheek, red hairbrush in the left hand, wat
 
 By [@Solivagant7777](https://x.com/Solivagant7777) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-249-test-hand-poses-and-mirrors-across-two-models.md) (CC-BY-4.0) · [Original post](https://x.com/Solivagant7777/status/2130707394565116224) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Visual comparison · 03
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c0770979.jpg" alt="Visual comparison · 03" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Generate an image of a green apple on a wooden table.
+```
+
+</details>
+
+By [@dthomasprice](https://x.com/dthomasprice) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2401.md) (CC-BY-4.0) · [Original post](https://x.com/dthomasprice/status/2136994470251974804) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Five pixel-art runs
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg" alt="Five pixel-art runs" width="420">

@@ -857,6 +857,40 @@ Synthesize an editorial hero visual set inside a sunlit architectural pop-up fla
 
 By [OpenDesign Lab](https://open-design.ai) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#multi-ref-12img-brand-campaign-suite) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Visual comparison · Abbey Road
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/519a8dad2a.jpg" alt="Visual comparison · Abbey Road" width="420">
+
+`layers` `multi-ref`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Photorealistic, high-detail recreation of the exact Abbey Road album-cover composition and tight framing, replacing the four Beatles with four women. Use the four provided reference selfies as strict identity references (Woman 1 = selfie 1 leftmost, Woman 2 = selfie 2, Woman 3 = selfie 3, Woman 4 = selfie 4 rightmost). Preserve exact facial geometry, bone structure, eye shape, makeup, skin texture, and hair (style, color, length, part) from each selfie with zero alteration.
+
+Composition & Framing: 
+Tight crop identical to the original Abbey Road photograph. Frame-left edge cuts through the leftmost woman’s left shoe; frame-right edge cuts through the rightmost woman’s right shoe. Slightly above head camera capturing subjects from head to toe, straight-on view across the zebra crossing. Four women walk in single file left-to-right across the white-striped crossing on Abbey Road, London. Background matches the original: tree-lined street receding into the distance, white VW Beetle parked left, black London taxi right, street lamps, brick buildings, distant cars, clear blue sky. Natural daylight, hard-edged shadows consistent with the original photo. Shallow depth of field keeps the women sharp while softly blurring the distant road.
+
+Poses & Body Orientation: 
+Each woman is captured mid-stride in the distinctive Abbey Road walking style (one leg extended forward, natural opposing arm swing, weight shifted, realistic foot contact with the stripes). Bodies are pure side-profile facing right (no three-quarter body turn, no slight body angle). Heads are rotated only 20° toward the camera so faces are slightly visible while bodies remain fully profile. Spacing between each woman (no overlapping legs), stride length, and vertical placement of feet match the original photograph’s rhythm and contact points exactly.
+
+Outfits (all mini-dresses end above the knee):  
+- Woman 1 (leftmost, selfie 1): Bright scarlet sequined 80s mini-dress with structured shoulder pads, asymmetric hem, and glossy finish. Paired with glossy black patent leather knee-high platform boots with chunky heels and silver buckles. Jewellery: oversized gold hoop earrings, thick gold chain necklace, stacked bangles.  
+
+- Woman 2 (second from left, selfie 2): Electric cobalt-blue mini-dress in bold geometric 80s print (angular triangles and stripes), matte stretch fabric, sharp shoulder line. Paired with white leather ankle boots with pointed toes and mid-height block heels. Jewellery: large silver statement earrings, multiple thin silver bangles on both wrists.  
+
+- Woman 3 (third from left, selfie 3): Metallic silver lamé mini-dress with liquid-metal sheen, ruched side detail, and subtle shoulder emphasis. Paired with black suede thigh-high statement boots with stiletto heels and silver chain accents. Jewellery: layered mixed-metal necklaces, large crystal drop earrings.  
+
+- Woman 4 (rightmost, selfie 4): Neon hot-pink mini-dress with large black polka dots, structured 80s silhouette, and slight volume at the shoulders. Paired with glossy yellow platform ankle boots with thick soles and side zippers. Jewellery: oversized translucent plastic hoop earrings, chunky multicolored beaded necklace.
+
+All fabrics show realistic 80s texture and movement (catching light, lamé reflecting, stretch fabric conforming to stride). Boots have accurate leather/suede/patent specular highlights and contact shadows.
+```
+
+</details>
+
+By [@asheem01](https://x.com/asheem01) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2387.md) (CC-BY-4.0) · [Original post](https://x.com/asheem01/status/2137223331463991807) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet
 
 <img src="../images/fb682fab79.webp" alt="Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet" width="420">
@@ -1447,6 +1481,23 @@ An office group photo of these people, they are making funny faces.
 
 By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · Source [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-46) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Character sheets · Kairo Vale
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc2279cec4.jpg" alt="Character sheets · Kairo Vale" width="420">
+
+`multi-ref`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Anime style character design sheet, full body, clean white background, three views: front, side, and back, plus a close-up of the face and a close-up of the sword. Character: Kairo Vale, a young man in his early twenties with spiky silver hair, bright amber eyes, and a confident grin. He wears a black and gold armored jacket with a high collar, dark fitted pants, and black combat boots with gold trim. He carries a slim sword with a glowing lightning-blue blade and a gold handle. Small lightning sparks drift around his hands. Consistent proportions, clean lines, cel shading, high detail, neutral pose, no text, no background elements.
+```
+
+</details>
+
+By [@FramezeroAI](https://x.com/FramezeroAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2384.md) (CC-BY-4.0) · [Original post](https://x.com/FramezeroAI/status/2137160785323602240) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### A second shadow
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f6e7bd7b3.jpg" alt="A second shadow" width="420">
@@ -1747,6 +1798,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
+| The same character repairing a pocket watch in a secondhand bookshop | [@monousagi](https://note.com/monousagi) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/monousagi/n/nced2ed21002c#3a801eae-de59-4e2d-a310-8fdc9df17a0a) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0147) |
 | 午饭后围坐沙发喝茶 | [@Faeiz4Ai](https://x.com/Faeiz4Ai) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Faeiz4Ai/status/2131723571831447781) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0f075c89/README.md) |
 | 拉丝不锈钢椅与酒红皮坐垫 | [@eyishazyer](https://x.com/eyishazyer) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/eyishazyer/status/2131344067925873137) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-10e0a50c/README.md) |
 | Kingdom Hearts character model sheets for Roxas, Xion and Lea | [@tttbone95](https://x.com/tttbone95) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/tttbone95/status/2132569548616339787) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/kingdom-hearts-character-model-sheets.md) |
@@ -1759,9 +1811,11 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 16 色像素风教堂内景 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130974831050891358) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-1c1f5a67/README.md) |
 | Cyberpunk character reference sheet (turnaround, expressions, details) | [@super_kenil](https://x.com/super_kenil) | Characters & multi-reference consistency case using layers, multi-ref - see the original for the full prompt. | [Original post](https://x.com/super_kenil/status/2130389943705116852) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-76) |
 | 曼哈顿上空的蓝鲸（模型对照） | [@0xileri](https://x.com/0xileri) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/0xileri/status/2132122231438458925) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-0a2a0ab7/README.md) |
+| Recast an astronaut and her cat as detectives on a foggy London street | [@npaka](https://note.com/npaka) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/npaka/n/n01371ef3df28#b3f3fd92-5e68-49b0-b039-d177a71f7b57) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0159) |
 | 窗外有飞鲸的客厅 | [@vamsibatchuk](https://x.com/vamsibatchuk) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/vamsibatchuk/status/2130583963534327918) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-2de416e7/README.md) |
 | 停在麦当劳停车场的企业号星舰 | [@michaelrabone](https://x.com/michaelrabone) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/michaelrabone/status/2132838120299315574) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-b4a77691/README.md) |
 | Full character reference sheet: 4 turnaround views, expressions & outfit detail | [@tisch_eins](https://x.com/tisch_eins) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://x.com/tisch_eins/status/2133800677440999572) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0089) |
+| Two café reading scenes based on the same frog character | [@haru_ai_numa](https://note.com/haru_ai_numa) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/haru_ai_numa/n/n8374f91aedb7#53b5ac10-b15e-4bf7-badb-b09258c6ca99) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0148) |
 | 月光试衣间里的飞蛾裁缝 | [@Diplomeme](https://x.com/Diplomeme) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/Diplomeme/status/2131321772717006900) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-8a1f1845/README.md) |
 | Character final-form mech evolution poster | @edizkan_ | Characters & multi-reference consistency case using multi-ref, text-render - see the original for the full prompt. | [Original post](https://x.com/edizkan_/status/2130387154526445984) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/character-final-form-mech-evolution.md) |
 | Black werewolf crouching on white ground | [@asakouhinomu](https://x.com/asakouhinomu) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/asakouhinomu/status/2132069104798531863) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/black-werewolf-crouching-on-white-ground.md) |
@@ -1770,6 +1824,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | 180° Back-Side Camera Orbit of Existing Diorama | @halshin (hal-shin) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://github.com/hal-shin/nano-banana-3-showcase/blob/main/compare/images/39-camera-orbit-180-nb3.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/halshin-39-camera-orbit-180.md) |
 | 窗边奶油色毛衣自拍 | [@magsimich](https://x.com/magsimich) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/magsimich/status/2130360735909974362) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-682ae3c6/README.md) |
 | 提基灯笼照亮的火山墓园 | [@javilopen](https://x.com/javilopen) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/javilopen/status/2130975461794517094) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-733450e1/README.md) |
+| Apply a saved @notecat_manga style to a cat on a lamplit park path | [@taruneko2610](https://note.com/taruneko2610) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt (needs a reference image). | [Original post](https://note.com/taruneko2610/n/ne1cea34ce455#93c26a63-5de2-482d-a8d5-31d14aa0e638) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0146) |
 | 镜面房间里的碎蓝椅（模型对照） | [@argofowl](https://x.com/argofowl) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/argofowl/status/2130490559324442892) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-a4d24bc0/README.md) |
 | Nano Banana3で生成したプロレス技のイラスト置いときます。 | [@PINE_CONE0225](https://x.com/PINE_CONE0225) | Characters & multi-reference consistency case - see the original for the full prompt. | [Original post](https://x.com/PINE_CONE0225/status/2130462252696519023) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/pine-cone0225-nano-banana-3-519023.md) |
 | Five-frame cinematic sunset portrait series | [@harboriis](https://x.com/harboriis) | Characters & multi-reference consistency case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/harboriis/status/2130532836033851774) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0029) |

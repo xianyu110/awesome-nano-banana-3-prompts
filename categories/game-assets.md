@@ -557,6 +557,21 @@ By [AI_Kei75](https://x.com/AI_Kei75) · Source [nexu-io/awesome-nano-banana-3-p
 
 By [@KanaWorks_AI](https://x.com/KanaWorks_AI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md) (CC-BY-4.0) · [Original post](https://x.com/KanaWorks_AI/status/2131181395120972225) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Idle poses · 2×2
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif" alt="Idle poses · 2×2" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Draw ONE sheet with FOUR full-body idle poses in a 2x2 grid. Feet planted in the same place, all four at the same scale. Only head, eyes, mouth, arms, hands, ears and tail change.
+```
+
+</details>
+
+By [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2395.md) (CC-BY-4.0) · [Original post](https://x.com/hAru_mAki_ch/status/2136967891014894021) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Kirie keeps character parts on one canvas
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif" alt="Kirie keeps character parts on one canvas" width="420">
