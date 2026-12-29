@@ -16,13 +16,13 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-[![Cases](https://img.shields.io/badge/cases-1207-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-1208-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A curated, auto-updated collection of the best **Nano Banana 3** (Google `gemini-nano-banana-3`, released 2026-12-08) prompts and cases, merged from every public NB3 prompt library on GitHub - deduplicated, categorized and credited. A GitHub Action pulls new cases from each source every day.
 
 > 🍌 **Browse 3,700+ prompts in the [Nor Canvas prompt library](https://norcanvas.com/prompts)** - or try any prompt on [Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts), an infinite canvas for AI images with Nano Banana 3 (1K-8K, layers, transparent PNG) built in.
 
-_1207 cases · 779 with full prompts · 16 sources · updated 2026-12-28_
+_1208 cases · 779 with full prompts · 16 sources · updated 2026-12-29_
 
 ## What's new in Nano Banana 3
 
@@ -43,7 +43,7 @@ _1207 cases · 779 with full prompts · 16 sources · updated 2026-12-28_
 | [🫧 Transparent PNG & stickers](categories/transparent.md) | 59 |
 | [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) | 132 |
 | [🎯 Precision editing & masks](categories/editing.md) | 148 |
-| [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) | 93 |
+| [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) | 94 |
 | [🖼️ Posters & editorial](categories/posters.md) | 52 |
 | [🛍️ Product & e-commerce](categories/product.md) | 42 |
 | [📊 Infographics, UI & diagrams](categories/infographics-ui.md) | 73 |
@@ -2789,7 +2789,7 @@ By [@dreamydigiarts](https://x.com/dreamydigiarts) · Source [EvoLinkAI/Awesome-
 - [🫧 Transparent PNG & stickers](categories/transparent.md) - All 59 cases in this category →
 - [🔤 Editable SVG, typography & HEX](categories/svg-typography.md) - All 132 cases in this category →
 - [🎯 Precision editing & masks](categories/editing.md) - All 148 cases in this category →
-- [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) - All 93 cases in this category →
+- [🧑‍🎨 Characters & multi-reference consistency](categories/character.md) - All 94 cases in this category →
 - [🖼️ Posters & editorial](categories/posters.md) - All 52 cases in this category →
 - [🛍️ Product & e-commerce](categories/product.md) - All 42 cases in this category →
 - [📊 Infographics, UI & diagrams](categories/infographics-ui.md) - All 73 cases in this category →
@@ -2816,7 +2816,7 @@ By [@dreamydigiarts](https://x.com/dreamydigiarts) · Source [EvoLinkAI/Awesome-
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | link-only | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | link-only | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | link-only | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | link-only | 0 / 52 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | link-only | 0 / 53 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | link-only | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | link-only | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | full | 0 |

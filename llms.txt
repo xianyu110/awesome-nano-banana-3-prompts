@@ -1,6 +1,6 @@
 # Awesome Nano Banana 3 Prompts
 
-> Curated, auto-updated collection of 1207 Nano Banana 3 (Google gemini-nano-banana-3, released 2026-12-08) prompts and cases (779 with full prompt text), merged and deduplicated from public GitHub prompt libraries, with attribution. Try the prompts on Nor Canvas: https://norcanvas.com/image
+> Curated, auto-updated collection of 1208 Nano Banana 3 (Google gemini-nano-banana-3, released 2026-12-08) prompts and cases (779 with full prompt text), merged and deduplicated from public GitHub prompt libraries, with attribution. Try the prompts on Nor Canvas: https://norcanvas.com/image
 
 ## Key facts
 
@@ -19,7 +19,7 @@
 - [Transparent PNG & stickers](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/transparent.md): 59 cases
 - [Editable SVG, typography & HEX](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/svg-typography.md): 132 cases
 - [Precision editing & masks](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/editing.md): 148 cases
-- [Characters & multi-reference consistency](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/character.md): 93 cases
+- [Characters & multi-reference consistency](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/character.md): 94 cases
 - [Posters & editorial](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/posters.md): 52 cases
 - [Product & e-commerce](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/product.md): 42 cases
 - [Infographics, UI & diagrams](https://github.com/xianyu110/awesome-nano-banana-3-prompts/blob/main/categories/infographics-ui.md): 73 cases

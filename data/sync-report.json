@@ -1,6 +1,6 @@
 {
- "added": 53,
- "total": 1207,
+ "added": 1,
+ "total": 1208,
  "sources": {
   "magiccodelab": {
    "status": "ok",
@@ -52,7 +52,7 @@
   },
   "evalcases": {
    "status": "ok",
-   "parsed": 60
+   "parsed": 61
   },
   "kibovrwa": {
    "status": "ok",

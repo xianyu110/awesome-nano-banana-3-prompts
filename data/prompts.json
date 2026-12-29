@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-28",
- "count": 1207,
+ "updated_at": "2026-12-29",
+ "count": 1208,
  "sources": [
   {
    "id": "magiccodelab",
@@ -156,7 +156,7 @@
   },
   "evalcases": {
    "full": 0,
-   "link-only": 52
+   "link-only": 53
   },
   "xianzhi2023": {
    "full": 75,
@@ -55805,6 +55805,37 @@
    "resolution": null,
    "needs_reference": true,
    "published_at": "2026-12-25",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "c887a740fa",
+   "added_at": "2026-12-29",
+   "keys": [
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/combination-bunny-game.md",
+    "x:2137375483163488317"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/combination-bunny-game.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@JamesMalsawm",
+    "url": "https://x.com/JamesMalsawm"
+   },
+   "title": "End-to-End Game with a Rabbit Character in a Town Street",
+   "title_zh": null,
+   "original_url": "https://x.com/JamesMalsawm/status/2137375483163488317",
+   "category": "character",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
    "also_in": [],
    "image": null
   }
