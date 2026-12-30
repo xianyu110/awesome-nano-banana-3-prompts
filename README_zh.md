@@ -16,13 +16,13 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-[![Cases](https://img.shields.io/badge/cases-1208-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-1223-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
-_共 1208 个案例 · 779 个含完整提示词 · 16 个来源 · 更新于 2026-12-29_
+_共 1223 个案例 · 783 个含完整提示词 · 16 个来源 · 更新于 2026-12-30_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -39,20 +39,20 @@ _共 1208 个案例 · 779 个含完整提示词 · 16 个来源 · 更新于 20
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 110 |
-| [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 59 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 132 |
+| [🧩 图层拆分](categories/layers.zh.md) | 113 |
+| [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 60 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 135 |
 | [🎯 精准编辑与蒙版](categories/editing.zh.md) | 148 |
 | [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 94 |
 | [🖼️ 海报与版式](categories/posters.zh.md) | 52 |
 | [🛍️ 产品与电商](categories/product.zh.md) | 42 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 73 |
-| [📷 摄影与人像](categories/photography.zh.md) | 267 |
-| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 64 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 74 |
+| [📷 摄影与人像](categories/photography.zh.md) | 269 |
+| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 67 |
 | [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 38 |
 | [💬 漫画与分镜](categories/comics.zh.md) | 45 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 9 |
-| [✨ 更多案例](categories/other.zh.md) | 75 |
+| [✨ 更多案例](categories/other.zh.md) | 77 |
 
 ## 精选案例
 
@@ -2568,6 +2568,347 @@ Decompose this image into 4 separate full-canvas registered layers, keeping ever
 
 ## 最新收录
 
+### Midair pose test
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3086dfc362a8.jpg" alt="Midair pose test" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+① 表情・顔の詳細プロンプト
+
+- 表情の基本
+
+不意に身体が浮き上がった瞬間のような、驚きと戸惑いが混ざった表情。
+驚いているものの、極端に大きく口を開けたり、顔全体を緊張させたりしない。
+驚きの中に一瞬の判断や状況を確認しようとするような、自然な反応を表現する。
+顔の筋肉は完全には緊張させず、瞬間的に反応した自然な表情にする。
+
+- 目・視線
+
+両目を通常よりやや大きく開く。
+上まぶたを少し持ち上げ、驚きを感じさせる目元にする。
+下まぶたにはわずかな緊張を持たせるが、目を見開きすぎない。
+黒目はやや上方向に向け、顔の向きに対して斜め上を見つめる。
+視線はカメラではなく、上方にあるものを確認するように向ける。
+左右の目の視線を自然に揃え、焦点がぼやけないようにする。
+目元にわずかな警戒感と困惑を感じさせる。
+
+- 眉
+
+両眉を自然に少し持ち上げる。
+眉頭から眉山にかけて、驚きに反応した軽い上昇をつける。
+眉間に強いシワを作らない。
+眉を極端に吊り上げず、自然な驚きの範囲に抑える。
+
+- 口・唇
+
+唇を軽く開き、わずかに口元が緩んだ状態。
+上下の唇の間に小さな隙間を作る。
+口角は左右ともに強く上げ下げせず、自然な形を維持する。
+驚いて息を吸い込んだ瞬間のような、わずかに開いた口元。
+歯を大きく見せない。
+顎の力を抜き、口元に過剰な緊張を持たせない。
+
+- 顔の向き・首
+
+顔を斜め上方向へ向ける。
+顎を少し上げ、首を軽く後方へ反らす。
+顔の正面をカメラに完全には向けず、斜め向きの三分の四角度にする。
+首筋を自然に伸ばし、頭部が胴体の動きに対して少し遅れて傾いたように表現する。
+
+② 全身のポーズ詳細プロンプト
+
+- ポーズ全体
+
+身体全体が空中に浮いているような、横向きの浮遊ポーズ。
+床に接地していない、身体が宙に浮いた瞬間を再現する。
+頭部を画面右上、脚を画面左下に配置する。
+頭から腰、脚先へ向かう身体の軸を、画面に対して右上から左下へ斜めに走らせる。
+胴体をやや後方へ反らし、背中側に弧を描くような形を作る。
+身体を完全に一直線にせず、腰・膝・肘にそれぞれ曲線的な変化を持たせる。
+全身に適度な脱力感を残しつつ、空中でバランスを取ろうとする動きを表現する。
+
+- 頭部・上半身
+
+頭部は画面右上側に配置する。
+頭をやや後方へ傾け、顔を斜め上へ向ける。
+首は胴体から自然に伸ばし、肩との接続を滑らかにする。
+胸部は斜め上方向を向き、上半身全体を後方へ軽く反らす。
+背中から腰にかけて緩やかな弧を作る。
+両肩は左右で高さを変え、左右対称にならない自然な動きをつける。
+
+- 画面左側の腕（上方へ伸ばした腕）
+
+肩から腕を頭上方向へ大きく持ち上げる。
+上腕は斜め上方向へ伸ばし、肘を大きく曲げる。
+肘の角度はおよそ90〜110度程度。
+前腕はほぼ垂直に近い角度で上方へ伸ばす。
+手首はわずかに内側へ曲げる。
+手のひらは斜め内側を向ける。
+指は自然に軽く曲げ、親指と人差し指を含めて指先に小さな丸みを持たせる。
+握り拳にはせず、空中で何かに触れようとするような柔らかい手指の形にする。
+指同士を完全に密着させず、自然な隙間を作る。
+
+- 画面右側の腕（腰付近の腕）
+
+肩から腕を身体の右下方向へ伸ばす。
+肘を軽く曲げ、腕を胴体から少し離す。
+上腕は斜め下方向へ向ける。
+前腕は身体の外側へ向かうように配置する。
+手首は自然な角度に保ち、過度に反らさない。
+手は軽く握った状態にし、指を緩やかに内側へ曲げる。
+親指は人差し指側に添え、力を入れすぎない小さな握り方にする。
+腕全体に空中で姿勢を保とうとするような軽い動きを感じさせる。
+
+- 腰・骨盤
+
+骨盤を画面中央よりやや右側に配置する。
+上半身に対して骨盤を少し後方へ傾ける。
+腰を軽く反らし、上半身と下半身の間に緩やかなS字のラインを作る。
+腰を完全に固定せず、脚の動きに伴って骨盤も自然に傾いている状態にする。
+
+- 画面中央の脚（手前側の脚）
+
+太ももを身体の前方へ大きく持ち上げる。
+股関節から脚を前方へ引き上げ、膝を深く曲げる。
+太ももは画面中央方向へ水平に近い角度で伸ばす。
+膝は身体に近づけるように曲げる。
+膝関節の屈曲角度はおよそ65〜85度程度。
+下腿は斜め下方向へ伸ばし、足先を画面左下へ向ける。
+太ももと下腿の間に明確な折れ曲がりを作る。
+
+- 画面左側の脚（奥側の脚）
+
+もう一方の脚も膝を曲げ、手前側の脚とは異なる角度に配置する。
+太ももを斜め上方向へ引き上げる。
+膝を曲げた状態で、下腿を画面左下へ向ける。
+手前側の脚と完全に重ねず、奥行きが分かるように少し前後にずらす。
+両脚の膝の高さと足先の位置に差をつける。
+股関節と膝関節の角度に変化をつけ、空中で脚を折りたたんだような自然な姿勢にする。
+
+- 脚全体のバランス
+
+左右の脚を同じ形・角度にしない。
+両膝をそれぞれ異なる方向へ向け、非対称な動きを作る。
+太ももから膝、下腿、足先までのラインを自然につなげる。
+足先は左右で少し異なる方向へ向ける。
+膝・股関節・足首の関節に不自然なねじれを作らない。
+
+③ カメラアングル・写真構成プロンプト
+
+- 撮影方向
+
+人物の正面斜め方向から撮影する。
+人物の身体を斜め横方向から捉える三分の四アングル。
+頭部から脚先までの立体感と、空中に浮いている身体の奥行きを同時に見せる。
+真正面や真横からの平面的な撮影にはしない。
+
+- カメラの高さ・角度
+
+カメラは人物の胴体付近の高さに設定する。
+人物をやや斜め下側から見上げるような視点を意識する。
+上半身と脚の前後関係が分かる角度にする。
+広角レンズによる極端な遠近感は避ける。
+顔や手足の大きさが不自然に誇張されないようにする。
+
+- 画面構成
+
+横長のランドスケープ構図。
+人物全体を画面内に大きく配置する。
+頭部を右上、足先を左下に配置する斜め構図。
+人物の身体の長軸を画面の対角線に沿わせる。
+画面左側には適度な余白を確保する。
+人物の周囲に窮屈さを感じさせない余白を設ける。
+腕と脚の動きが重なって見えないように、各パーツの輪郭を明確にする。
+頭部・胴体・両腕・両脚の位置関係が一目で分かる構成にする。
+
+④ カメラ設定プロンプト
+
+※実際の撮影データではなく、画像の遠近感・解像感を再現するための推奨設定。
+
+- カメラ
+
+高解像度フルサイズデジタルカメラ。
+高精細な人物撮影向けのカメラ設定。
+自然な肌の質感と身体の輪郭を忠実に記録する。
+階調を滑らかに再現し、明暗のディテールを維持する。
+
+- レンズ
+
+焦点距離：70〜85mm。
+標準から中望遠域の単焦点レンズ。
+顔や手足の遠近感を自然に保つ。
+広角レンズ特有の身体の歪みを抑える。
+過剰な圧縮効果を避け、身体の立体感を自然に表現する。
+
+- 露出設定
+
+絞り：F5.6〜F8。
+シャッタースピード：1/500〜1/1000秒。
+ISO感度：ISO100〜200。
+十分な被写界深度を確保し、顔・胴体・手足を鮮明に描写する。
+動きのあるポーズでも輪郭がぶれない高速シャッター設定。
+白飛びや黒つぶれを抑えた適正露出。
+
+- フォーカス
+
+顔の目元を基準にした高精度オートフォーカス。
+顔と身体全体に十分な解像感を持たせる。
+手指や膝、足先の細部まで鮮明に描写する。
+不自然な背景ぼけを避け、人物全体の形状を明確にする。
+
+⑤ 光源設定プロンプト
+
+- メインライト
+
+人物の正面斜め上方向から大型ソフトボックスで照射する。
+光源は広く柔らかい拡散光。
+顔・肩・腕・太ももに自然で滑らかな明るさを与える。
+顔の目元や鼻筋に強すぎない立体的な陰影を作る。
+肌の質感を残しながら、明るく均一な描写にする。
+
+- フィルライト
+
+カメラ側の反対方向から弱めの補助光を入れる。
+顔の影や腕の暗部を自然に持ち上げる。
+メインライトより光量を弱く設定する。
+陰影を完全に消さず、身体の立体感を維持する。
+
+- 補助・輪郭光
+
+人物の後方斜め側から弱い補助光を当てる。
+髪や肩、腕の輪郭が周囲から自然に分離するようにする。
+強い逆光や目立つ光の縁取りは避ける。
+髪の細部や身体の輪郭を柔らかく描写する。
+
+- 光の質・色温度
+
+色温度：5500〜5600K程度。
+ニュートラルな昼光色。
+黄色や青色に偏らない自然なホワイトバランス。
+光のコントラストは低〜中程度。
+肌の色を自然に保ち、過度な光沢やテカリを抑える。
+顔・身体・手足に不自然な影が発生しないよう、光を均等に回す。
+
+⑥ 再現精度を高める統合プロンプト
+
+空中に浮いた瞬間を捉えた、横向きのダイナミックな人物ポーズ。
+頭部は画面右上、脚は画面左下に配置し、身体全体を右上から左下へ斜めに傾ける。
+上半身は軽く後方へ反らし、腰を自然に反らせて緩やかなS字ラインを形成する。
+片腕を頭上へ大きく持ち上げ、肘を曲げ、手首を軽く内側へ傾ける。指先は自然に丸め、力の抜けた形にする。
+反対側の腕は身体の下側へ向け、肘を軽く曲げ、手を柔らかく握る。
+両脚は股関節と膝を曲げて空中に折りたたみ、左右で異なる角度と高さに配置する。
+手前側の太ももを大きく持ち上げ、膝を深く曲げる。奥側の脚は少し低い位置にずらし、下腿を斜め下方向へ伸ばす。
+顔は斜め上方向へ向け、視線を上方に配置する。
+目を少し大きく開き、眉を自然に持ち上げ、唇を小さく開いた驚きと戸惑いの混ざる表情。
+口元と頬の筋肉に過剰な緊張を与えず、予想外の出来事に反応した一瞬の自然な表情を再現する。
+顔の目線、眉の角度、上下のまぶたの開き具合、唇の隙間を正確に描写する。
+人物の身体全体を斜め前方から撮影し、手前と奥の脚・腕の位置関係が明確になるようにする。
+70〜85mm相当の自然な遠近感、F5.6〜F8、1/500〜1/1000秒、ISO100〜200。
+大型ソフトボックスを主光源とした柔らかなスタジオライティング、弱いフィルライトによる自然な陰影、5500〜5600Kのニュートラルな色温度。
+顔の表情、手指の形、肘の角度、膝の屈曲、身体の反り、重心の傾きが明確に再現された高精細な人物写真。
+```
+
+</details>
+
+作者 [@ikemen872](https://x.com/ikemen872) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2458.md) (CC-BY-4.0) · [原帖](https://x.com/ikemen872/status/2137915328592302202) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Snow globe portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg" alt="Snow globe portrait" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Image 1 is a close-up of a finished picture, image 2 is the original photo of the same person. Redraw only the face and neck in image 1 so that they match image 2: the same features, eye color and skin texture, {expression}. Copy these details with the same shape and in the same places: {on_head}; skin marks: {skin_marks}. Both eyes look in the same direction. A hand or an object in front of the face in image 2 does not belong to the person.
+
+Keep the size, position and angle of the head, the outline of the hair, the clothes, the light and the background of image 1 identical. Change nothing else.
+```
+
+</details>
+
+作者 [@aitela3d](https://github.com/aitela3d) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md) (CC-BY-4.0) · [原帖](https://github.com/aitela3d/preset-engine) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Corduroy countryside
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd53bd07ada9.jpg" alt="Corduroy countryside" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+CORDUROY COUNTRY
+
+STYLE
+A 2.5D illustration in soft sculpted relief, vertical 4:5.
+The whole picture is built from one texture: soft, raised corduroy ridges.
+Big, simple, calm shapes, with very few details.
+
+THE RIDGES
+Dry, matt and velvety, like brushed corduroy. They never shine.
+Long, continuous, parallel lines, evenly spaced and all the same width.
+They flow around every form like contour lines or a fingerprint.
+Between them are soft, narrow, darker grooves.
+
+SUBJECT
+[ONE OR TWO PEOPLE], close, life-size, seen from the waist up.
+They are [ONE SIMPLE, TENDER ACTION].
+Each head is one smooth, simple shape, like [A PEBBLE or AN ALMOND], with a long soft nose.
+Sleepy or closed eyes and a tiny smile.
+Fine ridges form rings around the eyes, run around the nose and sweep across the cheeks.
+
+THE STORY DETAIL
+[ONE SMALL THING PEOPLE NOTICE SECOND].
+
+SETTING
+[ONE PLACE], made of two or three big, simple shapes.
+The ridges of the background ripple outwards from the people in slow, wide curves.
+
+CAMERA
+At their eye level, close to them, cut off by the edges of the frame.
+
+COLOUR
+Deep, rich and matt.
+Background: [ONE DARK COLOUR].
+Clothes: [ONE OR TWO BRIGHT COLOURS].
+Small accent: [ONE COLOUR, USED ONLY ONCE].
+Rich, deep skin tones with darker grooves.
+
+LIGHT
+Soft, low light from the left.
+Each ridge has one gently lit side and one soft, deep shadow side.
+The people are the brightest part. The background stays dark and quiet.
+
+AVOID
+No oil paint, no brush strokes, no wax, no clay, no wood, no plastic.
+No gloss, no shiny highlights, no smooth surfaces.
+No wrinkles, no big cartoon eyes, no realistic portrait.
+No miniature, no puppet, no doll, no photo of real clothing.
+No text, no logos.
+```
+
+</details>
+
+作者 [@jey_jey_Japa](https://x.com/jey_jey_Japa) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2466.md) (CC-BY-4.0) · [原帖](https://x.com/jey_jey_Japa/status/2137537904863842542) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Lift mirror selfie
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb1b1c67ab1.jpg" alt="Lift mirror selfie" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+An athletic young man stands centered and facing straight on with level shoulders inside a modern elevator, wearing a dark navy baseball cap, black sunglasses, a fitted off-white long-sleeve henley, dark blue jeans, and a silver curb chain bracelet. Dark brown wavy hair with natural uneven texture, slight flyaways, and a matte finish peeks out beneath the cap around his ears and nape, while his closed, relaxed mouth conveys a confident, posed expression. His right hand is raised naturally to shoulder height holding a black smartphone with a burnt orange camera module, his index finger extended along the edge, middle and ring fingers gripping the back, and pinky supporting the bottom, while his left arm bends back at the elbow. He is framed within a shallow, pristine elevator cabin lined with cool medium-dark brushed stainless steel paneling showing vertical seams and a satin finish, flanked by tubular steel handrails, a partially visible button panel on the far-left edge, a dark speckled gray granite tile floor with a dark navy matte fabric bag in the bottom-left corner, and a recessed rectangular white light diffuser overhead. Soft, moderately directional artificial light from the ceiling panel casts short, gradual gray shadows under his cap brim, chin, and arms while leaving vertical specular highlights across the metallic walls and his shoulders, balanced by gentle ambient bounce light. The cool, desaturated monochromatic palette of metallic gray, off-white, and dark navy—punctuated by warm skin tones and burnt orange—creates a raw, casual urban atmosphere. Captured as a realistic digital smartphone mirror selfie with a 24–26mm equivalent lens at f/1.8, ISO 200, and 1/60s, the tack-sharp image features a deep depth of field, smooth texture, low digital noise, and minimal post-processing with a slightly cool white balance, framed in a 3:4 vertical portrait aspect ratio.
+```
+
+</details>
+
+作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2445.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2137463061413876149) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Portrait · 14
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f40f12fa56.jpg" alt="Portrait · 14" width="420">
@@ -2707,98 +3048,22 @@ photorealistic adult man in deep teal embroidered agbada on a wooden pier at daw
 
 作者 [@createwithabs](https://x.com/createwithabs) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2421.md) (CC-BY-4.0) · [原帖](https://x.com/createwithabs/status/2137177406108528945) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Character sheets · Kairo Vale
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc2279cec4.jpg" alt="Character sheets · Kairo Vale" width="420">
-
-`多图参考`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Anime style character design sheet, full body, clean white background, three views: front, side, and back, plus a close-up of the face and a close-up of the sword. Character: Kairo Vale, a young man in his early twenties with spiky silver hair, bright amber eyes, and a confident grin. He wears a black and gold armored jacket with a high collar, dark fitted pants, and black combat boots with gold trim. He carries a slim sword with a glowing lightning-blue blade and a gold handle. Small lightning sparks drift around his hands. Consistent proportions, clean lines, cel shading, high detail, neutral pose, no text, no background elements.
-```
-
-</details>
-
-作者 [@FramezeroAI](https://x.com/FramezeroAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2384.md) (CC-BY-4.0) · [原帖](https://x.com/FramezeroAI/status/2137160785323602240) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Visual comparison · 03
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c0770979.jpg" alt="Visual comparison · 03" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Generate an image of a green apple on a wooden table.
-```
-
-</details>
-
-作者 [@dthomasprice](https://x.com/dthomasprice) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2401.md) (CC-BY-4.0) · [原帖](https://x.com/dthomasprice/status/2136994470251974804) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Idle poses · 2×2
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif" alt="Idle poses · 2×2" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Draw ONE sheet with FOUR full-body idle poses in a 2x2 grid. Feet planted in the same place, all four at the same scale. Only head, eyes, mouth, arms, hands, ears and tail change.
-```
-
-</details>
-
-作者 [@hAru_mAki_ch](https://x.com/hAru_mAki_ch) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2395.md) (CC-BY-4.0) · [原帖](https://x.com/hAru_mAki_ch/status/2136967891014894021) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Fashion editorial · 01
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b76ef5be98.jpg" alt="Fashion editorial · 01" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-A woman stands in a flowing pose holding the edges of her skirt with both hands.
-
-Subject: A woman with long dark hair and prominent eyes looking slightly upward.
-
-Clothing: She wears an elaborate strapless gown featuring a sheer bodice with heavy red floral embroidery, a textured dusty pink corset-style midsection, and a full pleated skirt adorned with intricate vertical floral patterns in shades of pink and maroon.
-
-Action: Her arms are extended outward holding the fabric of her skirt which billows around her, creating a dynamic sense of movement.
-
-Environment: The background is a plain, neutral off-white studio backdrop that keeps the focus entirely on the subject.
-
-Camera: A medium shot capturing the subject from the thighs up with a shallow depth of field that softly blurs the background.
-
-Lighting: Soft, diffused studio lighting illuminates the scene evenly, highlighting the textures of the fabric and the sheen on her skin without harsh shadows.
-
-Style Details: High-resolution fashion photography with a focus on rich color saturation and detailed textile textures.
-```
-
-</details>
-
-作者 [@dreamydigiarts](https://x.com/dreamydigiarts) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2413.md) (CC-BY-4.0) · [原帖](https://x.com/dreamydigiarts/status/2137103691891286401) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 110 个案例 →
-- [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 59 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 132 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 113 个案例 →
+- [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 60 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 135 个案例 →
 - [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 148 个案例 →
 - [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 94 个案例 →
 - [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 52 个案例 →
 - [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 42 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 73 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 267 个案例 →
-- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 64 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 74 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 269 个案例 →
+- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 67 个案例 →
 - [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 38 个案例 →
 - [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 45 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 9 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 75 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 77 个案例 →
 
 ## 来源与致谢
 
@@ -2808,15 +3073,15 @@ Style Details: High-resolution fashion photography with a focus on rich color sa
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 476 / 0 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 480 / 0 |
 | [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 92 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 97 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 107 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |
-| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 53 |
+| [evalcases/awesome-nano-banana-3-cases](https://github.com/evalcases/awesome-nano-banana-3-cases) | none | 仅链接 | 0 / 54 |
 | [kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts) | none | 仅链接 | 0 / 4 |
 | [neshath/nano-banana-3-prompts](https://github.com/neshath/nano-banana-3-prompts) | none | 仅链接 | 0 / 5 |
 | [songtianlun/awesome-prompts](https://github.com/songtianlun/awesome-prompts) | MIT | 全文 | 0 |

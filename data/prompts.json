@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-29",
- "count": 1208,
+ "updated_at": "2026-12-30",
+ "count": 1223,
  "sources": [
   {
    "id": "magiccodelab",
@@ -156,7 +156,7 @@
   },
   "evalcases": {
    "full": 0,
-   "link-only": 53
+   "link-only": 54
   },
   "xianzhi2023": {
    "full": 75,
@@ -176,7 +176,7 @@
   },
   "ailingqu": {
    "full": 0,
-   "link-only": 97
+   "link-only": 107
   },
   "gptproto": {
    "full": 0,
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 476,
+   "full": 480,
    "link-only": 0
   },
   "magiccodelab": {
@@ -55836,6 +55836,501 @@
    "resolution": null,
    "needs_reference": null,
    "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "0ce146d41a",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:856f72b73a1a3cdf",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2445.md",
+    "x:2137463061413876149"
+   ],
+   "mode": "full",
+   "prompt": "An athletic young man stands centered and facing straight on with level shoulders inside a modern elevator, wearing a dark navy baseball cap, black sunglasses, a fitted off-white long-sleeve henley, dark blue jeans, and a silver curb chain bracelet. Dark brown wavy hair with natural uneven texture, slight flyaways, and a matte finish peeks out beneath the cap around his ears and nape, while his closed, relaxed mouth conveys a confident, posed expression. His right hand is raised naturally to shoulder height holding a black smartphone with a burnt orange camera module, his index finger extended along the edge, middle and ring fingers gripping the back, and pinky supporting the bottom, while his left arm bends back at the elbow. He is framed within a shallow, pristine elevator cabin lined with cool medium-dark brushed stainless steel paneling showing vertical seams and a satin finish, flanked by tubular steel handrails, a partially visible button panel on the far-left edge, a dark speckled gray granite tile floor with a dark navy matte fabric bag in the bottom-left corner, and a recessed rectangular white light diffuser overhead. Soft, moderately directional artificial light from the ceiling panel casts short, gradual gray shadows under his cap brim, chin, and arms while leaving vertical specular highlights across the metallic walls and his shoulders, balanced by gentle ambient bounce light. The cool, desaturated monochromatic palette of metallic gray, off-white, and dark navy—punctuated by warm skin tones and burnt orange—creates a raw, casual urban atmosphere. Captured as a realistic digital smartphone mirror selfie with a 24–26mm equivalent lens at f/1.8, ISO 200, and 1/60s, the tack-sharp image features a deep depth of field, smooth texture, low digital noise, and minimal post-processing with a slightly cool white balance, framed in a 3:4 vertical portrait aspect ratio.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2445.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@pictsbyai",
+    "url": "https://x.com/pictsbyai"
+   },
+   "title": "Lift mirror selfie",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/pictsbyai/status/2137463061413876149",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-28",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb1b1c67ab1.jpg",
+   "also_in": []
+  },
+  {
+   "id": "117f6067b7",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:4ed7765ca62bc7a8",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0171"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0171",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "John Ozuysal",
+    "url": "https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1"
+   },
+   "title": "Replace a masked camp chair with a sage green cooler by the lake",
+   "title_zh": "用蒙版将湖畔帐篷旁的折叠椅换成灰绿色保冷箱",
+   "original_url": "https://fal.ai/learn/devs/nano-banana-3-vs-nano-banana-2-1",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "mask"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-14",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "1bc3d37372",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:d60ad150f83d340f",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2466.md",
+    "x:2137537904863842542"
+   ],
+   "mode": "full",
+   "prompt": "CORDUROY COUNTRY\n\nSTYLE\nA 2.5D illustration in soft sculpted relief, vertical 4:5.\nThe whole picture is built from one texture: soft, raised corduroy ridges.\nBig, simple, calm shapes, with very few details.\n\nTHE RIDGES\nDry, matt and velvety, like brushed corduroy. They never shine.\nLong, continuous, parallel lines, evenly spaced and all the same width.\nThey flow around every form like contour lines or a fingerprint.\nBetween them are soft, narrow, darker grooves.\n\nSUBJECT\n[ONE OR TWO PEOPLE], close, life-size, seen from the waist up.\nThey are [ONE SIMPLE, TENDER ACTION].\nEach head is one smooth, simple shape, like [A PEBBLE or AN ALMOND], with a long soft nose.\nSleepy or closed eyes and a tiny smile.\nFine ridges form rings around the eyes, run around the nose and sweep across the cheeks.\n\nTHE STORY DETAIL\n[ONE SMALL THING PEOPLE NOTICE SECOND].\n\nSETTING\n[ONE PLACE], made of two or three big, simple shapes.\nThe ridges of the background ripple outwards from the people in slow, wide curves.\n\nCAMERA\nAt their eye level, close to them, cut off by the edges of the frame.\n\nCOLOUR\nDeep, rich and matt.\nBackground: [ONE DARK COLOUR].\nClothes: [ONE OR TWO BRIGHT COLOURS].\nSmall accent: [ONE COLOUR, USED ONLY ONCE].\nRich, deep skin tones with darker grooves.\n\nLIGHT\nSoft, low light from the left.\nEach ridge has one gently lit side and one soft, deep shadow side.\nThe people are the brightest part. The background stays dark and quiet.\n\nAVOID\nNo oil paint, no brush strokes, no wax, no clay, no wood, no plastic.\nNo gloss, no shiny highlights, no smooth surfaces.\nNo wrinkles, no big cartoon eyes, no realistic portrait.\nNo miniature, no puppet, no doll, no photo of real clothing.\nNo text, no logos.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2466.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@jey_jey_Japa",
+    "url": "https://x.com/jey_jey_Japa"
+   },
+   "title": "Corduroy countryside",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/jey_jey_Japa/status/2137537904863842542",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-28",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd53bd07ada9.jpg",
+   "also_in": []
+  },
+  {
+   "id": "25a7833d04",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:7ea8acdcb6411f26",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md"
+   ],
+   "mode": "full",
+   "prompt": "Image 1 is a close-up of a finished picture, image 2 is the original photo of the same person. Redraw only the face and neck in image 1 so that they match image 2: the same features, eye color and skin texture, {expression}. Copy these details with the same shape and in the same places: {on_head}; skin marks: {skin_marks}. Both eyes look in the same direction. A hand or an object in front of the face in image 2 does not belong to the person.\n\nKeep the size, position and angle of the head, the outline of the hair, the clothes, the light and the background of image 1 identical. Change nothing else.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@aitela3d",
+    "url": "https://github.com/aitela3d"
+   },
+   "title": "Snow globe portrait",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/aitela3d/preset-engine",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-28",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg",
+   "also_in": []
+  },
+  {
+   "id": "4cf803e79a",
+   "added_at": "2026-12-30",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0175"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0175",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Elyras AI",
+    "url": "https://www.elyras.ai"
+   },
+   "title": "Translate a café sign into Russian while preserving its lettering style",
+   "title_zh": "将咖啡馆招牌上的英文译成俄文，保留原字形风格与布局",
+   "original_url": "https://www.elyras.ai/blog/nano-banana-3-obzor#перевод-надписи-на-русский",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "52de1e79b6",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:1de3e0a623ba4f7c",
+    "src:https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/woman-at-snowy-mountain-overlook.md",
+    "x:2136324315507544154"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "evalcases",
+    "repo": "evalcases/awesome-nano-banana-3-cases",
+    "url": "https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/woman-at-snowy-mountain-overlook.md",
+    "license": "none"
+   },
+   "author": {
+    "name": "@sakatayasha",
+    "url": "https://x.com/sakatayasha"
+   },
+   "title": "Woman Poses at a Snowy Mountain Overlook",
+   "title_zh": null,
+   "original_url": "https://x.com/sakatayasha/status/2136324315507544154",
+   "category": "photography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": null,
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "581b15f03d",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:c72fb2b31147a988",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0178"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0178",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@nikita-pyrkh",
+    "url": "https://nexfield.academy/en/authors/nikita-pyrkh/"
+   },
+   "title": "How an espresso machine works, from water tank to cup",
+   "title_zh": "用六个英文标注和双色水路图解意式咖啡机",
+   "original_url": "https://nexfield.academy/en/knowledge/nano-banana-3/#anchor10",
+   "category": "infographics-ui",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "62b88e59d8",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:301e30faa8501011",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0172"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0172",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@admin",
+    "url": "https://essoaishow.com/author/admin/"
+   },
+   "title": "A Cairo rooftop café after dark with glowing string lights and candles",
+   "title_zh": "将开罗屋顶咖啡馆改为夜景，点亮灯串与桌上烛火",
+   "original_url": "https://essoaishow.com/nano-banana-3-review-google-flow-image-editing/",
+   "category": "layers",
+   "capabilities": [
+    "depth-relight",
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-15",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "6bb205ee1c",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:c40fa537d0f3ceab",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0179"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0179",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "NOLGIA",
+    "url": "https://nolgia.ai"
+   },
+   "title": "A 4:1 wheat field panorama with a pale blue car and a lone oak",
+   "title_zh": "金色麦田间的浅蓝小车与山脊上的橡树，4:1 胶片全景",
+   "original_url": "https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-08",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "700977cb16",
+   "added_at": "2026-12-30",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0174"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0174",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Elyras AI",
+    "url": "https://www.elyras.ai"
+   },
+   "title": "Restyle a Russian New Year greeting in PT Sans Bold",
+   "title_zh": "将俄文新年贺卡的手写祝词改成 PT Sans Bold",
+   "original_url": "https://www.elyras.ai/blog/nano-banana-3-obzor#шрифт-по-названию",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-10",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "8830b0777b",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:ae91c4bc9c402138",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0177"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0177",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@eigenbeats",
+    "url": "https://note.com/eigenbeats"
+   },
+   "title": "Turn a hand-drawn robot into four orthographic views of a clay figure",
+   "title_zh": "将手绘机器人转成透明背景的黏土模型四视图",
+   "original_url": "https://note.com/eigenbeats/n/n2bd6203de2f3#cc4ae3e9-8a85-443f-a928-d95ec5d3dee1",
+   "category": "transparent",
+   "capabilities": [
+    "layers",
+    "multi-ref",
+    "text-render",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-15",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "b1740db76c",
+   "added_at": "2026-12-30",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0176"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0176",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@alive_mango4490",
+    "url": "https://note.com/alive_mango4490"
+   },
+   "title": "A girl with a clear umbrella on a rainy street lined with hydrangeas",
+   "title_zh": "雨中撑透明伞的女孩与街边绣球花",
+   "original_url": "https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d9c-d2a211de78fe",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-18",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "c8bcdaa341",
+   "added_at": "2026-12-30",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0170"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0170",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@mumima",
+    "url": "https://note.com/mumima"
+   },
+   "title": "Night sky and reversed lettering for an illustrated travel cover",
+   "title_zh": "将旅行插画背景换成星月夜空，调整文字颜色",
+   "original_url": "https://note.com/mumima/n/n0ab283251eff#2c7ba361-2b6f-40ee-bf51-74f8350770d6",
+   "category": "layers",
+   "capabilities": [
+    "layers",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "d58033e15f",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:08e5f06da378dd0a",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2458.md",
+    "x:2137915328592302202"
+   ],
+   "mode": "full",
+   "prompt": "① 表情・顔の詳細プロンプト\n\n- 表情の基本\n\n不意に身体が浮き上がった瞬間のような、驚きと戸惑いが混ざった表情。\n驚いているものの、極端に大きく口を開けたり、顔全体を緊張させたりしない。\n驚きの中に一瞬の判断や状況を確認しようとするような、自然な反応を表現する。\n顔の筋肉は完全には緊張させず、瞬間的に反応した自然な表情にする。\n\n- 目・視線\n\n両目を通常よりやや大きく開く。\n上まぶたを少し持ち上げ、驚きを感じさせる目元にする。\n下まぶたにはわずかな緊張を持たせるが、目を見開きすぎない。\n黒目はやや上方向に向け、顔の向きに対して斜め上を見つめる。\n視線はカメラではなく、上方にあるものを確認するように向ける。\n左右の目の視線を自然に揃え、焦点がぼやけないようにする。\n目元にわずかな警戒感と困惑を感じさせる。\n\n- 眉\n\n両眉を自然に少し持ち上げる。\n眉頭から眉山にかけて、驚きに反応した軽い上昇をつける。\n眉間に強いシワを作らない。\n眉を極端に吊り上げず、自然な驚きの範囲に抑える。\n\n- 口・唇\n\n唇を軽く開き、わずかに口元が緩んだ状態。\n上下の唇の間に小さな隙間を作る。\n口角は左右ともに強く上げ下げせず、自然な形を維持する。\n驚いて息を吸い込んだ瞬間のような、わずかに開いた口元。\n歯を大きく見せない。\n顎の力を抜き、口元に過剰な緊張を持たせない。\n\n- 顔の向き・首\n\n顔を斜め上方向へ向ける。\n顎を少し上げ、首を軽く後方へ反らす。\n顔の正面をカメラに完全には向けず、斜め向きの三分の四角度にする。\n首筋を自然に伸ばし、頭部が胴体の動きに対して少し遅れて傾いたように表現する。\n\n② 全身のポーズ詳細プロンプト\n\n- ポーズ全体\n\n身体全体が空中に浮いているような、横向きの浮遊ポーズ。\n床に接地していない、身体が宙に浮いた瞬間を再現する。\n頭部を画面右上、脚を画面左下に配置する。\n頭から腰、脚先へ向かう身体の軸を、画面に対して右上から左下へ斜めに走らせる。\n胴体をやや後方へ反らし、背中側に弧を描くような形を作る。\n身体を完全に一直線にせず、腰・膝・肘にそれぞれ曲線的な変化を持たせる。\n全身に適度な脱力感を残しつつ、空中でバランスを取ろうとする動きを表現する。\n\n- 頭部・上半身\n\n頭部は画面右上側に配置する。\n頭をやや後方へ傾け、顔を斜め上へ向ける。\n首は胴体から自然に伸ばし、肩との接続を滑らかにする。\n胸部は斜め上方向を向き、上半身全体を後方へ軽く反らす。\n背中から腰にかけて緩やかな弧を作る。\n両肩は左右で高さを変え、左右対称にならない自然な動きをつける。\n\n- 画面左側の腕（上方へ伸ばした腕）\n\n肩から腕を頭上方向へ大きく持ち上げる。\n上腕は斜め上方向へ伸ばし、肘を大きく曲げる。\n肘の角度はおよそ90〜110度程度。\n前腕はほぼ垂直に近い角度で上方へ伸ばす。\n手首はわずかに内側へ曲げる。\n手のひらは斜め内側を向ける。\n指は自然に軽く曲げ、親指と人差し指を含めて指先に小さな丸みを持たせる。\n握り拳にはせず、空中で何かに触れようとするような柔らかい手指の形にする。\n指同士を完全に密着させず、自然な隙間を作る。\n\n- 画面右側の腕（腰付近の腕）\n\n肩から腕を身体の右下方向へ伸ばす。\n肘を軽く曲げ、腕を胴体から少し離す。\n上腕は斜め下方向へ向ける。\n前腕は身体の外側へ向かうように配置する。\n手首は自然な角度に保ち、過度に反らさない。\n手は軽く握った状態にし、指を緩やかに内側へ曲げる。\n親指は人差し指側に添え、力を入れすぎない小さな握り方にする。\n腕全体に空中で姿勢を保とうとするような軽い動きを感じさせる。\n\n- 腰・骨盤\n\n骨盤を画面中央よりやや右側に配置する。\n上半身に対して骨盤を少し後方へ傾ける。\n腰を軽く反らし、上半身と下半身の間に緩やかなS字のラインを作る。\n腰を完全に固定せず、脚の動きに伴って骨盤も自然に傾いている状態にする。\n\n- 画面中央の脚（手前側の脚）\n\n太ももを身体の前方へ大きく持ち上げる。\n股関節から脚を前方へ引き上げ、膝を深く曲げる。\n太ももは画面中央方向へ水平に近い角度で伸ばす。\n膝は身体に近づけるように曲げる。\n膝関節の屈曲角度はおよそ65〜85度程度。\n下腿は斜め下方向へ伸ばし、足先を画面左下へ向ける。\n太ももと下腿の間に明確な折れ曲がりを作る。\n\n- 画面左側の脚（奥側の脚）\n\nもう一方の脚も膝を曲げ、手前側の脚とは異なる角度に配置する。\n太ももを斜め上方向へ引き上げる。\n膝を曲げた状態で、下腿を画面左下へ向ける。\n手前側の脚と完全に重ねず、奥行きが分かるように少し前後にずらす。\n両脚の膝の高さと足先の位置に差をつける。\n股関節と膝関節の角度に変化をつけ、空中で脚を折りたたんだような自然な姿勢にする。\n\n- 脚全体のバランス\n\n左右の脚を同じ形・角度にしない。\n両膝をそれぞれ異なる方向へ向け、非対称な動きを作る。\n太ももから膝、下腿、足先までのラインを自然につなげる。\n足先は左右で少し異なる方向へ向ける。\n膝・股関節・足首の関節に不自然なねじれを作らない。\n\n③ カメラアングル・写真構成プロンプト\n\n- 撮影方向\n\n人物の正面斜め方向から撮影する。\n人物の身体を斜め横方向から捉える三分の四アングル。\n頭部から脚先までの立体感と、空中に浮いている身体の奥行きを同時に見せる。\n真正面や真横からの平面的な撮影にはしない。\n\n- カメラの高さ・角度\n\nカメラは人物の胴体付近の高さに設定する。\n人物をやや斜め下側から見上げるような視点を意識する。\n上半身と脚の前後関係が分かる角度にする。\n広角レンズによる極端な遠近感は避ける。\n顔や手足の大きさが不自然に誇張されないようにする。\n\n- 画面構成\n\n横長のランドスケープ構図。\n人物全体を画面内に大きく配置する。\n頭部を右上、足先を左下に配置する斜め構図。\n人物の身体の長軸を画面の対角線に沿わせる。\n画面左側には適度な余白を確保する。\n人物の周囲に窮屈さを感じさせない余白を設ける。\n腕と脚の動きが重なって見えないように、各パーツの輪郭を明確にする。\n頭部・胴体・両腕・両脚の位置関係が一目で分かる構成にする。\n\n④ カメラ設定プロンプト\n\n※実際の撮影データではなく、画像の遠近感・解像感を再現するための推奨設定。\n\n- カメラ\n\n高解像度フルサイズデジタルカメラ。\n高精細な人物撮影向けのカメラ設定。\n自然な肌の質感と身体の輪郭を忠実に記録する。\n階調を滑らかに再現し、明暗のディテールを維持する。\n\n- レンズ\n\n焦点距離：70〜85mm。\n標準から中望遠域の単焦点レンズ。\n顔や手足の遠近感を自然に保つ。\n広角レンズ特有の身体の歪みを抑える。\n過剰な圧縮効果を避け、身体の立体感を自然に表現する。\n\n- 露出設定\n\n絞り：F5.6〜F8。\nシャッタースピード：1/500〜1/1000秒。\nISO感度：ISO100〜200。\n十分な被写界深度を確保し、顔・胴体・手足を鮮明に描写する。\n動きのあるポーズでも輪郭がぶれない高速シャッター設定。\n白飛びや黒つぶれを抑えた適正露出。\n\n- フォーカス\n\n顔の目元を基準にした高精度オートフォーカス。\n顔と身体全体に十分な解像感を持たせる。\n手指や膝、足先の細部まで鮮明に描写する。\n不自然な背景ぼけを避け、人物全体の形状を明確にする。\n\n⑤ 光源設定プロンプト\n\n- メインライト\n\n人物の正面斜め上方向から大型ソフトボックスで照射する。\n光源は広く柔らかい拡散光。\n顔・肩・腕・太ももに自然で滑らかな明るさを与える。\n顔の目元や鼻筋に強すぎない立体的な陰影を作る。\n肌の質感を残しながら、明るく均一な描写にする。\n\n- フィルライト\n\nカメラ側の反対方向から弱めの補助光を入れる。\n顔の影や腕の暗部を自然に持ち上げる。\nメインライトより光量を弱く設定する。\n陰影を完全に消さず、身体の立体感を維持する。\n\n- 補助・輪郭光\n\n人物の後方斜め側から弱い補助光を当てる。\n髪や肩、腕の輪郭が周囲から自然に分離するようにする。\n強い逆光や目立つ光の縁取りは避ける。\n髪の細部や身体の輪郭を柔らかく描写する。\n\n- 光の質・色温度\n\n色温度：5500〜5600K程度。\nニュートラルな昼光色。\n黄色や青色に偏らない自然なホワイトバランス。\n光のコントラストは低〜中程度。\n肌の色を自然に保ち、過度な光沢やテカリを抑える。\n顔・身体・手足に不自然な影が発生しないよう、光を均等に回す。\n\n⑥ 再現精度を高める統合プロンプト\n\n空中に浮いた瞬間を捉えた、横向きのダイナミックな人物ポーズ。\n頭部は画面右上、脚は画面左下に配置し、身体全体を右上から左下へ斜めに傾ける。\n上半身は軽く後方へ反らし、腰を自然に反らせて緩やかなS字ラインを形成する。\n片腕を頭上へ大きく持ち上げ、肘を曲げ、手首を軽く内側へ傾ける。指先は自然に丸め、力の抜けた形にする。\n反対側の腕は身体の下側へ向け、肘を軽く曲げ、手を柔らかく握る。\n両脚は股関節と膝を曲げて空中に折りたたみ、左右で異なる角度と高さに配置する。\n手前側の太ももを大きく持ち上げ、膝を深く曲げる。奥側の脚は少し低い位置にずらし、下腿を斜め下方向へ伸ばす。\n顔は斜め上方向へ向け、視線を上方に配置する。\n目を少し大きく開き、眉を自然に持ち上げ、唇を小さく開いた驚きと戸惑いの混ざる表情。\n口元と頬の筋肉に過剰な緊張を与えず、予想外の出来事に反応した一瞬の自然な表情を再現する。\n顔の目線、眉の角度、上下のまぶたの開き具合、唇の隙間を正確に描写する。\n人物の身体全体を斜め前方から撮影し、手前と奥の脚・腕の位置関係が明確になるようにする。\n70〜85mm相当の自然な遠近感、F5.6〜F8、1/500〜1/1000秒、ISO100〜200。\n大型ソフトボックスを主光源とした柔らかなスタジオライティング、弱いフィルライトによる自然な陰影、5500〜5600Kのニュートラルな色温度。\n顔の表情、手指の形、肘の角度、膝の屈曲、身体の反り、重心の傾きが明確に再現された高精細な人物写真。",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2458.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@ikemen872",
+    "url": "https://x.com/ikemen872"
+   },
+   "title": "Midair pose test",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://x.com/ikemen872/status/2137915328592302202",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-29",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3086dfc362a8.jpg",
+   "also_in": []
+  },
+  {
+   "id": "ee303ce9f6",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:6d43523b3b2f8d2f",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0173"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0173",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@chakkun1121",
+    "url": "https://note.com/chakkun1121"
+   },
+   "title": "A Japanese picture scroll unfurls across an article header",
+   "title_zh": "将日式绘卷铺展成带作者署名的文章横幅",
+   "original_url": "https://note.com/chakkun1121/n/naac07f7a5412#526693fb-3d55-4d8e-a777-2568a6e42139",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
    "also_in": [],
    "image": null
   }

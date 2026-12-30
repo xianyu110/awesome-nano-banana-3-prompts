@@ -410,6 +410,68 @@ Create a resplendent, richly colored, softly highlighted, unforgettable portrait
 
 By [@MillenniumTwain](https://x.com/MillenniumTwain) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2402.md) (CC-BY-4.0) · [Original post](https://x.com/MillenniumTwain/status/2137005940704792635) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Corduroy countryside
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd53bd07ada9.jpg" alt="Corduroy countryside" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+CORDUROY COUNTRY
+
+STYLE
+A 2.5D illustration in soft sculpted relief, vertical 4:5.
+The whole picture is built from one texture: soft, raised corduroy ridges.
+Big, simple, calm shapes, with very few details.
+
+THE RIDGES
+Dry, matt and velvety, like brushed corduroy. They never shine.
+Long, continuous, parallel lines, evenly spaced and all the same width.
+They flow around every form like contour lines or a fingerprint.
+Between them are soft, narrow, darker grooves.
+
+SUBJECT
+[ONE OR TWO PEOPLE], close, life-size, seen from the waist up.
+They are [ONE SIMPLE, TENDER ACTION].
+Each head is one smooth, simple shape, like [A PEBBLE or AN ALMOND], with a long soft nose.
+Sleepy or closed eyes and a tiny smile.
+Fine ridges form rings around the eyes, run around the nose and sweep across the cheeks.
+
+THE STORY DETAIL
+[ONE SMALL THING PEOPLE NOTICE SECOND].
+
+SETTING
+[ONE PLACE], made of two or three big, simple shapes.
+The ridges of the background ripple outwards from the people in slow, wide curves.
+
+CAMERA
+At their eye level, close to them, cut off by the edges of the frame.
+
+COLOUR
+Deep, rich and matt.
+Background: [ONE DARK COLOUR].
+Clothes: [ONE OR TWO BRIGHT COLOURS].
+Small accent: [ONE COLOUR, USED ONLY ONCE].
+Rich, deep skin tones with darker grooves.
+
+LIGHT
+Soft, low light from the left.
+Each ridge has one gently lit side and one soft, deep shadow side.
+The people are the brightest part. The background stays dark and quiet.
+
+AVOID
+No oil paint, no brush strokes, no wax, no clay, no wood, no plastic.
+No gloss, no shiny highlights, no smooth surfaces.
+No wrinkles, no big cartoon eyes, no realistic portrait.
+No miniature, no puppet, no doll, no photo of real clothing.
+No text, no logos.
+```
+
+</details>
+
+By [@jey_jey_Japa](https://x.com/jey_jey_Japa) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2466.md) (CC-BY-4.0) · [Original post](https://x.com/jey_jey_Japa/status/2137537904863842542) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Architectural study · Blender
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif" alt="Architectural study · Blender" width="420">
@@ -828,6 +890,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | A squishy toy imagined by Jeffrey Emanuel’s daughter | [@doodlestein](https://x.com/doodlestein) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D, isometric & illustration case using text-render - see the original for the full prompt. | [Original post](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
+| A 4:1 wheat field panorama with a pale blue car and a lone oak | [NOLGIA](https://nolgia.ai) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0179) |
 | Kids' coloring page with a colored key | [@woleswoosh](https://x.com/woleswoosh) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |
 | Nano Banana 3 realism test details | [@fayequepeerzade](https://x.com/fayequepeerzade) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/fayequepeerzade/status/2130141396288074048) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048.md) |
 | Chain reaction, frozen mid-action (3D + cause and effect) | neshath | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#5-chain-reaction-frozen-mid-action-3d--cause-and-effect) |
@@ -835,6 +898,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | A spacecraft approaching a vast station in orbit around Jupiter | [@lively_crane5180](https://note.com/lively_crane5180) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/lively_crane5180/n/nb48f18c3b00c) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0156) |
 | Floating weather-bureau diorama (3D) | neshath | 3D, isometric & illustration case using hex-lock, layers, text-render - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#1-floating-weather-bureau-diorama-3d) |
 | Tower of Babel reimagined as ancient AI | [@hanaponodata](https://x.com/hanaponodata) | 3D, isometric & illustration case using multi-ref - see the original for the full prompt. | [Original post](https://x.com/hanaponodata/status/2130522760942391452) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0032) |
+| A girl with a clear umbrella on a rainy street lined with hydrangeas | [@alive_mango4490](https://note.com/alive_mango4490) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/alive_mango4490/n/ne9d86b9da336#a55a8e4f-5cc9-42c0-9d9c-d2a211de78fe) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0176) |
 | 2.5D cutaway of a corner bistro at night | [@DavidLi36143625](https://x.com/DavidLi36143625) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/DavidLi36143625/status/2131315257524244614) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0048) |
 | A cat on a cobbled hill above a harbor at dusk, in watercolor | [@dondonudonjp](https://note.com/dondonudonjp) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/dondonudonjp/n/n48a6fae81618#eb6ef457-47da-4b0f-a132-c37401201535) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0158) |
 | A cel-shaded bakery scene with a girl pointing at strawberry shortcake | [@alive_mango4490](https://note.com/alive_mango4490) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://note.com/alive_mango4490/n/ndc4ed20035af#49da217d-1a42-4624-842e-1cfef01ff1ef) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0145) |

@@ -7137,6 +7137,23 @@ By [Google (Gemini API docs — Nano Banana image generation)](https://ai.google
 
 By [@Live_life_style](https://x.com/Live_life_style) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1529.md) (CC-BY-4.0) · [Original post](https://x.com/Live_life_style/status/2133562020377313400) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Snow globe portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg" alt="Snow globe portrait" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Image 1 is a close-up of a finished picture, image 2 is the original photo of the same person. Redraw only the face and neck in image 1 so that they match image 2: the same features, eye color and skin texture, {expression}. Copy these details with the same shape and in the same places: {on_head}; skin marks: {skin_marks}. Both eyes look in the same direction. A hand or an object in front of the face in image 2 does not belong to the person.
+
+Keep the size, position and angle of the head, the outline of the hair, the clothes, the light and the background of image 1 identical. Change nothing else.
+```
+
+</details>
+
+By [@aitela3d](https://github.com/aitela3d) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md) (CC-BY-4.0) · [Original post](https://github.com/aitela3d/preset-engine) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Portrait · 08
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e852413be9.jpg" alt="Portrait · 08" width="420">
@@ -9387,6 +9404,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Jewelry try-on site with a model in red velvet | [@i](https://x.com/i) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/i/status/2132135049143468150) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/zaveri-jewelry-try-on-red-velvet-model.md) |
 | Nano Banana 3 雑居房的な感じ https://t.co/jYhsYjRxrc | [@AiPrison](https://x.com/AiPrison) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/AiPrison/status/2130556663946195352) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-195352.md) |
 | Cyberpunk soldier and a flickering drone | [@Noctis_Frame](https://x.com/Noctis_Frame) | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/Noctis_Frame/status/2130395185347445129) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0011) |
+| Woman Poses at a Snowy Mountain Overlook | [@sakatayasha](https://x.com/sakatayasha) | Photography & portraits case using text-render - see the original for the full prompt. | [Original post](https://x.com/sakatayasha/status/2136324315507544154) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/woman-at-snowy-mountain-overlook.md) |
 | Red light on a foggy stairway | @jerrod_lew | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/jerrod_lew/status/2130416239139078480) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-light-on-a-foggy-stairway.md) |
 | Direct flash in a Danish record shop | @pichalabs | Photography & portraits case - see the original for the full prompt. | [Original post](https://x.com/pichalabs/status/2130369157715661141) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lemvig-record-shop.md) |
 | A barista pours coffee by hand | @Peter05704721 (hx23840) | Photography & portraits case - see the original for the full prompt. | [Original post](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/06-hands-complex-interaction.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/barista-hand-pour.md) |

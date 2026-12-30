@@ -7137,6 +7137,23 @@ Using the provided image of my cat, please add a small, knitted wizard hat on it
 
 作者 [@Live_life_style](https://x.com/Live_life_style) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1529.md) (CC-BY-4.0) · [原帖](https://x.com/Live_life_style/status/2133562020377313400) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Snow globe portrait
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg" alt="Snow globe portrait" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Image 1 is a close-up of a finished picture, image 2 is the original photo of the same person. Redraw only the face and neck in image 1 so that they match image 2: the same features, eye color and skin texture, {expression}. Copy these details with the same shape and in the same places: {on_head}; skin marks: {skin_marks}. Both eyes look in the same direction. A hand or an object in front of the face in image 2 does not belong to the person.
+
+Keep the size, position and angle of the head, the outline of the hair, the clothes, the light and the background of image 1 identical. Change nothing else.
+```
+
+</details>
+
+作者 [@aitela3d](https://github.com/aitela3d) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md) (CC-BY-4.0) · [原帖](https://github.com/aitela3d/preset-engine) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Portrait · 08
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e852413be9.jpg" alt="Portrait · 08" width="420">
@@ -9387,6 +9404,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Jewelry try-on site with a model in red velvet | [@i](https://x.com/i) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/i/status/2132135049143468150) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/zaveri-jewelry-try-on-red-velvet-model.md) |
 | Nano Banana 3 雑居房的な感じ https://t.co/jYhsYjRxrc | [@AiPrison](https://x.com/AiPrison) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/AiPrison/status/2130556663946195352) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/aiprison-nano-banana-3-195352.md) |
 | 赛博朋克士兵与重启的无人机 | [@Noctis_Frame](https://x.com/Noctis_Frame) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/Noctis_Frame/status/2130395185347445129) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0011) |
+| Woman Poses at a Snowy Mountain Overlook | [@sakatayasha](https://x.com/sakatayasha) | 摄影与人像案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/sakatayasha/status/2136324315507544154) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/woman-at-snowy-mountain-overlook.md) |
 | 雾中阶梯上的红光 | @jerrod_lew | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/jerrod_lew/status/2130416239139078480) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/red-light-on-a-foggy-stairway.md) |
 | 丹麦唱片店的直闪抓拍 | @pichalabs | 摄影与人像案例，完整提示词见原文。 | [原帖](https://x.com/pichalabs/status/2130369157715661141) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/lemvig-record-shop.md) |
 | 咖啡师手冲咖啡特写 | @Peter05704721 (hx23840) | 摄影与人像案例，完整提示词见原文。 | [原帖](https://github.com/hx23840/Awesome-Nano-Banana-3/blob/e99748926989065a0e00a33e54462b1faca0135a/benchmarks/outputs/nb3/06-hands-complex-interaction.jpg) · [BeatAPI](https://github.com/BeatAPI/awesome-nano-banana-3-prompts/blob/main/prompts/barista-hand-pour.md) |
