@@ -67,6 +67,39 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 
 By [@nmatares](https://x.com/nmatares) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [Original post](https://x.com/nmatares/status/2130348780839215546) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Card and AR cutout
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca3f638be8e.jpg" alt="Card and AR cutout" width="420">
+
+`hex-lock` `multi-ref` `transparent`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Role: Art Pipeline & Asset Generation Agent for TCG project "Aether Sync (裂界共鳴)".
+
+Context:
+- Read `data/cards.json` as the single source of truth.
+- Reference style images are already placed in:
+  1. `assets/ref/ref_fire_dragon.jpg` (tag_id 110: 炎煌龍帝 — already copied to `assets/cards/card_110.png`)
+  2. `assets/ref/ref_yin_lord.jpg` (tag_id 127: 冥夜魔王 — already copied to `assets/cards/card_127.png`)
+
+Tasks for Stage A (Step 1 — Batch 1 Verification):
+1. Verify `assets/cards/card_110.png` and `assets/cards/card_127.png` exist. Do NOT regenerate their card art.
+2. Generate **Batch 1 ONLY** (`tag_id` 100 to 106, total 7 card artworks) using Nano Banana 3:
+   - Strictly match the Eastern cyber-ink painterly style, black sumi-e splashes, glowing Bagua/circuit talismans, and high-contrast rim lighting of `assets/ref/ref_fire_dragon.jpg` and `assets/ref/ref_yin_lord.jpg`.
+   - Combine `meta.art_style_anchor.global_style_prompt` with each card's `art_prompt` and emphasize its element HEX color from `elements`.
+   - Output 4:3 landscape PNGs saved exactly to each card's `image_path` (e.g. `assets/cards/card_100.png`).
+   - Strictly NO text, NO borders, NO frames, NO watermarks inside the artwork.
+3. Create a local gallery preview page `tools/art_review.html` that loads `data/cards.json` and displays all 35 cards (generated vs. pending) side-by-side with element badges so I can inspect style consistency.
+4. STOP after Batch 1 and wait for my visual approval before continuing.
+```
+
+</details>
+
+By [@siuddd2020-wq](https://github.com/siuddd2020-wq) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2475.md) (CC-BY-4.0) · [Original post](https://github.com/siuddd2020-wq/aether-sync) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Synchronize 16 Sprite Frames with Audio
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/538-27d7601a.gif" alt="Synchronize 16 Sprite Frames with Audio" width="420">
@@ -233,6 +266,69 @@ Border: The image should have a decorative border composed of Traditional Japane
 </details>
 
 By [MANISH1027512](https://x.com/MANISH1027512) · Source [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#ukiyoe-holographic-trading-card-series) (CC-BY-4.0) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four-frame sprint
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9220d8b8e86c.gif" alt="Four-frame sprint" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create ONE wide landscape sprite sheet (16:9 aspect ratio) containing exactly 8 poses of ONE high-speed forward-leaning sprint dash (torso pitched sharply forward, BOTH arms stretched straight back behind the body) of the SAME elf character from the attached reference image, arranged in a clean invisible grid of 2 rows x 4 columns, read left to right, top row first.
+
+Reference role: The attached image (`master.png`) is the approved master still of this exact character. Reproduce the exact same compact elf adventurer about four and a half heads tall with very long uncovered pointed ears swept backward, warm golden-blonde hair in a tidy half-up tail, fair warm skin, bright amber-hazel eyes, wearing a rich forest-green adventurer robe with the hood down behind the shoulders, moss-green trim, dark-brown leather belt with a small antique-brass buckle, brown leather wrist cuffs, mid-calf split hem, dark charcoal-brown leggings, and sturdy laced chestnut-brown knee-high boots with folded cuffs and dark umber soles, unarmed. Match the attached image's exact HD 2D hand-painted cel-shaded sprite style, crisp sharp dark outlines, colours, and proportions in every single pose.
+
+FORWARD-LEANING ARMS-BACK SPRINT POSE (critical across ALL 8 frames):
+- Torso pitched sharply forward at a low, fast ~40-degree leaning dash angle facing RIGHT, chin tucked forward, sharp focused eyes locked straight RIGHT.
+- BOTH arms swept STRAIGHT BACK behind the torso (elbows straight, wrists relaxed, open fingers trailing behind toward the LEFT edge; NEAR arm normal bright forest-green sleeve in front, FAR arm clearly darker olive-green sleeve slightly offset behind/higher so both arms stay clearly visible). Never bend arms forward across the chest!
+- Long pointed ears, golden-blonde hair tail, and the split tail of the forest-green robe trail straight backward almost horizontally to the LEFT from running momentum.
+
+No weapons, no effects, no motion blur, no speed lines, no dust, no wind streaks, no text, no numbers, no labels, no watermark, no signature, no UI, no grid lines, no cell borders, no separator lines, no boxes, no ground line, no ground shadow, no pink, no purple, no magenta on the character.
+
+CRITICAL NEAR/FAR LEG ALTERNATION (do NOT repeat top row in bottom row!):
+- NEAR leg (viewer's side, drawn IN FRONT of the robe hem) = NORMAL BRIGHT warm chestnut-brown boot.
+- FAR leg (away side, drawn BEHIND the body/robe) = CLEARLY ONE SHADE DARKER espresso-brown boot.
+
+Top row (poses 0-3, NEAR bright leg drives forward FIRST):
+0 (row 1, col 1) - Contact (NEAR bright forward): NEAR bright leg lunges far forward to the RIGHT with heel landing low; FAR dark leg trails far straight back behind to the LEFT with toe off the ground; both arms straight back.
+1 (row 1, col 2) - Down / Drive (NEAR bright planted): NEAR bright leg planted bent directly under the leaning torso bearing full weight; FAR dark leg bent tightly folded high behind; body slightly lower; both arms straight back.
+2 (row 1, col 3) - Passing / Push-off (NEAR pushing back): NEAR bright leg pushes straight backward off the toe; FAR dark knee drives forward past the NEAR leg underneath the robe hem; both arms straight back.
+3 (row 1, col 4) - Flight (airborne, FAR dark reaching): BOTH boots lifted completely off the ground; body at its highest point; FAR dark leg reaches far forward to the RIGHT; NEAR bright leg trails high straight back behind; both arms straight back.
+
+Bottom row (poses 4-7, FAR dark leg drives forward FIRST — exact OPPOSITE half-cycle of top row!):
+4 (row 2, col 1) - Contact (FAR dark forward): FAR dark leg lunges far forward to the RIGHT with heel landing low; NEAR bright leg trails far straight back behind to the LEFT with toe off the ground; both arms straight back.
+5 (row 2, col 2) - Down / Drive (FAR dark planted): FAR dark leg planted bent directly under the leaning torso bearing full weight; NEAR bright leg bent tightly folded high behind; body slightly lower; both arms straight back.
+6 (row 2, col 3) - Passing / Push-off (FAR pushing back): FAR dark leg pushes straight backward off the toe; NEAR bright knee drives forward past the FAR leg underneath the robe hem; both arms straight back.
+7 (row 2, col 4) - Flight (airborne, NEAR bright reaching): BOTH boots lifted completely off the ground; body at its highest point; NEAR bright leg reaches far forward to the RIGHT; FAR dark leg trails high straight back behind; both arms straight back.
+
+Cell containment: 8 equal invisible cells (2 rows x 4 columns). Place ONE complete character centred inside each invisible cell at identical anatomical scale and head size, keeping natural vertical run bob (contact/down lower, flight higher). Leave generous empty solid magenta margin (at least 12–15%) on EVERY side of EVERY invisible cell so no fingertips, robe tails, hair, ears, or boots ever touch or cross a cell boundary or canvas edge. Solid fully opaque pixels inside the character.
+
+Background: pure flat solid magenta #FF00FF everywhere outside the 8 poses, no gradients, no checkerboard, no shadows.
+```
+
+</details>
+
+By [@Kurosagiiii](https://github.com/Kurosagiiii) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2470.md) (CC-BY-4.0) · [Original post](https://github.com/Kurosagiiii/emerald-canopy) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Noir character poses
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3b654ea28fe.jpg" alt="Noir character poses" width="420">
+
+`hex-lock`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white shirt collar under heavy knee-length black wool winter overcoat with upturned collar and stark white rim highlight, hands near coat pockets, dark trousers, scuffed winter boots, three-quarter side view). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text.
+```
+
+</details>
+
+By [@hvndal](https://github.com/hvndal) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2476.md) (CC-BY-4.0) · [Original post](https://github.com/hvndal/ballast-noir) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Scene concepts
 
@@ -557,6 +653,21 @@ By [AI_Kei75](https://x.com/AI_Kei75) · Source [nexu-io/awesome-nano-banana-3-p
 
 By [@KanaWorks_AI](https://x.com/KanaWorks_AI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-535-paint-a-maze-solution-into-the-game-map.md) (CC-BY-4.0) · [Original post](https://x.com/KanaWorks_AI/status/2131181395120972225) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Starship archive
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cdbb386da65.jpg" alt="Starship archive" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+The great archive of a starship, wide panorama: towering curved shelves of books, tapes and glass data-cards, brass ladders, a huge broken orrery hanging from the vault, sheets of paper frozen in mid-air. Palette: deep crimson, dusty rose, old brass, warm cream lamp light.
+```
+
+</details>
+
+By [@mkorpela](https://github.com/mkorpela) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2480.md) (CC-BY-4.0) · [Original post](https://github.com/mkorpela/kipina) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Idle poses · 2×2
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif" alt="Idle poses · 2×2" width="420">
@@ -606,6 +717,25 @@ By [@Francesco149](https://github.com/Francesco149) · Source [EvoLinkAI/Awesome
 </details>
 
 By [@videoai_otaku](https://x.com/videoai_otaku) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-509-split-a-live2d-character-into-34-parts-by-region.md) (CC-BY-4.0) · [Original post](https://x.com/videoai_otaku/status/2131314503178735800) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Four factory views
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84ebab959a4d.jpg" alt="Four factory views" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a sprite sheet showing one single aluminium works from four sides for a realistic railway strategy game. Arrange the four views in two columns and two rows, with wide empty space around each one, all at exactly the same scale.
+
+In every view it is the same 1930s aluminium works: a tall blue-painted corrugated steel hall on short steel columns, with a long roof ridge vent and streaks of weathering. The aluminium works is turned by exactly 90 degrees from one view to the next, always seen corner-on so that two sides are visible.
+
+The camera is a telephoto lens looking down from 30 degrees above the horizon, identical in all four views, with parallel lines staying parallel. Warm late-afternoon sunlight comes from the upper right of the picture in every view. Ultra-detailed, photorealistic rendering with crisp corrugated steel and weathering. The aluminium works stands alone as an isolated cut-out object that ends cleanly at the foot of its walls.
+```
+
+</details>
+
+By [@wwwksetz-web](https://github.com/wwwksetz-web) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2474.md) (CC-BY-4.0) · [Original post](https://github.com/wwwksetz-web/rrt2-modern) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Furnish a mushroom cottage with stickers
 

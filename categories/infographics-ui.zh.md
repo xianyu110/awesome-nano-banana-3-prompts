@@ -153,6 +153,23 @@ Ultra-clean modern dark-mode SaaS web application UI design presentation mockup 
 
 作者 [magiccodelab](https://github.com/magiccodelab) · 来源 [magiccodelab/awesome-nano-banana-3-prompts](https://github.com/magiccodelab/awesome-nano-banana-3-prompts/blob/main/prompts/008-saas-analytics-dashboard-ui-mockup.json) (MIT) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six mobile UI boards
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a2cc2d67db1.jpg" alt="Six mobile UI boards" width="420">
+
+`HEX 锁色` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Flat 2D front-facing orthographic UI design specification board on a clean light cool-gray studio canvas (#E5E5EA), displaying two side-by-side iOS mobile app screens (Left screen: Light Mode, Right screen: Dark Mode) for a minimalist native iOS Chinese Notes app ("便签"). Strictly follows Apple Human Interface Guidelines. Both screens feature native iOS status bar at the top ("9:41", Dynamic Island, cellular and battery icons) and generous bottom Home Indicator safe-area padding. Left Light Mode screen uses #F2F2F7 neutral system grouped background with pure white #FFFFFF continuous-curvature squircle cards; Right Dark Mode screen uses #121214 deep charcoal background with elevated #1C1C1E dark gray squircle cards. Strict neutral grayscale surfaces with warm amber-orange (#FF9500) accent color covering less than 8% of the screen, used exclusively for the top-right circular "+" compose button and the active bottom tab item. Clean PingFang SC system sans-serif Chinese typography, strictly left-aligned with three clear hierarchy levels: bold titles, regular body text, and smaller muted gray captions. Top header displays bold large title "便签" on the left and the amber-orange "+" circle button on the right, followed by a native rounded search bar reading "搜索便签". First section labeled "置顶" highlights one prominent primary pinned note card with a subtle pin icon: bold title "产品改版核心待办", regular body "确认首页层级与深浅色对比度验收标准", and small gray caption "今天 09:20 · 工作". Below a double-height inter-group whitespace gap (2x the compact intra-group spacing), the second section labeled "最近便签" shows a clean grouped card stack of three notes aligned strictly to the left and right margins: 1) bold "周末露营装备清单", regular "天幕、折叠椅、手冲咖啡壶与保暖睡袋", small gray "昨天 · 生活"; 2) bold "设计规范读书摘录", regular "组内紧凑，组间留白约为组内的两倍", small gray "周一 · 灵感"; 3) bold "家庭宽带续费提醒", regular "月底前联系运营商办理套餐升级", small gray "12月20日 · 琐事". Concentric nested corner radii where inner radius equals outer radius minus padding, clean flat elevation without drop shadows or borders. Only the bottom navigation tab bar uses subtle translucent frosted-glass background blur, displaying three tabs: active "便签" (amber-orange icon and label synchronized), inactive gray "清单", and inactive gray "文件夹", with crisp high-contrast legibility across both Light and Dark themes.
+```
+
+</details>
+
+作者 [@XDFAAA](https://github.com/XDFAAA) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2482.md) (CC-BY-4.0) · [原帖](https://github.com/XDFAAA/app-ui-prompt-templates) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Science diagrams
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0bcb704da.jpg" alt="Science diagrams" width="420">
