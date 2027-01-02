@@ -67,6 +67,23 @@ Macro of dark gothic lace with motifs of bats, thorny roses, moths, skulls and b
 
 By [@nmatares](https://x.com/nmatares) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/create-ornate-gothic-lace-lettering-u221.md) (CC-BY-4.0) · [Original post](https://x.com/nmatares/status/2130348780839215546) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Pixel engineer walk
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d38226b0af24.gif" alt="Pixel engineer walk" width="420">
+
+`hex-lock` `multi-ref` `transparent`
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Create a high-resolution video game character rig concept sheet for a top-down 3/4 HD-2D RPG, in a hand-painted digital concept style (NOT pixel art yet). Subject: a lean, wiry late-teen repair apprentice and failed new-law student. He wears a short weathered slate-blue hooded work coat with stitched patches, brass welder goggles pushed up on his forehead, a vivid ember-orange scarf with two short trailing tails, a dark leather tool belt with brass buckle, a few pouches and a small glass vial, blue-grey trousers, scuffed brown leather boots. He carries a compact copper-jawed ratchet wrench in his right hand with a tiny warm ember glow. Expression: tired but determined. Body proportions about 5.5 heads tall. IMPORTANT RIG POSE: stand in a relaxed symmetric A-pose with arms held slightly away from the torso (about 25 degrees) and feet shoulder-width apart, so every joint and limb silhouette is clearly readable for 2D cutout rigging. Show the exact same character in four full-body views in a horizontal row, equal scale, feet on a common baseline: front view, back view, left profile, right profile. Consistent costume, prop and handedness in every view. Cool blue twilight rim light from upper-left, warm amber bounce from lower-right. Clean dark outlines, clear material separation, rich readable silhouette. Plain flat dark charcoal background (#22262b), no scenery, no labels, no text, no watermark, no extra characters. Crisp high detail.
+```
+
+</details>
+
+By [@lagudomeze](https://github.com/lagudomeze) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2493.md) (CC-BY-4.0) · [Original post](https://github.com/lagudomeze/ember-echo-assets) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Card and AR cutout
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca3f638be8e.jpg" alt="Card and AR cutout" width="420">

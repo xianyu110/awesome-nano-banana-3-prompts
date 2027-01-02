@@ -2148,6 +2148,21 @@ A fitted long-sleeved blouse in high-gloss ivory satin with a petrol blue and go
 
 作者 [@MarioSchijf](https://x.com/MarioSchijf) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1902.md) (CC-BY-4.0) · [原帖](https://x.com/MarioSchijf/status/2135128173058597164) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### 15 edits to one label
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74f43ae6442c.jpg" alt="15 edits to one label" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Rephotograph the same bottle in a splash of icy water over crushed ice. Keep it centered, upright, front facing and the same size. Preserve the entire bottle, cap, glass, paper label and every printed character exactly. Keep the label clear and unobstructed. Luxury commercial photography.
+```
+
+</details>
+
+作者 [@justianbuilds](https://github.com/justianbuilds) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2497.md) (CC-BY-4.0) · [原帖](https://github.com/justianbuilds/image-drift-arena) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Fashion editorial · Agbada
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb703b5a91.jpg" alt="Fashion editorial · Agbada" width="420">

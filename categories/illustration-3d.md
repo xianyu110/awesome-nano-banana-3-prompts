@@ -662,6 +662,30 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 
 By [@egeberkina](https://x.com/egeberkina) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [Original post](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Two camera guides, one flight
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16bd77cd17d1.gif" alt="Two camera guides, one flight" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Image 1 is a 3D layout of the shot. Keep its camera, lens, perspective and composition exactly.
+
+Turn the layout into a realistic film frame: late afternoon sun from the left, light haze,
+glass and brick buildings with real roofs, and a real park and river.
+
+Keep each building at its position, with its size and its outline.
+The yellow helicopter is an AW139, 16.65 m long, 107 m from the camera. Its center is 65 % from
+the left and 50 % from the top, and it fills 14 % of the width. It flies to the right, away from us.
+
+Replace the simple shapes with real materials. Do not add a second aircraft, text or a border.
+```
+
+</details>
+
+By [@sbailliez](https://github.com/sbailliez) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2512.md) (CC-BY-4.0) · [Original post](https://github.com/sbailliez/geoprevis) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Illustration · 04
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dedb6c3179.jpg" alt="Illustration · 04" width="420">
@@ -769,6 +793,27 @@ Turn this photo into a magical “Mini Me” world where tiny animated versions 
 </details>
 
 By [@iamsoulAI](https://x.com/iamsoulAI) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2173.md) (CC-BY-4.0) · [Original post](https://x.com/iamsoulAI/status/2136495255889531149) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A chest that opens
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif" alt="A chest that opens" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Product reference photo of one single closed medieval treasure chest, made to be used as a 3D modelling reference.
+
+Design: a rectangular body of aged oak planks with clear horizontal plank seams and wood grain; a barrel-shaped half-cylinder lid built from the same planks; a thin parting gap between lid and body. Two wide dark wrought-iron straps run vertically from the bottom of the front face up and over the curved lid. Flat iron L-shaped brackets protect the corners. Evenly spaced round dome rivets line every strap and bracket. A square aged-brass lock plate with a keyhole and a hasp sits in the front centre across the parting gap. One round iron ring handle hangs on the visible side face. Four short square block feet.
+
+Camera: three-quarter view showing the front face and the right side face, camera slightly above the chest looking down about 20 degrees, long focal length with minimal perspective distortion. The whole chest is inside the frame, centred, filling about 75 percent of the image.
+
+Lighting: soft even studio lighting, readable materials, no cast shadow, no ground plane, no other objects, no text.
+```
+
+</details>
+
+By [@Legerdo](https://github.com/Legerdo) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2491.md) (CC-BY-4.0) · [Original post](https://github.com/Legerdo/chest-demo) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Miniature winter train station diorama
 
@@ -889,6 +934,7 @@ _These sources do not license prompt text for redistribution, so we only list th
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D, isometric & illustration case - see the original for the full prompt. | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
 | Historic days as beach-driftwood dioramas | [@Gdgtify](https://x.com/Gdgtify) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | A squishy toy imagined by Jeffrey Emanuel’s daughter | [@doodlestein](https://x.com/doodlestein) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
+| A red tram on a snowy evening street in ink and watercolor | [Viner Shakirov](https://www.gptunnel.ru/ru/team/viner) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0202) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D, isometric & illustration case using text-render - see the original for the full prompt. | [Original post](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | A 4:1 wheat field panorama with a pale blue car and a lone oak | [NOLGIA](https://nolgia.ai) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0179) |
 | Kids' coloring page with a colored key | [@woleswoosh](https://x.com/woleswoosh) | 3D, isometric & illustration case - see the original for the full prompt. | [Original post](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |

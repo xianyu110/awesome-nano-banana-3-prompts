@@ -662,6 +662,30 @@ A miniature isometric architectural diorama of [LANDMARK NAME], accurately refle
 
 作者 [@egeberkina](https://x.com/egeberkina) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1844.md) (CC-BY-4.0) · [原帖](https://x.com/egeberkina/status/2135323097976775046) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Two camera guides, one flight
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16bd77cd17d1.gif" alt="Two camera guides, one flight" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Image 1 is a 3D layout of the shot. Keep its camera, lens, perspective and composition exactly.
+
+Turn the layout into a realistic film frame: late afternoon sun from the left, light haze,
+glass and brick buildings with real roofs, and a real park and river.
+
+Keep each building at its position, with its size and its outline.
+The yellow helicopter is an AW139, 16.65 m long, 107 m from the camera. Its center is 65 % from
+the left and 50 % from the top, and it fills 14 % of the width. It flies to the right, away from us.
+
+Replace the simple shapes with real materials. Do not add a second aircraft, text or a border.
+```
+
+</details>
+
+作者 [@sbailliez](https://github.com/sbailliez) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2512.md) (CC-BY-4.0) · [原帖](https://github.com/sbailliez/geoprevis) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Illustration · 04
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dedb6c3179.jpg" alt="Illustration · 04" width="420">
@@ -769,6 +793,27 @@ Turn this photo into a magical “Mini Me” world where tiny animated versions 
 </details>
 
 作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2173.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2136495255889531149) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### A chest that opens
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif" alt="A chest that opens" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Product reference photo of one single closed medieval treasure chest, made to be used as a 3D modelling reference.
+
+Design: a rectangular body of aged oak planks with clear horizontal plank seams and wood grain; a barrel-shaped half-cylinder lid built from the same planks; a thin parting gap between lid and body. Two wide dark wrought-iron straps run vertically from the bottom of the front face up and over the curved lid. Flat iron L-shaped brackets protect the corners. Evenly spaced round dome rivets line every strap and bracket. A square aged-brass lock plate with a keyhole and a hasp sits in the front centre across the parting gap. One round iron ring handle hangs on the visible side face. Four short square block feet.
+
+Camera: three-quarter view showing the front face and the right side face, camera slightly above the chest looking down about 20 degrees, long focal length with minimal perspective distortion. The whole chest is inside the frame, centred, filling about 75 percent of the image.
+
+Lighting: soft even studio lighting, readable materials, no cast shadow, no ground plane, no other objects, no text.
+```
+
+</details>
+
+作者 [@Legerdo](https://github.com/Legerdo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2491.md) (CC-BY-4.0) · [原帖](https://github.com/Legerdo/chest-demo) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Miniature winter train station diorama
 
@@ -889,6 +934,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | Chess in ice and obsidian (3D + spatial logic) | neshath | 3D、等距与插画案例，完整提示词见原文。 | [neshath](https://github.com/neshath/nano-banana-3-prompts#3-chess-in-ice-and-obsidian-3d--spatial-logic) |
 | 漂流木拼出的历史瞬间微缩场景 | [@Gdgtify](https://x.com/Gdgtify) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/Gdgtify/status/2131832961926635555) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0059) |
 | Jeffrey Emanuel 女儿构思的斑马头、猴身、袋鼠腿捏捏玩具 | [@doodlestein](https://x.com/doodlestein) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/doodlestein/status/2131893436005372209) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0140) |
+| 雪夜老街上的红色电车，钢笔与水彩绘本插画 | [Viner Shakirov](https://www.gptunnel.ru/ru/team/viner) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0202) |
 | Photoreal crowd scene that made the poster say we're cooked | [@devops_nk](https://x.com/devops_nk) | 3D、等距与插画案例，涉及 文字渲染，完整提示词见原文。 | [原帖](https://x.com/devops_nk/status/2130357098307571919) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md) |
 | 金色麦田间的浅蓝小车与山脊上的橡树，4:1 胶片全景 | [NOLGIA](https://nolgia.ai) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://nolgia.ai/blog/nano-banana-3-on-nolgia#gallery-title) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0179) |
 | 儿童涂色卡（附彩色参考小图） | [@woleswoosh](https://x.com/woleswoosh) | 3D、等距与插画案例，完整提示词见原文。 | [原帖](https://x.com/woleswoosh/status/2130367403951546706) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0009) |

@@ -1,8 +1,8 @@
 {
  "name": "awesome-nano-banana-3-prompts",
  "model": "gemini-nano-banana-3",
- "updated_at": "2026-12-31",
- "count": 1249,
+ "updated_at": "2027-01-02",
+ "count": 1266,
  "sources": [
   {
    "id": "magiccodelab",
@@ -176,7 +176,7 @@
   },
   "ailingqu": {
    "full": 0,
-   "link-only": 127
+   "link-only": 137
   },
   "gptproto": {
    "full": 0,
@@ -187,7 +187,7 @@
    "link-only": 4
   },
   "evolinkai": {
-   "full": 486,
+   "full": 493,
    "link-only": 0
   },
   "magiccodelab": {
@@ -57196,6 +57196,568 @@
    "published_at": "2026-12-10",
    "also_in": [],
    "image": null
+  },
+  {
+   "id": "0d7dbdff58",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:2b4276f9707be752",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0206"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0206",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@kitayochi",
+    "url": "https://note.com/kitayochi"
+   },
+   "title": "A crowned cat at the kotatsu across a manga cover, story and afterword",
+   "title_zh": "暖桌旁的王冠猫，分步生成漫画封面、正篇与后记",
+   "original_url": "https://note.com/kitayochi/n/necdd455572f3",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-11",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "233e72a1b0",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:ecb483792638cc3d",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2497.md"
+   ],
+   "mode": "full",
+   "prompt": "Rephotograph the same bottle in a splash of icy water over crushed ice. Keep it centered, upright, front facing and the same size. Preserve the entire bottle, cap, glass, paper label and every printed character exactly. Keep the label clear and unobstructed. Luxury commercial photography.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2497.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@justianbuilds",
+    "url": "https://github.com/justianbuilds"
+   },
+   "title": "15 edits to one label",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/justianbuilds/image-drift-arena",
+   "category": "editing",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-31",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74f43ae6442c.jpg",
+   "also_in": []
+  },
+  {
+   "id": "307d41e46a",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0205"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0205",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Viner Shakirov",
+    "url": "https://www.gptunnel.ru/ru/team/viner"
+   },
+   "title": "A constructivist jazz poster with Cyrillic type and a saxophone",
+   "title_zh": "红黑米色构成主义爵士乐海报，萨克斯与三层西里尔文字",
+   "original_url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-2-текст-на-картинках-длинная-кириллица-и-плакатная-вёрстка",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "4f6d7bf498",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0202"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0202",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Viner Shakirov",
+    "url": "https://www.gptunnel.ru/ru/team/viner"
+   },
+   "title": "A red tram on a snowy evening street in ink and watercolor",
+   "title_zh": "雪夜老街上的红色电车，钢笔与水彩绘本插画",
+   "original_url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#5-просадка-в-художественной-стилизации-nb-3-vs-nb-21-vs-gpt-image-25-sunburst---подтвердилось",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "58cfc7c138",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:071aa3040e0e4926",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2513.md"
+   ],
+   "mode": "full",
+   "prompt": "[Nano Banana 3 | PORTAL-HERO-PANORAMA | 16:9 | 2K]\nBrand & Visual World: Vicky Mosafan styled in \"Emerald Studio Zine\" (editorial-hybrid mood).\nSubject: tall glowing emerald glass portal aperture standing in a dark wet studio floor, volumetric god rays, drifting dust particles, shallow depth of field, reflections on wet floor, cinematic emerald grade.\nPurpose on Page: Full-screen preloader visual before the hero: a glowing emerald portal aperture in a dark studio with volumetric light and drifting particles..\nMaterial & Surface Language: Matte studio cyclorama emerald, brushed anodized silver aluminum, heavy uncoated white ticket cardstock, clear vinyl lanyard sleeve..\nLighting & Optics: Editorial fashion-studio green cyclorama lighting with crisp rim light on leather/metal surfaces and clean specular glass sheen across the laptop bezel.\nColor Harmony Tokens: Primary surface #0b2f20, primary accent #cfeee0, secondary accent #0d0f0e, rim highlight rgba(255, 255, 255, 0.28).\nOutput Requirement: Full-bleed 16:9 golden-hour architectural or destination panorama composed cleanly around a central horizon focal point so it looks magnetic both framed inside a 26%-inset arched keyhole aperture and expanded to 100% full-viewport cinema. Zero text, zero UI overlays. Additional direction: Photorealistic cinematic product photography, PBR materials, subsurface glass, brushed anodized aluminum, soft area-light shadows, wet floor reflections, volumetric god rays, drifting dust and fine rain particles, shallow depth of field, ACES filmic colour grade, emerald #07110F/#0b2f20 studio palette with lime #c8f169 and sky #7dd3fc accents, no text, no logos..\nStrict Negative Constraints: no generic purple-blue AI slop gradients; no visible grid lines, borders, labels, text captions, or dividers on cutout sheets; no stock vector clip-art look, watermarks, UI chrome, or cropped edges; no muddy low-contrast shadows when transparent cutout is requested.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2513.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@vickyymosafan",
+    "url": "https://github.com/vickyymosafan"
+   },
+   "title": "Emerald glass portal",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/vickyymosafan/iamvicky-portfolio",
+   "category": "infographics-ui",
+   "capabilities": [
+    "hex-lock",
+    "svg",
+    "text-render",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2027-01-02",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8485e86617c5.jpg",
+   "also_in": []
+  },
+  {
+   "id": "68842ee283",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:9cb9b27be055b663",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2498.md"
+   ],
+   "mode": "full",
+   "prompt": "Generate an image of: consistent warm film grade, lifted blacks, soft highlights, a Taiwanese couple in their 30s, a man with short black hair in a beige knit sweater and a woman with shoulder-length hair in a rust corduroy jacket, sharing noodles at a street stall, soft dusk light. No text, no captions, no watermark, no logos.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2498.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@hansai-art",
+    "url": "https://github.com/hansai-art"
+   },
+   "title": "Six takes on dusk",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/hansai-art/ai-image-model-comparison",
+   "category": "character",
+   "capabilities": [
+    "multi-ref",
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-31",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01315af1c73.jpg",
+   "also_in": []
+  },
+  {
+   "id": "811dcf0fec",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:875e0ce61cfbd834",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2512.md"
+   ],
+   "mode": "full",
+   "prompt": "Image 1 is a 3D layout of the shot. Keep its camera, lens, perspective and composition exactly.\n\nTurn the layout into a realistic film frame: late afternoon sun from the left, light haze,\nglass and brick buildings with real roofs, and a real park and river.\n\nKeep each building at its position, with its size and its outline.\nThe yellow helicopter is an AW139, 16.65 m long, 107 m from the camera. Its center is 65 % from\nthe left and 50 % from the top, and it fills 14 % of the width. It flies to the right, away from us.\n\nReplace the simple shapes with real materials. Do not add a second aircraft, text or a border.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2512.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@sbailliez",
+    "url": "https://github.com/sbailliez"
+   },
+   "title": "Two camera guides, one flight",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/sbailliez/geoprevis",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2027-01-01",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16bd77cd17d1.gif",
+   "also_in": []
+  },
+  {
+   "id": "8666740341",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:32863c482d9aa770",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2493.md"
+   ],
+   "mode": "full",
+   "prompt": "Create a high-resolution video game character rig concept sheet for a top-down 3/4 HD-2D RPG, in a hand-painted digital concept style (NOT pixel art yet). Subject: a lean, wiry late-teen repair apprentice and failed new-law student. He wears a short weathered slate-blue hooded work coat with stitched patches, brass welder goggles pushed up on his forehead, a vivid ember-orange scarf with two short trailing tails, a dark leather tool belt with brass buckle, a few pouches and a small glass vial, blue-grey trousers, scuffed brown leather boots. He carries a compact copper-jawed ratchet wrench in his right hand with a tiny warm ember glow. Expression: tired but determined. Body proportions about 5.5 heads tall. IMPORTANT RIG POSE: stand in a relaxed symmetric A-pose with arms held slightly away from the torso (about 25 degrees) and feet shoulder-width apart, so every joint and limb silhouette is clearly readable for 2D cutout rigging. Show the exact same character in four full-body views in a horizontal row, equal scale, feet on a common baseline: front view, back view, left profile, right profile. Consistent costume, prop and handedness in every view. Cool blue twilight rim light from upper-left, warm amber bounce from lower-right. Clean dark outlines, clear material separation, rich readable silhouette. Plain flat dark charcoal background (#22262b), no scenery, no labels, no text, no watermark, no extra characters. Crisp high detail.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2493.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@lagudomeze",
+    "url": "https://github.com/lagudomeze"
+   },
+   "title": "Pixel engineer walk",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/lagudomeze/ember-echo-assets",
+   "category": "game-assets",
+   "capabilities": [
+    "hex-lock",
+    "multi-ref",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-31",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d38226b0af24.gif",
+   "also_in": []
+  },
+  {
+   "id": "88eef3076b",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:636a7cc523b2e2d4",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0204"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0204",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@dantaylorwatt",
+    "url": "https://substack.com/@dantaylorwatt"
+   },
+   "title": "A sketched Christmas fair poster remade in clay, pudding and icing",
+   "title_zh": "把集市手绘草图变成圣诞布丁与糖霜字的黏土海报",
+   "original_url": "https://dantaylorwatt.substack.com/p/you-only-get-what-you-give",
+   "category": "svg-typography",
+   "capabilities": [
+    "text-render"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-21",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "8a978d2032",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0203"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0203",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@more_sunset",
+    "url": "https://note.com/more_sunset"
+   },
+   "title": "Replace a desk and room with a sunlit forest scene",
+   "title_zh": "移除室内背景和桌面道具，让角色在林间长椅上伸懒腰",
+   "original_url": "https://note.com/more_sunset/n/nb2ef9578f996#be720d91-35ce-44ee-a638-955146bdafd0",
+   "category": "layers",
+   "capabilities": [
+    "layers"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": true,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "9b7a6c1c76",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:11771f15c4df0350",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0200"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0200",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@charliehills",
+    "url": "https://substack.com/@charliehills"
+   },
+   "title": "Graphite city e-bike with an orange battery strip and rear hub ring",
+   "title_zh": "石墨黑城市电动自行车侧视图，橙色电池灯带与后轮电机光环",
+   "original_url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+   "category": "svg-typography",
+   "capabilities": [
+    "hex-lock"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-13",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "ab8ab98527",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:f5203e992614aa11",
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0209"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0209",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "WEEL（ウィール）メディア編集部",
+    "url": "https://weel.co.jp/media/"
+   },
+   "title": "Transparent white ceramic mug icon with a small #2B54A4 emblem",
+   "title_zh": "透明底白瓷马克杯图标，杯身带有 #2B54A4 蓝色小图案",
+   "original_url": "https://weel.co.jp/media/tech/nano-banana-3/",
+   "category": "transparent",
+   "capabilities": [
+    "hex-lock",
+    "transparent"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "b4fd740737",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:7c2687695a2dd854",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2491.md"
+   ],
+   "mode": "full",
+   "prompt": "Product reference photo of one single closed medieval treasure chest, made to be used as a 3D modelling reference.\n\nDesign: a rectangular body of aged oak planks with clear horizontal plank seams and wood grain; a barrel-shaped half-cylinder lid built from the same planks; a thin parting gap between lid and body. Two wide dark wrought-iron straps run vertically from the bottom of the front face up and over the curved lid. Flat iron L-shaped brackets protect the corners. Evenly spaced round dome rivets line every strap and bracket. A square aged-brass lock plate with a keyhole and a hasp sits in the front centre across the parting gap. One round iron ring handle hangs on the visible side face. Four short square block feet.\n\nCamera: three-quarter view showing the front face and the right side face, camera slightly above the chest looking down about 20 degrees, long focal length with minimal perspective distortion. The whole chest is inside the frame, centred, filling about 75 percent of the image.\n\nLighting: soft even studio lighting, readable materials, no cast shadow, no ground plane, no other objects, no text.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2491.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@Legerdo",
+    "url": "https://github.com/Legerdo"
+   },
+   "title": "A chest that opens",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/Legerdo/chest-demo",
+   "category": "illustration-3d",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-31",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif",
+   "also_in": []
+  },
+  {
+   "id": "b7ec2f25db",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0208"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0208",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Viner Shakirov",
+    "url": "https://www.gptunnel.ru/ru/team/viner"
+   },
+   "title": "A piano duet from above with all twenty fingers on the keys",
+   "title_zh": "从正上方拍摄钢琴四手联弹，二十根手指清晰可见",
+   "original_url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-6-анатомия-рук-и-пальцев-20-пальцев-на-клавишах",
+   "category": "photography",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "cb8db7d711",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0207"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0207",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "Viner Shakirov",
+    "url": "https://www.gptunnel.ru/ru/team/viner"
+   },
+   "title": "A bicycle courier in the rain across four panels with Russian dialogue",
+   "title_zh": "雨中骑行的红发快递员，四格连续叙事与俄语对白",
+   "original_url": "https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-4-постоянство-персонажа-и-сюжет-комикс-из-4-панелей",
+   "category": "character",
+   "capabilities": [
+    "multi-ref"
+   ],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-09",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "cd8bba76a1",
+   "added_at": "2027-01-02",
+   "keys": [
+    "src:https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0201"
+   ],
+   "mode": "link-only",
+   "prompt": null,
+   "source": {
+    "id": "ailingqu",
+    "repo": "ailingqu/awesome-nano-banana-3-prompts",
+    "url": "https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0201",
+    "license": "MIT (code only)"
+   },
+   "author": {
+    "name": "@bold_oxalis9933",
+    "url": "https://note.com/bold_oxalis9933"
+   },
+   "title": "Three friendly alien concepts in crystal, cloud and jelly forms",
+   "title_zh": "三种可爱的外星生物设定，水晶、云朵与果冻造型",
+   "original_url": "https://note.com/bold_oxalis9933/n/nf4ea611d9d73#fa9ad789-b223-4f8b-b3e1-8524a0b71c60",
+   "category": "character",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-16",
+   "also_in": [],
+   "image": null
+  },
+  {
+   "id": "e80c5f639f",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:fcb88a1da82dbe61",
+    "src:https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2504.md"
+   ],
+   "mode": "full",
+   "prompt": "Outside grand heritage palace entrance in twilight rain mist, Narayan in white cotton kurta outside velvet rope holding red gift box; bridal Ananya glancing back nervously from lit doorway.",
+   "source": {
+    "id": "evolinkai",
+    "repo": "EvoLinkAI/Awesome-Nano-Banana-3-prompt-library",
+    "url": "https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2504.md",
+    "license": "CC-BY-4.0"
+   },
+   "author": {
+    "name": "@businesswalaravindraprajapat-del",
+    "url": "https://github.com/businesswalaravindraprajapat-del"
+   },
+   "title": "A father in two scenes",
+   "title_zh": null,
+   "summary": null,
+   "summary_zh": null,
+   "original_url": "https://github.com/businesswalaravindraprajapat-del/ek-baap-ki-khamoshi-episodes",
+   "category": "other",
+   "capabilities": [],
+   "aspect_ratio": null,
+   "resolution": null,
+   "needs_reference": null,
+   "published_at": "2026-12-31",
+   "image": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1844abc38e21.jpg",
+   "also_in": []
   }
  ]
 }

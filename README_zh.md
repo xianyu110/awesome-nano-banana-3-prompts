@@ -16,13 +16,13 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-[![Cases](https://img.shields.io/badge/cases-1249-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Cases](https://img.shields.io/badge/cases-1266-FACC15)](data/prompts.json) [![Sync](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml/badge.svg)](https://github.com/xianyu110/awesome-nano-banana-3-prompts/actions/workflows/sync.yml) [![Model](https://img.shields.io/badge/model-gemini--nano--banana--3-4285F4)](https://norcanvas.com) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 收录 **Nano Banana 3**（Google `gemini-nano-banana-3`，2026-12-08 发布）最好用的提示词和案例。把 GitHub 上各家公开的 NB3 提示词库合在一起，去重、分类、标明出处，集各家之所长。GitHub Action 每天自动拉取各家的新案例。
 
 > 🍌 **在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 浏览 3700+ 条提示词** - 任何一条都可以直接在 [Nor Canvas](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts) 里试，内置 Nano Banana 3 的 AI 无限画布，支持 1K-8K、图层拆分、透明 PNG。
 
-_共 1249 个案例 · 789 个含完整提示词 · 16 个来源 · 更新于 2026-12-31_
+_共 1266 个案例 · 796 个含完整提示词 · 16 个来源 · 更新于 2027-01-02_
 
 ## Nano Banana 3 有哪些新能力
 
@@ -39,20 +39,20 @@ _共 1249 个案例 · 789 个含完整提示词 · 16 个来源 · 更新于 20
 
 | 分类 | 案例数 |
 |---|---|
-| [🧩 图层拆分](categories/layers.zh.md) | 118 |
-| [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 65 |
-| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 140 |
-| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 148 |
-| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 95 |
+| [🧩 图层拆分](categories/layers.zh.md) | 119 |
+| [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) | 66 |
+| [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) | 143 |
+| [🎯 精准编辑与蒙版](categories/editing.zh.md) | 149 |
+| [🧑‍🎨 角色与多图一致性](categories/character.zh.md) | 99 |
 | [🖼️ 海报与版式](categories/posters.zh.md) | 52 |
 | [🛍️ 产品与电商](categories/product.zh.md) | 42 |
-| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 75 |
-| [📷 摄影与人像](categories/photography.zh.md) | 271 |
-| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 69 |
-| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 43 |
+| [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) | 76 |
+| [📷 摄影与人像](categories/photography.zh.md) | 272 |
+| [🧊 3D、等距与插画](categories/illustration-3d.zh.md) | 72 |
+| [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) | 44 |
 | [💬 漫画与分镜](categories/comics.zh.md) | 45 |
 | [🔭 8K 与超分](categories/upscale-8k.zh.md) | 9 |
-| [✨ 更多案例](categories/other.zh.md) | 77 |
+| [✨ 更多案例](categories/other.zh.md) | 78 |
 
 ## 精选案例
 
@@ -810,6 +810,31 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 </details>
 
 作者 [Goodmanprotocol](https://x.com/Goodmanprotocol) · 来源 [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts#city-name-landmark-typographic-poster) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Emerald glass portal
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8485e86617c5.jpg" alt="Emerald glass portal" width="420">
+
+`HEX 锁色` `SVG` `文字渲染` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+[Nano Banana 3 | PORTAL-HERO-PANORAMA | 16:9 | 2K]
+Brand & Visual World: Vicky Mosafan styled in "Emerald Studio Zine" (editorial-hybrid mood).
+Subject: tall glowing emerald glass portal aperture standing in a dark wet studio floor, volumetric god rays, drifting dust particles, shallow depth of field, reflections on wet floor, cinematic emerald grade.
+Purpose on Page: Full-screen preloader visual before the hero: a glowing emerald portal aperture in a dark studio with volumetric light and drifting particles..
+Material & Surface Language: Matte studio cyclorama emerald, brushed anodized silver aluminum, heavy uncoated white ticket cardstock, clear vinyl lanyard sleeve..
+Lighting & Optics: Editorial fashion-studio green cyclorama lighting with crisp rim light on leather/metal surfaces and clean specular glass sheen across the laptop bezel.
+Color Harmony Tokens: Primary surface #0b2f20, primary accent #cfeee0, secondary accent #0d0f0e, rim highlight rgba(255, 255, 255, 0.28).
+Output Requirement: Full-bleed 16:9 golden-hour architectural or destination panorama composed cleanly around a central horizon focal point so it looks magnetic both framed inside a 26%-inset arched keyhole aperture and expanded to 100% full-viewport cinema. Zero text, zero UI overlays. Additional direction: Photorealistic cinematic product photography, PBR materials, subsurface glass, brushed anodized aluminum, soft area-light shadows, wet floor reflections, volumetric god rays, drifting dust and fine rain particles, shallow depth of field, ACES filmic colour grade, emerald #07110F/#0b2f20 studio palette with lime #c8f169 and sky #7dd3fc accents, no text, no logos..
+Strict Negative Constraints: no generic purple-blue AI slop gradients; no visible grid lines, borders, labels, text captions, or dividers on cutout sheets; no stock vector clip-art look, watermarks, UI chrome, or cropped edges; no muddy low-contrast shadows when transparent cutout is requested.
+```
+
+</details>
+
+作者 [@vickyymosafan](https://github.com/vickyymosafan) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2513.md) (CC-BY-4.0) · [原帖](https://github.com/vickyymosafan/iamvicky-portfolio) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Poster design · Photo × Illustration
 
@@ -2549,24 +2574,116 @@ Important: The uploaded image is the sole facial identity reference. Keep the sa
 
 作者 [@iamsoulAI](https://x.com/iamsoulAI) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1886.md) (CC-BY-4.0) · [原帖](https://x.com/iamsoulAI/status/2134669365270532396) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### KYOTO poster decomposed into 4 registered layers
+## 最新收录
 
-<img src="images/523246d047.webp" alt="KYOTO poster decomposed into 4 registered layers" width="420">
+### A father in two scenes
 
-`图层` `文字渲染` `透明` · 🖼️ 需参考图
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1844abc38e21.jpg" alt="A father in two scenes" width="420">
 
 <details open>
 <summary><b>📋 提示词</b></summary>
 
 ```text
-Decompose this image into 4 separate full-canvas registered layers, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted background with all foreground subjects and text removed, (2) the vermilion torii gate isolated at its exact original position and size on a transparent background, (3) the calico cat and stone lantern isolated at their exact original position and size on a transparent background, and (4) the 'KYOTO' title lettering isolated at its exact original position and size on a transparent background.
+Outside grand heritage palace entrance in twilight rain mist, Narayan in white cotton kurta outside velvet rope holding red gift box; bridal Ananya glancing back nervously from lit doorway.
 ```
 
 </details>
 
-作者 [Google (Gemini API docs — Nano Banana image generation)](https://ai.google.dev/gemini-api/docs/image-generation#decompose-poster-layers) · 来源 [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-35) (CC-BY-4.0) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+作者 [@businesswalaravindraprajapat-del](https://github.com/businesswalaravindraprajapat-del) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2504.md) (CC-BY-4.0) · [原帖](https://github.com/businesswalaravindraprajapat-del/ek-baap-ki-khamoshi-episodes) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-## 最新收录
+### A chest that opens
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif" alt="A chest that opens" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Product reference photo of one single closed medieval treasure chest, made to be used as a 3D modelling reference.
+
+Design: a rectangular body of aged oak planks with clear horizontal plank seams and wood grain; a barrel-shaped half-cylinder lid built from the same planks; a thin parting gap between lid and body. Two wide dark wrought-iron straps run vertically from the bottom of the front face up and over the curved lid. Flat iron L-shaped brackets protect the corners. Evenly spaced round dome rivets line every strap and bracket. A square aged-brass lock plate with a keyhole and a hasp sits in the front centre across the parting gap. One round iron ring handle hangs on the visible side face. Four short square block feet.
+
+Camera: three-quarter view showing the front face and the right side face, camera slightly above the chest looking down about 20 degrees, long focal length with minimal perspective distortion. The whole chest is inside the frame, centred, filling about 75 percent of the image.
+
+Lighting: soft even studio lighting, readable materials, no cast shadow, no ground plane, no other objects, no text.
+```
+
+</details>
+
+作者 [@Legerdo](https://github.com/Legerdo) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2491.md) (CC-BY-4.0) · [原帖](https://github.com/Legerdo/chest-demo) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Pixel engineer walk
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d38226b0af24.gif" alt="Pixel engineer walk" width="420">
+
+`HEX 锁色` `多图参考` `透明`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Create a high-resolution video game character rig concept sheet for a top-down 3/4 HD-2D RPG, in a hand-painted digital concept style (NOT pixel art yet). Subject: a lean, wiry late-teen repair apprentice and failed new-law student. He wears a short weathered slate-blue hooded work coat with stitched patches, brass welder goggles pushed up on his forehead, a vivid ember-orange scarf with two short trailing tails, a dark leather tool belt with brass buckle, a few pouches and a small glass vial, blue-grey trousers, scuffed brown leather boots. He carries a compact copper-jawed ratchet wrench in his right hand with a tiny warm ember glow. Expression: tired but determined. Body proportions about 5.5 heads tall. IMPORTANT RIG POSE: stand in a relaxed symmetric A-pose with arms held slightly away from the torso (about 25 degrees) and feet shoulder-width apart, so every joint and limb silhouette is clearly readable for 2D cutout rigging. Show the exact same character in four full-body views in a horizontal row, equal scale, feet on a common baseline: front view, back view, left profile, right profile. Consistent costume, prop and handedness in every view. Cool blue twilight rim light from upper-left, warm amber bounce from lower-right. Clean dark outlines, clear material separation, rich readable silhouette. Plain flat dark charcoal background (#22262b), no scenery, no labels, no text, no watermark, no extra characters. Crisp high detail.
+```
+
+</details>
+
+作者 [@lagudomeze](https://github.com/lagudomeze) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2493.md) (CC-BY-4.0) · [原帖](https://github.com/lagudomeze/ember-echo-assets) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Two camera guides, one flight
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16bd77cd17d1.gif" alt="Two camera guides, one flight" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Image 1 is a 3D layout of the shot. Keep its camera, lens, perspective and composition exactly.
+
+Turn the layout into a realistic film frame: late afternoon sun from the left, light haze,
+glass and brick buildings with real roofs, and a real park and river.
+
+Keep each building at its position, with its size and its outline.
+The yellow helicopter is an AW139, 16.65 m long, 107 m from the camera. Its center is 65 % from
+the left and 50 % from the top, and it fills 14 % of the width. It flies to the right, away from us.
+
+Replace the simple shapes with real materials. Do not add a second aircraft, text or a border.
+```
+
+</details>
+
+作者 [@sbailliez](https://github.com/sbailliez) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2512.md) (CC-BY-4.0) · [原帖](https://github.com/sbailliez/geoprevis) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### Six takes on dusk
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01315af1c73.jpg" alt="Six takes on dusk" width="420">
+
+`多图参考` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate an image of: consistent warm film grade, lifted blacks, soft highlights, a Taiwanese couple in their 30s, a man with short black hair in a beige knit sweater and a woman with shoulder-length hair in a rust corduroy jacket, sharing noodles at a street stall, soft dusk light. No text, no captions, no watermark, no logos.
+```
+
+</details>
+
+作者 [@hansai-art](https://github.com/hansai-art) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2498.md) (CC-BY-4.0) · [原帖](https://github.com/hansai-art/ai-image-model-comparison) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
+### 15 edits to one label
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74f43ae6442c.jpg" alt="15 edits to one label" width="420">
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Rephotograph the same bottle in a splash of icy water over crushed ice. Keep it centered, upright, front facing and the same size. Preserve the entire bottle, cap, glass, paper label and every printed character exactly. Keep the label clear and unobstructed. Luxury commercial photography.
+```
+
+</details>
+
+作者 [@justianbuilds](https://github.com/justianbuilds) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2497.md) (CC-BY-4.0) · [原帖](https://github.com/justianbuilds/image-drift-arena) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
 ### Four factory views
 
@@ -2652,426 +2769,22 @@ Flat 2D front-facing orthographic UI design specification board on a clean light
 
 作者 [@XDFAAA](https://github.com/XDFAAA) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2482.md) (CC-BY-4.0) · [原帖](https://github.com/XDFAAA/app-ui-prompt-templates) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
-### Noir character poses
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3b654ea28fe.jpg" alt="Noir character poses" width="420">
-
-`HEX 锁色`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white shirt collar under heavy knee-length black wool winter overcoat with upturned collar and stark white rim highlight, hands near coat pockets, dark trousers, scuffed winter boots, three-quarter side view). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text.
-```
-
-</details>
-
-作者 [@hvndal](https://github.com/hvndal) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2476.md) (CC-BY-4.0) · [原帖](https://github.com/hvndal/ballast-noir) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Four-frame sprint
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9220d8b8e86c.gif" alt="Four-frame sprint" width="420">
-
-`HEX 锁色`
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Create ONE wide landscape sprite sheet (16:9 aspect ratio) containing exactly 8 poses of ONE high-speed forward-leaning sprint dash (torso pitched sharply forward, BOTH arms stretched straight back behind the body) of the SAME elf character from the attached reference image, arranged in a clean invisible grid of 2 rows x 4 columns, read left to right, top row first.
-
-Reference role: The attached image (`master.png`) is the approved master still of this exact character. Reproduce the exact same compact elf adventurer about four and a half heads tall with very long uncovered pointed ears swept backward, warm golden-blonde hair in a tidy half-up tail, fair warm skin, bright amber-hazel eyes, wearing a rich forest-green adventurer robe with the hood down behind the shoulders, moss-green trim, dark-brown leather belt with a small antique-brass buckle, brown leather wrist cuffs, mid-calf split hem, dark charcoal-brown leggings, and sturdy laced chestnut-brown knee-high boots with folded cuffs and dark umber soles, unarmed. Match the attached image's exact HD 2D hand-painted cel-shaded sprite style, crisp sharp dark outlines, colours, and proportions in every single pose.
-
-FORWARD-LEANING ARMS-BACK SPRINT POSE (critical across ALL 8 frames):
-- Torso pitched sharply forward at a low, fast ~40-degree leaning dash angle facing RIGHT, chin tucked forward, sharp focused eyes locked straight RIGHT.
-- BOTH arms swept STRAIGHT BACK behind the torso (elbows straight, wrists relaxed, open fingers trailing behind toward the LEFT edge; NEAR arm normal bright forest-green sleeve in front, FAR arm clearly darker olive-green sleeve slightly offset behind/higher so both arms stay clearly visible). Never bend arms forward across the chest!
-- Long pointed ears, golden-blonde hair tail, and the split tail of the forest-green robe trail straight backward almost horizontally to the LEFT from running momentum.
-
-No weapons, no effects, no motion blur, no speed lines, no dust, no wind streaks, no text, no numbers, no labels, no watermark, no signature, no UI, no grid lines, no cell borders, no separator lines, no boxes, no ground line, no ground shadow, no pink, no purple, no magenta on the character.
-
-CRITICAL NEAR/FAR LEG ALTERNATION (do NOT repeat top row in bottom row!):
-- NEAR leg (viewer's side, drawn IN FRONT of the robe hem) = NORMAL BRIGHT warm chestnut-brown boot.
-- FAR leg (away side, drawn BEHIND the body/robe) = CLEARLY ONE SHADE DARKER espresso-brown boot.
-
-Top row (poses 0-3, NEAR bright leg drives forward FIRST):
-0 (row 1, col 1) - Contact (NEAR bright forward): NEAR bright leg lunges far forward to the RIGHT with heel landing low; FAR dark leg trails far straight back behind to the LEFT with toe off the ground; both arms straight back.
-1 (row 1, col 2) - Down / Drive (NEAR bright planted): NEAR bright leg planted bent directly under the leaning torso bearing full weight; FAR dark leg bent tightly folded high behind; body slightly lower; both arms straight back.
-2 (row 1, col 3) - Passing / Push-off (NEAR pushing back): NEAR bright leg pushes straight backward off the toe; FAR dark knee drives forward past the NEAR leg underneath the robe hem; both arms straight back.
-3 (row 1, col 4) - Flight (airborne, FAR dark reaching): BOTH boots lifted completely off the ground; body at its highest point; FAR dark leg reaches far forward to the RIGHT; NEAR bright leg trails high straight back behind; both arms straight back.
-
-Bottom row (poses 4-7, FAR dark leg drives forward FIRST — exact OPPOSITE half-cycle of top row!):
-4 (row 2, col 1) - Contact (FAR dark forward): FAR dark leg lunges far forward to the RIGHT with heel landing low; NEAR bright leg trails far straight back behind to the LEFT with toe off the ground; both arms straight back.
-5 (row 2, col 2) - Down / Drive (FAR dark planted): FAR dark leg planted bent directly under the leaning torso bearing full weight; NEAR bright leg bent tightly folded high behind; body slightly lower; both arms straight back.
-6 (row 2, col 3) - Passing / Push-off (FAR pushing back): FAR dark leg pushes straight backward off the toe; NEAR bright knee drives forward past the FAR leg underneath the robe hem; both arms straight back.
-7 (row 2, col 4) - Flight (airborne, NEAR bright reaching): BOTH boots lifted completely off the ground; body at its highest point; NEAR bright leg reaches far forward to the RIGHT; FAR dark leg trails high straight back behind; both arms straight back.
-
-Cell containment: 8 equal invisible cells (2 rows x 4 columns). Place ONE complete character centred inside each invisible cell at identical anatomical scale and head size, keeping natural vertical run bob (contact/down lower, flight higher). Leave generous empty solid magenta margin (at least 12–15%) on EVERY side of EVERY invisible cell so no fingertips, robe tails, hair, ears, or boots ever touch or cross a cell boundary or canvas edge. Solid fully opaque pixels inside the character.
-
-Background: pure flat solid magenta #FF00FF everywhere outside the 8 poses, no gradients, no checkerboard, no shadows.
-```
-
-</details>
-
-作者 [@Kurosagiiii](https://github.com/Kurosagiiii) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2470.md) (CC-BY-4.0) · [原帖](https://github.com/Kurosagiiii/emerald-canopy) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Midair pose test
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3086dfc362a8.jpg" alt="Midair pose test" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-① 表情・顔の詳細プロンプト
-
-- 表情の基本
-
-不意に身体が浮き上がった瞬間のような、驚きと戸惑いが混ざった表情。
-驚いているものの、極端に大きく口を開けたり、顔全体を緊張させたりしない。
-驚きの中に一瞬の判断や状況を確認しようとするような、自然な反応を表現する。
-顔の筋肉は完全には緊張させず、瞬間的に反応した自然な表情にする。
-
-- 目・視線
-
-両目を通常よりやや大きく開く。
-上まぶたを少し持ち上げ、驚きを感じさせる目元にする。
-下まぶたにはわずかな緊張を持たせるが、目を見開きすぎない。
-黒目はやや上方向に向け、顔の向きに対して斜め上を見つめる。
-視線はカメラではなく、上方にあるものを確認するように向ける。
-左右の目の視線を自然に揃え、焦点がぼやけないようにする。
-目元にわずかな警戒感と困惑を感じさせる。
-
-- 眉
-
-両眉を自然に少し持ち上げる。
-眉頭から眉山にかけて、驚きに反応した軽い上昇をつける。
-眉間に強いシワを作らない。
-眉を極端に吊り上げず、自然な驚きの範囲に抑える。
-
-- 口・唇
-
-唇を軽く開き、わずかに口元が緩んだ状態。
-上下の唇の間に小さな隙間を作る。
-口角は左右ともに強く上げ下げせず、自然な形を維持する。
-驚いて息を吸い込んだ瞬間のような、わずかに開いた口元。
-歯を大きく見せない。
-顎の力を抜き、口元に過剰な緊張を持たせない。
-
-- 顔の向き・首
-
-顔を斜め上方向へ向ける。
-顎を少し上げ、首を軽く後方へ反らす。
-顔の正面をカメラに完全には向けず、斜め向きの三分の四角度にする。
-首筋を自然に伸ばし、頭部が胴体の動きに対して少し遅れて傾いたように表現する。
-
-② 全身のポーズ詳細プロンプト
-
-- ポーズ全体
-
-身体全体が空中に浮いているような、横向きの浮遊ポーズ。
-床に接地していない、身体が宙に浮いた瞬間を再現する。
-頭部を画面右上、脚を画面左下に配置する。
-頭から腰、脚先へ向かう身体の軸を、画面に対して右上から左下へ斜めに走らせる。
-胴体をやや後方へ反らし、背中側に弧を描くような形を作る。
-身体を完全に一直線にせず、腰・膝・肘にそれぞれ曲線的な変化を持たせる。
-全身に適度な脱力感を残しつつ、空中でバランスを取ろうとする動きを表現する。
-
-- 頭部・上半身
-
-頭部は画面右上側に配置する。
-頭をやや後方へ傾け、顔を斜め上へ向ける。
-首は胴体から自然に伸ばし、肩との接続を滑らかにする。
-胸部は斜め上方向を向き、上半身全体を後方へ軽く反らす。
-背中から腰にかけて緩やかな弧を作る。
-両肩は左右で高さを変え、左右対称にならない自然な動きをつける。
-
-- 画面左側の腕（上方へ伸ばした腕）
-
-肩から腕を頭上方向へ大きく持ち上げる。
-上腕は斜め上方向へ伸ばし、肘を大きく曲げる。
-肘の角度はおよそ90〜110度程度。
-前腕はほぼ垂直に近い角度で上方へ伸ばす。
-手首はわずかに内側へ曲げる。
-手のひらは斜め内側を向ける。
-指は自然に軽く曲げ、親指と人差し指を含めて指先に小さな丸みを持たせる。
-握り拳にはせず、空中で何かに触れようとするような柔らかい手指の形にする。
-指同士を完全に密着させず、自然な隙間を作る。
-
-- 画面右側の腕（腰付近の腕）
-
-肩から腕を身体の右下方向へ伸ばす。
-肘を軽く曲げ、腕を胴体から少し離す。
-上腕は斜め下方向へ向ける。
-前腕は身体の外側へ向かうように配置する。
-手首は自然な角度に保ち、過度に反らさない。
-手は軽く握った状態にし、指を緩やかに内側へ曲げる。
-親指は人差し指側に添え、力を入れすぎない小さな握り方にする。
-腕全体に空中で姿勢を保とうとするような軽い動きを感じさせる。
-
-- 腰・骨盤
-
-骨盤を画面中央よりやや右側に配置する。
-上半身に対して骨盤を少し後方へ傾ける。
-腰を軽く反らし、上半身と下半身の間に緩やかなS字のラインを作る。
-腰を完全に固定せず、脚の動きに伴って骨盤も自然に傾いている状態にする。
-
-- 画面中央の脚（手前側の脚）
-
-太ももを身体の前方へ大きく持ち上げる。
-股関節から脚を前方へ引き上げ、膝を深く曲げる。
-太ももは画面中央方向へ水平に近い角度で伸ばす。
-膝は身体に近づけるように曲げる。
-膝関節の屈曲角度はおよそ65〜85度程度。
-下腿は斜め下方向へ伸ばし、足先を画面左下へ向ける。
-太ももと下腿の間に明確な折れ曲がりを作る。
-
-- 画面左側の脚（奥側の脚）
-
-もう一方の脚も膝を曲げ、手前側の脚とは異なる角度に配置する。
-太ももを斜め上方向へ引き上げる。
-膝を曲げた状態で、下腿を画面左下へ向ける。
-手前側の脚と完全に重ねず、奥行きが分かるように少し前後にずらす。
-両脚の膝の高さと足先の位置に差をつける。
-股関節と膝関節の角度に変化をつけ、空中で脚を折りたたんだような自然な姿勢にする。
-
-- 脚全体のバランス
-
-左右の脚を同じ形・角度にしない。
-両膝をそれぞれ異なる方向へ向け、非対称な動きを作る。
-太ももから膝、下腿、足先までのラインを自然につなげる。
-足先は左右で少し異なる方向へ向ける。
-膝・股関節・足首の関節に不自然なねじれを作らない。
-
-③ カメラアングル・写真構成プロンプト
-
-- 撮影方向
-
-人物の正面斜め方向から撮影する。
-人物の身体を斜め横方向から捉える三分の四アングル。
-頭部から脚先までの立体感と、空中に浮いている身体の奥行きを同時に見せる。
-真正面や真横からの平面的な撮影にはしない。
-
-- カメラの高さ・角度
-
-カメラは人物の胴体付近の高さに設定する。
-人物をやや斜め下側から見上げるような視点を意識する。
-上半身と脚の前後関係が分かる角度にする。
-広角レンズによる極端な遠近感は避ける。
-顔や手足の大きさが不自然に誇張されないようにする。
-
-- 画面構成
-
-横長のランドスケープ構図。
-人物全体を画面内に大きく配置する。
-頭部を右上、足先を左下に配置する斜め構図。
-人物の身体の長軸を画面の対角線に沿わせる。
-画面左側には適度な余白を確保する。
-人物の周囲に窮屈さを感じさせない余白を設ける。
-腕と脚の動きが重なって見えないように、各パーツの輪郭を明確にする。
-頭部・胴体・両腕・両脚の位置関係が一目で分かる構成にする。
-
-④ カメラ設定プロンプト
-
-※実際の撮影データではなく、画像の遠近感・解像感を再現するための推奨設定。
-
-- カメラ
-
-高解像度フルサイズデジタルカメラ。
-高精細な人物撮影向けのカメラ設定。
-自然な肌の質感と身体の輪郭を忠実に記録する。
-階調を滑らかに再現し、明暗のディテールを維持する。
-
-- レンズ
-
-焦点距離：70〜85mm。
-標準から中望遠域の単焦点レンズ。
-顔や手足の遠近感を自然に保つ。
-広角レンズ特有の身体の歪みを抑える。
-過剰な圧縮効果を避け、身体の立体感を自然に表現する。
-
-- 露出設定
-
-絞り：F5.6〜F8。
-シャッタースピード：1/500〜1/1000秒。
-ISO感度：ISO100〜200。
-十分な被写界深度を確保し、顔・胴体・手足を鮮明に描写する。
-動きのあるポーズでも輪郭がぶれない高速シャッター設定。
-白飛びや黒つぶれを抑えた適正露出。
-
-- フォーカス
-
-顔の目元を基準にした高精度オートフォーカス。
-顔と身体全体に十分な解像感を持たせる。
-手指や膝、足先の細部まで鮮明に描写する。
-不自然な背景ぼけを避け、人物全体の形状を明確にする。
-
-⑤ 光源設定プロンプト
-
-- メインライト
-
-人物の正面斜め上方向から大型ソフトボックスで照射する。
-光源は広く柔らかい拡散光。
-顔・肩・腕・太ももに自然で滑らかな明るさを与える。
-顔の目元や鼻筋に強すぎない立体的な陰影を作る。
-肌の質感を残しながら、明るく均一な描写にする。
-
-- フィルライト
-
-カメラ側の反対方向から弱めの補助光を入れる。
-顔の影や腕の暗部を自然に持ち上げる。
-メインライトより光量を弱く設定する。
-陰影を完全に消さず、身体の立体感を維持する。
-
-- 補助・輪郭光
-
-人物の後方斜め側から弱い補助光を当てる。
-髪や肩、腕の輪郭が周囲から自然に分離するようにする。
-強い逆光や目立つ光の縁取りは避ける。
-髪の細部や身体の輪郭を柔らかく描写する。
-
-- 光の質・色温度
-
-色温度：5500〜5600K程度。
-ニュートラルな昼光色。
-黄色や青色に偏らない自然なホワイトバランス。
-光のコントラストは低〜中程度。
-肌の色を自然に保ち、過度な光沢やテカリを抑える。
-顔・身体・手足に不自然な影が発生しないよう、光を均等に回す。
-
-⑥ 再現精度を高める統合プロンプト
-
-空中に浮いた瞬間を捉えた、横向きのダイナミックな人物ポーズ。
-頭部は画面右上、脚は画面左下に配置し、身体全体を右上から左下へ斜めに傾ける。
-上半身は軽く後方へ反らし、腰を自然に反らせて緩やかなS字ラインを形成する。
-片腕を頭上へ大きく持ち上げ、肘を曲げ、手首を軽く内側へ傾ける。指先は自然に丸め、力の抜けた形にする。
-反対側の腕は身体の下側へ向け、肘を軽く曲げ、手を柔らかく握る。
-両脚は股関節と膝を曲げて空中に折りたたみ、左右で異なる角度と高さに配置する。
-手前側の太ももを大きく持ち上げ、膝を深く曲げる。奥側の脚は少し低い位置にずらし、下腿を斜め下方向へ伸ばす。
-顔は斜め上方向へ向け、視線を上方に配置する。
-目を少し大きく開き、眉を自然に持ち上げ、唇を小さく開いた驚きと戸惑いの混ざる表情。
-口元と頬の筋肉に過剰な緊張を与えず、予想外の出来事に反応した一瞬の自然な表情を再現する。
-顔の目線、眉の角度、上下のまぶたの開き具合、唇の隙間を正確に描写する。
-人物の身体全体を斜め前方から撮影し、手前と奥の脚・腕の位置関係が明確になるようにする。
-70〜85mm相当の自然な遠近感、F5.6〜F8、1/500〜1/1000秒、ISO100〜200。
-大型ソフトボックスを主光源とした柔らかなスタジオライティング、弱いフィルライトによる自然な陰影、5500〜5600Kのニュートラルな色温度。
-顔の表情、手指の形、肘の角度、膝の屈曲、身体の反り、重心の傾きが明確に再現された高精細な人物写真。
-```
-
-</details>
-
-作者 [@ikemen872](https://x.com/ikemen872) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2458.md) (CC-BY-4.0) · [原帖](https://x.com/ikemen872/status/2137915328592302202) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Snow globe portrait
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg" alt="Snow globe portrait" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-Image 1 is a close-up of a finished picture, image 2 is the original photo of the same person. Redraw only the face and neck in image 1 so that they match image 2: the same features, eye color and skin texture, {expression}. Copy these details with the same shape and in the same places: {on_head}; skin marks: {skin_marks}. Both eyes look in the same direction. A hand or an object in front of the face in image 2 does not belong to the person.
-
-Keep the size, position and angle of the head, the outline of the hair, the clothes, the light and the background of image 1 identical. Change nothing else.
-```
-
-</details>
-
-作者 [@aitela3d](https://github.com/aitela3d) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2451.md) (CC-BY-4.0) · [原帖](https://github.com/aitela3d/preset-engine) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Corduroy countryside
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd53bd07ada9.jpg" alt="Corduroy countryside" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-CORDUROY COUNTRY
-
-STYLE
-A 2.5D illustration in soft sculpted relief, vertical 4:5.
-The whole picture is built from one texture: soft, raised corduroy ridges.
-Big, simple, calm shapes, with very few details.
-
-THE RIDGES
-Dry, matt and velvety, like brushed corduroy. They never shine.
-Long, continuous, parallel lines, evenly spaced and all the same width.
-They flow around every form like contour lines or a fingerprint.
-Between them are soft, narrow, darker grooves.
-
-SUBJECT
-[ONE OR TWO PEOPLE], close, life-size, seen from the waist up.
-They are [ONE SIMPLE, TENDER ACTION].
-Each head is one smooth, simple shape, like [A PEBBLE or AN ALMOND], with a long soft nose.
-Sleepy or closed eyes and a tiny smile.
-Fine ridges form rings around the eyes, run around the nose and sweep across the cheeks.
-
-THE STORY DETAIL
-[ONE SMALL THING PEOPLE NOTICE SECOND].
-
-SETTING
-[ONE PLACE], made of two or three big, simple shapes.
-The ridges of the background ripple outwards from the people in slow, wide curves.
-
-CAMERA
-At their eye level, close to them, cut off by the edges of the frame.
-
-COLOUR
-Deep, rich and matt.
-Background: [ONE DARK COLOUR].
-Clothes: [ONE OR TWO BRIGHT COLOURS].
-Small accent: [ONE COLOUR, USED ONLY ONCE].
-Rich, deep skin tones with darker grooves.
-
-LIGHT
-Soft, low light from the left.
-Each ridge has one gently lit side and one soft, deep shadow side.
-The people are the brightest part. The background stays dark and quiet.
-
-AVOID
-No oil paint, no brush strokes, no wax, no clay, no wood, no plastic.
-No gloss, no shiny highlights, no smooth surfaces.
-No wrinkles, no big cartoon eyes, no realistic portrait.
-No miniature, no puppet, no doll, no photo of real clothing.
-No text, no logos.
-```
-
-</details>
-
-作者 [@jey_jey_Japa](https://x.com/jey_jey_Japa) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2466.md) (CC-BY-4.0) · [原帖](https://x.com/jey_jey_Japa/status/2137537904863842542) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
-### Lift mirror selfie
-
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb1b1c67ab1.jpg" alt="Lift mirror selfie" width="420">
-
-<details open>
-<summary><b>📋 提示词</b></summary>
-
-```text
-An athletic young man stands centered and facing straight on with level shoulders inside a modern elevator, wearing a dark navy baseball cap, black sunglasses, a fitted off-white long-sleeve henley, dark blue jeans, and a silver curb chain bracelet. Dark brown wavy hair with natural uneven texture, slight flyaways, and a matte finish peeks out beneath the cap around his ears and nape, while his closed, relaxed mouth conveys a confident, posed expression. His right hand is raised naturally to shoulder height holding a black smartphone with a burnt orange camera module, his index finger extended along the edge, middle and ring fingers gripping the back, and pinky supporting the bottom, while his left arm bends back at the elbow. He is framed within a shallow, pristine elevator cabin lined with cool medium-dark brushed stainless steel paneling showing vertical seams and a satin finish, flanked by tubular steel handrails, a partially visible button panel on the far-left edge, a dark speckled gray granite tile floor with a dark navy matte fabric bag in the bottom-left corner, and a recessed rectangular white light diffuser overhead. Soft, moderately directional artificial light from the ceiling panel casts short, gradual gray shadows under his cap brim, chin, and arms while leaving vertical specular highlights across the metallic walls and his shoulders, balanced by gentle ambient bounce light. The cool, desaturated monochromatic palette of metallic gray, off-white, and dark navy—punctuated by warm skin tones and burnt orange—creates a raw, casual urban atmosphere. Captured as a realistic digital smartphone mirror selfie with a 24–26mm equivalent lens at f/1.8, ISO 200, and 1/60s, the tack-sharp image features a deep depth of field, smooth texture, low digital noise, and minimal post-processing with a slightly cool white balance, framed in a 3:4 vertical portrait aspect ratio.
-```
-
-</details>
-
-作者 [@pictsbyai](https://x.com/pictsbyai) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2445.md) (CC-BY-4.0) · [原帖](https://x.com/pictsbyai/status/2137463061413876149) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
-
 ## 分类导航
 
-- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 118 个案例 →
-- [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 65 个案例 →
-- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 140 个案例 →
-- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 148 个案例 →
-- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 95 个案例 →
+- [🧩 图层拆分](categories/layers.zh.md) - 查看本分类全部 119 个案例 →
+- [🫧 透明 PNG 与贴纸](categories/transparent.zh.md) - 查看本分类全部 66 个案例 →
+- [🔤 可编辑 SVG、字体与 HEX 配色](categories/svg-typography.zh.md) - 查看本分类全部 143 个案例 →
+- [🎯 精准编辑与蒙版](categories/editing.zh.md) - 查看本分类全部 149 个案例 →
+- [🧑‍🎨 角色与多图一致性](categories/character.zh.md) - 查看本分类全部 99 个案例 →
 - [🖼️ 海报与版式](categories/posters.zh.md) - 查看本分类全部 52 个案例 →
 - [🛍️ 产品与电商](categories/product.zh.md) - 查看本分类全部 42 个案例 →
-- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 75 个案例 →
-- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 271 个案例 →
-- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 69 个案例 →
-- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 43 个案例 →
+- [📊 信息图、UI 与图解](categories/infographics-ui.zh.md) - 查看本分类全部 76 个案例 →
+- [📷 摄影与人像](categories/photography.zh.md) - 查看本分类全部 272 个案例 →
+- [🧊 3D、等距与插画](categories/illustration-3d.zh.md) - 查看本分类全部 72 个案例 →
+- [🎮 游戏素材与 Live2D](categories/game-assets.zh.md) - 查看本分类全部 44 个案例 →
 - [💬 漫画与分镜](categories/comics.zh.md) - 查看本分类全部 45 个案例 →
 - [🔭 8K 与超分](categories/upscale-8k.zh.md) - 查看本分类全部 9 个案例 →
-- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 77 个案例 →
+- [✨ 更多案例](categories/other.zh.md) - 查看本分类全部 78 个案例 →
 
 ## 来源与致谢
 
@@ -3081,11 +2794,11 @@ An athletic young man stands centered and facing straight on with level shoulder
 | [liamghenry/awesome-nano-banana-3-prompts](https://github.com/liamghenry/awesome-nano-banana-3-prompts) | MIT | 全文 | 24 / 0 |
 | [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts) | MIT | 全文 | 75 / 0 |
 | [nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | CC-BY-4.0 | 全文 | 113 / 0 |
-| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 486 / 0 |
+| [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library) | CC-BY-4.0 | 全文 | 493 / 0 |
 | [RaphaelAI-OpenLab/awesome-nano-banana-3-prompts](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts) | MIT (own templates only) | 全文 + 仅链接 | 8 / 92 |
 | [plykitai/awesome-nano-banana-3-prompts](https://github.com/plykitai/awesome-nano-banana-3-prompts) | MIT (own blueprints only) | 全文 + 仅链接 | 10 / 4 |
 | [borealbit/awesome-nano-banana-3-prompts](https://github.com/borealbit/awesome-nano-banana-3-prompts) | none (repo) / CC-BY-4.0 + Apache-2.0 (Google docs) | 全文 + 仅链接 | 63 / 8 |
-| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 127 |
+| [ailingqu/awesome-nano-banana-3-prompts](https://github.com/ailingqu/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 / 137 |
 | [GPTProto/awesome-nano-banana-3-prompts](https://github.com/GPTProto/awesome-nano-banana-3-prompts) | MIT (curation only) | 仅链接 | 0 / 33 |
 | [BeatAPI/awesome-nano-banana-3-prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) | MIT tooling + CC BY 4.0 captions; third-party prompts retain rights | 仅链接 | 0 / 133 |
 | [freebeatfit/awesome-nano-banana-3-prompts](https://github.com/freebeatfit/awesome-nano-banana-3-prompts) | MIT (code only) | 仅链接 | 0 |

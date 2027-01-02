@@ -1237,6 +1237,21 @@ Phone lock screen wallpaper: a soft abstract gradient of flowing aurora-like col
 
 By xianzhi2023 · Source [xianzhi2023/nano-banana-3-prompts](https://github.com/xianzhi2023/nano-banana-3-prompts/blob/main/prompts-full.json#aurora-gradient-phone-wallpaper) (MIT) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### A father in two scenes
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1844abc38e21.jpg" alt="A father in two scenes" width="420">
+
+<details open>
+<summary><b>📋 Prompt</b></summary>
+
+```text
+Outside grand heritage palace entrance in twilight rain mist, Narayan in white cotton kurta outside velvet rope holding red gift box; bridal Ananya glancing back nervously from lit doorway.
+```
+
+</details>
+
+By [@businesswalaravindraprajapat-del](https://github.com/businesswalaravindraprajapat-del) · Source [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2504.md) (CC-BY-4.0) · [Original post](https://github.com/businesswalaravindraprajapat-del/ek-baap-ki-khamoshi-episodes) · 👉 **[Try it on Nor Canvas](https://norcanvas.com/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### Mist over a cedar bath
 
 <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg" alt="Mist over a cedar bath" width="420">

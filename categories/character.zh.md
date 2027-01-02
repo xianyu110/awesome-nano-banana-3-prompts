@@ -838,6 +838,23 @@ Language: Chinese and English labels.
 
 作者 [@nullbytestack](https://x.com/nullbytestack) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-1876.md) (CC-BY-4.0) · [原帖](https://x.com/nullbytestack/status/2135037255689379929) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
 
+### Six takes on dusk
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01315af1c73.jpg" alt="Six takes on dusk" width="420">
+
+`多图参考` `文字渲染`
+
+<details open>
+<summary><b>📋 提示词</b></summary>
+
+```text
+Generate an image of: consistent warm film grade, lifted blacks, soft highlights, a Taiwanese couple in their 30s, a man with short black hair in a beige knit sweater and a woman with shoulder-length hair in a rust corduroy jacket, sharing noodles at a street stall, soft dusk light. No text, no captions, no watermark, no logos.
+```
+
+</details>
+
+作者 [@hansai-art](https://github.com/hansai-art) · 来源 [EvoLinkAI/Awesome-Nano-Banana-3-prompt-library](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/main/nano-banana-3/usecases/nb3-2498.md) (CC-BY-4.0) · [原帖](https://github.com/hansai-art/ai-image-model-comparison) · 👉 **[在 Nor Canvas 里试试](https://norcanvas.com/zh/image?utm_source=github&utm_medium=awesome-nano-banana-3-prompts)**
+
 ### 12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）
 
 <img src="../images/bb60fb716f.webp" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="420">
@@ -1795,6 +1812,7 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 滨水工作室里的冰拿铁人像 | [@sammgrowth](https://x.com/sammgrowth) | 角色与多图一致性案例，涉及 图层, 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/sammgrowth/status/2131156494397870112) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-adcf82d2/README.md) |
 | 六张参考图拼出整套穿搭 | [Google (Google Cloud Blog — Developer's guide to Nano Banana 3)](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文（需要参考图）。 | [原帖](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · [borealbit](https://github.com/borealbit/awesome-nano-banana-3-prompts#g-27) |
 | 角色插画的水彩风转换 | [@munou_ac](https://x.com/munou_ac) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/munou_ac/status/2130619323387613452) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-954b72fe/README.md) |
+| 暖桌旁的王冠猫，分步生成漫画封面、正篇与后记 | [@kitayochi](https://note.com/kitayochi) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://note.com/kitayochi/n/necdd455572f3) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0206) |
 | 为漫画角色可可加红围巾 | [@amjustadam](https://x.com/amjustadam) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/amjustadam/status/2130504073732395145) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-70327c9c/README.md) |
 | 朱元璋登基的虚构 X 网页 | [@liyue_ai](https://x.com/liyue_ai) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/liyue_ai/status/2130496792487960952) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae0cd770/README.md) |
 | Nano Banana 3 multi-turn quality and character consistency | [@Google](https://x.com/Google) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/Google/status/2130348016280224204) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/google-nano-banana-3-quality-2130348016280224204.md) |
@@ -1834,6 +1852,8 @@ _这些来源没有授权转载提示词原文，这里只列出案例并链接�
 | 夜色下的威尼斯图书馆 | [@javilopen](https://x.com/javilopen) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/javilopen/status/2130979978086916595) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-cf18c29e/README.md) |
 | End-to-End Game with a Rabbit Character in a Town Street | [@JamesMalsawm](https://x.com/JamesMalsawm) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/JamesMalsawm/status/2137375483163488317) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/combination-bunny-game.md) |
 | Rent A Girlfriend Chapter 452 上色 | [@thefakeleaker](https://x.com/thefakeleaker) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/thefakeleaker/status/2130900313549013498) · [evalcases](https://github.com/evalcases/awesome-nano-banana-3-cases/blob/main/cases/thefakeleaker-nano-banana-3-013498.md) |
+| 雨中骑行的红发快递员，四格连续叙事与俄语对白 | [Viner Shakirov](https://www.gptunnel.ru/ru/team/viner) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://www.gptunnel.ru/ru/blog/nano-banana-3#тест-4-постоянство-персонажа-и-сюжет-комикс-из-4-панелей) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0207) |
+| 三种可爱的外星生物设定，水晶、云朵与果冻造型 | [@bold_oxalis9933](https://note.com/bold_oxalis9933) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://note.com/bold_oxalis9933/n/nf4ea611d9d73#fa9ad789-b223-4f8b-b3e1-8524a0b71c60) · [ailingqu](https://github.com/ailingqu/awesome-nano-banana-3-prompts#nb3-0201) |
 | 拉丝铝外壳的桌面音频设备 | [@AmirMushich](https://x.com/AmirMushich) | 角色与多图一致性案例，涉及 多图参考, 文字渲染，完整提示词见原文。 | [原帖](https://x.com/AmirMushich/status/2131041600805433465) · [RaphaelAI-OpenLab](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/cases/cms-ae2c58c8/README.md) |
 | "Guess my 1800s trade" selfie | [@CreaitiveLabs](https://x.com/CreaitiveLabs) | 角色与多图一致性案例，完整提示词见原文。 | [原帖](https://x.com/CreaitiveLabs/status/2130443493147316399) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-56) |
 | 黑发人像改为小腿黑工纹身 | [@RockGrokAI](https://x.com/RockGrokAI) | 角色与多图一致性案例，涉及 多图参考，完整提示词见原文。 | [原帖](https://x.com/RockGrokAI/status/2130407946114797636) · [GPTProto](https://github.com/GPTProto/awesome-nano-banana-3-prompts#case-55) |
